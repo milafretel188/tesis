@@ -1605,7 +1605,7 @@ La plataforma se desarrolla con Scrum Solo (Pagotto et al., 2016), la adaptació
 
 \subsection{Actividades y ciclo semanal}
 
-Scrum Solo organiza el trabajo en cuatro actividades. En \textbf{requisitos}, que corresponde al sprint~0, se fija el alcance, se escribe el \textit{Product Backlog} y se define la arquitectura. El \textbf{sprint} se repite once veces, una por semana, y cada repetición entrega un incremento utilizable. En la \textbf{implantación}, la plataforma se despliega y el grupo de validación la usa durante una semana antes de la intervención. La \textbf{gestión} acompaña a las otras tres de principio a fin: controla el alcance, el cronograma y los riesgos.
+Scrum Solo organiza el trabajo en cuatro actividades. En \textbf{requisitos}, que corresponde al sprint~0, se fija el alcance, se escribe el \textit{Product Backlog} y se define la arquitectura. El \textbf{sprint} se repite cinco veces, una por semana, y cada repetición entrega un incremento utilizable. En la \textbf{implantación}, la plataforma se despliega y el grupo de validación la usa durante una semana antes de la intervención. La \textbf{gestión} acompaña a las otras tres de principio a fin: controla el alcance, el cronograma y los riesgos.
 
 Cada sprint sigue el mismo ciclo semanal (Tabla~\ref{tab:ciclo_sprint}). Las historias que no se terminan dentro de la semana vuelven al \textit{Product Backlog} y se repriorizan; no se alarga el sprint.
 
@@ -1652,7 +1652,7 @@ Una historia de usuario se considera terminada cuando cumple todas estas condici
 
 \section{Planificación de los sprints}
 
-El desarrollo comprende el sprint~0, once sprints de una semana y una semana de implantación (Tabla~\ref{tab:plan_sprints}). El orden sigue las dependencias entre componentes: el perfil y la meta energética van primero porque todo el plan depende de ellos; los precios se integran antes del catálogo de preparaciones, porque el costo de cada preparación se calcula con ellos; y el motor de planes llega cuando ya existen el catálogo y los precios. Los componentes para la adopción de hábitos se construyen sobre un plan que ya funciona, y el último sprint prepara la plataforma para la intervención.
+El desarrollo comprende seis sprints de una semana, el sprint~0 y cinco sprints de desarrollo, más una semana de implantación (Tabla~\ref{tab:plan_sprints}). El orden sigue las dependencias entre componentes: el perfil y la meta energética van primero porque todo el plan depende de ellos; los precios se integran antes del catálogo de preparaciones, porque el costo de cada preparación se calcula con ellos; y el motor de planes llega cuando ya existen el catálogo y los precios. Los componentes para la adopción de hábitos se construyen sobre un plan que ya funciona, y el último sprint prepara la plataforma para la intervención.
 
 \begingroup
 \estilotabla
@@ -1670,26 +1670,20 @@ El desarrollo comprende el sprint~0, once sprints de una semana y una semana de 
 \textbf{Sprint} & \textbf{Semana} & \textbf{Objetivo del sprint} & \textbf{Historias} & \textbf{Puntos}\\
 \hline
 \endhead
-0 & 1 & Definir el alcance, el backlog, la arquitectura y el entorno de trabajo. & -- & --\\ \hline
-1 & 2 & El usuario se registra de forma segura y pasa el cribado. & HU01, HU02 & 6\\ \hline
-2 & 3 & El usuario conoce su meta energética. & HU03, HU04 & 8\\ \hline
-3 & 4 & La plataforma obtiene cada día los precios vigentes del SISAP. & HU05 & 8\\ \hline
-4 & 5 & Los precios quedan vinculados a los alimentos y el administrador ve el estado de la extracción. & HU06, HU07 & 7\\ \hline
-5 & 6 & Cada preparación tiene receta, nutrientes y costo actualizado. & HU08 & 5\\ \hline
-6 & 7 & El usuario recibe un plan semanal dentro de su presupuesto. & HU09 & 13\\ \hline
-7 & 8 & El usuario sabe dónde comprar y puede cambiar platos. & HU10, HU11 & 13\\ \hline
-8 & 9 & El usuario planifica y registra sus comidas. & HU12, HU13 & 8\\ \hline
-9 & 10 & La plataforma ayuda a sostener el plan con recordatorios y logros. & HU14, HU15 & 10\\ \hline
-10 & 11 & El plan se adapta a lo que el usuario cumple y a los precios. & HU16, HU17, HU18 & 16\\ \hline
-11 & 12 & La plataforma está lista para la intervención. & HU19, HU20 & 5\\ \hline
-Impl. & 13 & Implantación con el grupo de validación y corrección de observaciones. & -- & --\\ \hline
+0 & 1 & Definir el alcance, el backlog, la arquitectura y el entorno; exponer el extractor como módulo y probar los cálculos base. & -- & --\\ \hline
+1 & 2 & El usuario se registra, pasa el cribado y conoce su meta energética; la plataforma obtiene cada día los precios del SISAP. & HU01 a HU05 & 22\\ \hline
+2 & 3 & Cada preparación tiene receta, nutrientes y costo con precios vinculados a los alimentos; la plataforma se instala en el teléfono. & HU06, HU07, HU08, HU20 & 14\\ \hline
+3 & 4 & El usuario recibe un plan semanal dentro de su presupuesto y sabe dónde comprar. & HU09, HU10 & 21\\ \hline
+4 & 5 & El usuario cambia platos, planifica y registra sus comidas, y recibe recordatorios, rachas y logros. & HU11 a HU15 & 23\\ \hline
+5 & 6 & El plan se adapta a lo que el usuario cumple y a los precios, con alertas de seguridad y exportación de datos. & HU16 a HU19 & 19\\ \hline
+Impl. & 7 & Implantación con el grupo de validación y corrección de observaciones. & -- & --\\ \hline
 \multicolumn{4}{|r|}{\textbf{Total}} & \textbf{99}\\ \hline
 \end{longtable}
 \endgroup
 \vspace{-6pt}
 \notatab{Puntos de historia estimados con la serie de Fibonacci (Anexo~3, Tabla~\ref{tab:backlog}). Las fechas de cada sprint y las historias efectivamente terminadas se registran en el Anexo~3 (Tabla~\ref{tab:sprints}).}{Elaboración propia.}
 
-La carga no es uniforme: los sprints 6, 7 y 10 concentran 42 de los 99 puntos, porque incluyen el motor de optimización, la lista de compras por mercado y la recalibración. Para no comprometer el cronograma, la velocidad real se mide en los primeros sprints. Si resulta menor que la planificada, las historias de prioridad media (HU07, HU11, HU17 y HU20) pasan a una semana de reserva o se simplifican, y las de prioridad alta se mantienen.
+Cada sprint de desarrollo concentra entre 14 y 23 puntos, unos 20 por semana. Para que ese ritmo sea viable, el sprint~0 deja listos el entorno, la integración continua, el módulo de precios y las pruebas de los cálculos base, y el catálogo de preparaciones se prepara con el nutricionista en paralelo desde el sprint~1. El sprint~2 tiene menos puntos porque el vínculo entre los productos del SISAP y las Tablas del INS exige revisión manual. Ninguna funcionalidad se elimina para cumplir el plazo: si una historia no se termina en su semana, pasa al sprint siguiente, y si al final queda alguna pendiente, la implantación se posterga una semana.
 
 \subsection{Sprint 0: requisitos y preparación del entorno}
 
@@ -1706,7 +1700,7 @@ El sprint~0 corresponde a la actividad de requisitos de Scrum Solo y deja listo 
 
 \subsection{Implantación}
 
-Después del sprint~11, la plataforma se despliega en la nube y el grupo de validación la usa durante una semana con datos sintéticos y con sus propios perfiles. El nutricionista colaborador revisa una muestra de planes generados y los usuarios piloto informan los problemas de uso. Antes de pasar a la intervención, se corrigen las observaciones y se verifica que se cumplan los casos de prueba y los requisitos no funcionales.
+Después del sprint~5, la plataforma se despliega en la nube y el grupo de validación la usa durante una semana con datos sintéticos y con sus propios perfiles. El nutricionista colaborador revisa una muestra de planes generados y los usuarios piloto informan los problemas de uso. Antes de pasar a la intervención, se corrigen las observaciones y se verifica que se cumplan los casos de prueba y los requisitos no funcionales.
 
 \section{Gestión del proyecto y riesgos}
 
@@ -1730,8 +1724,8 @@ La gestión se hace cada semana, en la retrospectiva del sprint: se comparan los
 \endhead
 El portal del SISAP cambia su estructura o deja de responder & Los planes se quedan sin precios actualizados & Extractor aislado en un módulo propio; uso de los últimos precios válidos y aviso al administrador (RNF03).\\ \hline
 El precio minorista de Lima solo existe como promedio de la ciudad & La sugerencia de mercado tiene menos alternativas & Se define en el sprint~0 cómo combinar los precios mayoristas con el promedio minorista y se acota RF10 si hace falta.\\ \hline
-El catálogo de preparaciones y su vínculo con las Tablas del INS toman más tiempo del previsto & Retrasa los sprints 4 a 6 & Se empieza el catálogo en paralelo desde el sprint~1, con revisión temprana del nutricionista.\\ \hline
-La velocidad real es menor que la planificada & No se completa el backlog a tiempo & Las historias de prioridad media pasan a reserva (sección anterior).\\ \hline
+El catálogo de preparaciones y su vínculo con las Tablas del INS toman más tiempo del previsto & Retrasa los sprints 2 y 3 & Se empieza el catálogo en paralelo desde el sprint~1, con revisión temprana del nutricionista.\\ \hline
+La velocidad real es menor que los 20 puntos semanales planificados & No se completa el backlog a tiempo & La historia pendiente pasa al sprint siguiente; si hace falta, la implantación se posterga una semana, sin eliminar funcionalidades.\\ \hline
 Las notificaciones push en iPhone solo funcionan con la aplicación instalada & Menos recordatorios para esos usuarios & Se guía la instalación en el registro y se ofrece un canal alternativo.\\ \hline
 Retraso en la disponibilidad del nutricionista o de los usuarios piloto & Se posterga la implantación & Se acuerdan las fechas de revisión desde el sprint~0.\\ \hline
 \end{longtable}
@@ -2299,7 +2293,7 @@ D3. Composición corporal. &
 \textbf{HE3}\newline La plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables reduce significativamente el porcentaje de grasa corporal en adultos con exceso de peso de Lima Metropolitana, 2026. &
 \textbf{VD -- D3.} Composición corporal &
 \textbf{Y3.} Porcentaje de grasa corporal (\%). &
-\textbf{Desarrollo del software:} Scrum Solo (requisitos, once sprints semanales, implantación y gestión).\\ \hline
+\textbf{Desarrollo del software:} Scrum Solo (requisitos, cinco sprints semanales, implantación y gestión).\\ \hline
 \end{longtable}
 \endgroup
 \vspace{-6pt}
@@ -2415,24 +2409,24 @@ RNF07 & Compatibilidad & Exportar los datos del estudio en formato CSV.\\ \hline
 \endhead
 HU01 & Como usuario, quiero registrarme y aceptar el consentimiento, para usar la plataforma de forma segura. & Alta & 3 & 1\\ \hline
 HU02 & Como usuario, quiero responder un cribado inicial, para saber si puedo usar la plataforma sin riesgo. & Alta & 3 & 1\\ \hline
-HU03 & Como usuario, quiero ingresar mis datos y mi presupuesto diario, para recibir un plan a mi medida. & Alta & 5 & 2\\ \hline
-HU04 & Como usuario, quiero conocer mi meta de calorías, para entender en qué se basa mi plan. & Alta & 3 & 2\\ \hline
-HU05 & Como administrador, quiero que los precios del SISAP se actualicen automáticamente, para que los planes usen precios vigentes. & Alta & 8 & 3\\ \hline
-HU06 & Como administrador, quiero vincular los productos del SISAP con los alimentos de las tablas de composición, para calcular costo y nutrientes. & Alta & 5 & 4\\ \hline
-HU07 & Como administrador, quiero ver el estado de la última extracción, para detectar fallas a tiempo. & Media & 2 & 4\\ \hline
-HU08 & Como usuario, quiero ver la receta, las porciones y el costo de cada plato, para prepararlo. & Alta & 5 & 5\\ \hline
-HU09 & Como usuario, quiero recibir un plan semanal de comidas peruanas dentro de mi presupuesto, para comer sano sin gastar más. & Alta & 13 & 6\\ \hline
-HU10 & Como usuario, quiero una lista de compras agrupada por el mercado más conveniente para mi distrito, para ahorrar tiempo y dinero. & Alta & 8 & 7\\ \hline
-HU11 & Como usuario, quiero cambiar un plato que no me gusta por otro equivalente, para no abandonar el plan. & Media & 5 & 7\\ \hline
-HU12 & Como usuario, quiero asociar cada comida a un momento de mi rutina, para que comer según el plan se vuelva costumbre. & Alta & 3 & 8\\ \hline
-HU13 & Como usuario, quiero registrar con un toque lo que comí y mi peso semanal, para llevar mi seguimiento sin esfuerzo. & Alta & 5 & 8\\ \hline
-HU14 & Como usuario, quiero recibir recordatorios en los momentos que elegí, para no olvidar mis comidas. & Alta & 5 & 9\\ \hline
-HU15 & Como usuario, quiero ver mi progreso, mis rachas y mis logros, para mantenerme motivado. & Alta & 5 & 9\\ \hline
-HU16 & Como usuario, quiero que el plan se ajuste cada semana según lo que pude cumplir, para que sea realista. & Alta & 8 & 10\\ \hline
-HU17 & Como usuario, quiero que se me proponga un sustituto cuando un alimento sube de precio, para no salirme del presupuesto. & Media & 5 & 10\\ \hline
-HU18 & Como usuario, quiero recibir una alerta si bajo de peso demasiado rápido, para cuidar mi salud. & Alta & 3 & 10\\ \hline
-HU19 & Como investigador, quiero exportar los datos de uso anonimizados, para calcular los indicadores del estudio. & Alta & 3 & 11\\ \hline
-HU20 & Como usuario, quiero instalar la plataforma en mi teléfono, para acceder a ella rápidamente. & Media & 2 & 11\\ \hline
+HU03 & Como usuario, quiero ingresar mis datos y mi presupuesto diario, para recibir un plan a mi medida. & Alta & 5 & 1\\ \hline
+HU04 & Como usuario, quiero conocer mi meta de calorías, para entender en qué se basa mi plan. & Alta & 3 & 1\\ \hline
+HU05 & Como administrador, quiero que los precios del SISAP se actualicen automáticamente, para que los planes usen precios vigentes. & Alta & 8 & 1\\ \hline
+HU06 & Como administrador, quiero vincular los productos del SISAP con los alimentos de las tablas de composición, para calcular costo y nutrientes. & Alta & 5 & 2\\ \hline
+HU07 & Como administrador, quiero ver el estado de la última extracción, para detectar fallas a tiempo. & Media & 2 & 2\\ \hline
+HU08 & Como usuario, quiero ver la receta, las porciones y el costo de cada plato, para prepararlo. & Alta & 5 & 2\\ \hline
+HU09 & Como usuario, quiero recibir un plan semanal de comidas peruanas dentro de mi presupuesto, para comer sano sin gastar más. & Alta & 13 & 3\\ \hline
+HU10 & Como usuario, quiero una lista de compras agrupada por el mercado más conveniente para mi distrito, para ahorrar tiempo y dinero. & Alta & 8 & 3\\ \hline
+HU11 & Como usuario, quiero cambiar un plato que no me gusta por otro equivalente, para no abandonar el plan. & Media & 5 & 4\\ \hline
+HU12 & Como usuario, quiero asociar cada comida a un momento de mi rutina, para que comer según el plan se vuelva costumbre. & Alta & 3 & 4\\ \hline
+HU13 & Como usuario, quiero registrar con un toque lo que comí y mi peso semanal, para llevar mi seguimiento sin esfuerzo. & Alta & 5 & 4\\ \hline
+HU14 & Como usuario, quiero recibir recordatorios en los momentos que elegí, para no olvidar mis comidas. & Alta & 5 & 4\\ \hline
+HU15 & Como usuario, quiero ver mi progreso, mis rachas y mis logros, para mantenerme motivado. & Alta & 5 & 4\\ \hline
+HU16 & Como usuario, quiero que el plan se ajuste cada semana según lo que pude cumplir, para que sea realista. & Alta & 8 & 5\\ \hline
+HU17 & Como usuario, quiero que se me proponga un sustituto cuando un alimento sube de precio, para no salirme del presupuesto. & Media & 5 & 5\\ \hline
+HU18 & Como usuario, quiero recibir una alerta si bajo de peso demasiado rápido, para cuidar mi salud. & Alta & 3 & 5\\ \hline
+HU19 & Como investigador, quiero exportar los datos de uso anonimizados, para calcular los indicadores del estudio. & Alta & 3 & 5\\ \hline
+HU20 & Como usuario, quiero instalar la plataforma en mi teléfono, para acceder a ella rápidamente. & Media & 2 & 2\\ \hline
 \end{longtable}
 \endgroup
 \vspace{-6pt}
@@ -2525,7 +2519,7 @@ Orientador & El asesor de la tesis, que valida el incremento de cada sprint y ap
 Grupo de validación & El nutricionista colaborador y cinco usuarios piloto con características similares a las de la muestra, que prueban la plataforma en la actividad de implantación.\\ \hline
 \multicolumn{2}{|l|}{\cellcolor{general}\textbf{Actividades}}\\ \hline
 Requisitos & Sprint 0: documento de alcance, requisitos funcionales y no funcionales, \textit{Product Backlog} y arquitectura.\\ \hline
-Sprint & Once sprints de una semana: selección de historias, registro en el \textit{Sprint Backlog}, desarrollo, pruebas y validación con el orientador al cierre de la semana.\\ \hline
+Sprint & Cinco sprints de una semana, después del sprint~0: selección de historias, registro en el \textit{Sprint Backlog}, desarrollo, pruebas y validación con el orientador al cierre de la semana.\\ \hline
 Implantación & Despliegue en la nube y uso por el grupo de validación durante una semana; corrección de las observaciones antes de la intervención.\\ \hline
 Gestión & Control semanal del alcance, del cronograma y de los riesgos (por ejemplo, cambios en el portal del SISAP).\\ \hline
 \multicolumn{2}{|l|}{\cellcolor{general}\textbf{Artefactos}}\\ \hline
@@ -2559,22 +2553,16 @@ Criterios & El código está en el repositorio, las pruebas automatizadas pasan,
 \textbf{Sprint} & \textbf{Fechas} & \textbf{Objetivo del sprint} & \textbf{Historias} & \textbf{Incremento}\\
 \hline
 \endhead
-0 & [fechas] & Definir el alcance, los requisitos, el backlog y la arquitectura. & -- & Documento de alcance, backlog priorizado y repositorio configurado.\\ \hline
-1 & [fechas] & El usuario se registra de forma segura y pasa el cribado. & HU01--HU02 & Registro, consentimiento y cribado.\\ \hline
-2 & [fechas] & El usuario conoce su meta energética. & HU03--HU04 & Perfil y cálculo de requerimientos.\\ \hline
-3 & [fechas] & La plataforma obtiene los precios vigentes del SISAP. & HU05 & Extractor integrado como tarea programada.\\ \hline
-4 & [fechas] & Los precios quedan vinculados a los alimentos. & HU06--HU07 & Normalización, diccionario de equivalencias y panel de estado.\\ \hline
-5 & [fechas] & Cada preparación tiene receta, nutrientes y costo actualizado. & HU08 & Catálogo de preparaciones con costo.\\ \hline
-6 & [fechas] & El usuario recibe un plan semanal dentro de su presupuesto. & HU09 & Motor de optimización del plan.\\ \hline
-7 & [fechas] & El usuario sabe dónde comprar y puede cambiar platos. & HU10--HU11 & Lista de compras por mercado y sustituciones.\\ \hline
-8 & [fechas] & El usuario planifica y registra sus comidas. & HU12--HU13 & Planificación ``si--entonces'' y autorregistro.\\ \hline
-9 & [fechas] & La plataforma motiva al usuario a sostener el plan. & HU14--HU15 & Recordatorios, progreso, rachas y logros.\\ \hline
-10 & [fechas] & El plan se adapta a lo que el usuario cumple y al mercado. & HU16--HU18 & Recalibración, sustitución por precio y alertas.\\ \hline
-11 & [fechas] & La plataforma está lista para la intervención. & HU19--HU20 & Exportación de datos, instalación como PWA y pruebas integrales.\\ \hline
+0 & [fechas] & Definir el alcance, los requisitos, el backlog, la arquitectura y el entorno. & -- & Documento de alcance, backlog con criterios de aceptación, repositorio configurado y módulo de precios con interfaz.\\ \hline
+1 & [fechas] & Registro, cribado, meta energética y precios diarios. & HU01--HU05 & Registro, consentimiento, cribado, perfil, cálculo de requerimientos y extracción programada.\\ \hline
+2 & [fechas] & Catálogo con costo y precios vinculados; instalación en el teléfono. & HU06--HU08, HU20 & Diccionario de equivalencias, panel de estado, catálogo con costo y aplicación instalable.\\ \hline
+3 & [fechas] & Plan semanal dentro del presupuesto y dónde comprar. & HU09--HU10 & Motor de optimización y lista de compras por mercado.\\ \hline
+4 & [fechas] & Sostener el plan día a día. & HU11--HU15 & Sustituciones, planificación ``si--entonces'', autorregistro, recordatorios, rachas y logros.\\ \hline
+5 & [fechas] & Adaptación del plan y preparación para la intervención. & HU16--HU19 & Recalibración, sustitución por precio, alertas, exportación de datos y pruebas integrales.\\ \hline
 \end{longtable}
 \endgroup
 \vspace{-6pt}
-\notatab{Sprints de una semana, validados por el orientador, según el plan del Capítulo~IV (Tabla~\ref{tab:plan_sprints}). Después del sprint 11 se ejecuta la actividad de implantación con el grupo de validación. \pendiente{completar las fechas y, al cierre de cada sprint, registrar las historias terminadas y las observaciones del orientador.}}{Elaboración propia.}
+\notatab{Sprints de una semana, validados por el orientador, según el plan del Capítulo~IV (Tabla~\ref{tab:plan_sprints}). Después del sprint 5 se ejecuta la actividad de implantación con el grupo de validación. \pendiente{completar las fechas y, al cierre de cada sprint, registrar las historias terminadas y las observaciones del orientador.}}{Elaboración propia.}
 
 % ---------------------------------------------------------------------
 \subsection*{4. Implementación de los componentes centrales}

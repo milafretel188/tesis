@@ -75,24 +75,18 @@ Stack sugerido en la tesis (no decidido): React/Next.js PWA · Python FastAPI ·
 
 Entidades: Usuario, Perfil, Alimento (TPCA), ProductoSISAP, Precio, Mercado, Preparación, Ingrediente, PlanAlimentario, ComidaPlanificada, Registro, Logro, Notificación.
 
-## 6. Product Backlog y sprints (Scrum Solo, sprints de 1 semana)
+## 6. Product Backlog y sprints (Scrum Solo, 6 sprints de 1 semana: sprint 0 + 5 de desarrollo)
 
 El detalle (roles, ciclo semanal, definición de terminado, puntos por sprint y riesgos) está en el Capítulo IV de `latex/tesis.tex`.
 
 | Sprint | Historias | Incremento |
 |---|---|---|
 | 0 | — | Alcance, criterios de aceptación de HU01–HU20, decisión de stack y de RF10 (mercado sugerido), repositorio con CI y contenedores, interfaz del módulo `SISAP/`, pruebas de los cálculos base (caso de control) |
-| 1 | HU01 registro y consentimiento; HU02 cribado | Registro y cribado |
-| 2 | HU03 perfil y presupuesto; HU04 meta calórica | Perfil y requerimientos |
-| 3 | HU05 actualización automática de precios SISAP | Extractor integrado como tarea programada |
-| 4 | HU06 vínculo SISAP–tablas INS; HU07 estado de extracción | Normalización y panel |
-| 5 | HU08 receta, porciones y costo | Catálogo de preparaciones con costo |
-| 6 | HU09 plan semanal dentro del presupuesto | Motor de optimización |
-| 7 | HU10 lista por mercado; HU11 cambiar plato | Lista de compras y sustituciones |
-| 8 | HU12 si–entonces; HU13 registro de un toque y peso | Planificación y autorregistro |
-| 9 | HU14 recordatorios; HU15 progreso, rachas, logros | Motivación |
-| 10 | HU16 recalibración; HU17 sustituto por precio; HU18 alerta | Adaptación |
-| 11 | HU19 exportación anonimizada; HU20 instalar como PWA | Listo para intervención |
+| 1 | HU01 registro y consentimiento; HU02 cribado; HU03 perfil y presupuesto; HU04 meta calórica; HU05 precios SISAP automáticos (22 pts) | Registro, perfil, requerimientos y extracción programada |
+| 2 | HU06 vínculo SISAP–tablas INS; HU07 estado de extracción; HU08 receta, porciones y costo; HU20 instalar como PWA (14 pts) | Catálogo con costo, panel de estado y PWA instalable |
+| 3 | HU09 plan semanal dentro del presupuesto; HU10 lista por mercado (21 pts) | Motor de optimización y lista de compras |
+| 4 | HU11 cambiar plato; HU12 si–entonces; HU13 registro de un toque y peso; HU14 recordatorios; HU15 progreso, rachas, logros (23 pts) | Sostener el plan día a día |
+| 5 | HU16 recalibración; HU17 sustituto por precio; HU18 alerta; HU19 exportación anonimizada (19 pts) | Listo para intervención |
 | Implantación | — | Despliegue y prueba con grupo de validación (nutricionista + 5 usuarios) |
 
 ## 7. Casos de prueba clave
