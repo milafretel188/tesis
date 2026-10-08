@@ -4,7 +4,7 @@ Generado a partir de las marcas `\pendiente{}` de `latex/tesis.tex` (46 marcas).
 
 ## Requieren acción del autor (no las puede resolver Claude solo)
 
-- Datos de portada pendientes: mención del grado, asesores y ORCID (autor y facultad ya registrados).
+- Datos de portada pendientes: asesores y ORCID (autor, facultad y especialidad ya registrados).
 - Descargar el informe ENDES 2025 del INEI y actualizar cifras nacionales y de Lima Metropolitana.
 - Describir el SISAP y el extractor (URL, mercados, productos, frecuencia, histórico): sale del código en `SISAP/`.
 - Confirmar con el asesor: duración de 12 semanas, comité de ética, conducta objetivo del SRBAI.

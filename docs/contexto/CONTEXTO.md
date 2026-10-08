@@ -4,7 +4,7 @@ Este documento resume lo decidido en la conversación en la que se construyó la
 
 ## 1. Datos generales
 
-- **Universidad:** Universidad Nacional de Ingeniería (UNI), Lima. Facultad de Ingeniería Industrial y de Sistemas (FIIS). Grado de bachiller (mención por completar en la portada).
+- **Universidad:** Universidad Nacional de Ingeniería (UNI), Lima. Facultad de Ingeniería Industrial y de Sistemas (FIIS). Grado de bachiller en Ingeniería de Sistemas (en el plan de tesis: título de Ingeniero de Sistemas).
 - **Autor:** Milagros Valeria Fretel Calderon. Cuenta con un extractor propio de precios del SISAP (carpeta `SISAP/`).
 - **Título:** Plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables para reducir el exceso de peso en adultos de Lima Metropolitana, 2026.
 

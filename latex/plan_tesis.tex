@@ -134,7 +134,7 @@
   \vspace{2cm}
   \includegraphics[width=4cm]{img/logo_uni.png}\par
   \vspace{1.5cm}
-  {\large PLAN DE TESIS PARA OBTENER EL TÍTULO DE INGENIERO [ESPECIALIDAD]\par}
+  {\large PLAN DE TESIS PARA OBTENER EL TÍTULO DE INGENIERO DE SISTEMAS\par}
   \vspace{1.2cm}
   {\large ``PLATAFORMA DIGITAL INTEGRAL DE ORIENTACIÓN ALIMENTARIA PERSONALIZADA ENFOCADA EN LA ADOPCIÓN DE HÁBITOS SALUDABLES PARA REDUCIR EL EXCESO DE PESO EN ADULTOS DE LIMA METROPOLITANA, 2026''\par}
   \vspace{1.8cm}
@@ -238,10 +238,10 @@ Las consecuencias se dan en tres planos (Figura~\ref{fig:arbol}). En el sanitari
 \label{fig:arbol}
 \begin{tikzpicture}[
   font=\sffamily\scriptsize,
-  caja/.style={draw=black!70, rounded corners=2pt, text width=31mm, minimum height=12mm, align=center, inner sep=2pt, line width=0.5pt},
+  caja/.style={draw=black!70, rounded corners=2pt, text width=31mm, minimum height=12mm, align=center, inner sep=2pt, line width=0.5pt, execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
   efecto/.style={caja, fill=black!5},
   causa/.style={caja, fill=black!5},
-  central/.style={draw=black!80, fill=black!15, rounded corners=3pt, text width=110mm, minimum height=13mm, align=center, font=\sffamily\footnotesize\bfseries, line width=0.7pt},
+  central/.style={draw=black!80, fill=black!15, rounded corners=3pt, text width=140mm, minimum height=13mm, align=center, font=\sffamily\footnotesize\bfseries, line width=0.7pt},
   flecha/.style={-{Stealth[length=2mm]}, line width=0.5pt, black!70}
 ]
 \node[central] (p) {Exceso de peso en adultos de Lima Metropolitana};
