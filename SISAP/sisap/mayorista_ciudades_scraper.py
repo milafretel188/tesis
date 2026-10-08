@@ -11,7 +11,8 @@ from time import sleep
 from datetime import date, timedelta
 from time import sleep
 from tqdm.auto import tqdm
-from .helpers import PRODUCTOS,CIUDADES
+from .helpers import PRODUCTOS,CIUDADES,DIR_SISAP,DIR_DATA
+import os
 import httpx
 # Logs
 logger = logging.getLogger('SISAP')
@@ -82,7 +83,7 @@ class MayoristaCiudadesScraper:
         
         logger.info('Extrayendo precios de mayoristas por ciudad...')
         
-        with open('sisap/ciudades.json', 'r') as f:
+        with open(os.path.join(DIR_SISAP, 'ciudades.json'), 'r') as f:
             ciudades = json.load(f)
         
         for region in tqdm(CIUDADES): #CIUDADES viene de helpers.py
@@ -234,7 +235,7 @@ class MayoristaCiudadesScraper:
         """
         #logger.info(f'Exportando datos mayorista ciudades')
         if not self.data.empty:
-            nombre = f'data/10_mayorista_ciudades_{datetime.datetime.now().strftime("%Y%m%d")}_0945.csv'
+            nombre = os.path.join(DIR_DATA, f'10_mayorista_ciudades_{datetime.datetime.now().strftime("%Y%m%d")}_0945.csv')
             #name = f'data/10_mayorista_ciudades_0945.csv}' #nombre sin fechas para copiar en onedrive
             
             #print(f'10_mayorista_ciudades_{datetime.datetime.now().strftime("%Y%m%d")}_0945.csv---> Listo')

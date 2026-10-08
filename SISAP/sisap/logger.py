@@ -2,9 +2,10 @@
 import logging
 import os
 from datetime import datetime
+from .helpers import DIR_LOGS
 
 
-def obtener_logger(nombre, carpeta='logs', nivel=logging.DEBUG):
+def obtener_logger(nombre, carpeta=DIR_LOGS, nivel=logging.DEBUG):
     """Devuelve un logger que escribe en logs/<nombre>_<YYYYMMDD>.log y en consola (INFO+)."""
     logger = logging.getLogger(nombre)
     if logger.handlers:

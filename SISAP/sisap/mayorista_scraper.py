@@ -11,6 +11,8 @@ from datetime import datetime,date, timedelta
 from time import sleep,time
 from bs4 import BeautifulSoup
 import httpx
+import os
+from .helpers import DIR_SISAP, DIR_DATA
 # Logs
 logger = logging.getLogger('SISAP')
 
@@ -242,7 +244,7 @@ class MayoristaScraper:
                 lista_departamentos = []
                 lista_provincias    = []
 
-                with open('sisap/Departamentos.json', 'r') as f:
+                with open(os.path.join(DIR_SISAP, 'Departamentos.json'), 'r') as f:
                     departamentos = json.load(f)
                 #for k in list(departamentos.keys()):
                 #    departamentos[self.clearStr(k)]=departamentos.pop(k)
@@ -317,7 +319,7 @@ class MayoristaScraper:
                 num = 6
             elif self.mercado == 'pollos_precios':
                 num = 7
-            nombre = f'data/{num}_{self.mercado}_{datetime.now().strftime("%Y%m%d")}_0945.csv'
+            nombre = os.path.join(DIR_DATA, f'{num}_{self.mercado}_{datetime.now().strftime("%Y%m%d")}_0945.csv')
             print(f'{num}_{self.mercado} ---> {nombre}')
             self.data.to_csv(nombre, index=False, sep=";", encoding='utf-8-sig')
             logger.debug(f'Archivo CSV exportado: {nombre}')

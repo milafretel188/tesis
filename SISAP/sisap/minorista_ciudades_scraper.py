@@ -10,7 +10,8 @@ import datetime
 import json
 from datetime import date, timedelta,datetime
 from time import sleep
-from .helpers import PRODUCTOS, CIUDADES
+from .helpers import PRODUCTOS, CIUDADES, DIR_SISAP, DIR_DATA
+import os
 from bs4 import BeautifulSoup
 from tqdm.auto import tqdm
 import httpx
@@ -139,7 +140,7 @@ class MinoristaCiudadesScraper:
         
         logger.info('Extrayendo precios de minoristas por ciudad...')
         
-        with open('sisap/ciudades.json', 'r') as f:
+        with open(os.path.join(DIR_SISAP, 'ciudades.json'), 'r') as f:
             ciudades = json.load(f)
         
         for region in tqdm(CIUDADES):
@@ -296,7 +297,7 @@ class MinoristaCiudadesScraper:
        
         if not self.data.empty:
             
-            nombre = f'data/9_minorista_ciudades_{datetime.now().strftime("%Y%m%d")}_0945.csv'
+            nombre = os.path.join(DIR_DATA, f'9_minorista_ciudades_{datetime.now().strftime("%Y%m%d")}_0945.csv')
             print(f'9_minorista_ciudades_{datetime.now().strftime("%Y%m%d")}_0945.csv---> Listo')
             self.data.to_csv(nombre, index=False, sep=";", encoding="utf-8-sig")
             logger.debug(f'Archivo CSV exportado: {nombre}')

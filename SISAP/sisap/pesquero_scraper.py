@@ -6,6 +6,8 @@ import pandas as pd
 import requests
 import re
 from io import BytesIO
+import os
+from .helpers import DIR_DATA
 from datetime import datetime
 from time import time
 
@@ -326,7 +328,7 @@ class PescadosScraper:
         stamp = datetime.now().strftime("%Y%m%d")
         
         if not self.data_consolidado.empty:
-            nombre = f'data/8_pescados_{stamp}_0945.csv'
+            nombre = os.path.join(DIR_DATA, f'8_pescados_{stamp}_0945.csv')
             self.data_consolidado.to_csv(
                 nombre,
                 sep=";",

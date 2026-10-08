@@ -1,12 +1,61 @@
-# Entorno
+# --- Python ---
 .venv/
+venv/
 __pycache__/
-*.pyc
+*.py[cod]
 .ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
 
-# Logs de ejecucion
-logs/*
-!logs/.gitkeep
+# --- Node ---
+node_modules/
+.next/
+.turbo/
+.vite/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
-# Historico sin comprimir (>100 MB, limite de GitHub). Se versiona la version .csv.gz
-build_hist_mayorista_ciudades/hist_mayorista_2008_2024.csv
+# --- Variables de entorno y secretos (versionar solo .env.example) ---
+.env
+.env.*
+!.env.example
+
+# --- Editores y sistema operativo ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Auxiliares de LaTeX (latex/vista_previa_tesis.pdf sí se versiona) ---
+*.aux
+*.log
+*.out
+*.toc
+*.lot
+*.lof
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.xdv
+latex/tesis.pdf
+
+# --- SISAP ---
+# Logs de ejecución
+SISAP/logs/*
+!SISAP/logs/.gitkeep
+# Histórico sin comprimir (>100 MB, límite de GitHub). Se versiona la versión .csv.gz
+SISAP/build_hist_mayorista_ciudades/hist_mayorista_2008_2024.csv
