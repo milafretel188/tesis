@@ -1589,9 +1589,157 @@ Base de datos de la plataforma & Extracción de los registros de uso para los in
 \chapter{Desarrollo del trabajo de investigación}
 % ---------------------------------------------------------------------
 
-La plataforma se desarrolló con la metodología Scrum Solo (Pagotto et al., 2016), una adaptación de Scrum para proyectos en los que una sola persona desarrolla el software, como ocurre en esta tesis. El tesista asumió las funciones de \textit{Product Owner} y de desarrollador; el asesor de la tesis actuó como orientador, encargado de validar el resultado de cada sprint; y el grupo de validación estuvo formado por un nutricionista colaborador, que revisó las reglas de cálculo y una muestra de los planes, y por cinco usuarios piloto, que probaron la plataforma antes de la intervención.
+Este capítulo describe cómo se construye la plataforma que se evalúa en la investigación: la metodología de trabajo, la planificación de los sprints, la gestión de los riesgos, la arquitectura y la verificación previa a la intervención. El detalle de los requisitos y de cada componente está en el Anexo~3, y las pantallas, en el Anexo~5.
 
-El trabajo siguió las cuatro actividades de Scrum Solo. En la actividad de \textbf{requisitos} se definió el alcance de la plataforma y se construyó el \textit{Product Backlog} con historias de usuario. La actividad de \textbf{sprint} se repitió en once iteraciones de una semana, que entregaron, en este orden, el registro y el cribado, el cálculo de requerimientos, el módulo de precios basado en el SISAP, el catálogo de preparaciones con su costo, el motor de planes de alimentación, la lista de compras por mercado, los componentes para la adopción de hábitos y, finalmente, la exportación de datos y las pruebas integrales. Cada sprint terminó con un incremento validado por el asesor. En la actividad de \textbf{implantación}, la plataforma se desplegó en la nube y el grupo de validación la usó durante una semana. La actividad de \textbf{gestión} acompañó todo el proceso con el control del alcance, del cronograma y de los riesgos.
+\section{Metodología de trabajo: Scrum Solo}
+
+La plataforma se desarrolla con Scrum Solo (Pagotto et al., 2016), la adaptación de Scrum para proyectos en los que una sola persona construye el software. Es el caso de esta tesis: no hay un equipo que justifique los roles separados ni las reuniones diarias de Scrum, pero sí hace falta lo que Scrum aporta a un proyecto cuyos requisitos se precisan sobre la marcha: una lista de trabajo priorizada, iteraciones cortas y un incremento que alguien externo revisa al final de cada una. En Scrum Solo esa revisión la hace un orientador, papel que en una tesis corresponde al asesor. Las razones de la elección se amplían en el Anexo~3 (sección~3.1).
+
+\subsection{Roles}
+
+\begin{itemize}[leftmargin=1.2cm,itemsep=4pt]
+  \item \textbf{\textit{Product Owner} y desarrollo:} quien elabora la tesis cumple ambos roles. Define y prioriza las historias de usuario a partir de las necesidades del usuario final y de las observaciones del nutricionista colaborador, y ejecuta todas las tareas técnicas: diseño, programación, pruebas y despliegue.
+  \item \textbf{Orientador:} el asesor de la tesis. Al cierre de cada sprint revisa el incremento, lo valida o pide cambios, y aprueba el paso al sprint siguiente.
+  \item \textbf{Grupo de validación:} un nutricionista colaborador, que revisa las reglas de cálculo, el catálogo de preparaciones y una muestra de los planes, y cinco usuarios piloto con características similares a las de la muestra, que prueban la plataforma en la implantación.
+\end{itemize}
+
+\subsection{Actividades y ciclo semanal}
+
+Scrum Solo organiza el trabajo en cuatro actividades. En \textbf{requisitos}, que corresponde al sprint~0, se fija el alcance, se escribe el \textit{Product Backlog} y se define la arquitectura. El \textbf{sprint} se repite once veces, una por semana, y cada repetición entrega un incremento utilizable. En la \textbf{implantación}, la plataforma se despliega y el grupo de validación la usa durante una semana antes de la intervención. La \textbf{gestión} acompaña a las otras tres de principio a fin: controla el alcance, el cronograma y los riesgos.
+
+Cada sprint sigue el mismo ciclo semanal (Tabla~\ref{tab:ciclo_sprint}). Las historias que no se terminan dentro de la semana vuelven al \textit{Product Backlog} y se repriorizan; no se alarga el sprint.
+
+\begingroup
+\estilotabla
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}p{6.6cm}|>{\raggedright\arraybackslash}p{4.5cm}|}
+\caption{Ciclo semanal de un sprint.}
+\label{tab:ciclo_sprint}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Momento} & \textbf{Actividad} & \textbf{Producto}\\
+\hline
+\endfirsthead
+\caption[]{Ciclo semanal de un sprint (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Momento} & \textbf{Actividad} & \textbf{Producto}\\
+\hline
+\endhead
+Inicio de la semana & Planificación del sprint: se eligen las historias del \textit{Product Backlog}, se revisan sus criterios de aceptación y se dividen en tareas. & \textit{Sprint Backlog} en el tablero del proyecto.\\ \hline
+Durante la semana & Desarrollo de las tareas con pruebas automatizadas; cada cambio se registra en el repositorio vinculado a su historia de usuario. & Código y pruebas en el repositorio.\\ \hline
+Cierre de la semana & Revisión con el orientador: se muestra el incremento desplegado en el entorno de pruebas y se registran sus observaciones. & Incremento validado y acta breve de revisión.\\ \hline
+Cierre de la semana & Retrospectiva escrita: qué funcionó, qué no y qué se cambia en el sprint siguiente; actualización del \textit{Product Backlog} y de los riesgos. & Backlog repriorizado y registro de riesgos actualizado.\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{Ciclo definido para este proyecto a partir de las actividades de Scrum Solo (Pagotto et al., 2016). \pendiente{verificar la terminología con el artículo original de Pagotto et al. (2016).}}{Elaboración propia.}
+
+\subsection{Artefactos y herramientas}
+
+\begin{itemize}[leftmargin=1.2cm,itemsep=4pt]
+  \item \textbf{Documento de alcance:} objetivo del producto, módulos, usuarios y límites de la plataforma; se elabora en el sprint~0.
+  \item \textbf{\textit{Product Backlog}:} 18 requisitos funcionales, siete no funcionales y 20 historias de usuario priorizadas y estimadas con puntos de historia (Anexo~3, Tablas~\ref{tab:rf}, \ref{tab:rnf} y~\ref{tab:backlog}).
+  \item \textbf{\textit{Sprint Backlog}:} tareas de cada sprint en un tablero digital de GitHub Projects, con una tarjeta por historia de usuario.
+  \item \textbf{Incremento:} versión funcional desplegada en un entorno de pruebas al cierre de cada sprint.
+  \item \textbf{Software:} versión validada por el grupo de validación que se usa en la intervención.
+\end{itemize}
+
+El código vive en un repositorio Git privado que reúne el extractor de precios, la plataforma y este documento. Cada historia de usuario se registra como una tarea en el tablero, y cada cambio del código se vincula con la historia que atiende, de modo que cualquier funcionalidad puede rastrearse hasta el requisito que le dio origen. Las pruebas automatizadas se ejecutan en cada cambio mediante integración continua.
+
+\subsection{Definición de terminado}
+
+Una historia de usuario se considera terminada cuando cumple todas estas condiciones: su código está en la rama principal del repositorio; las pruebas automatizadas pasan, incluidas las de los cálculos que la historia toca; se cumplen sus criterios de aceptación, verificados con los casos de prueba del Anexo~3 (sección~5); el incremento está desplegado en el entorno de pruebas; y el orientador lo validó en la revisión del sprint.
+
+\section{Planificación de los sprints}
+
+El desarrollo comprende el sprint~0, once sprints de una semana y una semana de implantación (Tabla~\ref{tab:plan_sprints}). El orden sigue las dependencias entre componentes: el perfil y la meta energética van primero porque todo el plan depende de ellos; los precios se integran antes del catálogo de preparaciones, porque el costo de cada preparación se calcula con ellos; y el motor de planes llega cuando ya existen el catálogo y los precios. Los componentes para la adopción de hábitos se construyen sobre un plan que ya funciona, y el último sprint prepara la plataforma para la intervención.
+
+\begingroup
+\estilotabla
+\begin{longtable}{|>{\centering\arraybackslash}p{1.2cm}|>{\centering\arraybackslash}p{1.4cm}|>{\raggedright\arraybackslash}p{6.4cm}|>{\raggedright\arraybackslash}p{2.4cm}|>{\centering\arraybackslash}p{1.4cm}|}
+\caption{Plan de sprints del desarrollo.}
+\label{tab:plan_sprints}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Sprint} & \textbf{Semana} & \textbf{Objetivo del sprint} & \textbf{Historias} & \textbf{Puntos}\\
+\hline
+\endfirsthead
+\caption[]{Plan de sprints del desarrollo (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Sprint} & \textbf{Semana} & \textbf{Objetivo del sprint} & \textbf{Historias} & \textbf{Puntos}\\
+\hline
+\endhead
+0 & 1 & Definir el alcance, el backlog, la arquitectura y el entorno de trabajo. & -- & --\\ \hline
+1 & 2 & El usuario se registra de forma segura y pasa el cribado. & HU01, HU02 & 6\\ \hline
+2 & 3 & El usuario conoce su meta energética. & HU03, HU04 & 8\\ \hline
+3 & 4 & La plataforma obtiene cada día los precios vigentes del SISAP. & HU05 & 8\\ \hline
+4 & 5 & Los precios quedan vinculados a los alimentos y el administrador ve el estado de la extracción. & HU06, HU07 & 7\\ \hline
+5 & 6 & Cada preparación tiene receta, nutrientes y costo actualizado. & HU08 & 5\\ \hline
+6 & 7 & El usuario recibe un plan semanal dentro de su presupuesto. & HU09 & 13\\ \hline
+7 & 8 & El usuario sabe dónde comprar y puede cambiar platos. & HU10, HU11 & 13\\ \hline
+8 & 9 & El usuario planifica y registra sus comidas. & HU12, HU13 & 8\\ \hline
+9 & 10 & La plataforma ayuda a sostener el plan con recordatorios y logros. & HU14, HU15 & 10\\ \hline
+10 & 11 & El plan se adapta a lo que el usuario cumple y a los precios. & HU16, HU17, HU18 & 16\\ \hline
+11 & 12 & La plataforma está lista para la intervención. & HU19, HU20 & 5\\ \hline
+Impl. & 13 & Implantación con el grupo de validación y corrección de observaciones. & -- & --\\ \hline
+\multicolumn{4}{|r|}{\textbf{Total}} & \textbf{99}\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{Puntos de historia estimados con la serie de Fibonacci (Anexo~3, Tabla~\ref{tab:backlog}). Las fechas de cada sprint y las historias efectivamente terminadas se registran en el Anexo~3 (Tabla~\ref{tab:sprints}).}{Elaboración propia.}
+
+La carga no es uniforme: los sprints 6, 7 y 10 concentran 42 de los 99 puntos, porque incluyen el motor de optimización, la lista de compras por mercado y la recalibración. Para no comprometer el cronograma, la velocidad real se mide en los primeros sprints. Si resulta menor que la planificada, las historias de prioridad media (HU07, HU11, HU17 y HU20) pasan a una semana de reserva o se simplifican, y las de prioridad alta se mantienen.
+
+\subsection{Sprint 0: requisitos y preparación del entorno}
+
+El sprint~0 corresponde a la actividad de requisitos de Scrum Solo y deja listo todo lo que los sprints siguientes necesitan para empezar a entregar funcionalidades:
+
+\begin{enumerate}[leftmargin=1.2cm,itemsep=3pt]
+  \item Redactar el documento de alcance y revisar el \textit{Product Backlog}: completar los criterios de aceptación de las 20 historias y confirmar las prioridades con el orientador.
+  \item Decidir el conjunto de tecnologías y la arquitectura, y registrar cada decisión con su justificación (Anexo~3, sección~2).
+  \item Definir con los datos reales del SISAP cómo se elige el mercado más conveniente (RF10), dado que el precio minorista de Lima se publica como un promedio de la ciudad.
+  \item Preparar el repositorio: estructura del backend y del frontend, entorno reproducible con contenedores, integración continua con las pruebas automatizadas y tablero del proyecto.
+  \item Exponer el extractor como un módulo con una interfaz clara para la plataforma, que entregue los precios normalizados con su fecha y mercado y que informe las fallas en lugar de solo registrarlas.
+  \item Escribir las pruebas de los cálculos base con el caso de control: mujer de 35 años, 80 kg, 160 cm y vida sedentaria, cuya TMR es de 1\,464 kcal, su GET de alrededor de 2\,050 kcal y su meta de alrededor de 1\,550 kcal.
+\end{enumerate}
+
+\subsection{Implantación}
+
+Después del sprint~11, la plataforma se despliega en la nube y el grupo de validación la usa durante una semana con datos sintéticos y con sus propios perfiles. El nutricionista colaborador revisa una muestra de planes generados y los usuarios piloto informan los problemas de uso. Antes de pasar a la intervención, se corrigen las observaciones y se verifica que se cumplan los casos de prueba y los requisitos no funcionales.
+
+\section{Gestión del proyecto y riesgos}
+
+La gestión se hace cada semana, en la retrospectiva del sprint: se comparan los puntos terminados con los planificados, se ajusta el \textit{Product Backlog} y se revisan los riesgos de la Tabla~\ref{tab:riesgos}.
+
+\begingroup
+\estilotabla
+\begin{longtable}{|>{\raggedright\arraybackslash}p{4.6cm}|>{\raggedright\arraybackslash}p{4.0cm}|>{\raggedright\arraybackslash}p{5.1cm}|}
+\caption{Riesgos del desarrollo y medidas de respuesta.}
+\label{tab:riesgos}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Riesgo} & \textbf{Efecto} & \textbf{Respuesta}\\
+\hline
+\endfirsthead
+\caption[]{Riesgos del desarrollo y medidas de respuesta (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Riesgo} & \textbf{Efecto} & \textbf{Respuesta}\\
+\hline
+\endhead
+El portal del SISAP cambia su estructura o deja de responder & Los planes se quedan sin precios actualizados & Extractor aislado en un módulo propio; uso de los últimos precios válidos y aviso al administrador (RNF03).\\ \hline
+El precio minorista de Lima solo existe como promedio de la ciudad & La sugerencia de mercado tiene menos alternativas & Se define en el sprint~0 cómo combinar los precios mayoristas con el promedio minorista y se acota RF10 si hace falta.\\ \hline
+El catálogo de preparaciones y su vínculo con las Tablas del INS toman más tiempo del previsto & Retrasa los sprints 4 a 6 & Se empieza el catálogo en paralelo desde el sprint~1, con revisión temprana del nutricionista.\\ \hline
+La velocidad real es menor que la planificada & No se completa el backlog a tiempo & Las historias de prioridad media pasan a reserva (sección anterior).\\ \hline
+Las notificaciones push en iPhone solo funcionan con la aplicación instalada & Menos recordatorios para esos usuarios & Se guía la instalación en el registro y se ofrece un canal alternativo.\\ \hline
+Retraso en la disponibilidad del nutricionista o de los usuarios piloto & Se posterga la implantación & Se acuerdan las fechas de revisión desde el sprint~0.\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{El registro de riesgos se actualiza en cada retrospectiva.}{Elaboración propia.}
+
+\section{Arquitectura de la plataforma}
 
 La plataforma sigue una arquitectura cliente-servidor (Figura~\ref{fig:arquitectura}). El cliente es una aplicación web progresiva, pensada para usarse desde el teléfono móvil. El servidor expone una API que organiza la lógica en módulos: perfil y requerimientos, precios, planes de alimentación y adopción de hábitos. Un proceso programado extrae los precios del SISAP, los normaliza y los vincula con los alimentos de las Tablas peruanas de composición. El motor de planes combina un catálogo de preparaciones peruanas con un modelo de optimización que minimiza el costo sujeto a los requerimientos del usuario, a su presupuesto y a restricciones de variedad, y selecciona el mercado más conveniente para la lista de compras según el distrito del usuario. El módulo de adopción de hábitos implementa técnicas de cambio de conducta de la taxonomía de Michie et al. (2013) y recalibra el plan cada semana según lo que el usuario cumplió y el peso que registró.
 
@@ -1632,7 +1780,9 @@ La plataforma sigue una arquitectura cliente-servidor (Figura~\ref{fig:arquitect
 \notatab{Arquitectura propuesta. \pendiente{ajustar los nombres de los componentes y las tecnologías al código efectivamente desarrollado.}}{Elaboración propia.}
 \end{figure}
 
-Antes de la intervención, la plataforma se verificó con un plan de pruebas funcionales y con un conjunto de perfiles de prueba, para comprobar que los planes generados cumplieran la meta energética, los rangos de macronutrientes y el presupuesto. Los requisitos, el \textit{Product Backlog}, la planificación de los sprints, el diseño de cada componente y las pruebas se detallan en el Anexo~3, y las pantallas de la plataforma, en el Anexo~5.
+\section{Verificación antes de la intervención}
+
+Antes de la intervención, la plataforma se verifica de tres formas. Las pruebas automatizadas comprueban los cálculos en cada cambio del código. El plan de casos de prueba del Anexo~3 (sección~5) verifica los criterios de aceptación de cada historia; su porcentaje de aprobación es el indicador X3.1. Por último, se generan planes para al menos 100 perfiles sintéticos y se comprueba que cumplan la meta energética, los rangos de macronutrientes y el presupuesto, lo que da una primera estimación de los indicadores X1.1 a X1.3. El diseño de cada componente y el detalle de las pruebas están en el Anexo~3, y las pantallas de la plataforma, en el Anexo~5.
 
 % ---------------------------------------------------------------------
 \chapter{Análisis y discusión de resultados}
@@ -2391,19 +2541,19 @@ Criterios & El código está en el repositorio, las pruebas automatizadas pasan,
 \vspace{-6pt}
 \notatab{\pendiente{verificar la terminología con el artículo original de Pagotto et al. (2016).}}{Elaboración propia, basada en Pagotto et al. (2016).}
 
-\subsubsection*{3.3 Planificación de los sprints}
+\subsubsection*{3.3 Registro de los sprints}
 
 \begingroup
 \estilotabla
 \begin{longtable}{|>{\centering\arraybackslash}p{1.1cm}|>{\raggedright\arraybackslash}p{2.0cm}|>{\raggedright\arraybackslash}p{4.6cm}|>{\raggedright\arraybackslash}p{1.8cm}|>{\raggedright\arraybackslash}p{4.1cm}|}
-\caption{Planificación de los sprints.}
+\caption{Registro de los sprints.}
 \label{tab:sprints}\\
 \hline
 \rowcolor{encabezado}
 \textbf{Sprint} & \textbf{Fechas} & \textbf{Objetivo del sprint} & \textbf{Historias} & \textbf{Incremento}\\
 \hline
 \endfirsthead
-\caption[]{Planificación de los sprints (continuación).}\\
+\caption[]{Registro de los sprints (continuación).}\\
 \hline
 \rowcolor{encabezado}
 \textbf{Sprint} & \textbf{Fechas} & \textbf{Objetivo del sprint} & \textbf{Historias} & \textbf{Incremento}\\
@@ -2424,7 +2574,7 @@ Criterios & El código está en el repositorio, las pruebas automatizadas pasan,
 \end{longtable}
 \endgroup
 \vspace{-6pt}
-\notatab{Sprints de una semana, validados por el orientador. Después del sprint 11 se ejecuta la actividad de implantación con el grupo de validación. \pendiente{completar las fechas y, al cierre de cada sprint, registrar las historias terminadas y las observaciones del orientador.}}{Elaboración propia.}
+\notatab{Sprints de una semana, validados por el orientador, según el plan del Capítulo~IV (Tabla~\ref{tab:plan_sprints}). Después del sprint 11 se ejecuta la actividad de implantación con el grupo de validación. \pendiente{completar las fechas y, al cierre de cada sprint, registrar las historias terminadas y las observaciones del orientador.}}{Elaboración propia.}
 
 % ---------------------------------------------------------------------
 \subsection*{4. Implementación de los componentes centrales}
@@ -2450,11 +2600,38 @@ Los rangos de macronutrientes se fijan dentro de los intervalos aceptables de di
 El módulo implementa un proceso ETL que se ejecuta de forma programada:
 
 \begin{enumerate}[leftmargin=1.2cm,itemsep=3pt]
-  \item \textbf{Extracción:} el extractor consulta el portal del SISAP y obtiene, para cada mercado y producto, el precio y la fecha. \pendiente{describir aquí tu extractor: método, frecuencia, campos obtenidos y manejo de errores.}
+  \item \textbf{Extracción:} un extractor propio, escrito en Python, consulta el portal del SISAP y obtiene, para cada mercado y producto, el precio y la fecha (Tabla~\ref{tab:extractor}). El portal no ofrece una API: sus consultas devuelven un fragmento HTML con una tabla en la que las columnas son las fechas y las filas los productos. Por eso el extractor reproduce la consulta del formulario del portal, lee la tabla con las librerías pandas y BeautifulSoup y la reorganiza en registros de producto, fecha y precio. Para cada mercado mayorista de Lima envía una solicitud con el código del mercado, el intervalo de fechas y la variable deseada (precio promedio o volumen de ingreso); para los precios por ciudad recorre los 28 ámbitos del país con el indicador minorista o mayorista. En los precios mayoristas por ciudad, el precio por unidad de venta (saco, caja, cajón, etc.) se divide entre su equivalencia en kilogramos o litros, de modo que queda expresado en soles por kilogramo o por litro.
+
+  El extractor se ejecuta una vez al día y tarda entre cinco y ocho minutos. Cada corrida consulta los últimos diez días de los mercados mayoristas de Lima y los últimos 28 días del registro por ciudad; como las ventanas se superponen, un dato que el portal publica con retraso se recoge en la corrida siguiente. Para manejar los errores, cada solicitud tiene un tiempo de espera de 30 segundos y hasta tres reintentos; si una ciudad falla después de los reintentos, se omite y se registra, sin reutilizar la respuesta de otra ciudad. Cuando el portal no tiene datos para un ámbito y una fecha, responde sin tabla, lo que ocurre de forma habitual en algunas regiones y no se trata como una falla. Cada fuente se procesa por separado, de modo que el error de una no detiene a las demás, y todo queda en un registro diario. En la plataforma, el extractor se usará como un módulo independiente que entrega los precios ya normalizados al proceso de carga; si la extracción falla, la plataforma sigue con los últimos precios válidos y avisa al administrador (RNF03).
   \item \textbf{Transformación:} se normalizan las unidades a soles por kilogramo, se unifican los nombres de productos y mercados, se descartan valores atípicos y se vincula cada producto del SISAP con un alimento de las Tablas peruanas mediante un diccionario de equivalencias revisado manualmente. El costo por porción considera la parte comestible del alimento cuando corresponde.
   \item \textbf{Carga:} los precios se guardan con su fecha, lo que permite usar el precio vigente y conservar el historial.
   \item \textbf{Imputación:} si un producto no tiene precio en un mercado, se usa la mediana de los demás mercados de la misma fecha o, en su defecto, el último precio válido del mismo mercado.
 \end{enumerate}
+
+\begingroup
+\estilotabla
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.4cm}|>{\raggedright\arraybackslash}p{4.4cm}|>{\raggedright\arraybackslash}p{4.0cm}|>{\raggedright\arraybackslash}p{1.9cm}|}
+\caption{Fuentes y campos que obtiene el extractor del SISAP.}
+\label{tab:extractor}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Fuente} & \textbf{Consulta} & \textbf{Campos} & \textbf{Ventana}\\
+\hline
+\endfirsthead
+\caption[]{Fuentes y campos que obtiene el extractor del SISAP (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Fuente} & \textbf{Consulta} & \textbf{Campos} & \textbf{Ventana}\\
+\hline
+\endhead
+Mercados mayoristas de Lima: Santa Anita, Gran Mercado Mayorista (verduras), Mercado N.º 2 de Frutas y aves vivas & Consulta por mercado e intervalo de fechas, variable precio promedio & Producto, fecha y precio promedio diario & Últimos 10 días\\ \hline
+Abastecimiento de los mismos mercados & Igual, variable volumen de ingreso & Producto, departamento y provincia de procedencia, fecha y volumen & Últimos 10 días\\ \hline
+Precios minoristas por ciudad & Consulta por ámbito (28) e intervalo de fechas & Producto, unidad de medida, ciudad, código de ubigeo, fecha y precio & Últimos 28 días\\ \hline
+Precios mayoristas por ciudad & Igual, indicador mayorista & Los mismos campos, más la equivalencia en kilogramos o litros; precio convertido a soles por kilogramo o litro & Últimos 28 días\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{Las salidas se guardan con la fecha de la corrida. La consulta de Santa Anita llega hasta el día anterior. El histórico mayorista por ciudad está disponible desde 2008. En la extracción del 7 de octubre de 2026 se obtuvieron 45, 59 y 90 productos en los tres primeros mercados mayoristas y 84 en el registro minorista por ciudad.}{Elaboración propia, a partir del código del extractor (carpeta \texttt{SISAP/} del repositorio del proyecto).}
 
 \subsubsection*{4.3 Motor de planes de alimentación según precio y ubicación}
 

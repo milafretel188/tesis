@@ -77,9 +77,11 @@ Entidades: Usuario, Perfil, Alimento (TPCA), ProductoSISAP, Precio, Mercado, Pre
 
 ## 6. Product Backlog y sprints (Scrum Solo, sprints de 1 semana)
 
+El detalle (roles, ciclo semanal, definición de terminado, puntos por sprint y riesgos) está en el Capítulo IV de `latex/tesis.tex`.
+
 | Sprint | Historias | Incremento |
 |---|---|---|
-| 0 | — | Alcance, backlog, arquitectura, repositorio |
+| 0 | — | Alcance, criterios de aceptación de HU01–HU20, decisión de stack y de RF10 (mercado sugerido), repositorio con CI y contenedores, interfaz del módulo `SISAP/`, pruebas de los cálculos base (caso de control) |
 | 1 | HU01 registro y consentimiento; HU02 cribado | Registro y cribado |
 | 2 | HU03 perfil y presupuesto; HU04 meta calórica | Perfil y requerimientos |
 | 3 | HU05 actualización automática de precios SISAP | Extractor integrado como tarea programada |

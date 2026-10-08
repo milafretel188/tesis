@@ -50,7 +50,6 @@ Generado a partir de las marcas `\pendiente{}` de `latex/tesis.tex` (46 marcas).
 | 3.2 Aplicación de Scrum Solo en el proyecto | L2390 | verificar la terminología con el artículo original de Pagotto et al. (2016). |
 | 3.3 Planificación de los sprints | L2425 | completar las fechas y, al cierre de cada sprint, registrar las historias terminadas y las observaciones del orientador. |
 | 4.1 Perfil, cribado y cálculo de requerimientos | L2444 | validar estos parámetros con el nutricionista colaborador. |
-| 4.2 Módulo de precios basado en el SISAP | L2451 | describir aquí tu extractor: método, frecuencia, campos obtenidos y manejo de errores. |
 | 4.4 Componentes para la adopción de hábitos | L2548 | validar los umbrales con el nutricionista colaborador. |
 | 5.2 Casos de prueba | L2596 | completar el estado (aprobado o fallido) tras ejecutar cada caso. |
 | 5.3 Verificación de los planes generados | L2600 | reportar los resultados. |
