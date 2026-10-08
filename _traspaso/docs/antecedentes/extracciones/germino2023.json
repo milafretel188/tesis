@@ -1,0 +1,58 @@
+{
+  "id": "germino2023",
+  "cita_apa_completa": "Germino, J., Szymanski, A., Eicher-Miller, H. A., Metoyer, R., & Chawla, N. V. (2023). A community focused approach toward making healthy and affordable daily diet recommendations. Frontiers in Big Data, 6, Article 1086212. https://doi.org/10.3389/fdata.2023.1086212",
+  "pais_contexto": "Estados Unidos (South Bend, Indiana; una tienda Kroger local; hogares de bajos ingresos beneficiarios de SNAP)",
+  "objetivo": "Demostrar cómo la integración de datos de una tienda de comestibles local (Kroger) con bases de datos federales (USDA FoodData Central) y las Dietary Guidelines for Americans permite, mediante programación lineal entera, recomendar una canasta diaria saludable de costo mínimo dentro del presupuesto SNAP.",
+  "tipo_estudio": "Desarrollo de sistema / estudio de caso de optimización (programación lineal entera) con datos de precios reales de una tienda; sin participantes humanos",
+  "muestra": "Sin participantes. Datos: 24,293 productos extraídos de la API de Kroger; 16,206 (67%) con etiqueta nutricional disponible por scraping; dataset final de 10,777 productos tras emparejar por UPC con FoodData Central (p. 3-4). Perfiles modelados: mujer y hombre de 31-50 años (21% de participantes SNAP están en ese grupo, p. 8).",
+  "duracion": "Corte transversal de datos: información actualizada al 6 de octubre de 2022 (p. 3); dieta modelada para 1 día.",
+  "intervencion_o_solucion": "Modelo de recomendación 'centrado en la comunidad': (1) precios, UPC y disponibilidad de productos obtenidos de la API pública de Kroger para la tienda de South Bend, IN; (2) etiquetas nutricionales obtenidas por web scraping del sitio de Kroger, luego reemplazadas por los datos de productos de marca de USDA FoodData Central (emparejamiento 1 a 1 por UPC) por inconsistencias; (3) cálculo del precio por porción (precio/número de porciones estimado); (4) programación lineal entera que minimiza el costo diario sujeto a los rangos de nutrientes de las DGA 2020-2025 (Tabla 4); (5) tres modelos: M1 todo el dataset; M2 solo categorías consumibles por sí solas; M3 = M2 + 'restricciones de aceptabilidad' tipo MyPlate (mínimos de proteína, verduras, frutas; máximo 2 porciones por categoría, Tabla 5); (6) análisis de costo variando el máximo de sodio, azúcares añadidos y grasa saturada y relajando todas las restricciones 0-50%; (7) evaluación de asequibilidad frente al presupuesto SNAP (US$250/mes ≈ US$8.33/día) y de realismo con heurísticas MyPlate.",
+  "componentes": {
+    "orientacion_alimentaria": true,
+    "adopcion_habitos_o_adherencia": false,
+    "costo_precio_alimentos": true,
+    "ubicacion": "parcial"
+  },
+  "tecnicas_o_tecnologia": "Fuente de precios: API pública de Kroger (Kroger Developers) para precio, UPC y disponibilidad en la tienda de South Bend, IN; web scraping del sitio kroger.com para etiquetas nutricionales; integración con USDA FoodData Central (Branded Foods) por UPC. Ubicación/tienda: resuelta fijando manualmente una sola tienda Kroger en South Bend (elegida por la preocupación por desiertos alimentarios en barrios de bajo nivel socioeconómico); no hay geolocalización del usuario. Método: programación lineal entera (min Σ xi·ci, xi ∈ Z≥0, sujeto a vjmin ≤ Σ xi·vji ≤ vjmax), variante del problema de la mochila (NP-completo), resuelta con el paquete Python MIP (branch-and-cut); todas las soluciones probadas óptimas. Restricciones: rangos de nutrientes DGA para mujer/hombre 31-50 (calorías 1,600-2,200 / 2,200-3,000; sodio máx. 2,300 mg; azúcares añadidos máx. 180/220 kcal; grasa saturada máx. 180/220 kcal; etc.) + restricciones de aceptabilidad MyPlate en Modelo 3. Conversión de unidades de nutrientes a las de las DGA (20 de 22 nutrientes requirieron conversión).",
+  "resultados_clave": [
+    "De 24,293 productos obtenidos de la API de Kroger, solo 16,206 (67%) tenían etiquetas nutricionales disponibles para scraping (p. 3).",
+    "El número de porciones faltaba en casi el 77% de productos; en ~18% no hubo información suficiente y se fijó en 1 porción (p. 3-4).",
+    "Dataset final tras emparejar con FDC: 10,777 productos, 67% del tamaño de los datos extraídos de Kroger (p. 4).",
+    "Modelo 1 (todo el dataset): costo diario total $4.05 (mujeres 31-50) y $4.45 (hombres 31-50); canastas sin frutas, con 9 productos/6 categorías (mujer) y 11 productos/9 categorías (hombre) (Tabla 6, p. 8-9).",
+    "Modelo 2 (dataset filtrado): $5.07 (mujeres) y $5.23 (hombres); sin frutas, una sola verdura (Tabla 7, p. 8, 10).",
+    "Modelo 3 (filtrado + restricciones de aceptabilidad): $8.02 (mujeres) y $8.80 (hombres); 15 productos únicos; 12 categorías (mujer) y 14 (hombre) (Tabla 8, p. 8, 11).",
+    "Presupuesto SNAP: $250 mensuales para hogar unipersonal, ~$8.33 por día; M1 y M2 quedan bajo el presupuesto; en M3 la dieta femenina está dentro, pero la masculina ($8.80) lo supera ligeramente (p. 7, 9).",
+    "Sodio: la dieta masculina cuesta $8.80 en el máximo recomendado y alcanza su mínimo de $8.48 a 3,500 mg; la femenina cuesta $8.02 y alcanza su mínimo de $7.72 a 3,200 mg; ahorro de 30-40 centavos, casi 5% (p. 8).",
+    "Relajar el máximo de grasa saturada o de azúcares añadidos no reduce el precio de la canasta óptima (Figura 2B-C, p. 8, 12).",
+    "Relajación simultánea de todas las restricciones (Tabla 9): mujeres $8.02 (0%), $7.94 (2.5%), $7.80 (5%), $6.99 (10%), $6.69 (15%), $6.02 (20%), $5.42 (25%), $5.11 (30%), $4.22 (40%), $3.53 (50%); hombres $8.80, $8.73, $8.65, $8.20, $7.50, $7.23, $6.78, $6.49, $4.83, $4.19 (p. 13).",
+    "Fósforo y vitamina D son difíciles de alcanzar para ambos sexos; muchas vitaminas y minerales están ausentes (valor 0) en más del 90% de productos, mientras el sodio está ausente en ~12% (12.09%) (Tablas 9-10, p. 12-14)."
+  ],
+  "datos_para_grafica": {
+    "moneda_unidad": "USD por persona por día (precio Kroger, South Bend IN, 6-oct-2022)",
+    "referencia_asequibilidad": {"presupuesto_SNAP_mensual_USD": 250, "presupuesto_SNAP_diario_USD": 8.33},
+    "costo_dieta_diaria_por_modelo": [
+      {"modelo": "M1 (todo el dataset, DGA)", "mujer_31_50": 4.05, "hombre_31_50": 4.45, "dentro_de_SNAP": "sí/sí"},
+      {"modelo": "M2 (filtrado, DGA)", "mujer_31_50": 5.07, "hombre_31_50": 5.23, "dentro_de_SNAP": "sí/sí"},
+      {"modelo": "M3 (filtrado, DGA + aceptabilidad MyPlate)", "mujer_31_50": 8.02, "hombre_31_50": 8.80, "dentro_de_SNAP": "sí/no"}
+    ],
+    "costo_vs_relajacion_de_restricciones_M3": {
+      "tolerancia_pct": [0, 2.5, 5, 10, 15, 20, 25, 30, 40, 50],
+      "mujer_USD": [8.02, 7.94, 7.80, 6.99, 6.69, 6.02, 5.42, 5.11, 4.22, 3.53],
+      "hombre_USD": [8.80, 8.73, 8.65, 8.20, 7.50, 7.23, 6.78, 6.49, 4.83, 4.19]
+    },
+    "sensibilidad_sodio": {"hombre": {"costo_en_2300mg": 8.80, "costo_minimo": 8.48, "sodio_en_minimo_mg": 3500}, "mujer": {"costo_en_2300mg": 8.02, "costo_minimo": 7.72, "sodio_en_minimo_mg": 3200}},
+    "porcentaje_hogares_que_no_pueden_costear_por_percentil": null,
+    "variacion_de_precios": null
+  },
+  "limitaciones": [
+    "Productos frescos (frutas, verduras, carne cruda) posiblemente subrepresentados por falta de etiquetas nutricionales (p. 3).",
+    "Número de porciones ausente en ~77% de productos; en ~18% se fijó en 1, lo que sobreestima el costo (p. 3-4).",
+    "Inconsistencias entre la etiqueta nutricional del sitio web de Kroger, la imagen del producto y FDC (p. 4).",
+    "Las restricciones de aceptabilidad elevan el costo por encima del presupuesto SNAP diario (p. 10).",
+    "Taxonomía de categorías de Kroger y FDC incompleta y poco granular para representar preferencias del usuario; no existe método aceptado para evaluar el realismo de una dieta salvo la retroalimentación del usuario (p. 11-12).",
+    "La programación lineal exige restricciones lineales y trata macro y micronutrientes de forma independiente; no considera métodos de preparación ni vida útil; asume presupuesto diario plano (p. 12).",
+    "Precios estáticos; con el contexto económico se requeriría un enfoque más dinámico que anticipe necesidades a más largo plazo (p. 14)."
+  ],
+  "aporte_a_la_tesis": "Es el antecedente técnico más cercano al motor de costos de la plataforma: obtiene precios reales por API de una tienda concreta, los une a una base nutricional oficial y resuelve un modelo de programación lineal entera de costo mínimo con restricciones nutricionales y de aceptabilidad, mostrando que estas últimas encarecen la dieta (US$4.05-4.45 a US$8.02-8.80/día). Deja como brechas la ausencia de usuarios reales, de personalización antropométrica, de componentes de adopción de hábitos y de geolocalización (una sola tienda fija), que la plataforma con precios SISAP de mercados de Lima y ubicación pretende cubrir.",
+  "verificacion": "El resumen no presenta cifras. En el texto (p. 7 y 9) el valor diario SNAP aparece como '∼1$8.33' por un error tipográfico del PDF (debe leerse ~$8.33); en p. 12 el sodio ausente aparece como '∼112%', que corresponde a 12.09% según la Tabla 10."
+}

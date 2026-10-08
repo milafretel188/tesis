@@ -1,0 +1,63 @@
+{
+  "id": "dejong2026",
+  "cita_apa_completa": "de Jong, J. C. B. C., Hoevenaars, F. P. M., Peters, L. G. P., Berendsen, C. M. M., Pasman, W. J., Caspers, M. P. M., Dulos, R., & Wopereis, S. (2026). A real-life digital intervention for personalized nutrition in adults with overweight or obesity: Remote randomized controlled trial. Journal of Medical Internet Research, 28, Article e73367. https://doi.org/10.2196/73367",
+  "pais_contexto": "Países Bajos; ensayo totalmente remoto y digital (app TNO How Am I), sin contacto presencial; reclutamiento por redes sociales y base de datos Norstat en códigos postales con reparto de cajas de comida (Uitgekookt Meal Service). Financiado por MixMasters B.V.",
+  "objetivo": "Evaluar la factibilidad de un ensayo nutricional aleatorizado totalmente remoto y digital (con antropometría autoadministrada en casa) y, secundariamente, comparar la efectividad del consejo nutricional genérico frente al personalizado, con y sin cajas de comida personalizadas.",
+  "tipo_estudio": "ECA remoto de 3 brazos (control con consejo genérico; consejo personalizado [P]; consejo personalizado + cajas de comida personalizadas [PP]); asignación automatizada balanceada por sexo, edad e IMC; análisis por protocolo (ANOVA de medidas repetidas).",
+  "muestra": "180 aleatorizados; 122 analizados (control n=43, P n=40, PP n=39), adultos de 25-60 años con IMC 25-40 kg/m2 motivados a bajar de peso. Edad media 39,9/41,0/40,9 años; mujeres 63%/68%/49%; peso 89,9/89,5/92,4 kg; IMC 30,4/30,2/31,2 kg/m2; cintura 99,0/101,3/103,0 cm (Tabla 1, p. 6).",
+  "duracion": "6 semanas; mediciones en semanas 0, 2, 4 y 6 (p. 1, 3).",
+  "intervencion_o_solucion": "Consejo nutricional entregado 100% en forma digital mediante la app TNO How Am I (instrucciones, videos de automedición, cuestionarios, retroalimentación y recordatorios). Control: consejo genérico basado en las guías alimentarias neerlandesas (Gezondheidsraad), igual en semanas 2, 4 y 6. Grupo P: consejo personalizado con calorías diarias (déficit de 400 kcal bajo el requerimiento calculado con la fórmula de Ten Haaf según edad, sexo y nivel de actividad física) y proporción de macronutrientes, actualizado cada 2 semanas según las automediciones, más uso de la app gratuita Eetmeter (Voedingscentrum) para comprobar las comidas. Grupo PP: lo mismo + cajas de comida personalizadas (3 comidas principales y 3 snacks; déficit de 200-600 kcal) 5 de 7 días por semana (p. 4).",
+  "componentes": {
+    "orientacion_alimentaria": true,
+    "adopcion_habitos_o_adherencia": "parcial",
+    "costo_precio_alimentos": false,
+    "ubicacion": false
+  },
+  "tecnicas_o_tecnologia": "Personalización por cálculo de requerimiento energético (fórmula de Ten Haaf) con déficit fijo y distribución de macronutrientes; recalibración del consejo cada 2 semanas según automediciones (peso, cintura, cadera); retroalimentación y recordatorios por app; app Eetmeter para autorregistro/contraste de comidas; provisión de comida (cajas). Plataforma: app TNO How Am I; cuestionario de ingesta habitual Nutri+ (89 preguntas, 21 grupos de alimentos). Estadística: GraphPad Prism 10 / SPSS 29, ANOVA de medidas repetidas con Tukey, chi-cuadrado con Bonferroni, correlaciones de Pearson.",
+  "resultados_clave": [
+    "Factibilidad: 102/122 (83,6%) consideró las automediciones antropométricas fáciles o muy fáciles y 112/122 (91,8%) entendió los cuestionarios; correlaciones significativas entre cambios de peso, cintura y cadera (todas P<.001, r>0,34) (p. 7).",
+    "Control: el peso no cambió tras 6 semanas (P=.06) (p. 8).",
+    "Grupo P: peso significativamente menor en semana 4 (–0,8 kg; P=.04) y semana 6 (–1 kg; P=.002) respecto a la línea base (p. 8).",
+    "Grupo PP: peso significativamente menor en semana 2 (–0,9 kg; P=.004), semana 4 (–1,6 kg; P=.002) y semana 6 (–2,3 kg; P=.001) (p. 8).",
+    "IMC a la semana 6: PP –0,8 kg/m2 (P=.001), P –0,3 kg/m2 (P=.002), control –0,2 kg/m2 (P=.06) (p. 8).",
+    "Circunferencia de cadera: efecto de tiempo (P=.01) sin interacción tiempo×grupo (P=.22); en PP –2,2 cm en semana 4 (P=.04) y –2,9 cm en semana 6 (P=.01) (p. 9).",
+    "Circunferencia de cintura: sin efectos significativos (P interacción=.33; P tiempo=.24) (p. 9).",
+    "Facilidad para implementar el consejo: sin diferencia genérico vs personalizado (P=.43); mayor en PP (P<.001); mayor disfrute en PP solo en semana 4 (P<.001) (p. 7-8).",
+    "Todos los grupos redujeron ingesta de alimentos poco saludables (efectos de tiempo sin interacción): comidas preparadas –60,3 g; salsas –8,7 g; snacks dulces –21,1 g; snacks salados –10,7 g; verduras –9,0 g; café –62,1 g; té +64,5 g (p. 9; Tabla 4 p. 10). Legumbres: interacción P=.051.",
+    "Nivel de actividad física sin cambios en ningún grupo (Tabla 3, p. 7).",
+    "Abandono por incumplimiento 23,9% (43/180) y exclusión adicional por valores atípicos 8,3% (15/180) (p. 13)."
+  ],
+  "datos_para_grafica": {
+    "duracion": "6 semanas",
+    "cambio_peso_kg": {
+      "control": {"semana_6": null, "nota": "sin cambio significativo (P=.06); valor numérico solo en figura 5A"},
+      "personalizado_P": {"semana_4": -0.8, "semana_6": -1.0, "p_semana_6": ".002"},
+      "personalizado_mas_cajas_PP": {"semana_2": -0.9, "semana_4": -1.6, "semana_6": -2.3, "p_semana_6": ".001", "nota": "el resumen reporta –2,5 kg"}
+    },
+    "cambio_peso_porcentaje": null,
+    "diferencia_entre_grupos_con_IC95": null,
+    "nota_diferencia": "No se reportan diferencias entre grupos con IC95%; solo cambios intra-grupo vs línea base con P (ANOVA de medidas repetidas y Tukey).",
+    "imc_cambio_semana_6_kg_m2": {"control": -0.2, "P": -0.3, "PP": -0.8},
+    "cadera_cm_PP": {"semana_4": -2.2, "semana_6": -2.9},
+    "cintura": "sin cambios significativos (P interacción=.33; P tiempo=.24)",
+    "grasa": null,
+    "retencion_abandono": {
+      "aleatorizados": 180,
+      "excluidos_por_no_responder": "43/180 (23,9%)",
+      "excluidos_por_valores_atipicos": "15/180 (8,3%)",
+      "analizados": "122 (control 43; P 40; PP 39)"
+    }
+  },
+  "limitaciones": [
+    "No hubo comparación con intervenciones nutricionales no digitales (p. 13).",
+    "Duración de solo 6 semanas: efectos de corto plazo; se desconoce el impacto a largo plazo (p. 13).",
+    "Por abandonos, el grupo PP tuvo mayor proporción de hombres y peso basal algo mayor (p. 13).",
+    "Los beneficios a corto plazo no garantizan pérdida sostenida; influyen el entorno alimentario y las políticas públicas, fuera del alcance del estudio (p. 13).",
+    "Posible sesgo de autorreporte orientado a los objetivos del estudio, quizá mayor en el brazo con cajas de comida (p. 13).",
+    "Muestra final reducida (122 de 180 previstos) por abandonos (23,9%) y exclusión de atípicos (8,3%), con posible pérdida de potencia y sobreestimación de la factibilidad; el alto número de atípicos podría reflejar errores de reporte (p. 13).",
+    "Exclusión de 91 personas antes de participar, lo que limita la generalización (p. 13).",
+    "Los datos de ingesta habitual (Nutri+) probablemente no fueron lo bastante precisos para detectar efectos por grupo (p. 12)."
+  ],
+  "aporte_a_la_tesis": "Muestra que el consejo nutricional personalizado (calorías y macronutrientes calculados por fórmula y recalibrados cada 2 semanas con automediciones) entregado de forma 100% digital logra pérdida de peso que el consejo genérico no logra, y que facilitar la traducción del consejo en comidas concretas (cajas de comida) potencia el efecto; respalda la generación de planes personalizados y la recalibración periódica de la plataforma. Brechas: no considera precios ni ubicación de mercados (los autores señalan la asequibilidad y el entorno alimentario como factores pendientes), duración de solo 6 semanas y sin cambios en cintura.",
+  "verificacion": "El resumen indica que el grupo PP perdió –2,5 kg (P=.001), mientras el texto de resultados reporta –2,3 kg (P=.001) en la semana 6 (p. 8). El resumen afirma que PP perdió 'significativamente más que los otros 2 grupos', pero el texto solo reporta cambios intra-grupo vs línea base (y mayor descenso de IMC en PP), sin diferencia entre grupos con IC95%. Las n del resumen (43/40/39) son las analizadas, no las aleatorizadas (180). Correlación peso-cintura en hombres: r=0,44 en resultados (p. 11) vs r=0,45 en discusión (p. 12); además, el texto asigna la figura 6B a cadera en resultados y a cintura en la discusión."
+}

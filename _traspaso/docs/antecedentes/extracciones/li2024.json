@@ -1,0 +1,49 @@
+{
+  "id": "li2024",
+  "cita_apa_completa": "Li, S.-J., Zhou, Y., Ma, H.-M., Wang, A.-Q., Tang, X.-Y., Pei, R.-Y., & Piao, M.-H. (2024). Effects of mobile applications on weight-related, behavior and metabolic outcomes for adults with overweight and obesity: A systematic review and meta-analysis. In G. Strudwick et al. (Eds.), Innovation in applied nursing informatics (Studies in Health Technology and Informatics, Vol. 315, pp. 386–391). IOS Press. https://doi.org/10.3233/SHTI240175",
+  "pais_contexto": "Autores de China (School of Nursing, Chinese Academy of Medical Sciences & Peking Union Medical College, Pekín). El texto no reporta los países de los estudios incluidos.",
+  "objetivo": "Explorar los efectos de las aplicaciones de teléfono móvil sobre desenlaces relacionados con el peso, la conducta y el metabolismo en adultos con sobrepeso y obesidad (p. 386).",
+  "tipo_estudio": "Revisión sistemática y metaanálisis de ECA (PRISMA; artículo breve de congreso publicado en Studies in Health Technology and Informatics).",
+  "muestra": "27 ECA (de 7588 registros más 2 por búsqueda manual; 4762 cribados; 106 a texto completo) en adultos ≥18 años con sobrepeso u obesidad sin otras enfermedades. Análisis de peso: 25 estudios, 1668 participantes en intervención y 1537 en control (pp. 388-389). No se reportan edad media, % de mujeres ni IMC medio.",
+  "duracion": null,
+  "intervencion_o_solucion": "Apps de teléfono móvil como componente principal de la intervención, comparadas con atención usual sin app o sin intervención (p. 387). El texto no detalla funciones ni componentes de las apps.",
+  "componentes": {
+    "orientacion_alimentaria": "parcial",
+    "adopcion_habitos_o_adherencia": "parcial",
+    "costo_precio_alimentos": false,
+    "ubicacion": false
+  },
+  "tecnicas_o_tecnologia": "Búsqueda en 6 bases (PubMed, Embase, CENTRAL, Web of Science, PsycINFO, CINAHL) del 1 de enero de 2010 al 7 de noviembre de 2023, solo en inglés; Cochrane RoB; RevMan 5.3; diferencia de medias con IC95%; modelo de efectos aleatorios; I2 (pp. 387-388). Las BCT solo aparecen como recomendación a futuro (p. 390).",
+  "resultados_clave": [
+    "Peso: 25 estudios (IG 1668, CG 1537), MD −1.38 kg (−1.97 to −0.80), P<0.001, I2 55% (Tabla 1, p. 389).",
+    "IMC: 17 estudios (IG 1211, CG 1189), MD −0.44 kg/m2 (−0.57 to −0.30), P<0.001, I2 0% (Tabla 1, p. 389).",
+    "Circunferencia de cintura: 11 estudios (IG 867, CG 850), MD −2.13 cm (−3.57 to −0.69), P=0.004, I2 83% (Tabla 1, p. 389).",
+    "Masa grasa: 9 estudios (IG 507, CG 494), MD −1.36 kg (−1.96 to −0.75), P<0.001, I2 34%; porcentaje de grasa: 10 estudios, MD −0.34% (−1.03 to 0.34), P=0.33, I2 59% (Tabla 1, p. 389).",
+    "Sin efecto en MVPA (−1.12 min/día; −5.90 to 3.66; P=0.65), ingesta energética (−100.57 kcal/día; −226.60 to 25.45; P=0.12), PAS (−0.14 mmHg; P=0.91), triglicéridos (0.07 mmol/L; P=0.61) ni HbA1c (−0.07%; P=0.22) (Tabla 1, p. 389).",
+    "PAD: MD −2.04 mmHg (−3.65 to 0.44), P=0.01, I2 55%, informada como significativa (p. 389).",
+    "La reducción de masa grasa sin cambio en el porcentaje de grasa sugiere que también disminuyó masa magra u ósea (p. 390). Las apps no alcanzaron una pérdida de peso clínicamente significativa (p. 390)."
+  ],
+  "datos_para_grafica": {
+    "nota": "DM agrupada frente a control (efectos aleatorios) sin desagregar por punto temporal: el artículo no informa resultados a 3, 6 ni 12 meses. Tabla 1, p. 389.",
+    "peso_por_tiempo": {"3_meses": null, "6_meses": null, "12_meses": null},
+    "peso_global": {"dm_kg": -1.38, "ic95": [-1.97, -0.80], "p": "<0.001", "I2": "55%", "n_estudios": 25, "n_intervencion": 1668, "n_control": 1537},
+    "imc": {"dm_kg_m2": -0.44, "ic95": [-0.57, -0.30], "p": "<0.001", "I2": "0%", "n_estudios": 17, "n_intervencion": 1211, "n_control": 1189},
+    "cintura": {"dm_cm": -2.13, "ic95": [-3.57, -0.69], "p": "0.004", "I2": "83%", "n_estudios": 11, "n_intervencion": 867, "n_control": 850},
+    "masa_grasa": {"dm_kg": -1.36, "ic95": [-1.96, -0.75], "p": "<0.001", "I2": "34%", "n_estudios": 9, "n_intervencion": 507, "n_control": 494},
+    "porcentaje_grasa": {"dm_pct": -0.34, "ic95": [-1.03, 0.34], "p": "0.33", "I2": "59%", "n_estudios": 10, "n_intervencion": 567, "n_control": 556},
+    "otros": [
+      {"desenlace": "MVPA (min/día)", "dm": -1.12, "ic95": [-5.90, 3.66], "p": "0.65", "I2": "0%", "n_estudios": 5, "n_intervencion": 416, "n_control": 253},
+      {"desenlace": "Ingesta energética (kcal/día)", "dm": -100.57, "ic95": [-226.60, 25.45], "p": "0.12", "I2": "56%", "n_estudios": 5, "n_intervencion": 485, "n_control": 468},
+      {"desenlace": "PAS (mmHg)", "dm": -0.14, "ic95": [-2.66, 2.37], "p": "0.91", "I2": "66%", "n_estudios": 9, "n_intervencion": 493, "n_control": 502},
+      {"desenlace": "PAD (mmHg)", "dm": -2.04, "ic95": [-3.65, 0.44], "p": "0.01", "I2": "55%", "n_estudios": 8, "n_intervencion": 460, "n_control": 469},
+      {"desenlace": "Triglicéridos (mmol/L)", "dm": 0.07, "ic95": [-0.21, 0.35], "p": "0.61", "I2": "24%", "n_estudios": 5, "n_intervencion": 268, "n_control": 275},
+      {"desenlace": "HbA1c (%)", "dm": -0.07, "ic95": [-0.18, 0.04], "p": "0.22", "I2": "90%", "n_estudios": 5, "n_intervencion": 320, "n_control": 284}
+    ]
+  },
+  "limitaciones": [
+    "El artículo no tiene una sección de limitaciones. Los autores solo señalan que las apps actuales no logran una pérdida de peso clínicamente significativa, por lo que no se observan efectos en PAS, triglicéridos ni HbA1c (p. 390).",
+    "Los autores atribuyen la falta de aumento de MVPA a que muchas apps se diseñan para autorregistrar la actividad y no para fomentarla (p. 390)."
+  ],
+  "aporte_a_la_tesis": "Es el antecedente más cercano a las variables dependientes de la tesis porque metaanaliza a la vez IMC (−0.44 kg/m2), circunferencia de cintura (−2.13 cm) y masa grasa (−1.36 kg) en adultos con sobrepeso u obesidad sin comorbilidades, y sirve de referencia para la magnitud esperada en la plataforma. La brecha es que no describe las funciones de las apps ni desagrega por tiempo, y los autores piden optimizar las apps con estrategias de cambio de conducta, lo que coincide con el componente BCT de la plataforma.",
+  "verificacion": "(1) PAD: el resumen y la Tabla 1 informan MD=−2.04 mmHg con IC95% −3.65 a 0.44 y P=0.01; un IC que incluye 0 no es compatible con P=0.01, por lo que el límite superior probablemente sea −0.44 (no verificable con el PDF). (2) La Discusión (p. 390) dice que la cintura se redujo 'after combining data from 10 RCTs', pero la Tabla 1 indica 11 estudios. (3) La Discusión afirma que la ingesta energética 'would reduce 100 kcal/day', aunque el efecto no fue significativo (P=0.12). (4) El resumen menciona la masa grasa sin cifra; el valor (−1.36 kg) solo aparece en la Tabla 1. (5) En Métodos (p. 388) una referencia aparece como '27' (texto residual), sin correspondencia en la lista de 16 referencias."
+}

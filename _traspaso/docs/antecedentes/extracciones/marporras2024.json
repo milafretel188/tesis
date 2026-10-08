@@ -1,0 +1,68 @@
+{
+  "id": "marporras2024",
+  "cita_apa_completa": "Mar Porras, A. W., & Valdivia Huarac, J. G. (2024). Aplicación móvil inteligente para la gestión de estilo de vida saludable en un asentamiento humano [Tesis de título profesional, Universidad César Vallejo]. Repositorio de la Universidad César Vallejo.",
+  "pais_contexto": "Perú; Asentamiento Humano Santa María (unos 7,500 habitantes), distrito de San Juan de Lurigancho (unos 1,038,495 habitantes), Lima; contexto de recursos limitados (p. 15).",
+  "objetivo": "Determinar el efecto de una Aplicación Móvil Inteligente en la gestión de un estilo de vida saludable (adherencia a la dieta, actividad física y resultados de salud) en adultos de un asentamiento humano (p. 4).",
+  "tipo_estudio": "Tesis de título profesional (Ingeniería de Sistemas) de desarrollo de sistema con evaluación pre-experimental de un solo grupo pre-test/post-test; investigación aplicada, enfoque cuantitativo y 'alcance descriptivo' (pp. 12-13).",
+  "muestra": "Población: 30 personas de 20 a 50 años del A.H. Santa María interesadas en mejorar su salud mediante la tecnología. Muestra: 26 personas de 20 a 50 años, por muestreo no probabilístico por conveniencia, medidas en pre-prueba y post-prueba (p. 15). Inclusión: 20 a 50 años, interés en mejorar la alimentación y tener al menos un dispositivo electrónico. Exclusión: menores de edad y personas sin acceso a internet (p. 15). No informa edad media, % de mujeres ni IMC.",
+  "duracion": null,
+  "intervencion_o_solucion": "'Aplicación móvil inteligente' para Android (Flutter) orientada al estilo de vida saludable. Requerimientos funcionales (Anexo 9, p. 75): autenticación y registro; perfil con nombre, edad, altura y peso; evaluación personal (cuestionario de hábitos de alimentación y ejercicio); monitoreo de progreso con metas de salud personalizadas; guía de dieta; guía de ejercicios; notificaciones y recordatorios según el progreso. Pantallas (Anexo 15, pp. 81-92): monitoreo, medición e historial de ritmo cardiaco, medición e historial de IMC, dieta, receta específica, ejercicios, y evaluación de salud con su historial. En resultados y discusión los autores la llaman 'app móvil basado en Procesamiento del Lenguaje Natural (PLN)' con 'recomendaciones personalizadas' y 'notificaciones en tiempo real' (pp. 20, 23, 26, 28-29), pero no describen ningún componente de PLN ni de IA. No incluye costos de alimentos ni ubicación.",
+  "componentes": {
+    "orientacion_alimentaria": true,
+    "adopcion_habitos_o_adherencia": "parcial",
+    "costo_precio_alimentos": false,
+    "ubicacion": false
+  },
+  "tecnicas_o_tecnologia": "Metodología de desarrollo Mobile-D (Anexo 8, pp. 74-77): fase de exploración (interesados: desarrollador, usuarios y nutricionista como posible colaborador; requisitos iniciales), inicialización (iteración 0) y módulos M03-M05. No usa Scrum. Stack: Flutter, Visual Studio / Visual Studio Code, Android Studio (emulador), MySQL y APIs sin especificar; compatibilidad con Android (RNF02), modelo relacional y arquitectura en anexos 11-12 (pp. 76-78). Se mencionan PLN/IA solo de forma declarativa. Elementos de cambio de conducta presentes pero no nombrados como BCT: establecimiento de metas, automonitoreo de progreso, recordatorios, guías de dieta y ejercicio, y autoevaluación. Instrumento: cuestionario de 10 ítems (adherencia a la dieta 4, actividad física 3, resultados de salud 3) en escala de 5 (Siempre = 5 ... Nunca = 1), aplicado por Google Forms y validado por juicio de expertos (suficiencia, claridad, coherencia, relevancia) (Anexos 3-4, pp. 45-57). No reporta confiabilidad (alfa). Análisis: Shapiro-Wilk y t de Student para muestras relacionadas en SPSS (p. 16).",
+  "resultados_clave": [
+    "Adherencia a la dieta. Shapiro-Wilk: pre 0.924 (gl 26, Sig. 0.056) y post 0.931 (Sig. 0.083) (Tabla 1, p. 19). t de Student para muestras emparejadas: t = -19.525, gl = 25, p de una y dos colas < .001 (Tabla 2, p. 20). Medias: antes 6.23 (DE 1.366) y después 13.88 (DE 1.395), N = 26; mejora del 122.8 % calculada como (13.88 - 6.23)/6.23 (Tabla 3, p. 20).",
+    "Actividad física. Shapiro-Wilk: pre 0.937 (Sig. 0.111) y post 0.941 (Sig. 0.142) (Tabla 4, p. 22). t = -14.666, gl = 25, p < .001 (Tabla 5, p. 23). Medias: antes 6.62 (DE 1.577) y después 12.50 (DE 1.273); incremento del 88.8 % (Tabla 6, p. 23).",
+    "Resultados de salud. Shapiro-Wilk: pre 0.924 (Sig. 0.056) y post 0.926 (Sig. 0.063) (Tabla 7, p. 25). t = -19.224, gl = 25, p < .001 (Tabla 8, p. 26). Medias: antes 5.23 (DE 1.366) y después 12.96 (DE 1.455); mejora del 147.8 % (Tabla 9, p. 26).",
+    "Hipótesis general ('El uso de la Aplicación Móvil Inteligente mejora la gestión de estilo de vida saludable', p. 11): se da por validada con las tres hipótesis específicas (p. 27-28). No se informa una prueba estadística para la variable global.",
+    "Conclusiones (pp. 33-35): la app mejoró la gestión del estilo de vida saludable según el pre/post test; adherencia a la dieta +122.8 % (lectura de etiquetas, planificación de comidas, evitar alimentos poco saludables); actividad física +88.8 % (guías personalizadas, recordatorios, monitoreo continuo); resultados de salud +147.8 % ('control de peso, prevención de enfermedades y bienestar general'); la app está pensada para dispositivos de gama baja y para funcionar sin conexión constante.",
+    "Recomendaciones (pp. 36-37): añadir un chatbot de apoyo, gamificación, IA más avanzada, módulos educativos interactivos (nutrición, ejercicio, estrés); seguimiento a mediano y largo plazo; muestras más amplias y diversas; incluir apps en estrategias de salud pública; lineamientos normativos para apps de salud; capacitar a usuarios con menos familiaridad tecnológica."
+  ],
+  "datos_para_grafica": {
+    "pre_post_medias_n26": [
+      {"indicador": "Adherencia a la dieta (4 ítems, rango 4-20)", "pre_media": 6.23, "pre_de": 1.366, "post_media": 13.88, "post_de": 1.395, "t": -19.525, "gl": 25, "p": "<.001", "cambio_pct": 122.8},
+      {"indicador": "Actividad física (3 ítems, rango 3-15)", "pre_media": 6.62, "pre_de": 1.577, "post_media": 12.50, "post_de": 1.273, "t": -14.666, "gl": 25, "p": "<.001", "cambio_pct": 88.8},
+      {"indicador": "Resultados de salud (3 ítems, rango 3-15)", "pre_media": 5.23, "pre_de": 1.366, "post_media": 12.96, "post_de": 1.455, "t": -19.224, "gl": 25, "p": "<.001", "cambio_pct": 147.8}
+    ],
+    "nota": "Los rangos posibles los dedujo el extractor a partir del número de ítems por dimensión (Anexo 4, p. 57); el PDF no los informa."
+  },
+  "limitaciones": [
+    "Muestra pequeña y un único asentamiento humano, lo que limita la generalización (Conclusiones, pp. 34-35).",
+    "Duración relativamente corta del estudio, que no permitió evaluar si los cambios se sostienen a largo plazo (pp. 34-35).",
+    "La inclusión de participantes con características específicas (mayores de 20 años con interés en mejorar su salud) pudo introducir un sesgo de selección (Discusión, p. 31).",
+    "Necesidad de considerar la adaptabilidad de la tecnología, la simplicidad de uso, la privacidad y las particularidades culturales (p. 31)."
+  ],
+  "aporte_a_la_tesis": "Es el antecedente nacional más cercano en diseño: pre-experimental pre/post con un solo grupo (n = 26), adultos de Lima de 20 a 50 años, app Flutter con guía de dieta, metas, monitoreo y recordatorios. Respalda el uso de la t de Student para muestras relacionadas tras Shapiro-Wilk con n < 50. Sus brechas justifican la plataforma propuesta: los resultados son puntajes autorreportados de un cuestionario de 10 ítems, sin medidas antropométricas (aunque la app calcula IMC), no informa la duración de la intervención, no usa precios de alimentos ni ubicación, y la 'inteligencia' (PLN/IA) no se documenta. La tesis propuesta, con IMC, cintura y % de grasa medidos durante 12 semanas, planes con costos SISAP y BCT explícitas, cubre esas brechas.",
+  "verificacion": "(1) Las cifras del resumen (122.8 %, 88.8 %, 147.8 %, n = 26, 20-50 años) coinciden con las Tablas 3, 6 y 9, y los porcentajes salen bien del cálculo. Pero el resumen dice que la prueba Shapiro-Wilk se usó 'para el análisis de diferencias', cuando la prueba de diferencias fue la t de Student. (2) El texto de cada contraste informa valores Z (-4.288, -4.466 y -4.468) y habla de 'igualdad de medianas' (lenguaje de Wilcoxon), pero las tablas muestran t de Student emparejada (-19.525, -14.666 y -19.224) (pp. 20, 23, 25). (3) Actividad física: el texto da Sig. de Shapiro-Wilk 0.063 (pre) y 0.234 (post), pero la Tabla 4 muestra .111 y .142 (p. 22). (4) La Tabla 6 rotula las dos filas como 'ActividadFisicaAntes'. (5) La metodología habla de 'compararlo con un grupo de control' en un diseño pre-experimental sin control (p. 13), y Shapiro-Wilk se describe 'para una muestra conformada por 30 personas' cuando n = 26 (p. 16). (6) El resumen final de resultados dice que 'no permitieron comprender el impacto' y que la significancia fue 'superior a 0.05' en referencia a la normalidad (p. 27). (7) 'Resultados de salud' se mide con tres ítems autorreportados (usar un medio tecnológico para medir la salud, evitar alcohol en exceso, chequeos preventivos), pero las conclusiones lo interpretan como 'control de peso' (pp. 30, 34). (8) El Anexo 10 (p. 76) tiene texto copiado de otro proyecto: 'enseñar a personas mayores conceptos de razonamiento matemático', 'Tipo de proyecto: Educativo'. (9) Las hipótesis específicas 2 y 3 aparecen rotuladas como 'HE1' en resultados. (10) Los autores citan a Veramendi Veramendi (2023) en sus referencias. (11) El PDF no trae URL de repositorio y una búsqueda web rápida no la encontró, por eso la cita no lleva URL. Ficha: Universidad César Vallejo, Facultad de Ingeniería y Arquitectura, Escuela Profesional de Ingeniería de Sistemas; título de Ingeniero de Sistemas; asesor Dr. Chumpe Agesto, Juan Brues Lee (orcid.org/0000-0001-7466-9872); línea de investigación Sistemas de Información y Comunicaciones; Lima, 2024; 105 páginas.",
+  "ficha_tesis": {
+    "universidad": "Universidad César Vallejo (UCV)",
+    "facultad": "Facultad de Ingeniería y Arquitectura",
+    "carrera": "Escuela Profesional de Ingeniería de Sistemas (Título Profesional de Ingeniero de Sistemas)",
+    "autores_orcid": ["Mar Porras, Alexander Wuel (0000-0001-9594-6728)", "Valdivia Huarac, Juan Gabriel (0000-0002-3618-5479)"],
+    "asesor": "Dr. Chumpe Agesto, Juan Brues Lee (orcid.org/0000-0001-7466-9872)",
+    "linea_investigacion": "Sistemas de Información y Comunicaciones; RSU: Desarrollo económico, empleo y emprendimiento",
+    "anio": "2024",
+    "problema_general": "¿Cuál será el efecto de la Aplicación Móvil Inteligente para la gestión de estilo de vida saludable? (p. 3)",
+    "problemas_especificos": "¿Cuál es el efecto de la Aplicación Móvil Inteligente en la adherencia a la dieta / la actividad física / los resultados de la salud para la gestión de estilo de vida saludable? (p. 3)",
+    "objetivo_general": "Determinar el efecto de la Aplicación Móvil Inteligente en la gestión de un estilo de vida saludable (p. 4).",
+    "objetivos_especificos": "Determinar el efecto de la Aplicación Móvil Inteligente en la adherencia a la dieta / la actividad física / los resultados de la salud para la gestión de un estilo de vida saludable (p. 4).",
+    "hipotesis_general": "El uso de la Aplicación Móvil Inteligente mejora la gestión de estilo de vida saludable (p. 11).",
+    "hipotesis_especificas": "El uso de la Aplicación Móvil Inteligente mejora la adherencia a la dieta / incrementará la actividad física / mejora los resultados de la salud para la gestión de estilo de vida saludable (p. 11).",
+    "variables_dimensiones_indicadores": {
+      "VI_aplicacion_movil_inteligente": "Dimensiones según Baquero et al. (2021): personalización, usabilidad y eficacia; indicadores: grado de ajuste personalizado, facilidad de uso y reportes de actividad física (p. 14). No se midió.",
+      "VD_gestion_estilo_vida_saludable": {
+        "Adherencia a la dieta": "Mejora en la adherencia a la dieta (escala de razón según la matriz)",
+        "Actividad física": "Incremento en la actividad física",
+        "Resultados de salud": "Mejora en los resultados de salud"
+      }
+    },
+    "instrumento": "Encuesta / cuestionario pre-test y post-test de 10 ítems (Google Forms), validado por juicio de expertos",
+    "metodologia_desarrollo": "Mobile-D (no Scrum)",
+    "tecnologias": "Flutter, Visual Studio / VS Code, Android Studio, MySQL, APIs; Android",
+    "prueba_hipotesis": "t de Student para muestras relacionadas (tras Shapiro-Wilk); los tres p < .001"
+  }
+}

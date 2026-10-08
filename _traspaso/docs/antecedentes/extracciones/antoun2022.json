@@ -1,0 +1,71 @@
+{
+  "id": "antoun2022",
+  "cita_apa_completa": "Antoun, J., Itani, H., Alarab, N., & Elsehmawy, A. (2022). The effectiveness of combining nonmobile interventions with the use of smartphone apps with various features for weight loss: Systematic review and meta-analysis. JMIR mHealth and uHealth, 10(4), e35479. https://doi.org/10.2196/35479",
+  "pais_contexto": "Autores del Líbano (American University of Beirut). Estudios incluidos: EE. UU. 22/34 (65%), Australia y Nueva Zelanda 3/34 (9%), Europa 4/34 (12%: Alemania, España, Reino Unido) y Asia 5/34 (15%: Japón, Singapur, Corea del Sur) (p. 3).",
+  "objetivo": "Revisar sistemáticamente y metaanalizar la efectividad de las apps de smartphone para bajar de peso según las intervenciones no móviles que las acompañan (rastreador, componente conductual humano o pasivo) y medir el efecto de las funciones de la app sobre la pérdida de peso y la adherencia (p. 1).",
+  "tipo_estudio": "Revisión sistemática y metaanálisis de ECA (PRISMA; protocolo no registrado; incluye literatura gris).",
+  "muestra": "34 ECA (de 1081 registros) publicados entre 2011 y enero de 2022; tamaño muestral de 16 a 440 (media 113,09; DE 94,1); 50 brazos con app y 35 brazos control; adultos de población general, con riesgo de diabetes o con enfermedades (cardiopatía, diabetes, síndrome metabólico) (p. 3, p. 15). Participantes por análisis (forest plots): 3 meses 917 intervención / 756 control; 6 meses 1249 / 1119 (Figuras 3-4, pp. 12-13).",
+  "duracion": "Duración de los ensayos de 6 a 96 semanas (Tabla 1, pp. 5-6); desenlace a 3 y 6 meses (solo 5 estudios midieron a 12 meses, no metaanalizados) (p. 11).",
+  "intervencion_o_solucion": "Apps de smartphone para bajar de peso (56% comerciales: MyFitnessPal, Lose It!, FatSecret, Fitbit, etc.) solas o combinadas con componentes no móviles: rastreadores (balanza, podómetro, contador de bocados), terapia o consejo conductual (pódcast, llamadas, folletos, SMS, reuniones presenciales), retroalimentación de coach, apoyo social, reemplazo de comidas e incentivos económicos. Se distinguió coaching conductual activo por humano frente a mensajes conductuales pasivos (pp. 2-3).",
+  "componentes": {
+    "orientacion_alimentaria": "parcial",
+    "adopcion_habitos_o_adherencia": true,
+    "costo_precio_alimentos": false,
+    "ubicacion": false
+  },
+  "tecnicas_o_tecnologia": "Funciones de la app: autorregistro 50/50 (100%), retroalimentación 20/50 (40%), educación 15/50 (30%), apoyo social 12/50 (24%), recompensas 7/50 (14%), gamificación 3/50 (6%) (Tabla 4, p. 16). BCT citadas: formación de intenciones, fijación de metas, identificación de barreras, resolución de problemas, planificación, autorregistro, retroalimentación, apoyo y comparación social (p. 2). Marcos teóricos en 7/34 estudios (teoría social cognitiva, modelo transteórico, autoeficacia) (p. 3). Análisis: RevMan 5.4, diferencia de medias por varianza inversa, I2; prueba t y ANOVA para funciones de la app (pp. 2-3).",
+  "resultados_clave": [
+    "Frente al control, la app produjo una pérdida de peso neta combinada de –1.99 kg (95% CI –2.19 to –1.79 kg; I2=81%) a 3 meses y –2.80 kg (95% CI –3.03 to –2.56 kg; I2=90%) a 6 meses (p. 11).",
+    "App + rastreador + intervención conductual: –2.09 kg (95% CI –2.32 to –1.86 kg; I2=87%) a 3 meses y –3.77 kg (95% CI –4.05 to –3.49 kg; I2=90%) a 6 meses (p. 11).",
+    "Solo la app con coaching conductual intensivo o retroalimentación de un coach humano fue significativa: –2.03 kg (95% CI –2.80 to –1.26 kg; I2=83%) a 3 meses y –2.63 kg (95% CI –2.97 to –2.29 kg; I2=91%) a 6 meses (p. 11).",
+    "App sola: –0.38 kg [–1.09, 0.34] a 3 meses (2 estudios; I2=0%) y –1.51 kg [–2.00, –1.01] a 6 meses (5 estudios; I2=85%) (Figuras 3-4, pp. 12-13).",
+    "App con coaching conductual pasivo: 0.42 kg [–3.97, 4.81] a 3 meses (I2=95%) y 0.82 kg [–0.26, 1.90] a 6 meses (Figuras 5-6, pp. 14-15).",
+    "No hubo asociación entre la pérdida de peso y ninguna función específica de la app ni con el número de funciones (p. 16).",
+    "22/34 (65%) estudios evaluaron adherencia; el autorregistro dietético fue la medida más usada (16/22, 73%); la adherencia al registro dietético osciló entre 48% y 79% de los días, y la adherencia disminuyó con el tiempo en varios estudios (pp. 16-17).",
+    "Riesgo de sesgo: de 21 estudios ITT, 28% (6/21) bajo, 33% (7/21) con algunas dudas y 38% (8/21) alto; de 13 por protocolo, 23% (3/13) bajo, 38% (5/13) con dudas y 38% (5/13) alto (p. 10). Gráficos de embudo simétricos (p. 11)."
+  ],
+  "datos_para_grafica": {
+    "nota": "Diferencia media (DM) de peso en kg, app frente a control (negativo = más pérdida en el grupo app). N.º de estudios y participantes tomados de los forest plots (Figuras 3-6, pp. 12-15). Las Figuras 3, 4 y 6 indican 'IV, Fixed'; la Figura 5 indica 'IV, Random'.",
+    "peso_global": [
+      {"tiempo": "3 meses", "dm_kg": -1.99, "ic95": [-2.19, -1.79], "I2": "81%", "n_estudios": 14, "n_intervencion": 917, "n_control": 756, "fuente": "p. 11; Figura 3, p. 12"},
+      {"tiempo": "6 meses", "dm_kg": -2.80, "ic95": [-3.03, -2.56], "I2": "90%", "n_estudios": 17, "n_intervencion": 1249, "n_control": 1119, "fuente": "p. 11; Figura 4, p. 13"},
+      {"tiempo": "12 meses", "dm_kg": null, "ic95": null, "nota": "No metaanalizado: solo 5 estudios midieron a 12 meses (2 sin DE/IC y 1 con app en todos los brazos) (p. 11)."}
+    ],
+    "peso_por_subgrupo_componentes": [
+      {"subgrupo": "App + rastreador + conductual", "tiempo": "3 meses", "dm_kg": -2.09, "ic95": [-2.32, -1.86], "I2": "87%", "n_estudios": 7, "n_intervencion": 422, "n_control": 415},
+      {"subgrupo": "App + rastreador + conductual", "tiempo": "6 meses", "dm_kg": -3.77, "ic95": [-4.05, -3.49], "I2": "90%", "n_estudios": 7, "n_intervencion": 390, "n_control": 363},
+      {"subgrupo": "App + conductual", "tiempo": "3 meses", "dm_kg": -2.32, "ic95": [-3.10, -1.54], "I2": "0%", "n_estudios": 2, "n_intervencion": 130, "n_control": 136},
+      {"subgrupo": "App + conductual", "tiempo": "6 meses", "dm_kg": -1.18, "ic95": [-1.79, -0.58], "I2": "47%", "n_estudios": 5, "n_intervencion": 326, "n_control": 379},
+      {"subgrupo": "App + rastreador", "tiempo": "3 meses", "dm_kg": -1.70, "ic95": [-2.86, -0.54], "I2": null, "n_estudios": 1, "n_intervencion": 70, "n_control": 35},
+      {"subgrupo": "App + rastreador", "tiempo": "6 meses", "dm_kg": -2.92, "ic95": [-3.85, -1.99], "I2": "82%", "n_estudios": 2, "n_intervencion": 133, "n_control": 138},
+      {"subgrupo": "App + conductual + apoyo social", "tiempo": "3 meses", "dm_kg": -1.40, "ic95": [-2.19, -0.61], "I2": "80%", "n_estudios": 2, "n_intervencion": 71, "n_control": 70},
+      {"subgrupo": "App + conductual + apoyo social", "tiempo": "6 meses", "dm_kg": 0.20, "ic95": [-0.88, 1.28], "I2": "0%", "n_estudios": 2, "n_intervencion": 171, "n_control": 170},
+      {"subgrupo": "App sola", "tiempo": "3 meses", "dm_kg": -0.38, "ic95": [-1.09, 0.34], "I2": "0%", "n_estudios": 2, "n_intervencion": 180, "n_control": 144},
+      {"subgrupo": "App sola", "tiempo": "6 meses", "dm_kg": -1.51, "ic95": [-2.00, -1.01], "I2": "85%", "n_estudios": 5, "n_intervencion": 229, "n_control": 273}
+    ],
+    "peso_por_tipo_de_apoyo_conductual": [
+      {"subgrupo": "App + coaching/feedback humano intensivo", "tiempo": "3 meses", "dm_kg": -2.03, "ic95": [-2.80, -1.26], "I2": "83%", "n_estudios": 11, "n_intervencion": 342, "n_control": 385, "fuente": "Figura 5, p. 14"},
+      {"subgrupo": "App + coaching/feedback humano intensivo", "tiempo": "6 meses", "dm_kg": -2.63, "ic95": [-2.97, -2.29], "I2": "91%", "n_estudios": 13, "n_intervencion": 762, "n_control": 828, "fuente": "Figura 6, p. 15"},
+      {"subgrupo": "App + coaching conductual pasivo", "tiempo": "3 meses", "dm_kg": 0.42, "ic95": [-3.97, 4.81], "I2": "95%", "n_estudios": 4, "n_intervencion": 62, "n_control": 75},
+      {"subgrupo": "App + coaching conductual pasivo", "tiempo": "6 meses", "dm_kg": 0.82, "ic95": [-0.26, 1.90], "I2": null, "n_estudios": 1, "n_intervencion": 123, "n_control": 242},
+      {"subgrupo": "App sin consejo/coaching conductual", "tiempo": "3 meses", "dm_kg": -0.77, "ic95": [-2.21, 0.66], "I2": "87%", "n_estudios": 5, "n_intervencion": 236, "n_control": 215},
+      {"subgrupo": "App sin consejo/coaching conductual", "tiempo": "6 meses", "dm_kg": -1.59, "ic95": [-2.09, -1.09], "I2": "85%", "n_estudios": 5, "n_intervencion": 229, "n_control": 271}
+    ],
+    "imc": null,
+    "cintura": null,
+    "masa_grasa": null,
+    "frecuencia_funciones_app_n50": {"autorregistro": "50 (100%)", "retroalimentacion": "20 (40%)", "educacion": "15 (30%)", "apoyo_social": "12 (24%)", "recompensas": "7 (14%)", "gamificacion": "3 (6%)"},
+    "adherencia_registro_dietetico": "48% a 79% de los días (p. 17)"
+  },
+  "limitaciones": [
+    "Heterogeneidad muy alta entre estudios, que limita la aplicabilidad a la vida real (p. 18).",
+    "Un tercio de los artículos con alto riesgo de sesgo, en parte inevitable por la falta de cegamiento propia de las apps (p. 18).",
+    "La mayoría de las apps fueron desarrolladas por los equipos de estudio y no comerciales (p. 18).",
+    "Componente conductual heterogéneo, desde folletos simples hasta reuniones presenciales y llamadas (p. 18).",
+    "Pérdida de peso medida en kg y no como porcentaje del peso basal (p. 18).",
+    "Definiciones de adherencia no homogéneas, por lo que la adherencia solo se sintetizó narrativamente (pp. 3, 16-17).",
+    "Estudios mayormente de corto plazo (máximo 1 año); no se pudo metaanalizar 12 meses (pp. 11, 17)."
+  ],
+  "aporte_a_la_tesis": "Sustenta que una app con autorregistro produce una pérdida modesta (≈2-3 kg a 3-6 meses) y que el mayor efecto aparece cuando se combinan app, rastreador y apoyo conductual (–3.77 kg a 6 meses), mientras que la app sola rinde poco; esto justifica que la plataforma incorpore componentes de adopción de hábitos (BCT, recordatorios, retroalimentación, recalibración) y no solo registro. Deja como brecha que ninguna app incluida genera planes de alimentación personalizados ni considera el precio real de los alimentos o la ubicación, y los autores proponen sustituir el componente humano por IA para escalar.",
+  "verificacion": "(1) El resumen reporta I2=91% para el efecto global a 6 meses, pero el texto (p. 11) y la Figura 4 dan I2=90%. (2) El resumen reporta I2=91% para app+rastreador+conductual a 3 meses; el texto (p. 11) y la Figura 3 dan I2=87%. (3) El resumen y los métodos difieren en el modelo: el resumen dice 'random-effects models', los métodos (p. 3) dicen 'fixed effect model' y las Figuras 3, 4 y 6 indican 'IV, Fixed' (la Figura 5 'IV, Random'). (4) En la Discusión (p. 17) el efecto a 3 meses figura como –2.03 kg (95% CI –2.57 to –1.5; I2=83%), distinto de –1.99 kg (–2.19 a –1.79; I2=81%) en Resultados. (5) La Discusión menciona '36 studies' (pp. 17) frente a 34 incluidos. (6) Métodos (p. 3) declaran resultado primario a 3, 6 y 12 meses, pero solo se metaanalizaron 3 y 6 meses."
+}

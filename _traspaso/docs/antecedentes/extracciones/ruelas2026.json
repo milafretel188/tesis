@@ -1,0 +1,61 @@
+{
+  "id": "ruelas2026",
+  "cita_apa_completa": "Ruelas Yanes, A. L., Martínez-Contreras, T. de J., Candia-Plata, M. del C., Esparza-Romero, J., Mata-Pineda, A. L., Ornelas-Vargas, A., Díaz-Zavala, R. G., & Haby, M. M. (2026). Efficacy of an online weight loss program for Mexican adults: Findings from a randomized controlled trial. Obesity Science & Practice, 12(3), e70165. https://doi.org/10.1002/osp4.70165",
+  "pais_contexto": "México, Hermosillo (Sonora); Universidad de Sonora. Estudio realizado de abril a octubre de 2019. Registro ClinicalTrials NCT03629301.",
+  "objetivo": "Evaluar la eficacia de un programa de modificación intensiva del estilo de vida basado en la web, adaptado del Diabetes Prevention Program (DPP-web), sobre la pérdida de peso en adultos mexicanos con sobrepeso u obesidad a los 3 y 6 meses, frente a un grupo control en lista de espera.",
+  "tipo_estudio": "Ensayo controlado aleatorizado (ECA) de grupos paralelos, asignación 1:1 por bloques estratificados por sexo, con control en lista de espera; análisis por intención de tratar con imputación múltiple.",
+  "muestra": "n = 62 aleatorizados (31 DPP-web y 31 lista de espera) de 84 evaluados para elegibilidad. Edad media 31.5 (DE 8.6) años; 81% mujeres (50/62); IMC medio 33.4 (DE 4.9) kg/m² (resumen: 33.4 ± 4.85). Por grupo: DPP-web con edad 32.77 (8.55), peso 89.85 (17.58) kg, IMC 32.96 (5.30), cintura 103.39 (11.26) cm y grasa 44.14 (4.92)%; control con edad 30.29 (8.61), peso 92.26 (16.01) kg, IMC 33.78 (4.40), cintura 105.79 (10.25) cm y grasa 43.37 (6.05)%. Criterios: 18–60 años, IMC 25–45 kg/m², internet en casa, dispositivo con cámara, cuenta de Facebook activa y diario de alimentos de 5 días previo. Retención: 77% (48/62) a 3 meses y 60% (37/62) a 6 meses.",
+  "duracion": "6 meses: 3 meses de fase intensiva más 3 meses de seguimiento, con mediciones en la línea base, a los 3 meses y a los 6 meses.",
+  "intervencion_o_solucion": "DPP-web, 100% online sin contacto presencial. Comprende 18 sesiones educativas (ES): 16 adaptadas del Group Lifestyle Balance DPP 2017 y 2 basadas en el Sistema Mexicano de Alimentos Equivalentes, cada una con video pregrabado de 10–15 min, PDF y cuestionario en Google Forms. Incluye además 18 sesiones de consejería nutricional (NCS) por videollamada de Facebook Messenger (la primera de unos 60 min, el resto de 30–40 min), semanales los primeros 3 meses y quincenales después, impartidas por una dietista entrenada. Hay un grupo de Facebook moderado por la interventora. Una plataforma web desarrollada por el departamento de TI de la Universidad de Sonora permite acceder a las sesiones, agendar NCS, subir el diario de alimentos semanal, registrar medidas antropométricas autorreportadas y completar cuestionarios. Dieta según Look AHEAD: 1200–1500 kcal/día si el peso es <114 kg y 1500–1800 kcal/día si es >114 kg; macronutrientes según DRI (45–65% carbohidratos, 20–35% proteína, 10–35% grasa). Se ofrecen 8 menús semanales con preferencias locales, adaptados a 1200, 1400, 1600 y 1800 kcal, con comidas equivalentes, reemplazos caseros opcionales y snacks. Planes estructurados en las semanas 1–8; desde la semana 9 el participante planifica sus propias comidas. El control recibió un folleto electrónico basado en la guía de práctica clínica y se le ofreció el programa al final.",
+  "componentes": {
+    "orientacion_alimentaria": true,
+    "adopcion_habitos_o_adherencia": true,
+    "costo_precio_alimentos": false,
+    "ubicacion": false
+  },
+  "tecnicas_o_tecnologia": "BCT y estrategias cognitivo-conductuales: establecimiento de metas (meta de pérdida del 5–10%), autorregistro (diario de alimentos semanal, autopesaje y medición de cintura con instrucción), retroalimentación individualizada, evaluaciones semanales a partir de medidas autorreportadas, apoyo social (grupo de Facebook), conocimiento nutricional, autorregulación y autoeficacia, identificación y reformulación de pensamientos intrusivos, y planes de comidas estructurados con transición a planificación autónoma. Tecnología: plataforma web propia (el stack no se describe), Google Forms, videos pregrabados, PDF, grupo de Facebook y Facebook Messenger. No se menciona metodología de desarrollo de software. Mediciones antropométricas en clínica universitaria, por 2 evaluadores cegados: peso y % de grasa con báscula y analizador de composición corporal Seca (medical Body Composition Analyzer); talla con estadímetro Seca modelo 284 (30–220 cm); cintura a nivel de la cicatriz umbilical con cinta Lufkin Executive Thinline W606PMMX (0–200 cm); presión arterial con Omron HEM-907XL (recomendaciones AHA). Bioquímica en ayuno de 12 h con Hitachi Modular P800 (glucosa, colesterol total, LDL, HDL, triglicéridos, GGT). Cuestionarios: SF-36 (calidad de vida; validado en México, r = 0.40, α 0.70–0.84 y 0.56 en rol emocional) y BDI-II (21 ítems, 0–63; α 0.87–0.92 en México; validez concurrente 0.87 frente a Zung). No usa SUS ni MARS. Análisis: STATA SE/14.2; t de Student para muestras independientes; modelos de efectos mixtos (xtmixed); chi-cuadrado; imputación múltiple MCMC (20 imputaciones para 14 valores perdidos a 3 meses y 40 para 25 a 6 meses); reglas de Rubin; análisis de sensibilidad. Tamaño muestral: diferencia de 3.75 kg, DE de 3.90 kg, potencia 80%, α 0.05 y 30% de abandono, lo que da 49; se fijó una meta de 62.",
+  "resultados_clave": [
+    "Efecto de tratamiento en peso (ITT): −3.65 kg (IC95% −5.41, −1.89; p < 0.01) a 3 meses y −5.50 kg (IC95% −7.58, −3.41; p < 0.01) a 6 meses (resumen p. 1; p. 7; Tabla 2 p. 8).",
+    "Cambio de peso ITT por grupo: DPP-web −3.08 kg (IC95% −4.48, −1.69) frente a control 0.57 kg (IC95% −0.57, 1.70) a 3 meses; DPP-web −4.72 kg (IC95% −6.64, −2.80) frente a control 0.78 kg (IC95% −0.11, 1.66) a 6 meses (p. 7).",
+    "Completers: diferencia de −4.73 kg (IC95% −6.65, −2.80; p < 0.01) a 3 meses (n=48) y −6.78 kg (IC95% −10.28, −3.28; p < 0.01) a 6 meses (n=37) (p. 7). En otro párrafo: 3 meses, intervención −4.46 (−6.55, −2.36) frente a control 0.94 (−0.36, 2.24), diferencia −5.39 (−7.69, −3.10); 6 meses, −5.94 (−9.23, −2.65) frente a 0.84 (−0.55, 2.23), diferencia −6.78 (−10.28, −3.28) (p. 7).",
+    "% de peso (ITT): efecto −4.02% (IC95% −5.80, −2.25) a 3 meses y −5.75% (−7.81, −3.70) a 6 meses (Tabla 2, p. 8).",
+    "IMC (ITT): efecto −1.35 kg/m² (IC95% −1.94, −0.75) a 3 meses y −1.96 (−2.66, −1.25) a 6 meses; cambios DPP-web −1.08 (1.30) y −1.67 (1.74), control 0.26 (1.04) y 0.29 (0.87) (Tabla 2, p. 8).",
+    "Circunferencia de cintura (ITT): efecto −3.53 cm (IC95% −5.38, −1.69) a 3 meses y −5.30 cm (−7.31, −3.29) a 6 meses; cambios DPP-web −4.05 (4.02) y −6.02 (4.70), control −0.52 (3.20) y −0.72 (3.04) (Tabla 2, p. 8).",
+    "Grasa corporal (%) (ITT): efecto −1.38 (IC95% −2.19, −0.58) a 3 meses y −2.25 (−3.08, −1.42) a 6 meses; cambios DPP-web −1.40 (1.79) y −2.38 (1.97), control −0.02 (1.34) y −0.13 (1.21) (Tabla 2, p. 8).",
+    "A 3 meses mejoraron la PAD (−3.64 mmHg; IC95% −6.68, −0.59; p = 0.02), los síntomas depresivos BDI (−5.01; −7.82, −2.21; p ≤ 0.01) y la función física SF-36 (6.39; 1.06, 11.72; p = 0.02); ninguna mejora se sostuvo a 6 meses. Sin diferencias en PAS, otras escalas SF-36 ni bioquímica (Tabla 2, pp. 7–9).",
+    "A 6 meses, 35% (ITT) y 41% (completers) logró una pérdida >5% del peso, frente a 0% en el control (p < 0.01) (p. 7).",
+    "Asistencia promedio: 12/18 NCS (67%), 7/18 cuestionarios ES (33%) y diario de alimentos en 11/24 semanas (46%); los que acudieron a la medición de 6 meses: 14/18 (78%), 8/18 (44%) y 17/24 (65%) (p. 7).",
+    "Retención: 77% a 3 meses y 60% a 6 meses. Abandonos: DPP-web 6 a 3 meses y 8 más a 6 meses; control 8 y 3 más. No se reportaron daños (p. 4).",
+    "Efectos mixtos: interacción DPP-web × tiempo significativa a 3 y 6 meses (p < 0.01, log likelihood = −455.23); cada unidad de dolor corporal basal se asocia con −0.04 kg (IC95% −0.07, −0.02; p < 0.01) de cambio de peso (p. 7)."
+  ],
+  "datos_para_grafica": {
+    "efecto_tratamiento_ITT_dif_vs_control_IC95": {
+      "peso_kg": {"3m": [-3.65, -5.41, -1.89], "6m": [-5.50, -7.58, -3.41]},
+      "peso_pct": {"3m": [-4.02, -5.80, -2.25], "6m": [-5.75, -7.81, -3.70]},
+      "IMC_kg_m2": {"3m": [-1.35, -1.94, -0.75], "6m": [-1.96, -2.66, -1.25]},
+      "cintura_cm": {"3m": [-3.53, -5.38, -1.69], "6m": [-5.30, -7.31, -3.29]},
+      "grasa_pct": {"3m": [-1.38, -2.19, -0.58], "6m": [-2.25, -3.08, -1.42]}
+    },
+    "cambio_peso_kg_por_grupo_ITT_IC95": {
+      "DPP_web": {"3m": [-3.08, -4.48, -1.69], "6m": [-4.72, -6.64, -2.80]},
+      "control": {"3m": [0.57, -0.57, 1.70], "6m": [0.78, -0.11, 1.66]}
+    },
+    "cambio_peso_kg_por_grupo_completers_IC95": {
+      "DPP_web": {"3m": [-4.46, -6.55, -2.36], "6m": [-5.94, -9.23, -2.65]},
+      "control": {"3m": [0.94, -0.36, 2.24], "6m": [0.84, -0.55, 2.23]}
+    },
+    "retencion_pct": {"3m": 77, "6m": 60},
+    "pct_perdida_mayor_5pct_6m": {"DPP_web_ITT": 35, "DPP_web_completers": 41, "control": 0},
+    "adherencia_pct": {"NCS": 67, "cuestionarios_ES": 33, "diario_alimentos": 46}
+  },
+  "limitaciones": [
+    "El formato online introdujo variabilidad en la implementación; la falta de supervisión directa pudo llevar a una aplicación inconsistente de las recomendaciones (p. 10).",
+    "No se registró la adherencia a los protocolos de dieta y actividad física (p. 10).",
+    "No hubo seguimiento a largo plazo para saber si los efectos se sostienen (p. 10).",
+    "Factores psicológicos que pueden influir en la adherencia (depresión, calidad de vida) se midieron, pero no se abordaron en el programa (p. 10).",
+    "Se realizó en una sola región de México, lo que limita la generalización a otras regiones o países latinoamericanos (p. 10).",
+    "El autorregistro semanal y el diario de alimentos no se usaron como criterios de evaluación de la eficacia (p. 4)."
+  ],
+  "aporte_a_la_tesis": "Es evidencia de ECA en población latinoamericana hispanohablante de que una intervención digital con planes de alimentación estructurados, autorregistro, metas, retroalimentación y apoyo social reduce el peso (−3.65 kg a 3 meses y −5.50 kg a 6 meses), el IMC, la cintura y el % de grasa, justo las VD de la tesis. Sirve como referencia para estimar efectos esperados a 12 semanas y para estandarizar la medición antropométrica (cintura a nivel umbilical, bioimpedancia Seca, evaluadores cegados). La brecha: depende de una dietista humana (18 videollamadas), los menús son fijos y no consideran precios de alimentos ni ubicación de mercados, la plataforma web no se describe técnicamente y la adherencia a los diarios fue baja (46%). Esto justifica automatizar la personalización y los recordatorios.",
+  "verificacion": "(1) El resumen reporta un IMC de 33.4 ± 4.85 kg/m² y el texto 33.4 (SD 4.9), diferencia de redondeo. (2) Para completers a 3 meses, el texto da dos estimaciones: −4.73 kg (IC95% −6.65, −2.80; n=48) en la sección 3.3 y −5.39 kg (IC95% −7.69, −3.10) en la sección 4; la segunda probablemente corresponde a completers de 6 meses (n=37), y el IC (−6.65, −2.80) casi coincide con el IC del cambio intragrupo ITT a 6 meses (−6.64, −2.80). (3) La discusión dice 'The retention rates at 6 months (77% and 60%)', pero 77% es a 3 meses y 60% a 6 meses. (4) El número de fascículo (3) no figura en el PDF; se tomó de los metadatos del DOI (CiteDrive). (5) La línea base de PAD casi difiere entre grupos (74.32 frente a 69.77; p = 0.05), mientras que el texto dice que no hubo diferencias demográficas ni antropométricas."
+}

@@ -1,0 +1,67 @@
+{
+  "id": "atalaya2026",
+  "cita_apa_completa": "Atalaya Benites, P. E., & Mamani-Urrutia, V. (2026). Calidad y efectividad de aplicaciones móviles de nutrición en la promoción de hábitos alimentarios saludables: un estudio en Perú. Nutrición Clínica y Dietética Hospitalaria, 46(1), 375–384. https://doi.org/10.12873/461vmamani",
+  "pais_contexto": "Perú, Lima (El Agustino): padres, madres o tutores de niños de un proyecto de salud integral de una ONG; apps evaluadas desde Google Play Store Perú (búsqueda mayo 2023).",
+  "objetivo": "Evaluar las características, la calidad (escala MARS) y la influencia de aplicaciones móviles de alimentación y nutrición sobre la adquisición de hábitos alimentarios saludables.",
+  "tipo_estudio": "Cuasiexperimental sin grupo control externo, con medición pretest-postest (precedido de una evaluación de calidad de apps con MARS).",
+  "muestra": "Apps: población de 60 apps (120 identificadas, 60 tras eliminar duplicados) → muestra final 20 apps (criterios: ≥4 estrellas, español, gratuitas, con consejos dietéticos y datos nutricionales); el texto indica que MyPlate fue retirada de la tienda y 'la muestra final quedó en 19' (la Tabla S1 lista 19 apps). Usuarios: población de 87 adultos; muestra por conveniencia de 40 adultos (20 versión gratuita, 20 versión premium de Foodvisor). Edad mediana 29,5 años (RIC 10 en gratuita; 8,25 en paga); mujeres 95% (n=19) en gratuita y 85% (n=17) en paga; predominio de nivel secundario (65% y 50%). IMC medio: null (no se reporta). Exclusión: analfabetos, gestantes, lactantes y quienes usaron la app <70% del periodo.",
+  "duracion": "10 semanas (70 días) de uso de la app. Grupo gratuito: agosto–octubre 2023; grupo premium: abril–mayo 2024. Evaluación MARS: junio–septiembre 2023.",
+  "intervencion_o_solucion": "Uso de la app comercial Foodvisor – Nutrición y Dieta (la de mayor puntaje MARS, 3,9) en versión gratuita o premium (S/129.99 por 3 meses). Las diferencias de la versión premium: recetas recomendadas, consultas nutricionales por chat y participación en comunidad. Se instaló la app en los teléfonos de los participantes, se les capacitó en su uso y se monitoreó el uso en Excel. Las 20 apps evaluadas permitían registrar ingesta dietética y medidas antropométricas; 85% incluía monitoreo de actividad física; otras funciones: seguimiento de agua, sueño, recetarios y listas de compras.",
+  "componentes": {
+    "orientacion_alimentaria": true,
+    "adopcion_habitos_o_adherencia": true,
+    "costo_precio_alimentos": false,
+    "ubicacion": false
+  },
+  "tecnicas_o_tecnologia": "No desarrolla software; evalúa apps comerciales Android (Google Play Store, búsqueda en PC y smartphone Android sin sesión iniciada; palabras clave 'alimentación', 'nutrición', 'dieta'). Instrumentos: (1) ficha de recolección de datos con 2 categorías: nutricional (3 ítems: seguimiento dietético, medidas antropométricas, actividad física) y operativa (6 ítems: estrellas, descargas, precio, anuncios, compras en la app, última actualización), validada por 3 nutricionistas y 3 ingenieros de sistemas (V de Aiken = 0,90); (2) Mobile App Rating Scale (MARS; Stoyanov et al., 2015), 19 ítems en 4 dimensiones: compromiso (5), funcionalidad (4), estética (3) e información (7), Likert 1–5; fiabilidad original Ω 0,79–0,93, ICC 0,82; versión en español α > 0,77; aplicada por 3 evaluadores (nutricionista, ingeniero de sistemas, bachiller en nutrición) capacitados vía Zoom; (3) cuestionario de hábitos alimentarios de 16 preguntas en 4 dimensiones (horario de comidas, consumo por porciones, consumo de inhibidores, uso de sal), puntaje ≥8 = adecuado, validado por Sánchez y De la Cruz (α = 0,73), piloto con 20 participantes (originalmente diseñado para adultos mayores). Marco teórico citado: BCT (establecimiento de metas, retroalimentación, apoyo social) y Modelo de Comportamiento de Fogg. No se usó SUS. Análisis: JASP 0.17.2.1; Shapiro-Wilk (no normalidad), prueba de rangos con signo de Wilcoxon y correlación de rango biserial. Ética: Comité de la Universidad Científica del Sur (código 1062-2021-PRE17). No se realizaron mediciones antropométricas a los participantes.",
+  "resultados_clave": [
+    "100% (n=20) de las apps permitía registrar ingesta dietética y medidas antropométricas; 85% (n=17) incluía monitoreo de actividad física (p. 378, Tabla 1).",
+    "Características operativas: 50% (n=10) con 4,0–4,5 estrellas y 50% >4,5; promedio 4,5 (DE = 0,21); 55% (n=11) con 1,1–9,9 millones de descargas y 25% (n=5) ≥10 millones; 65% (n=13) con anuncios; 95% (n=19) con compras en la app; 75% (n=15) actualizadas en 2023 (pp. 378–379).",
+    "Calidad MARS media general 3,4 (DE = 0,21) sobre 5,0; mejor app Foodvisor – Nutrición y Dieta 3,9 (DE = 0,40), destacando en estética y funcionalidad, 4,4 estrellas en Google Play; peor: Ekilu – Recetas Saludables 3,1 (DE = 0,98) (p. 379, Tabla S1).",
+    "La dimensión de compromiso (engagement) fue la más baja de MARS, con media de 3,3 (p. 382).",
+    "Las valoraciones en Google Play (4,1 a 4,9 estrellas) fueron consistentemente más altas que las puntuaciones MARS (pp. 379, 382).",
+    "Puntaje de hábitos alimentarios (mediana) — gratuita: antes 3,0 (IC95% 1,0–3,0) → después 6,0 (IC95% 5,8–8,0), p < 0,01, rango biserial −0,98 (IC95% −0,99 a −0,96); de paga: antes 4,0 (2,0–4,0) → después 6,5 (4,8–8,0), p < 0,01, rango biserial −0,97 (−0,99 a −0,91); ambas (n=40): 3,0 (2,0–4,0) → 6,0 (5,0–8,0), p < 0,01, rango biserial −0,98 (−0,99 a −0,96) (p. 381, Tabla 4).",
+    "Hábitos globales: antes, 100% con hábitos inadecuados en ambos grupos; después, adecuados 35% (inadecuados 65%) en gratuita y 45% (inadecuados 55%) en paga (p. 380, Figura 2).",
+    "Consumo adecuado de frutas y verduras: 20% → 60% (gratuita) y 45% → 60% (paga); agua: 5% → 40% (gratuita) y 15% → 60% (paga); menestras: 10% → 65% (gratuita) y 20% → 70% (paga) (p. 380; Tabla 3, p. 381).",
+    "Persistieron niveles elevados de inadecuación en frituras/snacks (después: 65% inadecuado en gratuita, 70% en paga) y adición de sal (después: 55% y 60% inadecuado) (p. 381, Tabla 3)."
+  ],
+  "datos_para_grafica": {
+    "MARS_por_app_media_DE": [
+      ["Foodvisor - Nutrición y Dieta", 3.9, 0.40],
+      ["Contador de Calorías FatSecret", 3.7, 0.59],
+      ["Compañero de salud - contador", 3.7, 0.61],
+      ["Fitia - Bajar de peso fácil", 3.7, 0.66],
+      ["YAZIO Contador de calorías y dieta", 3.7, 0.61],
+      ["Contador de calorías EasyFit", 3.5, 0.87],
+      ["Macros - Contador de calorías", 3.4, 0.74],
+      ["Fitatu - Contador de Calorías", 3.4, 1.00],
+      ["Virtuagym Contador de Calorías", 3.4, 1.09],
+      ["Pierde Peso en Casa en 30 días", 3.4, 0.69],
+      ["Entrenador Adelgazar", 3.4, 1.05],
+      ["MyFitnessPal", 3.4, 0.56],
+      ["Rastreador de Salud y Calorías", 3.3, 0.49],
+      ["Lifesum", 3.3, 0.67],
+      ["ManzanaRoja Tu Dieta", 3.3, 0.90],
+      ["Lose It!", 3.3, 0.61],
+      ["iNuba", 3.2, 1.02],
+      ["Nutrilio", 3.2, 0.80],
+      ["Ekilu - Recetas Saludables", 3.1, 0.98],
+      ["TOTAL", 3.4, 0.21]
+    ],
+    "pct_habitos_adecuados_antes_despues": {
+      "gratuita": {"global": [0, 35], "frutas_verduras": [20, 60], "agua": [5, 40], "menestras": [10, 65], "lacteos": [15, 60], "aceite_oliva": [15, 70], "frituras_snacks": [5, 35], "sal": [0, 45], "inhibidores": [5, 45], "tiempos_comida": [55, 65], "carne": [75, 75], "cereales_tuberculos": [35, 70]},
+      "paga": {"global": [0, 45], "frutas_verduras": [45, 60], "agua": [15, 60], "menestras": [20, 70], "lacteos": [10, 55], "aceite_oliva": [40, 55], "frituras_snacks": [0, 30], "sal": [5, 40], "inhibidores": [20, 65], "tiempos_comida": [50, 65], "carne": [65, 60], "cereales_tuberculos": [70, 65]}
+    },
+    "mediana_puntaje_habitos_antes_despues": {"gratuita": [3.0, 6.0], "paga": [4.0, 6.5], "ambas": [3.0, 6.0]},
+    "funciones_apps_pct": {"ingesta_dietetica": 100, "medidas_antropometricas": 100, "actividad_fisica": 85, "anuncios": 65, "compras_en_app": 95}
+  },
+  "limitaciones": [
+    "Diseño cuasiexperimental sin grupo control externo y muestreo por conveniencia limitan la inferencia causal y la generalización (p. 383).",
+    "Selección de apps restringida a Google Play Store y a calificaciones ≥4 estrellas, con posible sesgo de selección y sobreestimación de la calidad promedio (p. 383).",
+    "Las versiones gratuita y de pago se evaluaron en momentos distintos y sin análisis comparativos directos entre grupos (p. 383).",
+    "Se usó un cuestionario diseñado originalmente para adultos mayores en una muestra de adultos jóvenes (p. 383).",
+    "No se evaluaron formalmente las competencias digitales de los participantes (p. 383)."
+  ],
+  "aporte_a_la_tesis": "Es evidencia peruana reciente de que una app de nutrición de uso autónomo mejora hábitos alimentarios autorreportados en 10 semanas, y documenta con MARS que las apps disponibles en Perú tienen calidad moderada (3,4/5) con el compromiso como dimensión más débil (3,3). Justifica que la plataforma incorpore BCT, recordatorios y retroalimentación, y que se evalúe con MARS. La brecha que deja: no midió peso, IMC, cintura ni % de grasa, no tuvo grupo control, y ninguna app evaluada considera precios reales de alimentos ni ubicación de mercados. Además, el costo premium (S/129.99 por 3 meses) se señala como barrera para poblaciones vulnerables.",
+  "verificacion": "(1) El resumen y la sección de muestra dicen 20 apps analizadas, pero los procedimientos indican que MyPlate fue retirada y 'la muestra final quedó en 19'; la Tabla S1 lista 19 apps, mientras que la Tabla 1 reporta porcentajes sobre n=20. (2) El resumen califica el tamaño de efecto como 'alto', y el texto como 'muy grande'; el IC del resumen (−0,99 a −0,96) corresponde a la versión gratuita y al total, mientras que para la versión de paga es −0,99 a −0,91. (3) Las referencias a tablas en el texto están desfasadas: los cambios en frutas, agua y menestras se atribuyen a la 'Tabla 4', pero están en la Tabla 3; las características de usuarios se citan como 'Tabla 3', pero están en la Tabla 2. (4) La DE del promedio de estrellas (0,21) coincide con la DE de MARS total (0,21). (5) El método habla de criterio '≥4 estrellas', y la discusión de un rango de 4,1 a 4,9."
+}

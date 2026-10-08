@@ -1,0 +1,69 @@
+{
+  "id": "doody2026",
+  "cita_apa_completa": "Doody, P., Wren, G. M., Mounsey, S., Haasova, S., Stewart, C., Haffner, S. J. P., Jebb, S. A., & Aveyard, P. (2026). The effectiveness and safety of a mobile application-based self-regulation intervention to support weight loss among adults living with obesity: A large-scale pragmatic randomised controlled trial. BMC Medicine, 24, Article 6. https://doi.org/10.1186/s12916-025-04519-8",
+  "pais_contexto": "Reino Unido; ensayo totalmente remoto (REDCap + app), reclutamiento por redes sociales (13 abril-15 mayo 2023), Universidad de Oxford; financiado por Oxford and Thames Valley Applied Research Collaboration (ARC).",
+  "objetivo": "Examinar la efectividad y seguridad (síntomas de trastorno alimentario) de una app móvil automatizada basada en la teoría de autorregulación (ARTEMIS) para apoyar la pérdida de peso en adultos con obesidad, frente al consejo de perder peso.",
+  "tipo_estudio": "ECA pragmático de 2 brazos, grupos paralelos, aleatorización individual 1:1, de superioridad; análisis ITT con modelos lineales mixtos de medidas repetidas (sin imputación) y PP.",
+  "muestra": "n=1607 adultos ≥18 años con IMC ≥30 kg/m2 (≥27,5 en etnias no europeas): control n=806, intervención n=801. Edad media 47 (DE 11) años; 93% mujeres; 88% blancos; IMC medio 38 (DE 6) kg/m2; 61% con título universitario; 38% sobre el umbral del EDE-QS abreviado (p. 1, 6; Tabla 1 p. 8).",
+  "duracion": "26 semanas (6 meses), con seguimientos a 12 y 26 semanas (el seguimiento final se movió de 52 a 26 semanas por baja retención) (p. 2, 5-6).",
+  "intervencion_o_solucion": "App ARTEMIS (Adults Regulating Their weight Everyday with Mobile Internet Support), de uso ilimitado por 6 meses, totalmente automatizada y sin contacto humano. Guía diaria por el ciclo de autorregulación: notificación push a la hora elegida para pesarse y registrar el peso, elegir una acción de pérdida de peso basada en evidencia de una categoría semanal (8 categorías sobre dieta, actividad física y sueño; p. ej., comer de forma estructurada) y hacer un plan de acción (cómo, cuándo, dónde); informe semanal de progreso con línea de regresión de pesos diarios; reflexión semanal y guardado de estrategias útiles en una 'caja de herramientas'. Tras la semana 4, opción de pasar a fase de mantenimiento usando la caja de herramientas. Control: sin intervención, solo consejo de que podrían intentar perder peso por su cuenta (p. 3-4).",
+  "componentes": {
+    "orientacion_alimentaria": "parcial",
+    "adopcion_habitos_o_adherencia": true,
+    "costo_precio_alimentos": false,
+    "ubicacion": false
+  },
+  "tecnicas_o_tecnologia": "Teoría de autorregulación: autopesaje diario (autorregistro), selección de acciones, planificación de la acción (implementación: cómo/cuándo/dónde), retroalimentación semanal (progreso y regresión de peso), reflexión/revisión de estrategias, caja de herramientas para mantenimiento; recordatorios por notificación push. App iOS/Android purpose-built; datos en REDCap; peso autorreportado con fotografía de verificación en la báscula. Seguridad con EDE-QS abreviado de 6 ítems (umbral >7). Estadística en R 4.3.3: modelos lineales mixtos y logísticos análogos; sensibilidad LOCF, BOCF, completers.",
+  "resultados_clave": [
+    "Cambio medio de peso a 26 semanas: −3,99 (DE 6,5) kg en intervención (n=298) y −2,16 (DE 4,5) kg en control (n=334); diferencia ajustada −1,85 kg (IC95%: −2,53 a −1,17; p<0,001) en ITT (p. 6; Tabla 2 p. 9).",
+    "A 12 semanas: −2,88 (DE 4,5) kg intervención (n=332) vs −1,59 (DE 3,7) kg control (n=364); diferencia ajustada −1,42 kg (IC95%: −2,08 a −0,77; p<0,001) (Tabla 2, p. 9).",
+    "Pérdida ≥5% a 26 semanas: 34,9% (104) intervención vs 20,4% (68) control; OR ajustado 2,11 (IC95%: 1,48–3,03; p<0,001). A 12 semanas: 26,5% (88) vs 13,7% (50); OR 2,27 (IC95%: 1,55–3,35; p<0,001) (p. 6; Tabla 2 p. 9).",
+    "Por protocolo (366 [46%] de la intervención): diferencia −2,18 kg (IC95%: −2,89 a −1,48; p<0,001); 38,5% (n=85) perdió ≥5%, OR ajustado 2,44 (IC95%: 1,67–3,59; p<0,001) (p. 6).",
+    "Sensibilidad excluyendo a quienes usaron otras estrategias eficaces: −2,40 kg (IC95%: −3,27 a −1,53; p<0,001); ≥5%: 37,2% vs 14,4%, OR 3,53 (IC95%: 2,14–5,97) (p. 10). Post hoc con fotos válidas: −1,95 kg (IC95%: −2,69 a −1,20) (p. 8).",
+    "Seguridad: proporción con EDE-QS >7 a 26 semanas 21,7% intervención vs 24,9% control, OR ajustado 0,51 (IC95%: 0,29–0,91; p=0,024); a 12 semanas 18,6% vs 29,8%, OR 0,28 (IC95%: 0,16–0,48; p<0,001) (Tabla 3, p. 9).",
+    "Uso: 735/801 (91,8%) ingresaron al menos una vez; días con actividad media 45,5 (DE 61,7), mediana 16; mayor compromiso asociado a mayor pérdida (p. ej., días con actividad B=−1,09 kg por 1 DE, IC95% −1,69 a −0,50; p<0,001) (Tabla 4, p. 10).",
+    "Satisfacción corporal mayor en intervención a 12 (OR 1,88; IC95% 1,42–2,50) y 26 semanas (OR 1,80; IC95% 1,35–2,42); sin diferencias en salud autopercibida ni calidad de vida (p. 10).",
+    "Barreras para completar acciones diarias: falta de tiempo, olvido, compromisos laborales y comer fuera/planes sociales (p. 10)."
+  ],
+  "datos_para_grafica": {
+    "duracion": "26 semanas (6 meses)",
+    "cambio_peso_intervencion": [
+      {"momento": "12 semanas", "kg": -2.88, "DE": 4.5, "n": 332, "porcentaje": null},
+      {"momento": "26 semanas", "kg": -3.99, "DE": 6.5, "n": 298, "porcentaje": null}
+    ],
+    "cambio_peso_control": [
+      {"momento": "12 semanas", "kg": -1.59, "DE": 3.7, "n": 364, "porcentaje": null},
+      {"momento": "26 semanas", "kg": -2.16, "DE": 4.5, "n": 334, "porcentaje": null}
+    ],
+    "diferencia_entre_grupos": [
+      {"momento": "12 semanas", "kg": -1.42, "IC95": [-2.08, -0.77], "p": "<0,001"},
+      {"momento": "26 semanas (ITT)", "kg": -1.85, "IC95": [-2.53, -1.17], "p": "<0,001"},
+      {"momento": "26 semanas (PP)", "kg": -2.18, "IC95": [-2.89, -1.48], "p": "<0,001"}
+    ],
+    "nota_porcentaje": "El artículo no reporta el cambio de peso en %; solo proporciones con ≥5%.",
+    "perdida_ge5pct": {
+      "12_semanas": {"intervencion": "26,5% (88/332)", "control": "13,7% (50/364)", "OR": 2.27, "IC95": [1.55, 3.35]},
+      "26_semanas": {"intervencion": "34,9% (104/298)", "control": "20,4% (68/334)", "OR": 2.11, "IC95": [1.48, 3.03]}
+    },
+    "cintura": null,
+    "imc_cambio": null,
+    "grasa": null,
+    "retencion_abandono": {
+      "seguimiento_12_sem": "696/1607 (43,3%)",
+      "seguimiento_26_sem": "632/1607 (39,3%)",
+      "al_menos_un_peso_de_seguimiento": "48%",
+      "n_con_peso_26_sem_por_grupo": "intervención 298/801; control 334/806 (Tabla 2)",
+      "adherencia_por_protocolo": "366/801 (46%) en intervención"
+    }
+  },
+  "limitaciones": [
+    "Alta tasa de abandono/pérdida de seguimiento (40% seguido a 6 meses), que podría sobreestimar la efectividad si quienes no tuvieron éxito no completaron el seguimiento (p. 12).",
+    "Muestra mayoritariamente femenina y blanca; análisis de subgrupos con poca potencia; posible baja generalización a hombres y grupos étnicos específicos (p. 11-12).",
+    "El grupo control pudo estar más motivado de lo usual (perdió >2 kg; un tercio usó otras intervenciones eficaces), reflejo del método de reclutamiento (p. 11).",
+    "EDE-QS abreviado de 6 ítems con punto de corte ad hoc >7 no validado previamente (p. 11).",
+    "Compromiso con la app modesto (46% cumplió criterio por protocolo) y decreciente en el tiempo; requiere alfabetización digital, motivación y alta agencia individual, por lo que no es adecuada para todos (p. 11).",
+    "Desviaciones del protocolo: aumento de incentivos, eliminación de la verificación fotográfica obligatoria, mayor tamaño muestral y seguimiento final adelantado de 52 a 26 semanas (p. 6)."
+  ],
+  "aporte_a_la_tesis": "Demuestra con un ECA grande que una app sin contacto humano, centrada en el ciclo de autorregulación (autopesaje, planificación de acciones, retroalimentación semanal, reflexión y recordatorios push), produce mayor pérdida de peso y es segura; además, más uso se asocia a mayor pérdida, lo que respalda los componentes de adopción de hábitos, recordatorios y autorregistro de la plataforma. Brechas: no genera planes de alimentación, no considera precios ni ubicación de mercados, no mide cintura ni grasa, y sufrió alta deserción, aspecto que la tesis debe anticipar en su diseño de 12 semanas.",
+  "verificacion": "El resumen coincide con el texto en las cifras principales. Diferencias menores: el resumen da la diferencia PP (−2,18 kg) sin IC95%, que sí aparece en el texto (IC95%: −2,89 a −1,48). El resumen y resultados reportan 632 (39,3%) con peso a 6 meses, mientras la discusión redondea a '40%' (p. 12). Se aleatorizaron 1607, pero la Tabla 1 reporta n=1606 porque un participante de intervención retiró su consentimiento de uso de datos (p. 8)."
+}

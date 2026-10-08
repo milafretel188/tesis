@@ -1,0 +1,267 @@
+{
+ "id": "vasiloglou2026",
+ "cita_apa_completa": "Vasiloglou, M. F., van der Heijden, Z., Scuccimarra, E. A., Conde Freniche, A., Lucassen, D. A., de Vlieger, N., Ronga, F., Brouwer-Brolsma, E., & Bucher, T. (2026). Key features of engagement strategies in nutrition apps for adults: Scoping review. JMIR mHealth and uHealth, 14, e82276. https://doi.org/10.2196/82276",
+ "pais_contexto": "Suiza (Nestlé Research), Países Bajos (Wageningen) y Australia (Newcastle); estudios incluidos de Norteamérica (26/59, 44%), Europa (14/59, 24%), Australia (9/59, 15%), Asia (7/59, 12%), Nueva Zelanda (2/59, 3%) y 1 sin ubicación (p. 4)",
+ "objetivo": "Mapear las estrategias y métricas de compromiso (engagement) del usuario implementadas en apps de nutrición para adultos e identificar cómo se define el compromiso en los estudios.",
+ "tipo_estudio": "Revisión de alcance (scoping review) según Arksey y O'Malley y PRISMA-ScR, con síntesis narrativa y conteo descriptivo",
+ "muestra": "59 estudios (de 4045 registros; 282 a texto completo) publicados 01/01/2013–30/06/2024: ECA 24/59 (41%), intervención no aleatorizada 11/59 (19%), métodos mixtos 10/59 (17%), observacionales 8/59 (14%), análisis secundarios 6/59 (9%). Tamaños de muestra de 12 a 1 011 008. 50/59 (85%) con adultos de 18-55 años; IMC medio en rango de obesidad 1 en 19/59 (32%) y sobrepeso en 14/59 (24%); sobrepeso/obesidad como condición en 24/59 (41%). Mujeres 75%-90% de la muestra en 14/59 (24%) estudios y 50%-75% en 23/59 (39%). 44 apps de investigación (75%) y 15 comerciales (25%) (pp. 3-5)",
+ "duracion": "Corta (<1 mes) 10/59 (17%); media (1-3 meses) 22/59 (37%); larga (>3 meses) 19/59 (32%); no especificada 8/59 (14%) (p. 4, Tabla 1)",
+ "intervencion_o_solucion": "Apps de nutrición para adultos (de investigación y comerciales) con estrategias de compromiso: notificaciones push/recordatorios, teoría conductual, personalización, establecimiento de metas, comunicación entre pares, funciones tipo juego, formatos multimedia, monitoreo en tiempo real o pasivo, acceso a profesionales, calidad de retroalimentación (p. 3). Funciones más comunes: autorregistro, notificaciones, retroalimentación personalizada, metas, seguimiento de resultados (p. 5).",
+ "componentes": {
+  "orientacion_alimentaria": true,
+  "adopcion_habitos_o_adherencia": true,
+  "costo_precio_alimentos": false,
+  "ubicacion": false
+ },
+ "tecnicas_o_tecnologia": "Búsqueda en PubMed, Scopus, Cochrane y Web of Science; cribado en Covidence por pares; extracción en Excel. Clasificación de estrategias en categorías predefinidas y de métricas (duración media de sesión, uso diario, abandonos, pantallas más visitadas, tiempo total, retención, tiempo/frecuencia de funciones específicas, frecuencia de uso). En las apps: autorregistro, notificaciones, retroalimentación personalizada, IA (chatbots o reconocimiento de imágenes) en 2/59 (3%) (pp. 3, 5-6).",
+ "resultados_clave": [
+  "Estrategias de compromiso más usadas: notificaciones push o recordatorios 29/59 (49%), teoría conductual 24/59 (41%), personalización y adaptación 19/59 (32%) y establecimiento de metas 18/59 (31%) (p. 5)",
+  "Menos frecuentes: comunicación entre pares 9/59 (15%), funciones tipo juego 8/59 (14%), formatos multimedia 5/59 (8%); 4/59 (7%) no informaron o describieron insuficientemente las estrategias (p. 5)",
+  "Funciones de la app: autorregistro o seguimiento 44/59 (75%), recordatorios o notificaciones 25/59 (41%), retroalimentación personalizada 22/59 (37%), herramientas de metas 15/59 (27%), seguimiento de resultados o resúmenes de progreso 13/59 (22%), multimedia y funciones sociales 11/59 (19%) cada una, compartir datos o acceso a profesionales 9/59 (15%), registro reflexivo 7/59 (12%), módulos con fotos 6/59 (10%), recompensas 4/59 (7%), IA (chatbots o reconocimiento de imágenes) 2/59 (3%) (pp. 5-6)",
+  "Métricas de compromiso: tiempo y frecuencia de uso de funciones específicas 38/59 (64%), frecuencia de uso de la app 34/59 (58%), retención 17/59 (29%), abandonos (drop-offs) 15/59 (25%), tiempo total de uso 11/59 (19%), uso diario 9/59 (15%), pantallas más visitadas 8/59 (14%), duración media de sesión 3/59 (5%) (p. 6)",
+  "Apps comerciales vs. de investigación: notificaciones en 33% (5/15) vs. 55% (24/44); personalización 33% (5/15) vs. 32% (14/44); metas 20% (3/15) vs. 34% (15/44); funciones tipo juego 13% (2/15) vs. 14% (6/44) (p. 6)",
+  "En los 24 estudios con sobrepeso/obesidad: notificaciones y recordatorios n = 12 (50%), teoría conductual n = 12 (50%), metas n = 8 (33%), comunicación entre pares n = 5 (21%) y acceso a profesionales n = 5 (21%); métricas: tiempo/frecuencia de funciones 15/24 (63%), frecuencia de uso 15/24 (63%), retención 11/24 (46%) (p. 6)",
+  "Por duración: en estudios cortos 8/10 (80%) usaron notificaciones; en medios 11/22 (50%) incorporaron teoría conductual; en largos teoría conductual y notificaciones en 42% (8/19) cada una (p. 7)",
+  "Solo 18/59 (31%) estudios definieron explícitamente el compromiso del usuario, 9 (15%) de forma implícita y 32/59 (55%) no lo definieron; entre los 27 con definición, el criterio más citado fue el patrón de uso (21/27, 78%) (p. 7)",
+  "No hubo estudios que reportaran una asociación negativa entre una métrica de compromiso y los resultados de salud (p. 6)",
+  "Introducción (dato de contexto): ~71% de los usuarios abandona las apps en los primeros 90 días; usuarios de Lose It! se mantuvieron un promedio de solo 29 días (p. 2)"
+ ],
+ "datos_para_grafica": {
+  "frecuencia_estrategias_de_compromiso_N59": [
+   {
+    "estrategia": "Notificaciones push o recordatorios",
+    "n": 29,
+    "pct": 49
+   },
+   {
+    "estrategia": "Teoría conductual",
+    "n": 24,
+    "pct": 41
+   },
+   {
+    "estrategia": "Personalización y adaptación",
+    "n": 19,
+    "pct": 32
+   },
+   {
+    "estrategia": "Establecimiento de metas",
+    "n": 18,
+    "pct": 31
+   },
+   {
+    "estrategia": "Comunicación entre pares",
+    "n": 9,
+    "pct": 15
+   },
+   {
+    "estrategia": "Funciones tipo juego",
+    "n": 8,
+    "pct": 14
+   },
+   {
+    "estrategia": "Formatos multimedia",
+    "n": 5,
+    "pct": 8
+   },
+   {
+    "estrategia": "No informado o insuficiente",
+    "n": 4,
+    "pct": 7
+   }
+  ],
+  "frecuencia_funciones_app_N59": [
+   {
+    "funcion": "Autorregistro o seguimiento",
+    "n": 44,
+    "pct": 75
+   },
+   {
+    "funcion": "Recordatorios o notificaciones",
+    "n": 25,
+    "pct": 41
+   },
+   {
+    "funcion": "Retroalimentación personalizada",
+    "n": 22,
+    "pct": 37
+   },
+   {
+    "funcion": "Herramientas de metas",
+    "n": 15,
+    "pct": 27
+   },
+   {
+    "funcion": "Seguimiento de resultados o resúmenes de progreso",
+    "n": 13,
+    "pct": 22
+   },
+   {
+    "funcion": "Materiales multimedia",
+    "n": 11,
+    "pct": 19
+   },
+   {
+    "funcion": "Funciones sociales",
+    "n": 11,
+    "pct": 19
+   },
+   {
+    "funcion": "Compartir datos o acceso a profesionales",
+    "n": 9,
+    "pct": 15
+   },
+   {
+    "funcion": "Registro reflexivo",
+    "n": 7,
+    "pct": 12
+   },
+   {
+    "funcion": "Módulos basados en fotos",
+    "n": 6,
+    "pct": 10
+   },
+   {
+    "funcion": "Recompensas",
+    "n": 4,
+    "pct": 7
+   },
+   {
+    "funcion": "IA (chatbots o reconocimiento de imágenes)",
+    "n": 2,
+    "pct": 3
+   }
+  ],
+  "metricas_de_compromiso_y_resultados_de_salud_Tabla2": [
+   {
+    "metrica": "Tiempo o frecuencia de uso de funciones específicas",
+    "mejoras": 14,
+    "sin_cambios": 5,
+    "no_reportado": 19,
+    "n": 38,
+    "pct": 64
+   },
+   {
+    "metrica": "Frecuencia de uso de la app",
+    "mejoras": 12,
+    "sin_cambios": 6,
+    "no_reportado": 16,
+    "n": 34,
+    "pct": 58
+   },
+   {
+    "metrica": "Retención",
+    "mejoras": 6,
+    "sin_cambios": 2,
+    "no_reportado": 9,
+    "n": 17,
+    "pct": 29
+   },
+   {
+    "metrica": "Abandonos (drop-offs)",
+    "mejoras": 2,
+    "sin_cambios": 3,
+    "no_reportado": 10,
+    "n": 15,
+    "pct": 25
+   },
+   {
+    "metrica": "Tiempo total de uso",
+    "mejoras": 4,
+    "sin_cambios": 3,
+    "no_reportado": 4,
+    "n": 11,
+    "pct": 19
+   },
+   {
+    "metrica": "Retención (fila duplicada en la tabla original)",
+    "mejoras": 3,
+    "sin_cambios": 0,
+    "no_reportado": 7,
+    "n": 10,
+    "pct": 17
+   },
+   {
+    "metrica": "Uso diario de la app",
+    "mejoras": 4,
+    "sin_cambios": 1,
+    "no_reportado": 4,
+    "n": 9,
+    "pct": 15
+   },
+   {
+    "metrica": "Pantallas más visitadas o activas",
+    "mejoras": 2,
+    "sin_cambios": 1,
+    "no_reportado": 5,
+    "n": 8,
+    "pct": 14
+   }
+  ],
+  "comerciales_vs_investigacion_pct": [
+   {
+    "estrategia": "Notificaciones o recordatorios",
+    "comerciales_15": "5 (33%)",
+    "investigacion_44": "24 (55%)"
+   },
+   {
+    "estrategia": "Personalización",
+    "comerciales_15": "5 (33%)",
+    "investigacion_44": "14 (32%)"
+   },
+   {
+    "estrategia": "Metas",
+    "comerciales_15": "3 (20%)",
+    "investigacion_44": "15 (34%)"
+   },
+   {
+    "estrategia": "Funciones tipo juego",
+    "comerciales_15": "2 (13%)",
+    "investigacion_44": "6 (14%)"
+   }
+  ],
+  "estrategias_en_estudios_sobrepeso_obesidad_N24": [
+   {
+    "estrategia": "Notificaciones y recordatorios",
+    "n": 12,
+    "pct": 50
+   },
+   {
+    "estrategia": "Teoría conductual",
+    "n": 12,
+    "pct": 50
+   },
+   {
+    "estrategia": "Metas",
+    "n": 8,
+    "pct": 33
+   },
+   {
+    "estrategia": "Comunicación entre pares",
+    "n": 5,
+    "pct": 21
+   },
+   {
+    "estrategia": "Acceso a profesionales",
+    "n": 5,
+    "pct": 21
+   }
+  ],
+  "definicion_de_compromiso": {
+   "explicita": "18/59 (31%)",
+   "implicita": "9/59 (15%)",
+   "sin_definicion": "32/59 (55%)"
+  },
+  "tasas_de_abandono": "No se reportan tasas de abandono agregadas; solo cifras de contexto en la introducción: ~71% abandona en 90 días; Lose It! 29 días de uso promedio (p. 2)"
+ },
+ "limitaciones": [
+  "Diversidad de diseños y estrategias que impide comparar la eficacia directamente (p. 8)",
+  "Gran variabilidad del tamaño muestral (12 a 1 011 008 participantes) (p. 8)",
+  "Solo analiza usuarios activos; el no uso puede reflejar barreras estructurales (infraestructura digital, baja alfabetización digital, restricciones socioeconómicas), lo que puede subestimar o distorsionar el compromiso real (p. 8)",
+  "Falta de definiciones estandarizadas de 'compromiso', 'aceptabilidad' y 'factibilidad' y de métricas de reporte (p. 8)",
+  "El conteo de estudios con resultados positivos/neutros por métrica es solo descriptivo y no permite inferencias causales ni comparativas (p. 8)",
+  "Distribución desigual entre apps de investigación (75%) y comerciales (p. 8)",
+  "Conflicto de interés declarado: 4 autores eran empleados de Nestlé Research (p. 9)"
+ ],
+ "aporte_a_la_tesis": "Ofrece las frecuencias de referencia de estrategias de compromiso en apps de nutrición (notificaciones 49%, teoría conductual 41%, personalización 32%, metas 31%; autorregistro como función en 75%), que respaldan los recordatorios, el autorregistro y la recalibración de la plataforma, y las métricas para medir su uso (frecuencia de uso de funciones, retención). Brecha: ninguna de las estrategias mapeadas incorpora costo de alimentos ni ubicación, solo 3% usa IA, y los autores piden definir el compromiso de forma explícita y adaptativa, algo que la tesis puede operacionalizar.",
+ "verificacion": "Las cifras del resumen (59 estudios; 49%, 41%, 32%, 31%; 31% con definición explícita; 64%, 58%, 29% en métricas) coinciden con el texto completo. Inconsistencias internas del artículo: la Tabla 2 repite la fila 'Retención' con dos valores distintos (17 [29%] y 10 [17%]); algunos porcentajes no coinciden con el cálculo n/59 (recordatorios 25/59 reportado como 41% ≈ 42%; metas 15/59 reportado como 27% ≈ 25%; análisis secundarios 6/59 reportado como 9% ≈ 10%; 'Otros' 7/59 reportado como 14% ≈ 12%); la satisfacción del usuario se reporta como 16/32 (50%) y como 12/59 (20%) en secciones distintas. Publicado el 12/05/2026."
+}

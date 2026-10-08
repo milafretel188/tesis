@@ -1,0 +1,64 @@
+{
+  "id": "lee2026",
+  "cita_apa_completa": "Lee, S.-A., & Park, J.-H. (2026). Effects of stand-alone digital lifestyle interventions on weight-related outcomes in adults with overweight or obesity: Systematic review and meta-analysis of randomized controlled trials. Journal of Medical Internet Research, 28, e81070. https://doi.org/10.2196/81070",
+  "pais_contexto": "Autores de Corea del Sur (Soonchunhyang University, Asan). El texto no resume los países de los estudios incluidos; los ensayos se publicaron entre 2007 y 2024 (p. 6).",
+  "objetivo": "Evaluar los efectos independientes de las intervenciones digitales de estilo de vida autónomas (stand-alone DLSI, sin apoyo presencial ni humano individual) sobre desenlaces antropométricos y dietéticos en adultos con sobrepeso u obesidad (p. 1).",
+  "tipo_estudio": "Revisión sistemática y metaanálisis de ECA (PRISMA, PRISMA-S; PROSPERO CRD420251053974; GRADE).",
+  "muestra": "19 ECA con 3556 participantes (71% mujeres), entre 31 y 650 participantes por estudio, edad media de 29.4 a 51.2 años, IMC ≥23 kg/m2 (p. 6). Desenlaces dietéticos: 8 estudios, n=1365 (p. 1).",
+  "duracion": "Intervenciones de 12 semanas a 24 meses; la más frecuente fue de 12 semanas (n=9) (p. 7). Se usaron datos basales y post-intervención (se excluyeron los seguimientos) (p. 4).",
+  "intervencion_o_solucion": "Intervenciones de estilo de vida (dieta o dieta más actividad física) entregadas solo por plataformas digitales: apps (n=7), sitios web (n=11) o ambos (n=1). Eran sistemas automatizados, asincrónicos o sincrónicos de uno a muchos, sin apoyo presencial ni humano individual en tiempo real. Estrategias comunes: autorregistro, metas personalizadas y retroalimentación adaptada generada por el sistema. Comparadores: control activo (n=7), control activo inespecífico (n=5) y lista de espera (n=9) (pp. 3, 7).",
+  "componentes": {
+    "orientacion_alimentaria": true,
+    "adopcion_habitos_o_adherencia": true,
+    "costo_precio_alimentos": false,
+    "ubicacion": false
+  },
+  "tecnicas_o_tecnologia": "Criterio de inclusión: al menos 50% del contenido dirigido al cambio de conducta y al menos una BCT de la taxonomía BCT v1 (fijación de metas, autorregistro); detalle de BCT en el Apéndice multimedia 2 (p. 4). Notificaciones automáticas, recordatorios SMS y retroalimentación asincrónica preprogramada (p. 3). Análisis: DME (efectos aleatorios con HKSJ), intervalos de predicción al 95%, Comprehensive Meta-Analysis v3 y R 4.5.1 'meta', Egger, trim-and-fill, metarregresión por retención y RoB 2 (pp. 4-5).",
+  "resultados_clave": [
+    "Desenlaces antropométricos: SMD 0.26, 95% CI 0.14‐0.38; 95% PI −0.16 to 0.68; P<.001; 19 estudios; n=3556; I2=56.1% (p. 1; Tabla 3, p. 12).",
+    "Equivalencia en kg: con una DE basal agrupada de 16.7 kg, 'an additional weight loss of approximately 4.34 kg', con un rango plausible de 2.62 kg a 6.55 kg (DE basales de 10.1 a 25.2 kg) (p. 12).",
+    "Desenlaces dietéticos: SMD 0.26, 95% CI 0.04‐0.48; 95% PI −0.29 to 0.81; P=.008; 8 estudios; n=1365; I2=57.5% (p. 1).",
+    "Por tipo de control (P subgrupo <.001): frente a control activo SMD 0.04 (−0.08 to 0.16; P=.52); frente a control activo inespecífico SMD 0.13 (0.00‐0.26; P=.05); frente a lista de espera SMD 0.57 (0.42‐0.73; P<.001; I2=0%) (p. 15).",
+    "Por canal: app SMD 0.24 (0.00‐0.49; P=.05; no significativo) frente a web SMD 0.23 (0.08‐0.37; P=.004); sin diferencia entre subgrupos (P=.90) (p. 15).",
+    "Por duración: ≤12 semanas SMD 0.23 (0.07‐0.40; P=.02) y >12 semanas SMD 0.28 (0.06‐0.50; P=.01); P=.71 (p. 14).",
+    "Dieta y actividad física combinadas SMD 0.27 (0.12‐0.42; P<.001) frente a solo dieta SMD 0.14 (−0.05 to 0.32; P=.12) (p. 14).",
+    "Metarregresión: una mayor retención se asocia a mayor efecto, antropométrico (β=0.005, 95% CI 0.0001‐0.0100; P=.05) y dietético (β=0.0175, 95% CI 0.0103‐0.0246; P<.001) (p. 17).",
+    "Retención de 44.1% a 95% (p. 7). Certeza GRADE moderada para ambos desenlaces (p. 17). Riesgo de sesgo: 3 estudios alto, 7 bajo y 9 con algunas dudas (p. 9)."
+  ],
+  "datos_para_grafica": {
+    "nota": "Este metaanálisis usa diferencia de medias estandarizada (DME/SMD; positivo = mayor reducción en el grupo DLSI) y no informa diferencia media de peso en kg ni resultados a 3, 6 o 12 meses; solo da la conversión global a kg. No metaanaliza por separado IMC, cintura ni masa grasa: el desenlace antropométrico combina peso > IMC > cintura según una jerarquía (p. 4).",
+    "peso_por_tiempo": {"3_meses": null, "6_meses": null, "12_meses": null},
+    "antropometrico_global": {"smd": 0.26, "ic95": [0.14, 0.38], "ip95": [-0.16, 0.68], "I2": "56.1%", "k": 19, "n": 3556, "equivalente_kg": 4.34, "rango_kg": [2.62, 6.55], "fuente": "p. 1, p. 12"},
+    "dietetico_global": {"smd": 0.26, "ic95": [0.04, 0.48], "ip95": [-0.29, 0.81], "I2": "57.5%", "k": 8, "n": 1365},
+    "subgrupos_antropometricos": [
+      {"subgrupo": "Duración ≤12 semanas", "k": 10, "smd": 0.23, "ic95": [0.07, 0.40], "I2": "56.1%"},
+      {"subgrupo": "Duración >12 semanas", "k": 9, "smd": 0.28, "ic95": [0.06, 0.50], "I2": "60.4%"},
+      {"subgrupo": "Sensibilidad: duración ≤6 meses", "k": 15, "smd": 0.26, "ic95": [0.13, 0.39], "I2": "88.1%"},
+      {"subgrupo": "Control activo", "k": 8, "smd": 0.04, "ic95": [-0.08, 0.16], "I2": "0%"},
+      {"subgrupo": "Control activo inespecífico", "k": 5, "smd": 0.13, "ic95": [0.00, 0.26], "I2": "0%"},
+      {"subgrupo": "Lista de espera", "k": 9, "smd": 0.57, "ic95": [0.42, 0.73], "I2": "0%"},
+      {"subgrupo": "App", "k": 8, "smd": 0.24, "ic95": [0.00, 0.49], "I2": "62.3%"},
+      {"subgrupo": "Sitio web", "k": 15, "smd": 0.23, "ic95": [0.08, 0.37], "I2": "60.2%"},
+      {"subgrupo": "Dieta + actividad física", "k": 15, "smd": 0.27, "ic95": [0.12, 0.42], "I2": "67.5%"},
+      {"subgrupo": "Solo dieta", "k": 4, "smd": 0.14, "ic95": [-0.05, 0.32], "I2": "0%"},
+      {"subgrupo": "Excluyendo alto riesgo de sesgo", "k": 16, "smd": 0.27, "ic95": [0.14, 0.39], "I2": "88.1%", "nota": "IC del texto (p. 15); la Tabla 3 imprime 0.14 to 0.41"},
+      {"subgrupo": "Trim-and-fill (2 imputados)", "k": null, "smd": 0.21, "ic95": [0.09, 0.34], "I2": null}
+    ],
+    "imc": null,
+    "cintura": null,
+    "masa_grasa": null,
+    "retencion_rango": "44.1% a 95% (Tabla 2, pp. 8-9)"
+  },
+  "limitaciones": [
+    "La mayoría de los ensayos fueron de corta duración (típicamente ≤12 semanas), lo que limita las conclusiones sobre el mantenimiento a largo plazo (p. 20).",
+    "La heterogeneidad sustancial no se explicó por tipo de dispositivo ni por BCT; podría depender de variables no medidas, como los patrones de interacción del usuario (p. 20).",
+    "Falta de reporte estandarizado sobre la intensidad de la intervención y su costo-efectividad (p. 20).",
+    "Mantener la participación del usuario es un desafío en programas digitales sin supervisión (p. 20).",
+    "Adherencia y participación poco reportadas o medidas de forma inconsistente, por lo que no pudieron analizarse como moderadores (p. 20).",
+    "Posible sesgo de publicación en algunos desenlaces, que podría sobrestimar el efecto (p. 20).",
+    "No se buscaron registros de ensayos y la estrategia de búsqueda no tuvo revisión por pares de un bibliotecario (p. 3).",
+    "Los intervalos de predicción al 95% cruzan el cero, de modo que el beneficio no está garantizado en un nuevo contexto (pp. 19-20)."
+  ],
+  "aporte_a_la_tesis": "Es la evidencia más directa de que una plataforma digital autónoma, sin coach humano, con autorregistro, metas y retroalimentación automática, mejora el peso (≈4.34 kg equivalentes; rango 2.62-6.55 kg) y la dieta, lo que respalda el modelo escalable de la tesis. También muestra que la retención predice el efecto, lo que justifica los recordatorios y la recalibración para sostener la adherencia. La brecha es que ninguna intervención considera el costo de los alimentos ni la ubicación, y los autores piden personalización con IA y adaptación cultural.",
+  "verificacion": "(1) El resumen expresa el efecto solo como rango (2.62-6.55 kg); el texto (p. 12) da además el punto central de aproximadamente 4.34 kg. (2) La Discusión (p. 19) dice que excluir los estudios de alto riesgo de sesgo produjo 'a marked reduction in heterogeneity', pero la Tabla 3 y el texto (p. 15) muestran que I2 subió de 56.1% a 88.1%. (3) En Limitaciones (p. 20) se menciona 'potential publication bias', mientras que en Resultados (p. 15) Egger no muestra asimetría (P=.35 y P=.92), aunque el trim-and-fill imputó 2 estudios. (4) En la Tabla 3 el subgrupo >12 semanas reporta τ=0.221 con τ2=0.9 (inconsistente; probablemente 0.049). (5) El subgrupo app se describe como 'no significant effect' con P=.05 e IC 0.00‐0.49. (6) En la sensibilidad que excluye alto riesgo de sesgo, el texto (p. 15) da IC 0.14‐0.39 y la Tabla 3 imprime 0.14 to 0.41. (7) Algunos estudios incluidos mencionan apoyo de dietista o mensajería (Lim, Moravcova) o un comparador presencial (Krukowski); los autores afirman haber verificado que la entrega era asincrónica o automatizada (Apéndice 3)."
+}

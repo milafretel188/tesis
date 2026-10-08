@@ -1,0 +1,75 @@
+{
+  "id": "kohl2023",
+  "cita_apa_completa": "Kohl, J., Brame, J., Centner, C., Wurst, R., Fuchs, R., Sehlbrede, M., Tinsel, I., Maiwald, P., Fichtner, U. A., Armbruster, C., Farin-Glattacker, E., Gollhofer, A., & König, D. (2023). Effects of a web-based lifestyle intervention on weight loss and cardiometabolic risk factors in adults with overweight and obesity: Randomized controlled clinical trial. Journal of Medical Internet Research, 25, Article e43426. https://doi.org/10.2196/43426",
+  "pais_contexto": "Alemania (suroeste; código postal 79, Friburgo). Subestudio clínico de una evaluación en línea de un programa de salud web de la aseguradora Techniker Krankenkasse; reclutamiento enero-julio 2020, en plena pandemia de COVID-19.",
+  "objetivo": "Evaluar la efectividad de un programa web interactivo y totalmente automatizado de pérdida de peso centrado en la densidad energética de la dieta sobre variables antropométricas, cardiometabólicas y conductuales, frente a un programa web no interactivo.",
+  "tipo_estudio": "ECA (ensayo clínico controlado aleatorizado de 2 brazos, aleatorización automática por bloques permutados de 4, 6 y 8; evaluadores cegados; análisis ITT con imputación múltiple n=50 y PP)",
+  "muestra": "n=153 adultos de 18-65 años con IMC 27,5-34,9 kg/m2 (intervención n=78; control n=75). Edad media 48,92 (DE 11,17) años; 71,2% mujeres (109/153); peso medio 88,39 (DE 10,65) kg; IMC medio 30,71 (DE 2,13) kg/m2 (Tabla 1, p. 5). Población predominantemente metabólicamente sana.",
+  "duracion": "Intervención de 12 semanas (t1), con seguimiento a 6 meses (t2) y 12 meses (t3) adicionales tras la intervención (p. 1, p. 3).",
+  "intervencion_o_solucion": "Módulo 'pérdida de peso' de un programa de salud web multimodal, interactivo y totalmente automatizado (sin contacto humano), de 12 semanas en 3 fases (semanas 1-3 probar; 4-6 consolidar; 7-12 fortalecer hábitos). Foco en reducir la densidad energética de la dieta: registro de la dieta con retroalimentación visual sobre densidad energética, ingesta energética y macronutrientes; meta elegible de perder 3 o 5 kg en 12 semanas; actividades seleccionables (p. ej., 2 porciones de fruta y 3 de verdura, ≥1,5 L de agua/día, 10.000 pasos/día); área de conocimiento con artículos basados en evidencia (algunos como tarea semanal) y recetario. Control: información web estática y no interactiva sobre pérdida de peso y densidad energética (artículos breves sin cambios en 12 semanas). Ambos grupos recibieron un rastreador de actividad Fitbit Charge 3 como incentivo (p. 3-4).",
+  "componentes": {
+    "orientacion_alimentaria": true,
+    "adopcion_habitos_o_adherencia": true,
+    "costo_precio_alimentos": false,
+    "ubicacion": false
+  },
+  "tecnicas_o_tecnologia": "Plataforma web (programa de salud de Techniker Krankenkasse; soporte TI de Vilua Healthcare GmbH). Técnicas descritas (los autores no las codifican formalmente como taxonomía BCT): autorregistro dietético, retroalimentación sobre la conducta (densidad energética, energía, macronutrientes), establecimiento de metas (3 o 5 kg), actividades/hábitos seleccionables, educación y recetas. Medición: báscula de bioimpedancia Seca mBCA 515, estadiómetro Seca 274, cinta Seca 201; registros dietéticos de 7 días con NutriGuide Plus 4.8; Fitbit Charge 3 e IPAQ-L. Análisis: modelos lineales mixtos robustos (R, lme4, robustlmm), imputación múltiple con micemd.",
+  "resultados_clave": [
+    "Pérdida media de peso (ITT) en intervención: 3,98 kg (4,5%) a los 3 meses (t1) y 4,18 kg (4,7%) tras 12 meses adicionales (t3); control: 1,40 kg (1,6%) y 1,29 kg (1,5%), respectivamente (p. 5).",
+    "Interacción tiempo×grupo (control) para peso corporal: t0-t1 1,91 (EE 0,85), P=.03; t0-t2 2,37 (EE 0,94), P=.01; t0-t3 2,41 (EE 0,84), P=.004 (Tabla 2, p. 6).",
+    "Masa grasa, interacción tiempo×grupo (control): t0-t1 1,28 (0,65), P=.048; t0-t2 1,43 (0,70), P=.04; t0-t3 1,64 (0,70), P=.02 (Tabla 2, p. 6).",
+    "Circunferencia de cintura, interacción tiempo×grupo (control): t0-t1 1,34 (0,82), P=.10; t0-t2 1,63 (0,87), P=.06; t0-t3 2,75 (0,87), P=.002 (Tabla 2, p. 6).",
+    "Masa libre de grasa: interacción no significativa (t0-t3 0,69 [0,39], P=.08); disminuyó en intervención en t1 y t3 sin diferencia entre grupos (p. 5-6).",
+    "Pérdida >5% del peso en t3: 42,3% (33/78) intervención vs 26,7% (20/75) control (p. 6).",
+    "Densidad energética disminuyó significativamente de t0 a t1 (P=.02) y t3 (P=.04) en intervención frente a control; intervención 1,63 → 1,38 (t1) → 1,48 (t3) kcal/g vs control 1,64 → 1,58 → 1,63 kcal/g (p. 6; Tabla 3, p. 7).",
+    "Ingesta energética en intervención bajó ~200 kcal/día de t0 a t1 (P=.01), sin diferencia entre grupos; ingesta de grasa bajó de t0 a t1 (P<.001) y t3 (P=.02), con diferencia vs control solo en t0-t1 (P=.02) (p. 6).",
+    "Actividad física autorreportada (IPAQ-L) aumentó en intervención t0-t1 (P=.03), diferencia entre grupos P=.049; sin cambios en Fitbit (p. 7).",
+    "Sin diferencias entre grupos en variables cardiometabólicas; solo HDL aumentó en intervención en t3 vs t0 (P=.046) (p. 7).",
+    "Abandonos: 35 (22,9%) en total; 19 (24,4%) intervención y 16 (21,3%) control (Tabla 1, p. 5)."
+  ],
+  "datos_para_grafica": {
+    "duracion": "12 semanas de intervención + seguimiento a 6 y 12 meses posintervención",
+    "cambio_peso_intervencion": [
+      {"momento": "t1 (3 meses / fin de intervención)", "kg": -3.98, "porcentaje": -4.5},
+      {"momento": "t3 (12 meses posintervención)", "kg": -4.18, "porcentaje": -4.7}
+    ],
+    "cambio_peso_control": [
+      {"momento": "t1 (3 meses / fin de intervención)", "kg": -1.40, "porcentaje": -1.6},
+      {"momento": "t3 (12 meses posintervención)", "kg": -1.29, "porcentaje": -1.5}
+    ],
+    "diferencia_entre_grupos_peso": {
+      "nota": "Reportada como coeficiente de interacción tiempo×grupo (control vs intervención) en kg con EE; el artículo NO reporta IC95%.",
+      "t0_t1": {"estimado_kg": 1.91, "EE": 0.85, "IC95": null, "p": ".03"},
+      "t0_t2": {"estimado_kg": 2.37, "EE": 0.94, "IC95": null, "p": ".01"},
+      "t0_t3": {"estimado_kg": 2.41, "EE": 0.84, "IC95": null, "p": ".004"}
+    },
+    "cintura_cm_interaccion_tiempo_x_grupo": {
+      "t0_t1": {"estimado": 1.34, "EE": 0.82, "p": ".10"},
+      "t0_t2": {"estimado": 1.63, "EE": 0.87, "p": ".06"},
+      "t0_t3": {"estimado": 2.75, "EE": 0.87, "p": ".002"},
+      "nota": "Cambios intra-grupo de cintura solo en figura 2 (sin cifras en texto)."
+    },
+    "masa_grasa_kg_interaccion_tiempo_x_grupo": {
+      "t0_t1": {"estimado": 1.28, "EE": 0.65, "p": ".048"},
+      "t0_t2": {"estimado": 1.43, "EE": 0.70, "p": ".04"},
+      "t0_t3": {"estimado": 1.64, "EE": 0.70, "p": ".02"}
+    },
+    "imc_cambio": null,
+    "perdida_mayor_5pct_t3": {"intervencion": "42,3% (33/78)", "control": "26,7% (20/75)"},
+    "retencion_abandono": {
+      "abandono_total": "35/153 (22,9%)",
+      "abandono_intervencion": "19/78 (24,4%)",
+      "abandono_control": "16/75 (21,3%)",
+      "nota": "4 participantes no asistieron a t2 por COVID-19"
+    }
+  },
+  "limitaciones": [
+    "No fue posible el cegamiento completo de los participantes, lo que pudo influir en su motivación (p. 9).",
+    "Ambos grupos pudieron estar motivados adicionalmente por los exámenes médicos gratuitos y los rastreadores de actividad recibidos como incentivo; los participantes del subestudio clínico podrían estar más motivados que los del estudio en línea (p. 9).",
+    "El efecto de la pandemia de COVID-19 en ambos grupos fue difícil de cuantificar (p. 9).",
+    "El no uso del programa pudo afectar la efectividad y los resultados; en el grupo control se esperaba uso único (p. 9).",
+    "Población predominantemente metabólicamente sana, con escaso margen de mejora cardiometabólica; pérdida de peso posiblemente insuficiente para cambios cardiometabólicos (p. 9)."
+  ],
+  "aporte_a_la_tesis": "Aporta evidencia de ECA de que un programa web totalmente automatizado con autorregistro dietético y retroalimentación (interactividad) supera a la sola transferencia de información, con efectos sobre peso, masa grasa y circunferencia de cintura (variables equivalentes a la VD de la tesis) a 12 semanas y a largo plazo; respalda incluir autorregistro, metas y retroalimentación en la plataforma. Deja como brecha que no considera precios reales de alimentos ni ubicación/mercados, se realizó en población alemana y no genera planes de alimentación personalizados (solo recetario y concepto de densidad energética).",
+  "verificacion": "Cifras del resumen coinciden con el texto (4,18 kg [4,7%] vs 1,29 kg [1,5%]; P=.004 peso, P=.002 cintura, P=.02 masa grasa, que corresponden a t0-t3 en la Tabla 2). Observación: el resumen dice 'mean weight loss after the 12-month follow-up', mientras el texto precisa 'after an additional 12 months (t3)' tras la intervención de 12 semanas (≈15 meses desde la línea base). El artículo no reporta IC95% de las diferencias entre grupos (solo coeficientes con EE)."
+}

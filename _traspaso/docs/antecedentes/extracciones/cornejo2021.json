@@ -1,0 +1,40 @@
+{
+  "id": "cornejo2021",
+  "cita_apa_completa": "Cornejo, L., Urbano, R., & Ugarte, W. (2021). Mobile application for controlling a healthy diet in Peru using image recognition. In Proceedings of the 30th Conference of Open Innovations Association FRUCT (pp. 32–41). IEEE. https://doi.org/10.23919/FRUCT53335.2021.9599959",
+  "pais_contexto": "Perú (Universidad Peruana de Ciencias Aplicadas, Lima); gastronomía peruana; usuarios mayores de 18 años.",
+  "objetivo": "Desarrollar y evaluar 'NutriCÁM', una app móvil que asigna un plan calórico, monitorea el consumo de comidas y reconoce por imagen platos peruanos para facilitar el registro.",
+  "tipo_estudio": "Desarrollo de sistema (app móvil con modelo de deep learning), con evaluación por encuesta (n=69) y prueba piloto pre-post sin grupo control (n=10, 3 semanas).",
+  "muestra": "69 participantes encuestados; tamaño calculado sobre una población de 14,17 millones de usuarios de telefonía móvil, con nivel de confianza del 90% y margen de error del 10%. Submuestra de 10 de los 69 que usaron la app 3 semanas, con edades de 18 a 50 años (1 abandonó). Edad media, % de mujeres e IMC medio: null (no se reportan; los IMC individuales previos van de 17,3 a 32,4 kg/m²). Dataset del modelo: 3600 imágenes de 36 platos peruanos.",
+  "duracion": "3 semanas (prueba de impacto en IMC con 10 usuarios).",
+  "intervencion_o_solucion": "App móvil NutriCÁM con 4 módulos. (1) Asignación de plan calórico: pide fecha de nacimiento, talla, sexo, peso y nivel de actividad física; calcula IMC, rango de peso ideal y posibles enfermedades. El gasto en reposo se estima con FAO/WHO/UNU para bajo peso o peso normal, Livingston (hombres) y Frankfield (mujeres) para sobrepeso, y Bernstein (hombres) y Owen (mujeres) para obesidad, multiplicado por factores de actividad FAO/WHO/UNU (sedentario 1,20; ligera 1,55 H y 1,56 M; moderada 1,80 H y 1,64 M; intensa 2,10 H y 1,82 M). (2) Reconocimiento de imágenes de comidas con la cámara, que devuelve 3 opciones. (3) Registro de comidas por búsqueda de texto, por momento del día (desayuno, media mañana, almuerzo, media tarde, cena) y porciones (100 g, unidad, plato). (4) Módulo administrador/nutricionista con estadísticas: usuarios con y sin plan, reseñas y evolución del IMC (mantuvo, mejoró o empeoró). La información nutricional proviene de las Tablas Peruanas de Composición de Alimentos del INS. La app envía notificaciones (recordatorios y recomendaciones de expertos).",
+  "componentes": {
+    "orientacion_alimentaria": true,
+    "adopcion_habitos_o_adherencia": "parcial",
+    "costo_precio_alimentos": false,
+    "ubicacion": false
+  },
+  "tecnicas_o_tecnologia": "Stack: app móvil en React Native 0.64.1 con Expo CLI 4.1.0 (Android e iOS). API REST en Python 3.9.0 y Flask 1.1.2. Modelo de reconocimiento en Python 3.9.0 y TensorFlow 2.5.0. Base de datos SQL Server 2019 en Azure SQL Database (máx. 20 GB). Despliegue en Azure SQL Database y Azure App Service; servidores con Ubuntu Server 20.04 y Python 3.8 como entorno. Entrevistas con Google Forms. Código fuente en https://gitlab.com/Leonardo1609/nutricam. Modelo: transfer learning con CNN preentrenadas en ImageNet; se comparan Inception v3, Xception y ResNet-50 (40 épocas, 36 platos, 3600 imágenes) y se elige ResNet-50. Hardware de entrenamiento: AMD Ryzen 5 3600, GeForce GTX 1650, 24 GB de RAM y Windows 10 Pro. No se menciona metodología de desarrollo de software (Scrum u otra). Instrumentos: encuesta propia en Likert 1–5 (probabilidad de recomendar, satisfacción y precisión percibida del reconocimiento). No usa SUS ni MARS. Mediciones antropométricas: peso autorreportado por el usuario al final y cálculo del IMC por la app. No hay BCT explícitas, más allá del autorregistro, las notificaciones y el plan calórico.",
+  "resultados_clave": [
+    "Comparación de CNN (Tabla V, p. 38): Inception v3 con accuracy de entrenamiento 98.7% y validación 77.3% (loss .9297/.8799); Xception 99.6% y 85.0% (loss .0156/.7670); ResNet-50 99.9% y 88.8% (loss .0012/.6585). Se selecciona ResNet-50.",
+    "IND01, satisfacción (n=69): 94.2% recomendaría la app; 89.8% está satisfecho con la interfaz; 87.0% considera la app útil para el control nutricional; se supera el 85% esperado (p. 38–39).",
+    "IND02 (n=69): 89.9% afirma que el reconocimiento de comida funciona con precisión, frente al 85% esperado (p. 39); 9.9% (5 encuestados) dice que no dio buenos resultados (p. 40).",
+    "IND03 (n=10, 3 semanas): 70% mantuvo o mejoró su IMC, 20% empeoró y 1 usuario abandonó; meta: 60% (p. 39, Tabla VI).",
+    "IMC previo → actual (Tabla VI, p. 39): U1 26.6→26.6 (mantuvo); U2 24.7→25.4 (empeoró); U3 25.3→25.2 (mejoró); U4 21.2→21.2 (mantuvo); U5 23.1→22.3 (mantuvo); U6 32.4→32.7 (empeoró); U7 17.3→18.3 (mejoró); U8 23.5→23.5 (mantuvo); U9 24.7→24.7 (mantuvo); U10 26.1→– (abandonó).",
+    "Los usuarios que empeoraron: el U2 consideró el plan muy alto en calorías (posible efecto del factor de actividad física), y el U6 registró sus comidas pero no siguió el plan calórico (p. 40)."
+  ],
+  "datos_para_grafica": {
+    "CNN_accuracy_pct_entrenamiento_validacion": {"Inception v3": [98.7, 77.3], "Xception": [99.6, 85.0], "ResNet-50": [99.9, 88.8]},
+    "CNN_loss_entrenamiento_validacion": {"Inception v3": [0.9297, 0.8799], "Xception": [0.0156, 0.7670], "ResNet-50": [0.0012, 0.6585]},
+    "indicadores_pct_obtenido_vs_esperado": {"recomendaria": [94.2, 85], "satisfecho_interfaz": [89.8, 85], "util_control_nutricional": [87.0, 85], "precision_reconocimiento_percibida": [89.9, 85], "IMC_mejora_o_mantiene": [70, 60]},
+    "IMC_previo_actual_por_usuario": [[26.6, 26.6], [24.7, 25.4], [25.3, 25.2], [21.2, 21.2], [23.1, 22.3], [32.4, 32.7], [17.3, 18.3], [23.5, 23.5], [24.7, 24.7], [26.1, null]],
+    "resultado_IMC_n10": {"mantuvo_o_mejoro": 7, "empeoro": 2, "abandono": 1}
+  },
+  "limitaciones": [
+    "El reconocimiento falló para algunos encuestados (9.9%, 5 encuestados), quizá por poca iluminación, mala calidad de imagen o patrones visuales complejos (ingredientes y condimentos añadidos) no considerados en el dataset de entrenamiento (p. 40).",
+    "Los factores de nivel de actividad física pueden aumentar las calorías recomendadas; el plan fue percibido como hipercalórico por un usuario (p. 40).",
+    "Se propone segmentación de objetos para reconocer cada alimento del plato y su proporción, lo que indica que el modelo actual solo clasifica el plato completo (p. 40).",
+    "No hay sección formal de limitaciones; no se declaran como tales el tamaño pequeño (n=10), la duración de 3 semanas ni la ausencia de grupo control."
+  ],
+  "aporte_a_la_tesis": "Es un antecedente peruano de desarrollo de app de control alimentario basada en datos locales (Tablas Peruanas de Composición de Alimentos del INS) que asigna planes calóricos con ecuaciones diferenciadas por IMC y sexo, con rol nutricionista. Aporta referencias de stack (React Native, Flask, Azure, TensorFlow) y de indicadores de satisfacción. La brecha: sin precios de alimentos ni ubicación, sin metodología de desarrollo declarada, sin instrumentos validados (SUS o MARS), y su evaluación de impacto es muy débil (n=10, 3 semanas, IMC con peso autorreportado, sin control, sin cintura ni % de grasa). La tesis puede superarla con un diseño pre-experimental de 12 semanas y mediciones antropométricas estandarizadas.",
+  "verificacion": "(1) El resumen dice que la app 'causó' 70% de mejora o mantenimiento en 10 usuarios, pero 1 de los 10 abandonó y el diseño no permite inferir causalidad. (2) La Tabla IV fija una meta de 90% de satisfacción para IND01, mientras que el texto de resultados dice que el porcentaje esperado era 85%. (3) El 9.9% que reporta malos resultados del reconocimiento se equipara a '5 encuestados', pero 5/69 = 7.2%. (4) La sección de arquitectura indica Python 3.8 como entorno de ejecución en los servidores, y la lista de tecnologías indica Python 3.9.0. (5) Los títulos de las Tablas II, III y VI están mal rotulados en el PDF (la Tabla III de hardware repite el título de los factores de actividad física). (6) En el texto aparece 'RestNet-50' (errata por ResNet-50)."
+}

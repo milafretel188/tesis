@@ -1,0 +1,63 @@
+{
+  "id": "taylor2023",
+  "cita_apa_completa": "Taylor, N. G. A., Luongo, G., Jago, E., & Mah, C. L. (2023). Observational study of population level disparities in food costs in 2021 in Canada: A digital national nutritious food basket (dNNFB). Preventive Medicine Reports, 32, Article 102162. https://doi.org/10.1016/j.pmedr.2023.102162",
+  "pais_contexto": "Canadá (10 provincias y 2 territorios; sin datos de Nunavut), contexto de inflación alimentaria durante la pandemia de COVID-19",
+  "objetivo": "Evaluar la factibilidad y el efecto de aplicar una medida de costeo de alimentos representativa a nivel nacional y altamente desagregada en Canadá, aplicando web scraping a los métodos de la National Nutritious Food Basket (NNFB), y comparar la canasta digital (dNNFB) con la Market Basket Measure (MBM) oficial.",
+  "tipo_estudio": "Observacional transversal (costeo de canasta de alimentos con datos de precios obtenidos por web scraping); sin participantes humanos",
+  "muestra": "Censo de tiendas con pedido en línea de Loblaw (mayor minorista de Canadá): 760 tiendas → muestra final de 751 tiendas de 11 banners (tras excluir 3 sin productos alimentarios y 6 sin coordenadas verificables); 5,778 ítems únicos y >15,000 precios distintos; 184 productos discretos emparejados para los 61 ítems de la NNFB 2019 (65 palabras clave) (p. 2, 4-5).",
+  "duracion": "Recolección de precios en línea durante dos días: 23 y 24 de noviembre de 2021 (p. 2).",
+  "intervencion_o_solucion": "Canasta Nacional de Alimentos Nutritivos digital (dNNFB): web scraper en Python (selenium + beautifulsoup4) que busca palabras clave derivadas de los 61 ítems de la NNFB 2019 (basada en la Guía Alimentaria de Canadá 2019 y la CCHS-Nutrition 2015) en los sitios de pedido en línea de cada tienda Loblaw, extrae los primeros 48 resultados por palabra clave, empareja productos (algoritmo de product-matching con codificación manual de los 5-10 SKU más frecuentes), convierte precios a $CAD/gramo de alimento comestible (con el Canadian Nutrient File 2015 cuando faltaba el peso), usa el producto de menor precio por tienda e ítem, imputa faltantes con la media (sensibilidad: imputación espacial con la tienda más cercana por distancia euclidiana), ajusta por ingestas de referencia por grupo de edad-sexo, añade 5% por misceláneos y compara con la MBM (familia de referencia de 2 adultos y 2 niños).",
+  "componentes": {
+    "orientacion_alimentaria": "parcial",
+    "adopcion_habitos_o_adherencia": false,
+    "costo_precio_alimentos": true,
+    "ubicacion": true
+  },
+  "tecnicas_o_tecnologia": "Fuente de precios: extracción web (web scraping) de precios públicos en línea de 11 banners de Loblaw (regulares y de descuento, p. ej., NoFrills, Dominion, Maxi, Real Canadian Superstore). Herramientas: Python, selenium, beautifulsoup4; análisis en R 4.1.2 con ggplot2. Método: costeo de canasta fija (protocolo NNFB, no optimización/programación lineal), selección del producto más barato emparejado por tienda, imputación por media y espacial, ajuste por DRI edad-sexo, +5% misceláneos; validación postdictiva frente a la MBM 2020 ajustada por inflación con correlación de Pearson y diferencias de medias (corrección de Bonferroni). Ubicación/tienda: cada tienda se georreferenció con coordenadas; unión espacial con centros poblacionales (671 de 1,010 cubiertos) y estratificación por 5 regiones de Statistics Canada y por banner.",
+  "resultados_clave": [
+    "Muestra final de 751 tiendas de 11 banners en 10 provincias y 2 territorios; 5,778 ítems únicos con >15,000 precios distintos; 184 productos discretos usados para la dNNFB; en promedio ~709 tiendas tenían ≥1 precio por producto; 15 productos se encontraron en todas las tiendas (p. 4-5).",
+    "Costo semanal promedio ajustado por edad-sexo (todas las regiones y banners): $77.87/semana (IC95% 77.63–78.11) (Tabla 2, p. 6).",
+    "Región más cara: Atlántico, $88.67/semana; Territorios con el mínimo más alto, $45.85/semana; rango entre la canasta más barata y la más cara: $76.37/semana en el Atlántico y $63.21/semana en los Territorios (p. 5).",
+    "Costo mínimo semanal más bajo: una tienda de las Praderas ($43.73/semana); máximo semanal más bajo: una tienda de los Territorios ($109.06/semana) (p. 5).",
+    "Por banner: Dominion (regular, Terranova y Labrador) el más caro, $92.12/semana; NoFrills (descuento) el más barato, $67.67/semana; diferencia mín.-máx. de $62.92/semana en Dominion y $51.71/semana en NoFrills (p. 5).",
+    "Por edad-sexo: de $50.14/semana (mujeres de 2-3 años) a $97.79/semana (hombres de 19-30 años); embarazo o lactancia siempre implicaron canastas más caras que en mujeres de la misma edad no gestantes (p. 5).",
+    "Familia de referencia: canasta más cara $418.33/semana (Dominion, isla de Terranova); más barata $302.45/semana (NoFrills, Ontario); dentro de una misma provincia las medias difirieron ~$60 o más por semana (Quebec, Yukón, Territorios del Noroeste) (p. 5).",
+    "En todas las comparaciones, la dNNFB produjo costos anuales mayores que el componente alimentario de la MBM ajustado por inflación; diferencias de ~$4,200 a ~$6000 por año; correlaciones de 0.49 a 0.78 según el comparador (Tabla 3, p. 5, 8).",
+    "Tabla 3: media-ciudad r = 0.776787, diferencia −5957.28; media-clase de centro poblacional r = 0.703299, −5732.05; mínimos-ciudad r = 0.724259, −4509.86; mínimos-clase r = 0.724834, −4245.37; moda-ciudad r = 0.692862, −5847.86; moda-clase r = 0.494928, −5791.9 ($CAD 2021/año) (p. 8)."
+  ],
+  "datos_para_grafica": {
+    "moneda_unidad": "$CAD por semana (canasta ajustada por edad-sexo, nov-2021); familia de referencia en $CAD/semana y $CAD/año",
+    "costo_semanal_promedio_por_region": [
+      {"region": "Todas", "promedio": 77.87, "mujer_31_50": 78.33, "hombre_31_50": 92.8},
+      {"region": "Atlántico", "promedio": 88.67, "mujer_31_50": 89.59, "hombre_31_50": 105.74},
+      {"region": "Columbia Británica", "promedio": 75.65, "mujer_31_50": 75.81, "hombre_31_50": 90.41},
+      {"region": "Ontario", "promedio": 76.43, "mujer_31_50": 76.88, "hombre_31_50": 90.92},
+      {"region": "Praderas", "promedio": 73.87, "mujer_31_50": 73.86, "hombre_31_50": 88.32},
+      {"region": "Quebec", "promedio": 77.79, "mujer_31_50": 78.42, "hombre_31_50": 92.73},
+      {"region": "Territorios", "promedio": 82.57, "mujer_31_50": 83.37, "hombre_31_50": 98.93}
+    ],
+    "costo_semanal_promedio_por_banner": {"Atlantic Superstore": 87.92, "Fortinos": 80.36, "Loblaws": 84.65, "Maxi": 70.73, "Dominion": 92.12, "NoFrills": 67.67, "Provigo": 84.32, "Real Canadian Superstore": 70.47, "Valumart": 85.53, "Your Independent Grocer": 87.18, "Zehr's": 83.83},
+    "costo_semanal_por_edad_sexo_todas_regiones": {"mujer_2_3": 50.14, "mujer_19_30": 79.56, "hombre_19_30": 97.79, "mujer_31_50": 78.33, "hombre_31_50": 92.8, "mujer_51_70": 73.64, "hombre_51_70": 82.2, "mujer_mayor_70": 71.13, "hombre_mayor_70": 80.4},
+    "familia_referencia_semanal": {"max_Dominion_Terranova": 418.33, "min_NoFrills_Ontario": 302.45},
+    "variacion_de_precios": {"rango_min_max_semanal_Atlantico": 76.37, "rango_min_max_semanal_Territorios": 63.21, "rango_Dominion": 62.92, "rango_NoFrills": 51.71, "minimo_tienda_Praderas": 43.73, "maximo_mas_bajo_Territorios": 109.06},
+    "dNNFB_vs_MBM_anual": [
+      {"comparador": "Media", "jurisdiccion": "Ciudad", "r": 0.776787, "dif_CAD_anio": -5957.28},
+      {"comparador": "Media", "jurisdiccion": "Clase de centro poblacional", "r": 0.703299, "dif_CAD_anio": -5732.05},
+      {"comparador": "Mínimos", "jurisdiccion": "Ciudad", "r": 0.724259, "dif_CAD_anio": -4509.86},
+      {"comparador": "Mínimos", "jurisdiccion": "Clase de centro poblacional", "r": 0.724834, "dif_CAD_anio": -4245.37},
+      {"comparador": "Moda", "jurisdiccion": "Ciudad", "r": 0.692862, "dif_CAD_anio": -5847.86},
+      {"comparador": "Moda", "jurisdiccion": "Clase de centro poblacional", "r": 0.494928, "dif_CAD_anio": -5791.9}
+    ],
+    "porcentaje_hogares_que_no_pueden_costear_por_percentil": null
+  },
+  "limitaciones": [
+    "El scraping y el emparejamiento priorizaron productos de alta disponibilidad nacional, lo que pudo subestimar la selección local/regional y sub- o sobreestimar precios; p. ej., la leche solo se capturó en 588 de 754 tiendas (~78%) (p. 7).",
+    "Posible captura de distinción regional de productos o distribución desigual más que variabilidad de precios per se (p. 7).",
+    "El algoritmo pudo sesgarse hacia productos más caros (marcas nacionales) frente a marcas propias más baratas; sesgos del motor de búsqueda del minorista (p. 8).",
+    "El uso del Canadian Nutrient File para completar pesos faltantes pudo subestimar tamaños e inflar el costo por gramo (p. 8).",
+    "Los resultados pueden no ser representativos de todos los minoristas (una sola corporación); los métodos de costeo de canastas varían entre poblaciones (p. 8).",
+    "La familia de referencia de la MBM descansa en supuestos normativos que pueden subestimar la carga de costos (p. 6)."
+  ],
+  "aporte_a_la_tesis": "Demuestra la factibilidad de recolectar precios minoristas por web scraping a nivel de tienda georreferenciada y de usar el producto más barato emparejado por tienda, imputación espacial por la tienda más cercana y ajuste por edad-sexo, ideas directamente trasladables a una plataforma que usa precios reales (SISAP) y ubicación del usuario. No genera planes de alimentación ni optimiza la dieta ni incluye adopción de hábitos o resultados en peso, que son la brecha que cubre la tesis.",
+  "verificacion": "El resumen dice que la correlación varió de 0.49 a 0.78, coherente con la Tabla 3 (0.494928-0.776787). En la Tabla 3 las diferencias de medias aparecen con signo negativo bajo el encabezado 'dNNFB – MBM', aunque el texto afirma que la dNNFB fue mayor que la MBM en todas las comparaciones (posible inversión de signo en la tabla). En limitaciones se mencionan 588 de 754 tiendas para la leche, mientras la Tabla 1 reporta 585 tiendas y la muestra final es de 751."
+}

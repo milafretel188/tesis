@@ -1,0 +1,195 @@
+{
+ "id": "payne2022",
+ "cita_apa_completa": "Payne, J. E., Turk, M. T., Kalarchian, M. A., & Pellegrini, C. A. (2022). Adherence to mobile-app-based dietary self-monitoring—Impact on weight loss in adults. Obesity Science & Practice, 8(3), 279–288. https://doi.org/10.1002/osp4.566",
+ "pais_contexto": "EE. UU.: empleados de un gran sistema de salud urbano del Medio Oeste (Mount Carmel Health); reclutamiento marzo–junio 2019 (p. 281)",
+ "objetivo": "Determinar el cambio de peso asociado al autorregistro dietario con app y la asociación de la frecuencia, consistencia y completitud de ese autorregistro con el cambio de peso.",
+ "tipo_estudio": "Estudio prospectivo de un solo brazo, no controlado (análisis por intención de tratar con última observación arrastrada)",
+ "muestra": "N = 90 analizados (99 participaron; 9 se retiraron; 50 completaron y 40 completaron parcialmente). Edad media 42.8 años (DE 10.1; rango 23–69), 96.7% mujeres, 90% blancos, IMC basal 35.1 kg/m2 (DE 6; rango 27–52), peso basal 96.4 kg; 77% con obesidad y 23% con sobrepeso; 100% empleados; IMC ≥27 como criterio de inclusión (pp. 280-283, Tabla 1)",
+ "duracion": "8 semanas (56 días) (p. 281)",
+ "intervencion_o_solucion": "Autorregistro dietario y de peso con la app gratuita Calorie Counter by FatSecret, conectada a FatSecret Professional para exportar datos al investigador. Meta de pérdida de 0.45 kg/semana (3.63 kg en 8 semanas), con meta calórica diaria calculada por la app; correo de recordatorio si no había registros a los 7 días, recordatorios de pesaje cada dos semanas, boletín Focus on Nutrition de Harvard (semanas 3–8) y tarjeta de USD 20 por reportar peso inicial y final (p. 281).",
+ "componentes": {
+  "orientacion_alimentaria": "parcial",
+  "adopcion_habitos_o_adherencia": true,
+  "costo_precio_alimentos": false,
+  "ubicacion": false
+ },
+ "tecnicas_o_tecnologia": "Basado en la teoría social cognitiva (autorregistro, metas, retroalimentación, autorrecompensa, apoyo social). Indicadores de adherencia: frecuencia (días o % de días con algún registro), consistencia (semanas con ≥3 días de registro) y completitud (semanas con registro ≥50% de la meta calórica semanal). También midió el registro retroactivo (backlogging). Análisis en SPSS 25: t pareada, correlación de Pearson y regresión lineal simple controlando edad y educación (pp. 281-282).",
+ "resultados_clave": [
+  "Cambio de peso a 8 semanas (N = 90): M = −1.5 ± 2.1 kg (IC95%: −1, −1.9 kg), t(89) = −6.59, p < 0.001; cambio porcentual −1.54% ± 2.26% (IC95%: −1.07, −2.02) (p. 284, Tabla 2)",
+  "Completadores (n = 50): −2.1 ± 2.4 kg (IC95%: −1.4, −2.8), t(49) = 5.96, p < 0.001; −2.19% ± 2.58%. Completadores parciales (n = 40): −0.8 ± 1.4 kg; −0.73% ± 1.45% (p. 284, Tabla 2)",
+  "Frecuencia de autorregistro: 28.1 ± 18.4 días de 56 (50.1% ± 33.3% de los días); completadores 70.2% ± 27.7%; parciales 25% ± 18.7% (Tabla 3, p. 285)",
+  "Frecuencia asociada al % de pérdida de peso: F(1, 88) = 6.42, p = 0.013, R2 = 0.068; B = −0.018 (β = −0.261); cada 1% más de frecuencia se asoció con 0.02% menos de peso (p. 284, Tabla 4)",
+  "Consistencia (semanas con ≥3 días; M = 4.44 ± 2.77) asociada: F(1, 88) = 7.18, p = 0.009, R2 = 0.075; B = −0.225 (β = −0.275); cada semana consistente se asoció con 0.23% menos de peso (p. 284, Tabla 4)",
+  "Completitud (M = 3.42 ± 2.87 semanas) no asociada: F(1, 88) = 3.57, p = 0.062; B = −0.155 (β = −0.197); sin los 3 valores atípicos sí fue significativa: F(1, 85) = 5.29, p = 0.024, R2 = 0.039 (p. 284)",
+  "Correlaciones con % de cambio de peso: frecuencia r = −0.261 (p = 0.007), consistencia r = −0.275 (p = 0.004), completitud r = −0.197 (p = 0.031); en completadores ninguna fue significativa (r = −0.047, −0.082, −0.023) (pp. 284-285)",
+  "Retiro del estudio: 9.1% (9 de 99): falta de tiempo 3, se unió a otro programa de pérdida de peso 3, sin motivo 1, enfermedad 1, no le gustó la app 1 (p. 282, Figura 1)",
+  "Registro retroactivo (backlogging) en 80/90 (89%) participantes (p. 284, Tabla 1)",
+  "El autorregistro disminuyó semana a semana (Figura 2); el 75% de los completadores parciales registró su último peso en las primeras 5 semanas (p. 284)",
+  "La pérdida de 1.54% no fue clínicamente significativa (≥5%) (p. 286)"
+ ],
+ "datos_para_grafica": {
+  "cambio_de_peso_por_grupo": [
+   {
+    "grupo": "Muestra total",
+    "n": 90,
+    "kg_media": -1.5,
+    "kg_DE": 2.1,
+    "kg_ic95": [
+     -1.0,
+     -1.9
+    ],
+    "pct_media": -1.54,
+    "pct_DE": 2.26,
+    "pct_ic95": [
+     -1.07,
+     -2.02
+    ]
+   },
+   {
+    "grupo": "Completadores",
+    "n": 50,
+    "kg_media": -2.1,
+    "kg_DE": 2.4,
+    "kg_ic95": [
+     -1.4,
+     -2.8
+    ],
+    "pct_media": -2.19,
+    "pct_DE": 2.58,
+    "pct_ic95": [
+     -1.46,
+     -2.93
+    ]
+   },
+   {
+    "grupo": "Completadores parciales",
+    "n": 40,
+    "kg_media": -0.8,
+    "kg_DE": 1.4,
+    "kg_ic95": [
+     -0.3,
+     -1.2
+    ],
+    "pct_media": -0.73,
+    "pct_DE": 1.45,
+    "pct_ic95": [
+     -0.26,
+     -1.19
+    ]
+   }
+  ],
+  "adherencia_al_autorregistro_por_grupo_Tabla3": [
+   {
+    "grupo": "Muestra total",
+    "frecuencia_dias": 28.1,
+    "frecuencia_pct": 50.1,
+    "consistencia_semanas": 4.4,
+    "completitud_semanas": 3.4
+   },
+   {
+    "grupo": "Completadores",
+    "frecuencia_dias": 39.3,
+    "frecuencia_pct": 70.2,
+    "consistencia_semanas": 6.1,
+    "completitud_semanas": 4.9
+   },
+   {
+    "grupo": "Completadores parciales",
+    "frecuencia_dias": 14,
+    "frecuencia_pct": 25,
+    "consistencia_semanas": 2.4,
+    "completitud_semanas": 1.6
+   }
+  ],
+  "regresiones_adherencia_vs_pct_peso_Tabla4": [
+   {
+    "indicador": "Frecuencia (% días)",
+    "B": -0.018,
+    "SE": 0.007,
+    "beta": -0.261,
+    "t": -2.53,
+    "p": 0.013,
+    "ic95": [
+     -0.032,
+     -0.004
+    ],
+    "R2": 0.068
+   },
+   {
+    "indicador": "Consistencia (semanas ≥3 días)",
+    "B": -0.225,
+    "SE": 0.084,
+    "beta": -0.275,
+    "t": -2.68,
+    "p": 0.009,
+    "ic95": [
+     -0.391,
+     -0.058
+    ],
+    "R2": 0.075
+   },
+   {
+    "indicador": "Completitud (semanas ≥50% meta calórica)",
+    "B": -0.155,
+    "SE": 0.082,
+    "beta": -0.197,
+    "t": -1.89,
+    "p": 0.062,
+    "ic95": [
+     -0.319,
+     0.008
+    ],
+    "R2": null
+   }
+  ],
+  "abandono": {
+   "participaron": 99,
+   "retirados": 9,
+   "tasa_retiro_pct": 9.1,
+   "completadores": 50,
+   "completadores_pct_de_90": 56,
+   "parciales": 40,
+   "motivos_de_retiro": {
+    "falta de tiempo": 3,
+    "programa de pérdida de peso (otro)": 3,
+    "sin motivo": 1,
+    "enfermedad": 1,
+    "no le gustó la app": 1
+   },
+   "referencia_calculo_muestral": "Se esperaba 24% de retiro según un estudio previo de app de 3 meses (p. 282)"
+  },
+  "dias_promedio_de_autorregistro_por_semana_Figura2": {
+   "nota": "Valores aproximados leídos del gráfico de líneas (p. 284); no están tabulados en el texto",
+   "datos": {
+    "sem1": 6.0,
+    "sem2": 4.9,
+    "sem3": 4.2,
+    "sem4": 3.6,
+    "sem5": 3.0,
+    "sem6": 2.5,
+    "sem7": 2.5,
+    "sem8": 1.9
+   }
+  },
+  "flujo_reclutamiento": {
+   "respuestas": 662,
+   "incompletas": 362,
+   "evaluados": 300,
+   "excluidos": 201,
+   "IMC_bajo": 20,
+   "otros_criterios": 141,
+   "rechazaron": 40,
+   "participaron": 99
+  }
+ },
+ "limitaciones": [
+  "Reclutamiento solo por la intranet de empleados, con riesgo de sesgo de selección (p. 286)",
+  "Estudio de 8 semanas, descriptivo y no controlado: hallazgos de corto plazo y sin inferencia causal (p. 286)",
+  "Todos los datos (incluido el peso) fueron autorreportados (p. 286)",
+  "Muestra pequeña, mayoritariamente de mujeres blancas, de mediana edad y con estudios, empleadas en un sistema de salud urbano, lo que limita la generalización (p. 286)",
+  "Las variables de adherencia estaban altamente correlacionadas (r > 0.907), por lo que solo se reportan regresiones simples (p. 282)",
+  "El registro retroactivo (89%) pudo distorsionar los indicadores de adherencia; los análisis en completadores pudieron tener baja potencia (p. 286)"
+ ],
+ "aporte_a_la_tesis": "Aporta umbrales operativos de adherencia al autorregistro (≥50% de los días y ≥3 días por semana) asociados con pérdida de peso, que la plataforma puede usar como metas de registro y como indicadores de la dimensión adopción de hábitos. Muestra que el autorregistro cae de ~6 a ~2 días por semana en 8 semanas, lo que justifica recordatorios y recalibración durante las 12 semanas. Brecha: la app solo daba metas calóricas, sin planes de alimentación, precios ni ubicación, y la pérdida (−1.5 kg; −1.54%) no fue clínicamente significativa.",
+ "verificacion": "Diferencias entre resumen, texto y tablas: (1) el resumen da t(89) = 6.59 y el texto t(89) = −6.59; (2) DE del % de cambio: ±2.26 en resumen y Tabla 2, pero ±2.6 en el texto (p. 284); (3) frecuencia: 50.1% ± 33.3% en resumen y Tabla 3, 50.14 ± 32.94 en el texto; (4) consistencia 4.4 ± 2.8 (resumen) vs. 4.44 ± 2.77 (texto); (5) la DE del peso basal (4.6 kg) es incoherente con las DE de los subgrupos (17.2 y 20.9 kg), posible errata; (6) edad 'promedio 42 años' en el texto vs. 42.8 en la Tabla 1; (7) etnia de completadores suma 48, no 50; (8) el IC de completitud en parciales aparece como '1.1 (2.1)'. Año: publicado en línea en 2021 (aceptado 28/08/2021) pero el número es 2022, 8(3), 279–288; la ID del archivo dice 2021."
+}

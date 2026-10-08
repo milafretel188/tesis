@@ -1,0 +1,59 @@
+{
+  "id": "arumae2026",
+  "cita_apa_completa": "Arumäe, K., Ilves, N., Lotman, E.-M., Viskus, T., Esko, T., Palta, P., Tillmann, T., & Vainik, U. (2026). Meta-analysis of smartphone applications targeting eating behaviour for weight loss. Scientific Reports, 16, 25645. https://doi.org/10.1038/s41598-026-56407-7",
+  "pais_contexto": "Autores de Estonia (University of Tartu, North Estonia Medical Centre, Activate Health). Estudios incluidos (Tabla 1, pp. 5-6): mayoría de EE. UU.; además Reino Unido, Australia, Corea, Singapur y España.",
+  "objetivo": "Estimar la eficacia de las intervenciones con apps de smartphone dirigidas a la conducta alimentaria para bajar de peso en adultos, compararlas con intervenciones sin app y con listas de espera, y estimar la pérdida de peso a 6 meses y a seguimientos más largos (pp. 1-2).",
+  "tipo_estudio": "Metaanálisis de ECA con modelos de tres niveles y corrección de sesgo de publicación (PRISMA 2020; protocolo no registrado).",
+  "muestra": "23 estudios con 30 ensayos con app (de 541 registros). N=2149 en los análisis a 6 meses y N=1697 en los seguimientos más largos; mediana de participantes 43 (rango 13–298) a 6 meses y 114 (32–318) en seguimientos largos. Edad mediana 49.20 y 55.00 años, peso mediano 92.50 y 93.65 kg, IMC mediano 33.70 y 33.90 kg/m2 (6 meses y seguimiento largo, respectivamente) (p. 3).",
+  "duracion": "Seguimiento mínimo de 6 meses: 14 estudios solo a 6 meses, 2 solo a seguimiento más largo y 7 con ambos; seguimiento más largo de 18 meses (p. 3).",
+  "intervencion_o_solucion": "Intervenciones de pérdida de peso entregadas al menos en parte por app de smartphone y dirigidas a la conducta alimentaria (4 solo dieta; el resto también otros aspectos del estilo de vida). Ejemplos: Noom, MyFitnessPal, Lose It!, Weight Watchers, Nutritionist Buddy, FatSecret, Fitbit (Tabla 1, pp. 5-6). Se codificaron como moderadores: participación de personal sanitario, reportes automáticos de progreso, conteo de calorías, menús o recetas prescritos, artículos, pódcast o videos, apoyo social y tipo de reclutamiento (p. 2).",
+  "componentes": {
+    "orientacion_alimentaria": true,
+    "adopcion_habitos_o_adherencia": "parcial",
+    "costo_precio_alimentos": false,
+    "ubicacion": false
+  },
+  "tecnicas_o_tecnologia": "Funciones de las apps: autorregistro, metas, retroalimentación, conteo de calorías, menús o recetas, apoyo social, reportes automáticos (pp. 2, 5-6). Análisis: metaanálisis de tres niveles (metafor 3.8.1, R 4.2.2) con ajuste Knapp-Hartung, metarregresión con corrección FDR, sesgo de publicación con precisión como moderador, Egger, y correcciones PET, PET-PEESE, 3PSM y trim-and-fill elegidas con el simulador metaExplorer; RoB 2 (pp. 2-3).",
+  "resultados_clave": [
+    "A 6 meses se perdió más peso con app que en lista de espera (mean difference 2.07 kg, 95% CI 1.09–3.05, t(11) = 4.64, p <.001, k = 12) y que con intervenciones sin app (1.64 kg, 95% CI 0.25–3.03, t(14) = 2.53, p =.024, k = 15); sin sesgo de publicación según Egger (p =.581 y p =.869) (p. 4).",
+    "No se metaanalizaron comparaciones a seguimientos más largos por el bajo número de estudios (p. 4).",
+    "Pérdida absoluta en los brazos con app a 6 meses (tres niveles, k = 27): 3.78 kg (95% CI 2.91–4.66 kg), I2 = 97.89%, con sesgo de publicación significativo (p. 4; Tabla 2, p. 6).",
+    "Estimaciones corregidas por sesgo a 6 meses: 0.63 kg (PET), 1.47 kg (PET-PEESE), 2.57 kg (3PSM) y 3.87 kg (efectos aleatorios y trim-and-fill) (Tabla 2, p. 6); los autores estiman una media de 2.5 a 3.5 kg (p. 10).",
+    "Seguimiento más largo (k = 11): 2.64 kg de pérdida media (Tabla 2: 95% CI 1.70–3.57), I2 = 87.71%, sin sesgo de publicación (F(1,9) = 0.97, p =.350) (p. 8; Tabla 2, p. 6).",
+    "Ninguna función de la app (personal sanitario, reportes automáticos, conteo de calorías, menús o recetas, artículos, pódcast o videos, apoyo social) ni característica de la muestra (IMC, edad, % mujeres, duración, retención a 6 meses, calidad) moderó significativamente la pérdida de peso tras la corrección FDR (Tabla 3, p. 9).",
+    "Calidad mixta: de 28 comparaciones, 6 con bajo riesgo de sesgo, 4 con algunas dudas y 18 con alto riesgo (p. 8)."
+  ],
+  "datos_para_grafica": {
+    "nota": "Diferencia media de pérdida de peso app frente a control expresada en positivo (= más kg perdidos en el grupo app). Solo existe comparación con control a 6 meses; no hay a 3 meses (criterio: seguimiento ≥6 meses) ni a 12 meses (pocos estudios). El texto no reporta participantes por análisis comparativo (los forest plots de comparación están en las Figuras S1-S2 del material suplementario).",
+    "peso_vs_control": [
+      {"tiempo": "3 meses", "dm_kg": null},
+      {"tiempo": "6 meses", "comparador": "lista de espera", "dm_kg": 2.07, "ic95": [1.09, 3.05], "p": "<.001", "k": 12, "n_participantes": null, "fuente": "p. 4"},
+      {"tiempo": "6 meses", "comparador": "intervención sin app", "dm_kg": 1.64, "ic95": [0.25, 3.03], "p": ".024", "k": 15, "n_participantes": null, "fuente": "p. 4"},
+      {"tiempo": "12 meses / más largo", "dm_kg": null, "nota": "No metaanalizado por pocos estudios (p. 4)"}
+    ],
+    "perdida_absoluta_brazos_app": [
+      {"tiempo": "6 meses", "modelo": "Tres niveles", "kg": 3.78, "ic95": [2.91, 4.66], "k": 27, "I2": "97.89%", "N_total_6m": 2149},
+      {"tiempo": "6 meses", "modelo": "Tres niveles sin 9 ensayos atípicos o influyentes", "kg": 3.60, "ic95": [3.12, 4.08], "k": 18, "I2": "38.22%"},
+      {"tiempo": "6 meses", "modelo": "Efectos aleatorios / trim-and-fill", "kg": 3.87, "ic95": [2.94, 4.80], "k": 20, "I2": "95.88%"},
+      {"tiempo": "6 meses", "modelo": "3PSM", "kg": 2.57, "ic95": [0.43, 4.72], "k": 20},
+      {"tiempo": "6 meses", "modelo": "PET", "kg": 0.63, "ic95": [0.20, 1.06], "k": 20},
+      {"tiempo": "6 meses", "modelo": "PET-PEESE", "kg": 1.47, "ic95": [0.04, 2.90], "k": 20, "I2": "89.83%"},
+      {"tiempo": "Más de 6 meses (mayormente 12; máx. 18)", "modelo": "Tres niveles", "kg": 2.64, "ic95": [1.70, 3.57], "k": 11, "I2": "87.71%", "N_total": 1697}
+    ],
+    "imc": null,
+    "cintura": null,
+    "masa_grasa": null,
+    "riesgo_sesgo_28_comparaciones": {"bajo": 6, "algunas_dudas": 4, "alto": 18}
+  },
+  "limitaciones": [
+    "Estudios publicados entre 2008 y 2022; los resultados podrían cambiar con nuevas técnicas, como la IA (p. 10).",
+    "Foco estrecho: solo ECA dirigidos a la conducta alimentaria, adultos con sobrepeso u obesidad y seguimiento mínimo de 6 meses; los estudios de 12 meses o más fueron escasos (pp. 10-11).",
+    "El enfoque de tres niveles no corrige el sesgo de publicación, por lo que se usaron correcciones que seleccionan al azar y descartan brazos en estudios multibrazo (p. 11).",
+    "Posible falta de potencia para detectar moderadores (p. 10).",
+    "El control sin app a veces tenía menos componentes, lo que podría inflar la ventaja de la app (p. 10).",
+    "Las apps se adaptan mejor a usuarios habituales de smartphone que a personas con pocas habilidades digitales (p. 10).",
+    "Calidad mixta: 18 de 28 comparaciones con alto riesgo de sesgo (p. 8)."
+  ],
+  "aporte_a_la_tesis": "Confirma con intención de tratar que las apps centradas en la alimentación superan a la lista de espera (2.07 kg) y a la atención sin app (1.64 kg) a 6 meses, y que la pérdida se mantiene en parte a largo plazo (2.64 kg). También muestra que ninguna función aislada, incluidos menús o recetas prescritos y conteo de calorías, predice el éxito. Para la tesis, esto respalda una plataforma centrada en la orientación alimentaria, pero indica que los planes de alimentación por sí solos no bastan sin adherencia, y deja sin evaluar el costo de los alimentos y la ubicación.",
+  "verificacion": "(1) Para el seguimiento largo, el texto (p. 8) da '2.64 kg ... (95% CI 3.19–4.22 kg, t(10) = 6.30)', un IC que no contiene la estimación; la Tabla 2 (p. 6) da 1.70–3.57 (se usa este valor). (2) Los subíndices de varianza parecen invertidos: a 6 meses se llama σ2level2 a la varianza entre estudios y σ2level3 a la intraestudio (p. 4), al revés que en Métodos (p. 3) y en el apartado de seguimiento largo (p. 8). (3) En la sensibilidad a 6 meses, la heterogeneidad entre estudios se describe como 'non-significant; σ2level2 = 0.36, p <.001' (p. 6), lo que es contradictorio. (4) El resumen da un rango de 0.63 a 3.87 kg a 6 meses (correcciones de sesgo), mientras que el modelo de tres niveles sin corregir da 3.78 kg. (5) En la Discusión (p. 10), las correcciones sugieren 'roughly 0.5 to 4 kg', frente a 0.63–3.87 en la Tabla 2. (6) El texto dice 23 estudios con 30 ensayos con app, pero el análisis de tres niveles a 6 meses usa k = 27 y el de riesgo de sesgo 28 comparaciones."
+}

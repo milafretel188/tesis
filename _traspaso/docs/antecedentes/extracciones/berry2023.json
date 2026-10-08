@@ -1,0 +1,384 @@
+{
+ "id": "berry2023",
+ "cita_apa_completa": "Berry, M. P., Chwyl, C., Metzler, A. L., Sun, J. H., Dart, H., & Forman, E. M. (2023). Associations between behaviour change technique clusters and weight loss outcomes of automated digital interventions: A systematic review and meta-regression. Health Psychology Review, 17(4), 521–549. https://doi.org/10.1080/17437199.2022.2125038",
+ "pais_contexto": "EE. UU. (Drexel University, Filadelfia); revisión internacional: ensayos de EE. UU., Reino Unido, Australia, Corea del Sur, Países Bajos, Brasil, Arabia Saudita, Finlandia, Francia, España, Nueva Zelanda, entre otros",
+ "objetivo": "Evaluar si el uso de clústeres específicos de técnicas de cambio de conducta (BCT, taxonomía v1 de Michie de 93 ítems) modera la eficacia de las intervenciones digitales automatizadas (ADI) para pérdida de peso y estimar qué BCT son más frecuentes en ellas.",
+ "tipo_estudio": "Revisión sistemática con metaanálisis de efectos aleatorios (REML) y metarregresión de efectos mixtos (preregistro PROSPERO CRD42021238878); incluye ECA y ensayos de un solo brazo",
+ "muestra": "66 ensayos (57 ECA, 8 de un solo brazo, 1 cuasi-ECA), 108 condiciones (90 ADI únicas + 18 grupos control), 13 672 participantes; 11 015 en el análisis intragrupo y 9 616 en el entre-grupos. En las 90 ADI: 72.7% mujeres (DE = 25.8%), 69.0% blancos, edad ponderada 44.7 años (DE = 7.7), IMC 32.8 (DE = 3.3). Brazos entre-grupos: 65.3% mujeres, edad 45.2, IMC 32.5. Criterios: adultos ≥18 años, IMC ≥23 kg/m2 (pp. 4, 9)",
+ "duracion": "Tiempo medio desde la línea base hasta la evaluación primaria del peso: 5.4 meses (DE = 4.5) en el análisis intragrupo y 5.3 meses (DE = 4.6) en el entre-grupos; rango de los ensayos de 4 semanas a 24 meses (p. 9, Tabla 1). Búsquedas: diciembre 2020–marzo 2021; publicaciones 2000–15/03/2021",
+ "intervencion_o_solucion": "Intervenciones digitales automatizadas (ADI): intervenciones conductuales que pueden darse sin ningún coach o clínico humano, vía sitios web (44), apps móviles (22), SMS (16), correos automatizados (14), wearables (9), podcasts (6), programas de computadora (4), centrales de llamadas automatizadas (2) y otros (2); 73.3% usaba una sola modalidad (p. 9). Contenidos: recordatorios, autorregistro dietario, mensajes motivacionales, apoyo social, etc.",
+ "componentes": {
+  "orientacion_alimentaria": "parcial",
+  "adopcion_habitos_o_adherencia": true,
+  "costo_precio_alimentos": false,
+  "ubicacion": false
+ },
+ "tecnicas_o_tecnologia": "Codificación de 16 clústeres de BCT de la taxonomía BCTTv1 (Michie et al., 2013), con adaptaciones a ADI (p. ej., Apoyo social codificado si el sistema imitaba elogio/validación; Asociaciones codificado si había recordatorios automatizados, BCT 7.1; Repetición y sustitución solo si se pedía ensayar conductas para formar hábitos) (p. 7). ICR entre pares 0.63–0.87. Metaanálisis REML (metafor, R), I2, τ2, Q de Cochran, Egger, trim-and-fill; metarregresión con moderadores no-BCT (edad, IMC, sexo, raza, año, duración, n.º de clústeres, modalidad SMS/web/app/email); análisis post hoc de BCT individuales con corrección de Bonferroni (α = .007).",
+ "resultados_clave": [
+  "Diferencia media entre ADI y control (entre-grupos): −1.37 kg (IC95%: −1.75 a −1.00), Z = −7.26, p < .001; heterogeneidad alta I2 = 70.16%, τ2 = 0.79, Q(83) = 123.56, p < .001 (p. 17)",
+  "Cambio de peso intragrupo (90 ADI): −1.82 kg (IC95%: −2.22 a −1.42), Z = −8.96, p < .001; I2 = 0%, τ2 = 0, Q(89) = 41.11, p = 1.00 (pp. 16-17)",
+  "Sesgo de publicación solo en el análisis intragrupo: Egger t(88) = −3.90, p = .0002; trim-and-fill imputó 23 estudios y redujo el efecto a −1.34 kg (IC95%: −1.70 a −0.97), Z = −7.16, p < .001. Entre-grupos sin sesgo: t(40) = −0.12, p = .91 (p. 17)",
+  "Número de clústeres BCT por ADI: media 5.79 (DE = 2.97), mediana 5, rango 1–13; el más frecuente fue Retroalimentación y monitoreo (84 intervenciones) y el menos frecuente Aprendizaje encubierto (1) (p. 16)",
+  "El número total de clústeres BCT no predijo la eficacia en ninguno de los dos análisis (p. 16)",
+  "Metarregresión entre-grupos: solo el clúster Recompensa y amenaza se asoció con mayor pérdida de peso vs. control: b = −2.06, SE = 0.98, z = −2.10, p = .04, es decir, 2.06 kg adicionales (pp. 17-18, Tabla 2)",
+  "Raza: mayor % de participantes blancos se asoció con mayor diferencia entre grupos, b = −0.03, SE = 0.01, z = −2.63, p = .01 (p. 18)",
+  "R2 del modelo entre-grupos = 87.62%, heterogeneidad residual I2 = 12.38% (Q = 17.15, p = .44) (p. 18)",
+  "Post hoc: incentivo/recompensa social (BCT 10.4/10.5) predijo 2.14 kg adicionales: b = −2.14, SE = 0.76, z = −2.83, p = .005 (significativo con α Bonferroni = .007); incentivo/recompensa material (10.1/10.2) b = −3.16, SE = 1.26, p = .01 (no significativo tras Bonferroni) (pp. 18-19, Tabla 3)",
+  "Ningún predictor se mantuvo significativo en los análisis de sensibilidad (excluyendo pesos estimados indirectamente o estudios con alto riesgo de sesgo) (p. 18)",
+  "La metarregresión intragrupo (12 clústeres) no produjo ningún predictor significativo, BCT ni no-BCT (p. 19)",
+  "Recompensa y amenaza fue usado solo por el 29% de las intervenciones; Apoyo social por el 49% y Moldeamiento del conocimiento por el 89% (p. 20)",
+  "Abandono o datos faltantes medio: 24.5% (DE = 18.9%) en el análisis intragrupo; 42.7% (DE = 17.1%) en brazos ADI activos y 36.7% (DE = 16.0%) en grupos control del análisis entre-grupos (p. 9)"
+ ],
+ "datos_para_grafica": {
+  "frecuencia_clusters_BCT_en_90_ADI": {
+   "nota": "n leídos de la Figura 2 (p. 16); % calculado sobre 90 ADI (coincide con los % del texto: Apoyo social 49%, Moldeamiento del conocimiento 89%, Recompensa y amenaza 29%)",
+   "datos": [
+    {
+     "cluster": "Retroalimentación y monitoreo (Feedback and Monitoring)",
+     "n": 84,
+     "pct": 93.3
+    },
+    {
+     "cluster": "Moldeamiento del conocimiento (Shaping Knowledge)",
+     "n": 80,
+     "pct": 88.9
+    },
+    {
+     "cluster": "Metas y planificación (Goals and Planning)",
+     "n": 75,
+     "pct": 83.3
+    },
+    {
+     "cluster": "Apoyo social (Social Support)",
+     "n": 44,
+     "pct": 48.9
+    },
+    {
+     "cluster": "Asociaciones (Associations)",
+     "n": 39,
+     "pct": 43.3
+    },
+    {
+     "cluster": "Consecuencias naturales (Natural Consequences)",
+     "n": 35,
+     "pct": 38.9
+    },
+    {
+     "cluster": "Antecedentes (Antecedents)",
+     "n": 29,
+     "pct": 32.2
+    },
+    {
+     "cluster": "Recompensa y amenaza (Reward and Threat)",
+     "n": 26,
+     "pct": 28.9
+    },
+    {
+     "cluster": "Comparación de la conducta (Comparison of Behavior)",
+     "n": 24,
+     "pct": 26.7
+    },
+    {
+     "cluster": "Regulación (Regulation)",
+     "n": 23,
+     "pct": 25.6
+    },
+    {
+     "cluster": "Repetición y sustitución (Repetition and Substitution)",
+     "n": 22,
+     "pct": 24.4
+    },
+    {
+     "cluster": "Identidad (Identity)",
+     "n": 15,
+     "pct": 16.7
+    },
+    {
+     "cluster": "Autocreencia (Self-belief)",
+     "n": 13,
+     "pct": 14.4
+    },
+    {
+     "cluster": "Comparación de resultados (Comparison of Outcomes)",
+     "n": 6,
+     "pct": 6.7
+    },
+    {
+     "cluster": "Consecuencias programadas (Scheduled Consequences)",
+     "n": 4,
+     "pct": 4.4
+    },
+    {
+     "cluster": "Aprendizaje encubierto (Covert Learning)",
+     "n": 1,
+     "pct": 1.1
+    }
+   ]
+  },
+  "efecto_por_cluster_BCT_metarregresion_entre_grupos": {
+   "nota": "Tabla 2 (p. 18). b en kg de diferencia de cambio de peso ADI vs. control; b negativo = más pérdida de peso. Solo Recompensa y amenaza p < .05. Omitidos por <5 intervenciones: Consecuencias programadas, Comparación de resultados, Aprendizaje encubierto.",
+   "datos": [
+    {
+     "cluster": "Recompensa y amenaza",
+     "b": -2.06,
+     "SE": 0.98,
+     "z": -2.1,
+     "p": 0.04,
+     "significativo": true
+    },
+    {
+     "cluster": "Retroalimentación y monitoreo",
+     "b": -2.48,
+     "SE": 1.54,
+     "z": -1.61,
+     "p": 0.11
+    },
+    {
+     "cluster": "Consecuencias naturales",
+     "b": -1.76,
+     "SE": 1.03,
+     "z": -1.71,
+     "p": 0.09
+    },
+    {
+     "cluster": "Repetición y sustitución",
+     "b": -1.62,
+     "SE": 1.41,
+     "z": -1.15,
+     "p": 0.25
+    },
+    {
+     "cluster": "Regulación",
+     "b": -1.48,
+     "SE": 1.06,
+     "z": -1.39,
+     "p": 0.16
+    },
+    {
+     "cluster": "Moldeamiento del conocimiento",
+     "b": -1.43,
+     "SE": 0.9,
+     "z": -1.58,
+     "p": 0.12
+    },
+    {
+     "cluster": "Autocreencia",
+     "b": -1.15,
+     "SE": 0.74,
+     "z": -1.56,
+     "p": 0.12
+    },
+    {
+     "cluster": "Metas y planificación",
+     "b": -1.07,
+     "SE": 0.9,
+     "z": -1.19,
+     "p": 0.24
+    },
+    {
+     "cluster": "Identidad",
+     "b": -0.88,
+     "SE": 1.18,
+     "z": -0.75,
+     "p": 0.46
+    },
+    {
+     "cluster": "Apoyo social",
+     "b": -0.69,
+     "SE": 0.78,
+     "z": -0.89,
+     "p": 0.38
+    },
+    {
+     "cluster": "Asociaciones",
+     "b": -0.68,
+     "SE": 0.99,
+     "z": -0.68,
+     "p": 0.49
+    },
+    {
+     "cluster": "Antecedentes",
+     "b": -0.35,
+     "SE": 0.97,
+     "z": -0.36,
+     "p": 0.72
+    },
+    {
+     "cluster": "Comparación de la conducta",
+     "b": 0.13,
+     "SE": 0.67,
+     "z": 0.19,
+     "p": 0.85
+    }
+   ],
+   "otros_moderadores": [
+    {
+     "moderador": "Suma de clústeres BCT",
+     "b": 1.06,
+     "SE": 0.74,
+     "z": 1.42,
+     "p": 0.15
+    },
+    {
+     "moderador": "Usó app",
+     "b": 1.0,
+     "SE": 0.67,
+     "z": 1.51,
+     "p": 0.13
+    },
+    {
+     "moderador": "Usó SMS",
+     "b": 0.58,
+     "SE": 0.65,
+     "z": 0.89,
+     "p": 0.37
+    },
+    {
+     "moderador": "Usó sitio web",
+     "b": 0.23,
+     "SE": 0.77,
+     "z": 0.31,
+     "p": 0.76
+    },
+    {
+     "moderador": "Usó email",
+     "b": 0.0,
+     "SE": 0.58,
+     "z": -0.01,
+     "p": 0.99
+    },
+    {
+     "moderador": "Raza (% blancos)",
+     "b": -0.03,
+     "SE": 0.01,
+     "z": -2.63,
+     "p": 0.01
+    }
+   ]
+  },
+  "efecto_BCT_individuales_cluster_recompensa_y_amenaza": {
+   "nota": "Tabla 3 (p. 19); cada fila es un modelo separado (N = 42 comparaciones); α Bonferroni = .007",
+   "datos": [
+    {
+     "bct": "10.4/10.5 Recompensa social / Incentivo social",
+     "b": -2.14,
+     "SE": 0.76,
+     "z": -2.83,
+     "p": 0.005,
+     "significativo_bonferroni": true
+    },
+    {
+     "bct": "10.1/10.2 Incentivo material (conducta) / Recompensa material (conducta)",
+     "b": -3.16,
+     "SE": 1.26,
+     "z": -2.52,
+     "p": 0.01,
+     "significativo_bonferroni": false
+    },
+    {
+     "bct": "10.8/10.10 Incentivo (resultado) / Recompensa (resultado)",
+     "b": -1.34,
+     "SE": 0.8,
+     "z": -1.66,
+     "p": 0.1
+    },
+    {
+     "bct": "10.11 Castigo futuro",
+     "b": -1.18,
+     "SE": 1.25,
+     "z": -0.94,
+     "p": 0.35
+    },
+    {
+     "bct": "10.6 Incentivo no específico",
+     "b": -0.97,
+     "SE": 0.99,
+     "z": -0.98,
+     "p": 0.33
+    },
+    {
+     "bct": "10.3 Recompensa no específica",
+     "b": -0.31,
+     "SE": 0.93,
+     "z": -0.33,
+     "p": 0.74
+    },
+    {
+     "bct": "10.7/10.9 Autoincentivo / Autorrecompensa",
+     "b": 0.008,
+     "SE": 1.21,
+     "z": 0.006,
+     "p": 0.99
+    }
+   ]
+  },
+  "clusters_asociados_a_mayor_eficacia": "Solo Recompensa y amenaza (b = −2.06 kg, p = .04), impulsado por incentivo/recompensa social 10.4/10.5 (b = −2.14 kg, p = .005); hallazgos no robustos en sensibilidad. Ningún clúster significativo en el análisis intragrupo.",
+  "perdida_peso_media": [
+   {
+    "analisis": "Entre-grupos (ADI vs. control)",
+    "kg": -1.37,
+    "ic95": [
+     -1.75,
+     -1.0
+    ],
+    "I2_pct": 70.16
+   },
+   {
+    "analisis": "Intragrupo (90 ADI)",
+    "kg": -1.82,
+    "ic95": [
+     -2.22,
+     -1.42
+    ],
+    "I2_pct": 0
+   },
+   {
+    "analisis": "Intragrupo ajustado trim-and-fill",
+    "kg": -1.34,
+    "ic95": [
+     -1.7,
+     -0.97
+    ]
+   }
+  ],
+  "abandono_por_tipo_de_grupo": [
+   {
+    "grupo": "Todas las ADI (análisis intragrupo)",
+    "abandono_medio_pct": 24.5,
+    "DE": 18.9
+   },
+   {
+    "grupo": "Brazos ADI activos (análisis entre-grupos)",
+    "abandono_medio_pct": 42.7,
+    "DE": 17.1
+   },
+   {
+    "grupo": "Grupos control (análisis entre-grupos)",
+    "abandono_medio_pct": 36.7,
+    "DE": 16.0
+   }
+  ],
+  "modalidades_de_las_90_ADI": {
+   "sitio_web": 44,
+   "app_movil": 22,
+   "SMS": 16,
+   "email_automatizado": 14,
+   "wearable": 9,
+   "podcast": 6,
+   "programa_computadora": 4,
+   "llamada_automatizada": 2,
+   "otros": 2
+  }
+ },
+ "limitaciones": [
+  "Algunos clústeres tuvieron poca variabilidad y no se incluyeron en las metarregresiones; Retroalimentación y monitoreo se excluyó del modelo intragrupo por estar en 84 de 90 ADI, y no se pudo evaluar Comparación de resultados, Consecuencias programadas ni Aprendizaje encubierto (p. 22)",
+  "Hallazgos correlacionales; la exclusión de clústeres pudo sesgar la metarregresión (Recompensa y amenaza podría dejar de ser significativo controlando los clústeres omitidos); se requieren diseños factoriales experimentales (p. 22)",
+  "Alto abandono, sesgo de publicación (solo intragrupo) y otros sesgos como conflictos de interés financieros (p. 22)",
+  "La metarregresión no fue robusta a los análisis de sensibilidad, posiblemente por pérdida de potencia (p. 22)",
+  "Solo se probaron BCT individuales del clúster Recompensa y amenaza, no los 93 BCT (p. 22)",
+  "La taxonomía BCTTv1 se diseñó para intervenciones presenciales y no hay guías estandarizadas para codificar ADI (pp. 22-23)",
+  "Resultados generalizables solo a ADI, no a intervenciones digitales híbridas con apoyo de un clínico humano (p. 23)"
+ ],
+ "aporte_a_la_tesis": "Respalda que la plataforma, al ser mayormente automatizada, incluya de forma explícita recompensa/elogio social contingente al progreso (BCT 10.4/10.5), el único componente asociado con más pérdida de peso (≈2 kg adicionales) y presente en solo el 29% de las ADI, además del núcleo habitual de metas, autorregistro y retroalimentación. También fija una línea base realista (−1.37 kg vs. control a ~5 meses) y advierte del abandono alto (24.5%–42.7%). Deja como brecha que ninguna ADI integra costo de alimentos ni ubicación, y que el efecto del autorregistro no pudo evaluarse por su uso casi universal.",
+ "verificacion": "El PDF es la versión 'online first' (publicada en línea el 06/10/2022, DOI 10.1080/17437199.2022.2125038) sin volumen ni páginas; el volumen 17(4) y las páginas 521–549 se tomaron de la referencia ya existente en la tesis y no pudieron verificarse con el PDF (verificar en la web de la revista); las páginas citadas en este JSON son las de la versión online first. El resumen coincide con el texto (−1.37 kg, IC95% −1.75 a −1.00; 66 ensayos; 108 condiciones; 13 672 participantes). Inconsistencias internas: (1) el texto dice R2 = 87.62%, I2 = 12.38%, Q = 17.15 (p. 18), pero la nota de la Tabla 2 da R2 = 87.05%, I2 = 12.02%, Q(17) = 16.75; (2) el texto (p. 17) dice que se excluyeron del modelo entre-grupos Retroalimentación y monitoreo, Comparación de resultados y Consecuencias programadas, pero la Tabla 2 incluye Retroalimentación y monitoreo y omite Aprendizaje encubierto; (3) se habla de 42 pares ADI-control (p. 7) pero la heterogeneidad se reporta con Q(83); (4) el texto dice que el número de clústeres no predijo la eficacia '(p < .05)', probablemente errata por p > .05. Las frecuencias por clúster se leyeron de la Figura 2 (imagen), no del texto."
+}

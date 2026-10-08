@@ -1,0 +1,51 @@
+{
+  "id": "ponte2025",
+  "cita_apa_completa": "Ponte-Isminio, J. K., Huerta-Macedo, G. J., Castañeda, P., Wong-Durand, S., Mauricio, D., & Oñate-Andino, A. (2025). Web application based on artificial intelligence for the control of healthy habits in people with unbalanced diet in Lima. International Journal of Online and Biomedical Engineering (iJOE), 21(12), 121–141. https://doi.org/10.3991/ijoe.v21i12.55599",
+  "pais_contexto": "Perú, Lima: personas de 18 a 50 años con sobrepeso o dieta desbalanceada; Universidad Peruana de Ciencias Aplicadas (UPC), con coautores de la UNMSM y la ESPOCH (Ecuador).",
+  "objetivo": "Desarrollar una aplicación web basada en inteligencia artificial que personalice planes de comidas y rutinas de ejercicio para mejorar los hábitos alimentarios y contribuir a la pérdida de peso; la hipótesis declarada es la reducción del IMC.",
+  "tipo_estudio": "Desarrollo de sistema (aplicación web con modelos de machine learning), con validación por encuesta de satisfacción/usabilidad y métricas de los modelos predictivos.",
+  "muestra": "33 personas entrevistadas (pacientes vistos recientemente por expertos en nutrición, con rango de sobrepeso a obesidad tipo 2), entre el 13 y el 26 de mayo de 2024. Edad media, % de mujeres e IMC medio: null (no se reportan). Público objetivo declarado: 18 a 50 años. Datos de entrenamiento: ENDES 2022 (INEI), filtrada a mayores de 18 años, más dos datasets de Kaggle (alimentos y ejercicios).",
+  "duracion": "No hay periodo de intervención; la validación con usuarios se hizo del 13 al 26 de mayo de 2024 (2 semanas).",
+  "intervencion_o_solucion": "Aplicación web que registra datos personales, historia médica, preferencias alimentarias y metas. Calcula la tasa metabólica basal (TMB) con Mifflin-St Jeor, FAO/OMS o Harris-Benedict según IMC y nivel de actividad física, aplica un déficit calórico del 20% y calcula macronutrientes, ajustados si hay diabetes. Distribuye los macronutrientes por comida (desayuno 25%, almuerzo 35%, cena 40%) y genera planes de comidas y rutinas de ejercicio (5 ejercicios por usuario, sin repetir tipo en la sesión) con modelos Random Forest. Las fases del modelo son: (i) procesamiento de datos al registro; (ii) generación del plan alimentario; (iii) generación del plan de actividad física; (iv) retroalimentación del usuario sobre los planes; (v) actualización de los planes. Pantallas: login y recuperación de contraseña, inicio y plan del paciente, vista de comida con ingredientes e información nutricional y botones 'cambiar comida' y 'marcar comida como completada', rutina con 'cambiar ejercicio' y 'marcar rutina como completada', perfil. Incluye un rol nutricionista con lista de pacientes y registro de pacientes. Periódicamente se pide al usuario calificar la eficiencia del plan.",
+  "componentes": {
+    "orientacion_alimentaria": true,
+    "adopcion_habitos_o_adherencia": "parcial",
+    "costo_precio_alimentos": false,
+    "ubicacion": false
+  },
+  "tecnicas_o_tecnologia": "Stack: frontend en Flutter y Dart con patrón MVC y paquete GetX (gestión de estado y navegación); el texto también menciona Node.js para el frontend (p. 124). Backend: API REST en Spring Boot y Java con Domain Driven Design (bounded contexts, controladores, servicios, repositorios, entidades). Base de datos PostgreSQL más sistema de archivos. Los modelos de ML se exponen mediante una API Flask en Python que recibe y devuelve JSON. Nube AWS: CloudFront, EC2, RDS, S3, SageMaker y SageMaker Studio Notebook, todo dentro de una VPC. ML: Random Forest, con modelos independientes por columna objetivo (breakfast_1–3, lunch_1–3, cena_1–2, exercise_1–5); división 80/20 entrenamiento/prueba; factorización de variables categóricas; variables como 'AbdominalCircumference' y 'PhysicalActivity' para ejercicios, y déficit calórico y macronutrientes por comida para comidas. Métricas: accuracy, recall, F1 y AUC-ROC. Instrumento de usuarios: cuestionario propio de 15 ítems (Q1–Q15) en Likert 1–5 sobre facilidad de uso, contenido y funcionalidad, personalización, rendimiento, motivación y compromiso, y satisfacción general. No usa SUS ni MARS. No se menciona una metodología de desarrollo de software (Scrum u otra); solo la biografía de Castañeda menciona metodologías ágiles y tradicionales. No se describen BCT explícitas, aparte de la retroalimentación del usuario sobre los planes y el marcado de comidas o rutinas completadas.",
+  "resultados_clave": [
+    "Modelo de comidas (breakfast_1): accuracy 92.38%, recall 93.47%, F1 91.19%, AUC-ROC 91.41% (p. 121, resumen; p. 136, Tabla 6).",
+    "Modelo de ejercicio (exercise_1): accuracy 78.09%, recall 76.28%, F1 88.23%, AUC-ROC 94.90% (p. 121, resumen; p. 136, Tabla 6).",
+    "Resto de modelos (Tabla 6, pp. 136–137): lunch_1 85.89/83.87/79.68/77.18%; lunch_2 79.13/78.63/78.61/84.70%; lunch_3 77.99/88.70/88.06/91.62%; cena_1 76.27/78.29/93.30/89.89%; cena_2 84.73/92.81/75.20/79.20%; breakfast_2 79.34/76.42/85.60/92.62%; breakfast_3 93.06/84.61/76.38/89.80%; exercise_2 92.79/82.41/83.40/76.54%; exercise_3 88.94/89.16/83.42/76.48%; exercise_4 80.31/82.34/76.76/87.54%; exercise_5 94.59/93.64/88.66/81.59% (accuracy/recall/F1/AUC-ROC).",
+    "Encuesta a 33 personas: respuesta 'mayormente positiva' en usabilidad, intuitividad y utilidad, con áreas de mejora en organización de la información y estabilidad técnica; 'satisfacción alta' y muchos dispuestos a recomendarla. Solo se muestra en la Figura 15, sin cifras en el texto (p. 135).",
+    "No se reportan cambios medidos de peso, IMC ni otros indicadores antropométricos, aunque la hipótesis planteaba reducción del IMC (p. 122)."
+  ],
+  "datos_para_grafica": {
+    "metricas_modelos_RandomForest_pct": {
+      "columnas": ["accuracy", "recall", "F1", "AUC_ROC"],
+      "lunch_1": [85.89, 83.87, 79.68, 77.18],
+      "lunch_2": [79.13, 78.63, 78.61, 84.70],
+      "lunch_3": [77.99, 88.70, 88.06, 91.62],
+      "cena_1": [76.27, 78.29, 93.30, 89.89],
+      "cena_2": [84.73, 92.81, 75.20, 79.20],
+      "breakfast_1": [92.38, 93.47, 91.19, 91.41],
+      "breakfast_2": [79.34, 76.42, 85.60, 92.62],
+      "breakfast_3": [93.06, 84.61, 76.38, 89.80],
+      "exercise_1": [78.09, 76.28, 88.23, 94.90],
+      "exercise_2": [92.79, 82.41, 83.40, 76.54],
+      "exercise_3": [88.94, 89.16, 83.42, 76.48],
+      "exercise_4": [80.31, 82.34, 76.76, 87.54],
+      "exercise_5": [94.59, 93.64, 88.66, 81.59]
+    },
+    "distribucion_macros_por_comida_pct": {"desayuno": 25, "almuerzo": 35, "cena": 40},
+    "deficit_calorico": "20% de la TMB"
+  },
+  "limitaciones": [
+    "La antigüedad de la base de datos (registros de 2022) es una limitación, porque pudo haber cambios en las variables desde su recolección; se recomienda usar datasets más recientes (p. 138).",
+    "Los autores señalan áreas de mejora en la organización de la información y la estabilidad técnica de la app (p. 135).",
+    "Algunos modelos (almuerzo y cena) tienen mayor variabilidad y margen de mejora en accuracy y recall (pp. 136–137)."
+  ],
+  "aporte_a_la_tesis": "Es el antecedente local (Lima, UPC) más cercano en arquitectura: plataforma web con frontend Flutter, backend Spring Boot/Java, base PostgreSQL y API Flask con modelos de ML, que genera planes alimentarios personalizados a partir de TMB, déficit calórico y distribución de macronutrientes, con rol nutricionista y retroalimentación. La plataforma propuesta puede tomar su lógica de cálculo (fórmulas TMB, déficit, reparto por comida) y su arquitectura. La brecha es clara: no considera precios de alimentos (SISAP) ni ubicación, no usa una metodología de desarrollo declarada, no aplica instrumentos estandarizados (SUS o MARS) y no midió peso, IMC, cintura ni % de grasa en usuarios, aunque su hipótesis era reducir el IMC.",
+  "verificacion": "(1) La conclusión afirma que los usuarios 'reported significant improvements in their health indicators' (p. 139), pero no se presenta ningún dato de salud ni antropométrico. (2) El frontend se describe como Node.js (p. 124) y luego como Flutter/Dart (pp. 124, 131, 139). (3) La Tabla 5 define accuracy como TP/(TP+FP), es decir, precisión; la discusión la llama 'precision of 92.38%' (p. 138). (4) El resumen dice que la usabilidad se validó con encuestas de satisfacción, pero no da cifras (solo la Figura 15). (5) El resumen reporta solo exercise_1 como 'modelo de ejercicio', aunque hay 5 modelos de ejercicio y 8 de comidas. (6) La fórmula de déficit está escrita como 'Deficit = BMR × (BMR × 0.20)' (p. 129), probablemente una errata. (7) La introducción dice '36.9% ... overweight, 25.8% obese, and 62.7% is overweight' (p. 121), cifras incoherentes en su redacción."
+}

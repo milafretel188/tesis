@@ -1,0 +1,66 @@
+{
+  "id": "mendoza2026",
+  "cita_apa_completa": "Mendoza-Velázquez, A., Lara-Arevalo, J., Mendoza-Martínez, L., & Drewnowski, A. (2026). Rising food prices and widening nutrition gaps in Mexico: The cost of nutrient-dense and ultra-processed foods before, during, and after COVID-19. PLOS ONE, 21(8), Article e0355198. https://doi.org/10.1371/journal.pone.0355198",
+  "pais_contexto": "México (nivel nacional; precios del INPC/INEGI de mayo 2012 a julio 2025; antes, durante y después de la COVID-19)",
+  "objetivo": "Examinar la relación entre densidad nutricional, precios de los alimentos e inflación por categoría NOVA de procesamiento en México antes, durante y después de la pandemia de COVID-19.",
+  "tipo_estudio": "Observacional longitudinal de series de tiempo de precios (modelo de datos de panel con efectos fijos); sin participantes humanos",
+  "muestra": "157 alimentos del cuestionario de frecuencia de consumo (FFQ) de ENSANUT 2018: 55 (35.0%) mínimamente procesados, 40 (25.5%) procesados, 57 (36.3%) ultraprocesados y 5 (3.2%) ingredientes culinarios; panel de N = 24,806 observaciones, n = 157 alimentos, t = 158 meses (p. 3, 6, 9).",
+  "duracion": "Series mensuales de mayo 2012 a julio 2025 (~13 años); periodos: pre-COVID (mayo 2012-febrero 2020), COVID-19 (marzo 2020-febrero 2022), post-COVID (marzo 2022-julio 2025) (p. 5, 9).",
+  "intervencion_o_solucion": "Integración de la base de composición nutricional del FFQ de ENSANUT 2018 con precios promedio del INEGI (mayo 2012, MXN por 100 g/100 ml y por 100 kcal, ajustados por rendimiento/desperdicio) y series mensuales construidas con 81 índices de precios del INPC; cálculo del índice de densidad nutricional NRF9.3 (9 nutrientes a fomentar menos 3 a limitar, por 100 kcal) y de una métrica de 'densidad nutricional asequible' = NRF9.3 / (MXN$ por 100 kcal); estimación de la inflación anual por categoría NOVA con un modelo de panel de efectos fijos por alimento y mes, con controles macroeconómicos (precio de la gasolina, tipo de cambio, precios internacionales de cereales y combustibles de FRED).",
+  "componentes": {
+    "orientacion_alimentaria": false,
+    "adopcion_habitos_o_adherencia": false,
+    "costo_precio_alimentos": true,
+    "ubicacion": false
+  },
+  "tecnicas_o_tecnologia": "Fuente de precios: precios promedio e índices de precios al consumidor (INPC nacional mensual) del INEGI; series retropoladas antes de agosto 2018 (cambio de metodología del INPC) con factores de descuento de los alimentos más correlacionados; determinantes macroeconómicos de FRED. Método: no hay optimización ni programación lineal; perfil nutricional NRF9.3 (VD: proteína 50 g, fibra 25 g, vit. A 800 RAE, vit. C 100 mg, vit. D 10 mcg, Ca 1000 mg, Fe 18 mg, K 3500 mg, Mg 310 mg; MRV: grasa saturada 20 g, azúcar añadido 50 g, sodio 2000 mg); clasificación NOVA; modelo de panel ln(pit/pit–12) con efectos fijos por alimento y mes, variables dicotómicas de periodo, interacciones periodo × NOVA, tendencia lineal y controles; prueba de Hausman (p < 0.01); errores estándar agrupados por alimento. Ubicación: solo nivel nacional (sin tiendas ni regiones). Datos y código abiertos en OSF (doi 10.17605/OSF.IO/4QV3F).",
+  "resultados_clave": [
+    "Densidad energética: mínimamente procesados 77.29 kcal/100 g; procesados 174.53; UPF 305.57; ingredientes culinarios 292.92 (p. 6, Tabla 1).",
+    "Densidad nutricional NRF9.3: mínimamente procesados 202.2 (Tabla 1: 202.20), procesados 15.7 (15.65), UPF 5.4 (5.41), ingredientes culinarios 31.4 (31.42) (p. 6-7).",
+    "Precio por 100 kcal (MXN$) pre/durante/post pandemia: mínimamente procesados 28.89 / 37.36 / 45.18; procesados 3.19 / 4.30 / 5.34; UPF 4.86 / 6.43 / 8.10; ingredientes culinarios 1.11 / 1.47 / 1.86 (Tabla 1, p. 7).",
+    "Asequibilidad (NRF9.3 por MXN$/100 kcal) pre/durante/post: mínimamente procesados 13.34 / 11.34 / 8.62; procesados 9.38 / 7.79 / 6.23; UPF 5.08 / 4.61 / 3.74; ingredientes culinarios 3.81 / 3.15 / 1.87 (Tabla 1, p. 7).",
+    "Inflación anualizada media (%) periodo completo / pre / pandemia / post: todos los alimentos 6.98 / 5.74 / 7.73 / 9.39; mínimamente procesados 8.38 / 7.37 / 8.13 / 10.86; procesados 6.52 / 5.08 / 8.67 / 8.63; UPF 6.11 / 4.85 / 6.68 / 8.67; ingredientes culinarios 6.42 / 4.96 / 8.06 / 8.86 (Tabla 2, p. 9).",
+    "Modelo de panel: durante la pandemia, la inflación de mínimamente procesados fue 1.64 p.p. mayor que antes (IC95% −0.10 a 3.37; p = 0.064) y 6.04 p.p. mayor en la post-pandemia (IC95% 2.70 a 9.37; p = 0.000) (Tabla 3, p. 8-9).",
+    "Durante la pandemia, frente a mínimamente procesados: procesados +1.99 p.p. (p = 0.009), UPF +0.49 (p = 0.457, NS), ingredientes culinarios +1.21 p.p. (p = 0.033); post-pandemia sin diferencias significativas (0.53, 0.94, 0.78) (Tabla 3, p. 9).",
+    "Controles: elasticidad del tipo de cambio 22.03 (p = 0.000); gasolina −18.68 (p = 0.001); cereales 3.07 (p = 0.011); combustibles 0.70 (NS); tendencia −0.05 p.p. por periodo (Tabla 3, p. 9-10).",
+    "Inflación pandémica de alimentos mínimamente procesados nutritivos: limones 51.80%, calabaza 23.22%, partes de pollo 15.52%, fresa/melón/agua de fruta 12.61%, nopal 11.84%, ejote 11.27%; caídas: jitomate −32.86%, tomate verde −29.01% (p. 7).",
+    "Aumento promedio de precios de mínimamente procesados 8.4% y de UPF 6.1%, frente a una inflación INPC promedio de 5.0% (p. 11)."
+  ],
+  "datos_para_grafica": {
+    "moneda_unidad": "MXN$ por 100 kcal (precios reales ajustados por inflación); inflación en % anualizado",
+    "precio_por_100kcal_por_NOVA": {
+      "periodos": ["Pre-pandemia", "Pandemia", "Post-pandemia"],
+      "minimamente_procesados": [28.89, 37.36, 45.18],
+      "procesados": [3.19, 4.30, 5.34],
+      "ultraprocesados": [4.86, 6.43, 8.10],
+      "ingredientes_culinarios": [1.11, 1.47, 1.86]
+    },
+    "asequibilidad_NRF93_por_MXN": {
+      "periodos": ["Pre-pandemia", "Pandemia", "Post-pandemia"],
+      "minimamente_procesados": [13.34, 11.34, 8.62],
+      "procesados": [9.38, 7.79, 6.23],
+      "ultraprocesados": [5.08, 4.61, 3.74],
+      "ingredientes_culinarios": [3.81, 3.15, 1.87]
+    },
+    "inflacion_anual_media_pct_por_NOVA": {
+      "periodos": ["Completo", "Pre-pandemia", "Pandemia", "Post-pandemia"],
+      "todos": [6.98, 5.74, 7.73, 9.39],
+      "minimamente_procesados": [8.38, 7.37, 8.13, 10.86],
+      "procesados": [6.52, 5.08, 8.67, 8.63],
+      "ultraprocesados": [6.11, 4.85, 6.68, 8.67],
+      "ingredientes_culinarios": [6.42, 4.96, 8.06, 8.86]
+    },
+    "NRF93_por_NOVA": {"minimamente_procesados": 202.20, "procesados": 15.65, "ultraprocesados": 5.41, "ingredientes_culinarios": 31.42},
+    "variacion_de_precios": "Inflación pandémica por alimento: limones 51.80%, calabaza 23.22%, pollo 15.52%, jitomate −32.86%, tomate verde −29.01%; mayor volatilidad y estacionalidad en mínimamente procesados",
+    "porcentaje_hogares_que_no_pueden_costear_por_percentil": null
+  },
+  "limitaciones": [
+    "La composición nutricional proviene de una base de datos fija y no capta reformulaciones a lo largo del tiempo (p. 12).",
+    "El precio por 100 kcal puede no reflejar la percepción del consumidor, basada en porción o saciedad (p. 12).",
+    "La métrica de asequibilidad no incorpora ingreso de los hogares, salarios ni poder adquisitivo; refleja presiones de precios relativos, no asequibilidad ajustada por ingreso (p. 12).",
+    "Un mismo índice de precios se aplicó a todos los alimentos de un grupo (81 índices para 157 alimentos) y algunas series se retropolaron antes de agosto 2018 (p. 3-4).",
+    "No se exploró heterogeneidad por regiones, grupos de ingreso ni entornos minoristas (p. 12)."
+  ],
+  "aporte_a_la_tesis": "Documenta, para un país latinoamericano, que los alimentos mínimamente procesados (base de un plan saludable) son mucho más caros por 100 kcal y más volátiles que los ultraprocesados, y que la brecha se amplió tras la COVID-19, lo que justifica que la plataforma use precios actualizados y no estáticos al generar planes. Su brecha es que trabaja con índices nacionales sin ubicación, sin optimización de dietas, sin ingreso de los hogares y sin intervención en usuarios.",
+  "verificacion": "El resumen y el texto (p. 9) reportan +1.99 p.p. para procesados y +1.21 p.p. para ingredientes culinarios; el texto indica 0.48 p.p. (NS) para UPF mientras la Tabla 3 reporta δ3 = 0.49. El resumen redondea NRF9.3 a 202.2, 15.7 y 5.4 (Tabla 1: 202.20, 15.65, 5.41). En la lista de inflación pandémica el texto ubica nopal (11.84%) después de valores menores (9.36%), sin afectar las cifras."
+}

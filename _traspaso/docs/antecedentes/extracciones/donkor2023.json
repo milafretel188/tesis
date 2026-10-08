@@ -1,0 +1,49 @@
+{
+  "id": "donkor2023",
+  "cita_apa_completa": "Donkor, L., Essien, E., & Afrifah, N. S. (2023). A systematic review of linear programming techniques as applied to diet optimisation and opportunities for improvement. Journal of Optimization, 2023, Article 1271115. https://doi.org/10.1155/2023/1271115",
+  "pais_contexto": "Ghana (University of Ghana; financiado por beca UG-Nestlé). Estudios incluidos de Corea, Australia, Malasia, Filipinas, Francia, Nueva Zelanda, Ghana, Kenia, Canadá, Malawi, República Checa, Brasil, Hungría y Nepal, entre otros (p. 3).",
+  "objetivo": "Explorar el alcance de los enfoques matemáticos (principalmente programación lineal) empleados para resolver problemas de optimización de dietas y las oportunidades de mejora.",
+  "tipo_estudio": "Revisión sistemática (PRISMA, versión modificada de van Dooren).",
+  "muestra": "56 estudios empíricos (2000–2023) de 280 registros obtenidos en Scopus, PubMed y ScienceDirect (137 recuperados, 11 duplicados, 73 evaluados) (pp. 2–4, Figura 1).",
+  "duracion": "No aplica (revisión). Ventana de búsqueda 2000–2023 (p. 2).",
+  "intervencion_o_solucion": "Modelos de optimización matemática de dietas: programación lineal (función objetivo, variables de decisión —cantidad/peso de cada alimento— y restricciones de nutrientes, costo, aceptabilidad y ambiente) para diseñar canastas/dietas de mínimo costo, mínima desviación de la dieta observada, mínimo impacto ambiental o máximo aporte nutricional.",
+  "componentes": {
+    "orientacion_alimentaria": true,
+    "adopcion_habitos_o_adherencia": "parcial",
+    "costo_precio_alimentos": true,
+    "ubicacion": "parcial"
+  },
+  "tecnicas_o_tecnologia": "Programación lineal (LP) en casi todos los estudios; programación por metas (goal programming, Pasic et al.), algoritmo no lineal de gradiente reducido generalizado (Scarborough et al.), programación lineal entera mixta (MILP; Vasilogou et al., van Wonderen et al.), LP con simulación Monte Carlo (Larrea-Gallegos & Vázquez-Rowe), LP + goal programming (Okubo; Raymond et al.), LP lineal y no lineal (Barré et al.), software Optifood (Ferguson et al.). Se proponen métodos multiobjetivo: goal programming, suma ponderada, ε-constraint, algoritmos genéticos multiobjetivo, óptimo de Pareto (pp. 1–2, 13–14).",
+  "resultados_clave": [
+    "De 280 registros se retuvieron 56 estudios; solo dos usaron goal programming y un enfoque no lineal generalizado; el resto usó programación lineal centrada en una o dos restricciones (nutrientes y/o aceptabilidad) (resumen, p. 1).",
+    "'Results showed 43 (84%) articles focused on minimising objective functions, 4 (11%) on maximising objective functions, and the remaining 3 (5%) did not have a clearly defined minimisation or maximisation direction (Figure 2)' (p. 3).",
+    "'Out of the 56 studies analysed for discussion, 47 articles minimised their objective functions, 6 maximised their objective functions, and 3 did not have a definitive objective of minimisation or maximisation' (p. 3).",
+    "Minimización de costo: 'Out of 48 studies that minimised their objective functions, 20 articles focused on minimising the cost of the modelled diet (Table 1)' (p. 3).",
+    "Minimización de desviación entre dieta observada y modelada: 20 estudios (Tabla 2) (p. 3).",
+    "Minimización de factores ambientales (GEI, huella hídrica): solo 4 estudios (Tabla 3) (p. 3).",
+    "Maximización de requerimientos nutricionales: 6 estudios (Tabla 4) (p. 4).",
+    "Pasic et al. fue el único de los 56 estudios con enfoque multiobjetivo (goal programming), considerando solo costo y nutrientes (p. 4).",
+    "Variables de decisión: 54 estudios usaron el peso o cantidad de cada alimento como única variable de decisión; 3 estudios usaron además el precio (p. 4).",
+    "Todos los estudios incluyeron restricciones de nutrientes; 'Out of the 56 articles analysed, only 10 had a component of acceptability factored into their optimisation problems' (p. 13).",
+    "Algunos estudios [32, 48, 52] impusieron restricción de costo (presupuesto) para asegurar asequibilidad; la aceptabilidad se impuso vía tamaño de porción o restricciones por grupo de alimentos (p. 13).",
+    "Casi todos los estudios abordan una o dos dimensiones de la dieta sostenible (costo, ambiente, aceptabilidad, nutrición), no todas; LP solo resuelve un objetivo, por lo que se aboga por optimización multiobjetivo (pp. 13–14)."
+  ],
+  "datos_para_grafica": {
+    "descripcion": "Frecuencias de técnicas, objetivos y restricciones sobre 56 estudios de optimización de dietas.",
+    "direccion_funcion_objetivo_figura2": {"minimizacion": "43 (84%)", "maximizacion": "4 (11%)", "otros": "3 (5%)", "nota": "Cifras de Figura 2/p. 3; inconsistentes con el texto de la sección 3.2 (47/6/3)."},
+    "direccion_funcion_objetivo_seccion_3_2": {"minimizacion": 47, "maximizacion": 6, "sin_direccion_definida": 3},
+    "tipo_de_objetivo_por_tabla": {"minimizar_costo_Tabla1": 20, "minimizar_desviacion_dieta_observada_Tabla2_segun_texto": 20, "minimizar_desviacion_Tabla2_filas_listadas": 23, "minimizar_impacto_ambiental_Tabla3": 4, "maximizar_nutrientes_Tabla4": 6, "sin_direccion_Tabla5": 3},
+    "restricciones": {"nutrientes": "56/56 (100%)", "aceptabilidad_segun_texto": "10/56 (17.9%)"},
+    "variables_de_decision": {"peso_o_cantidad_de_alimento": 54, "precio_como_variable_adicional": 3},
+    "tecnica_matematica_segun_resumen": {"programacion_lineal": 54, "goal_programming": 1, "no_lineal_GRG": 1},
+    "tecnica_matematica_conteo_propio_tablas_1_5": {"LP_simple_incl_Optifood_y_BASAL": 47, "LP_con_goal_programming": 3, "goal_programming_puro": 1, "MILP": 2, "LP_lineal_y_no_lineal": 1, "no_lineal_GRG": 1, "LP_con_Monte_Carlo": 1, "total": 56, "nota": "Conteo propio de la columna 'Mathematical approach used' de las Tablas 1–5 (20 + 23 + 4 + 6 + 3 = 56 filas); no es una cifra reportada por los autores."},
+    "multiobjetivo": "1/56 estudios (Pasic et al.)"
+  },
+  "limitaciones": [
+    "Los autores no incluyen una sección explícita de limitaciones de la revisión. Se restringió a artículos de acceso abierto en inglés y se excluyeron conferencias, pósters y reuniones anuales (p. 2).",
+    "Los estudios incluidos no definieron claramente sus limitaciones; muchos no presentan las ecuaciones matemáticas del modelo (pp. 3, 13).",
+    "Limitación metodológica de la LP señalada por los autores: solo optimiza una función objetivo, insuficiente para las cuatro dimensiones de la dieta sostenible (pp. 1, 13–14)."
+  ],
+  "aporte_a_la_tesis": "Fundamenta el núcleo algorítmico de la plataforma: la programación lineal con variables de decisión = cantidad de cada alimento, restricciones de nutrientes y función objetivo de minimización de costo (20 de 56 estudios) usando precios locales, lo que respalda usar precios reales de mercados (SISAP). Deja como brechas la escasa incorporación de aceptabilidad/preferencias (10/56) y la ausencia de enfoques multiobjetivo (1/56), además de que ninguno de los estudios evalúa resultados de peso en usuarios; la plataforma puede abordar aceptabilidad (preferencias del usuario) y evaluar el efecto real en exceso de peso.",
+  "verificacion": "Inconsistencias internas: (1) p. 3 reporta 43 (84%) minimización, 4 (11%) maximización y 3 (5%) otros (suman 50, no 56; y 43/56 = 77%, no 84%), mientras la sección 3.2 reporta 47/6/3 y la 3.2.1 habla de '48 studies that minimised'. (2) El texto dice 20 estudios de desviación (Tabla 2) pero la tabla lista 23 filas. (3) El resumen indica que solo 2 estudios no usaron LP (goal programming y no lineal), pero las tablas muestran además MILP (2), LP + Monte Carlo, LP con goal programming (Okubo; Raymond ×2) y LP lineal/no lineal (Barré). (4) El texto dice que solo 10 estudios consideraron aceptabilidad, pero las tablas listan restricciones de aceptabilidad/palatabilidad/cultura en más de 10 estudios. (5) La sección 5 de la Tabla 5 señala 3 estudios, mientras la 3.2.5 dice 'Two (2) studies'."
+}

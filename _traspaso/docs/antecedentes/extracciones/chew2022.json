@@ -1,0 +1,67 @@
+{
+  "id": "chew2022",
+  "cita_apa_completa": "Chew, H. S. J., Koh, W. L., Ng, J. S. H. Y., & Tan, K. K. (2022). Sustainability of weight loss through smartphone apps: Systematic review and meta-analysis on anthropometric, metabolic, and dietary outcomes. Journal of Medical Internet Research, 24(9), e40141. https://doi.org/10.2196/40141",
+  "pais_contexto": "Autores de Singapur (National University of Singapore). Estudios incluidos: EE. UU. 12/16 (75%), y uno cada uno de Reino Unido, Australia, Japón y China (p. 4).",
+  "objetivo": "Examinar los efectos de las apps de smartphone para bajar de peso sobre desenlaces antropométricos, metabólicos y dietéticos en distintos puntos temporales, para valorar la sostenibilidad del efecto (pp. 1-2).",
+  "tipo_estudio": "Revisión sistemática y metaanálisis de ECA (PRISMA; PROSPERO CRD42022329197).",
+  "muestra": "16 ECA con 2870 participantes con sobrepeso u obesidad (IMC ≥25, o ≥23 en población asiática), sin otras enfermedades; edad media de 22.7 a 70.1 años; peso medio de 70.6 a 114.1 kg; IMC medio de 27.5 a 36.2 kg/m2; proporción de hombres de 9.3% a 100%; 68 tamaños de efecto únicos en los metaanálisis (pp. 3-4).",
+  "duracion": "Intervenciones de 12 semanas a 24 meses; seguimientos de 8 semanas a 24 meses; análisis a <3, 3, 6 y >6 (9-12) meses (p. 4).",
+  "intervencion_o_solucion": "Intervenciones basadas en apps de smartphone para bajar de peso; 12/16 (75%) incluían más que el registro de comidas: autorregistro en tiempo real de dieta y ejercicio, mensajes adaptados al progreso, retroalimentación oportuna, dispositivos inteligentes sincronizados (actividad y peso), reportes personalizados de progreso, bibliotecas de ideas de dieta y actividad física y monitoreo remoto. En 4/16 el grupo control también usaba una app de registro de comidas (p. 4).",
+  "componentes": {
+    "orientacion_alimentaria": "parcial",
+    "adopcion_habitos_o_adherencia": "parcial",
+    "costo_precio_alimentos": false,
+    "ubicacion": false
+  },
+  "tecnicas_o_tecnologia": "Estrategias de autorregulación citadas: autorregistro, fijación de metas, planificación de acciones y prevención de recaídas (p. 2). Análisis: modelos de efectos aleatorios con varianza inversa genérica y ajuste Hartung-Knapp-Sidik-Jonkman, DM ponderadas (peso, cintura, glucosa, energía, PA) y DME con g de Hedges (HDL-C, LDL-C), τ2 e I2, prueba de Egger, R 4.1.3; riesgo de sesgo con Cochrane RoB (p. 3).",
+  "resultados_clave": [
+    "Peso a <3 meses: n=8; WMD=−1.15 (Tabla 2: −3.02 to 0.72); P=.19; I2=91.3%; no significativo (pp. 5, 7).",
+    "Peso a 3 meses: n=11; WMD=−2.18, 95% CI −3.59 to −0.78; P=.006; I2=87.3% (p. 6; Tabla 2, p. 7).",
+    "Peso a 6 meses: n=13; WMD=−2.15, 95% CI −3.25 to −1.05; t=−4.26; P=.001; I2=52.4% (p. 6; Tabla 2, p. 7).",
+    "Peso a 9-12 meses: n=5; WMD=−1.63, 95% CI −2.99 to −0.26; P=.03; I2=0% (p. 6; Tabla 2, p. 7).",
+    "Que el control recibiera o no una app no explicó la heterogeneidad (3 meses Q=0.34; P=.56; 6 meses Q=0.40; P=.53); sin sesgo de publicación (Egger a 3 meses 0.85; t=0.31; P=.76; a 6 meses −0.74; P=.63) (p. 6).",
+    "Circunferencia de cintura sin efecto significativo: <3 meses −2.30 cm; 3 meses −3.85 (−9.31 to 1.60); 6 meses −0.92 (−3.88 to 2.04); 12 meses −1.19 (−3.80 to 1.43) (Tabla 2, p. 7).",
+    "Única mejora secundaria: presión sistólica a 3 meses WMD=−4.67, 95% CI −5.95 to −3.40; P=.004; I2=0%; sin efecto en HDL-C, LDL-C, HbA1c ni ingesta energética (−86.2 kcal/día; −494.53 to 322.12; P=.46) (pp. 7, 11).",
+    "La pérdida máxima (−2.18 kg) es menor que el 5% clínicamente relevante: 3.53 kg para alguien de 70.6 kg (p. 11).",
+    "Riesgo de sesgo: 10/16 (62%) poco claro y 6/16 (38%) alto (p. 4)."
+  ],
+  "datos_para_grafica": {
+    "nota": "DM ponderada frente a control (negativo = más pérdida en el grupo app). En la Tabla 2 (p. 7) 'Sample size (n)' es el número de comparaciones o tamaños de efecto (algunos artículos aportan 2 brazos). Los participantes (intervención/control) se tomaron de los forest plots (Figuras 2, 3, 5, 7, 8 y 9; pp. 6-10). Modelo de efectos aleatorios con HKSJ.",
+    "peso": [
+      {"tiempo": "<3 meses", "dm_kg": -1.15, "ic95": [-3.02, 0.72], "p": ".19", "I2": "91.3%", "n_comparaciones": 8, "n_articulos": 6, "n_intervencion": 666, "n_control": 355, "fuente": "Tabla 2, p. 7; Figura 2, p. 6"},
+      {"tiempo": "3 meses", "dm_kg": -2.18, "ic95": [-3.59, -0.78], "p": ".006", "I2": "87.3%", "n_comparaciones": 11, "n_intervencion": 858, "n_control": 548, "intervalo_prediccion": [-6.84, 2.47], "fuente": "Tabla 2, p. 7; Figura 3, p. 8"},
+      {"tiempo": "6 meses", "dm_kg": -2.15, "ic95": [-3.25, -1.05], "p": ".001", "I2": "52.4%", "n_comparaciones": 13, "n_intervencion": 844, "n_control": 760, "intervalo_prediccion": [-5.51, 1.22], "fuente": "Tabla 2, p. 7; Figura 5, p. 9"},
+      {"tiempo": "9-12 meses", "dm_kg": -1.63, "ic95": [-2.99, -0.26], "p": ".03", "I2": "0%", "n_comparaciones": 5, "n_intervencion": 465, "n_control": 434, "intervalo_prediccion": [-3.49, 0.23], "fuente": "Tabla 2, p. 7; Figura 7, p. 10"}
+    ],
+    "peso_subgrupo_tipo_control": [
+      {"tiempo": "3 meses", "control": "atención usual", "dm_kg": -1.66, "ic95": [-2.60, -0.73], "I2": "5%", "n_intervencion": 655, "n_control": 376},
+      {"tiempo": "3 meses", "control": "app de registro", "dm_kg": -2.46, "ic95": [-6.12, 1.21], "I2": "94%", "n_intervencion": 203, "n_control": 172},
+      {"tiempo": "6 meses", "control": "atención usual", "dm_kg": -2.49, "ic95": [-3.53, -1.45], "I2": "0%", "n_intervencion": 639, "n_control": 589},
+      {"tiempo": "6 meses", "control": "app de registro", "dm_kg": -1.74, "ic95": [-4.78, 1.30], "I2": "79%", "n_intervencion": 205, "n_control": 171}
+    ],
+    "imc": null,
+    "cintura_cm": [
+      {"tiempo": "<3 meses", "dm_cm": -2.30, "ic95": [-6.98, 2.38], "p": ".22", "I2": "81.7%", "n_comparaciones": 4, "n_intervencion": 535, "n_control": 259, "fuente": "Figura 8, p. 10 (la Tabla 2 imprime el límite superior como −2.38)"},
+      {"tiempo": "3 meses", "dm_cm": -3.85, "ic95": [-9.31, 1.60], "p": ".11", "I2": "88.7%", "n_comparaciones": 4, "n_intervencion": 535, "n_control": 259, "fuente": "Tabla 2, p. 7; Figura 9, p. 10"},
+      {"tiempo": "6 meses", "dm_cm": -0.92, "ic95": [-3.88, 2.04], "p": ".16", "I2": "0%", "n_comparaciones": 2, "n_intervencion": null, "n_control": null},
+      {"tiempo": "12 meses", "dm_cm": -1.19, "ic95": [-3.80, 1.43], "p": ".19", "I2": "0%", "n_comparaciones": 3, "n_intervencion": null, "n_control": null}
+    ],
+    "masa_grasa": null,
+    "otros": [
+      {"desenlace": "PAS (mm Hg)", "tiempo": "3 meses", "dm": -4.67, "ic95": [-5.95, -3.40], "p": ".004", "n": 3},
+      {"desenlace": "PAS (mm Hg)", "tiempo": "6 meses", "dm": -0.28, "ic95": [-15.6, 15.03], "p": ".85", "n": 2},
+      {"desenlace": "Ingesta energética (kcal/día)", "tiempo": "6-12 meses", "dm": -86.2, "ic95": [-494.53, 322.12], "p": ".46", "n": 3},
+      {"desenlace": "HbA1c (%)", "tiempo": "3-6 meses", "dm": -0.22, "ic95": "(−1.03 to −0.6) según Tabla 2", "p": ".37", "n": 3}
+    ]
+  },
+  "limitaciones": [
+    "No se buscó literatura gris (p. 12).",
+    "Número reducido de artículos en los metaanálisis, lo que hace que las conclusiones sean propensas a imprecisiones y sesgos (p. 12).",
+    "Alta heterogeneidad entre estudios, de 21% a 91.3% (p. 12).",
+    "La mayoría de los estudios con riesgo de sesgo poco claro o alto (p. 12).",
+    "No se aplicó GRADE por el número limitado de estudios y el riesgo de sesgo relativamente alto (p. 3).",
+    "Desenlaces secundarios posiblemente sin potencia por pocos estudios por punto temporal (p. 12); resultados derivados sobre todo de población occidental (p. 11)."
+  ],
+  "aporte_a_la_tesis": "Aporta la trayectoria temporal del efecto de las apps (−2.18 kg a 3 meses, −2.15 kg a 6 meses, −1.63 kg a 9-12 meses frente a control) y muestra que la cintura no mejora de forma significativa; esto sirve de referencia para la ventana de 12 semanas de la tesis y para justificar que el efecto esperado en IMC o cintura es modesto. Los autores atribuyen el mayor efecto a los mensajes personalizados, recomiendan reemplazar el registro manual de comidas por métodos más automáticos y considerar el modelo socioecológico (producción y entorno alimentario), lo que deja abierta la brecha de incorporar el costo y la disponibilidad local de alimentos que cubre la plataforma.",
+  "verificacion": "(1) El texto (p. 5) reporta el IC a <3 meses como '−3.02 to −0.72', pero la Tabla 2 y la Figura 2 dan '−3.02 to 0.72' (coherente con P=.19). (2) La cintura a <3 meses figura en la Tabla 2 como '−2.30 (−6.98 to −2.38)', pero la Figura 8 da [−6.98; 2.38]. (3) La PAS a 6 meses en el texto (p. 11) es '95% CI −15.6 to −15.03; t=−15.8; P=.004; I2=0%', mientras que la Tabla 2 da −0.28 (−15.6 to 15.03), t=−0.23, P=.85, I2=21%. (4) El resumen menciona 7 bases de datos (incluida Embase), pero en Métodos (p. 2) se enumeran 6 (CINAHL, PsycINFO, PubMed, Scopus, Cochrane Library, Web of Science). (5) El texto dice que 11/16 artículos reportaron peso a 3 meses, aunque la Figura 3 incluye 11 comparaciones de 9 artículos. (6) El apartado 'Calorie Intake' (p. 10) dice por error 'measured interventional effects on waist circumference'. (7) El resumen dice que la pérdida de peso 'was sustained between 3 and 12 months', mientras que la Discusión (p. 11) la califica de 'generally minimal and unsustainable'."
+}

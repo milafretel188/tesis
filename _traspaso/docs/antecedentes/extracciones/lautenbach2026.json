@@ -1,0 +1,68 @@
+{
+  "id": "lautenbach2026",
+  "cita_apa_completa": "Lautenbach, A., Blüher, M., Mijuskovic, A., Jones, L., & Schirmann, F. (2026). Efficacy of a digital health application for weight management in people with obesity: 6-months results from a randomized controlled trial. International Journal of Obesity, 50, 466–473. https://doi.org/10.1038/s41366-025-01967-3 [número del fascículo no figura en el PDF; publicado en línea el 17 de diciembre de 2025]",
+  "pais_contexto": "Alemania; ensayo descentralizado y remoto a nivel nacional, en el marco de las aplicaciones digitales de salud reembolsables (DiGA) del sistema de salud alemán. Financiado por Oviva AG (fabricante de la app).",
+  "objetivo": "Evaluar la eficacia a 6 meses de la aplicación digital de salud Oviva Direkt for Obesity para el control del peso en personas con obesidad (IMC 30-45 kg/m2), además de su efecto en calidad de vida y alfabetización alimentaria.",
+  "tipo_estudio": "ECA descentralizado (digital, remoto), 2 brazos, aleatorización estratificada por bloques 1:1 (sexo, edad, IMC); diseño cruzado posterior (el control recibe la app a los 6 meses). Análisis ITT con imputación múltiple (MICE).",
+  "muestra": "n=164 adultos con obesidad (IMC 30-45 kg/m2) de Alemania; intervención n=85, control n=79. 42% mujeres, 58% hombres; IMC medio 37,82 ± 4,25 kg/m2; edad media 45,92 ± 10,66 años; peso medio 119 kg en ambos grupos (p. 466, 468, Tabla 2 p. 470).",
+  "duracion": "6 meses (24 semanas) hasta el desenlace primario; visitas remotas en semana 0, 6, 12, 18 y 24 (p. 467).",
+  "intervencion_o_solucion": "Oviva Direkt for Obesity: app (iOS/Android) certificada como dispositivo médico clase IIa, terapia autoadministrada y multimodal (dieta, actividad física, estados y conductas psicológicas) conforme a la guía alemana de obesidad. Elementos: autorregistro (fotos de comidas diarias, peso semanal, actividad, síntomas, ánimo, líquidos) con reportes gráficos; autogestión (tareas y metas personalizadas impulsadas por alertas, notificaciones push y correos); educación multimedia semanal (texto, video, podcast, con quiz) incluyendo planes de comidas personalizados hipocalóricos y bajos en carbohidratos con recetas; retroalimentación personalizada sobre ingesta, peso y metas, con gamificación. Un dietista certificado hizo check-ins al inicio y a los 3 meses y estaba disponible por chat reactivo. Control: atención habitual (normalmente consejería del médico general) y acceso diferido a la app a los 6 meses (p. 467, Tabla 1).",
+  "componentes": {
+    "orientacion_alimentaria": true,
+    "adopcion_habitos_o_adherencia": true,
+    "costo_precio_alimentos": false,
+    "ubicacion": false
+  },
+  "tecnicas_o_tecnologia": "BCT explícitas: autorregistro (registro fotográfico de comidas → diario nutricional), retroalimentación sobre la conducta, establecimiento de metas y seguimiento de metas, educación; recordatorios vía notificaciones push/alertas/correos; gamificación (p. ej., confeti animado al cumplir meta de pasos). App móvil iOS/Android, dispositivo médico clase IIa. Pesaje con básculas digitales calibradas supervisado por videollamada. Instrumentos: WHOQOL-BREF y Short Food Literacy Questionnaire (SFLQ). Estadística: regresión lineal múltiple ajustada, modelos mixtos, MICE, Bonferroni-Holm; R 4.4.2.",
+  "resultados_clave": [
+    "A 6 meses, pérdida media de peso de 5,29% (IC95%: −6,73% a −3,86%; p<0,001) en intervención vs 1,76% (IC95%: −3,10% a −0,42%; p=0,010) en control; diferencia de medias marginales estimadas (EMMD): −3,53% (IC95%: −5,16% a −1,91%; p<0,001); tamaño del efecto d=0,80 (IC95%: 0,43–1,19) (p. 466, 468).",
+    "Pérdida absoluta a 6 meses: −6,98 kg (IC95%: −8,71 a −5,24 kg; p<0,001) en intervención vs −1,41 kg (IC95%: −3,11 a 0,28 kg; p=0,010) en control; diferencias significativas entre grupos en todos los momentos (p<0,05) (p. 469).",
+    "Pérdida de peso a 3 meses en intervención: 4,07% (p. 472).",
+    "Respondedores a 6 meses (ITT): ≥5%: 49% (29) intervención vs 4,8% (3) control; ≥7,5%: 46% (27) vs 4,8% (3); ≥10%: 17% (10) vs 1,6% (1). A 3 meses ≥5%: 34% (21) vs 6,8% (4) (Tabla 3, p. 471). Regresión logística para ≥5%: OR 0,04 [IC95%: 0,01–1,14]; p<0,001 (p. 470).",
+    "Subgrupo IMC ≥40–45 kg/m2: EMMD −3,86%, d=0,67; p=0,027 (p. 470).",
+    "Análisis de sensibilidad del desenlace primario: FAS −4,27% (d=1,28); CC −4,24% (d=1,29); LOCF −2,76% (d=0,83); CIR −2,91% (d=0,66); todos p<0,001 (p. 471).",
+    "Alfabetización alimentaria (SFLQ): EMMD 3,30% a 3 meses (d=0,59; p<0,001) y 2,77% a 6 meses (d=0,49; p<0,001) (p. 471).",
+    "Calidad de vida global percibida a 6 meses: EMMD 0,33 (d=0,40; p=0,010); aceptación de la apariencia física 0,47 (d=0,51; p=0,001); sin diferencias significativas en los 4 dominios del WHOQOL-BREF a 6 meses (p. 471).",
+    "Retención a 6 meses: 76% global; 69% intervención y 84% control (p. 468)."
+  ],
+  "datos_para_grafica": {
+    "duracion": "6 meses (24 semanas)",
+    "cambio_peso_intervencion": {
+      "porcentaje_6m": -5.29, "IC95_porcentaje": [-6.73, -3.86],
+      "kg_6m": -6.98, "IC95_kg": [-8.71, -5.24],
+      "porcentaje_3m": -4.07
+    },
+    "cambio_peso_control": {
+      "porcentaje_6m": -1.76, "IC95_porcentaje": [-3.10, -0.42],
+      "kg_6m": -1.41, "IC95_kg": [-3.11, 0.28]
+    },
+    "diferencia_entre_grupos": {
+      "porcentaje_6m": -3.53, "IC95": [-5.16, -1.91], "p": "<0,001", "d_cohen": 0.80, "IC95_d": [0.43, 1.19],
+      "kg_6m": null,
+      "nota_kg": "El artículo no reporta la diferencia en kg con IC95%; solo los cambios por grupo."
+    },
+    "respondedores_6m": {
+      "ge5pct": {"intervencion": "49% (29)", "control": "4,8% (3)"},
+      "ge7_5pct": {"intervencion": "46% (27)", "control": "4,8% (3)"},
+      "ge10pct": {"intervencion": "17% (10)", "control": "1,6% (1)"}
+    },
+    "cintura": null,
+    "imc_cambio": null,
+    "grasa": null,
+    "retencion_abandono": {
+      "retencion_global_6m": "76%",
+      "retencion_intervencion": "69%",
+      "retencion_control": "84%",
+      "aleatorizados": "85 intervención / 79 control",
+      "visita T5 (24 sem) completada": "59 intervención / 66 control (Fig. 2)"
+    }
+  },
+  "limitaciones": [
+    "Inclusión exclusiva de participantes de Alemania, lo que limita la generalización (p. 472).",
+    "Escaso número de participantes de 61+ años (no se cumplió la cuota prevista), limitando la generalización (p. 468, 472).",
+    "No fue posible el cegamiento de la asignación por la naturaleza de la intervención (p. 472).",
+    "Posible falta de sensibilidad del WHOQOL-BREF a esta intervención (p. 472)."
+  ],
+  "aporte_a_la_tesis": "Es un ECA reciente que muestra que una app autoadministrada con autorregistro, metas personalizadas, recordatorios push, retroalimentación y planes de comidas logra una pérdida clínicamente relevante (−5,29% vs −1,76%; 49% con ≥5%) a 6 meses, y mejora la alfabetización alimentaria; respalda los componentes BCT y de recordatorios de la plataforma propuesta. Brechas: no incorpora precios reales de alimentos ni ubicación de mercados, no reporta cintura ni % de grasa, y mantiene apoyo de dietista; además está financiado por la empresa fabricante y aplicado en Alemania.",
+  "verificacion": "El resumen coincide con el texto en las cifras principales. Discrepancias menores: el tamaño del efecto se reporta como d=0,80 en resumen y resultados, pero como d=0,81 (IC95%: 0,43–1,19) en la discusión (p. 472). Inconsistencias internas a notar: en control, −1,41 kg con IC95% −3,11 a 0,28 (incluye 0) se reporta con p=0,010; y el OR 0,04 [IC95%: 0,01–1,14] (incluye 1) se reporta con p<0,001 (p. 469-470)."
+}

@@ -1,0 +1,88 @@
+{
+  "id": "veramendi2023",
+  "cita_apa_completa": "Veramendi Veramendi, K. (2023). Implementación de una aplicación móvil basado en marco SCRUM para optimizar la dieta saludable de las personas de Lima Metropolitana, 2022 [Tesis de título profesional, Universidad Tecnológica del Perú]. Repositorio Institucional UTP.",
+  "pais_contexto": "Perú; adultos de Lima Metropolitana (delimitación espacial: provincia de Lima Metropolitana; temporal: mayo a octubre de 2022, p. 24).",
+  "objetivo": "Implementar una aplicación móvil basada en el marco SCRUM para optimizar la dieta saludable (aporte de nutrientes, ingesta calórica y hábitos alimenticios) de las personas de Lima Metropolitana, 2022 (O.G., p. 21).",
+  "tipo_estudio": "Tesis de título profesional (Ingeniería de Software) de desarrollo de sistema; investigación aplicada, enfoque cuantitativo, diseño no experimental transversal correlacional (M → V1/V2), con 'alcance explicativo' según el resumen (pp. 17, 54-55). No hay pretest ni postest: una sola medición por encuesta tras usar la app.",
+  "muestra": "Población: 25 personas adultas de Lima Metropolitana sin enfermedad o patología (p. 55). Muestra: 24 personas adultas, calculada con fórmula para población finita (n = 23.530, NC 95 %, e = 5 %) y descrita como 'muestreo probabilístico aleatorio simple' (p. 55). No informa edad media, % de mujeres ni IMC. Prueba piloto de confiabilidad con 25 participantes (p. 58).",
+  "duracion": "Proyecto de mayo a octubre de 2022 (p. 24); cronograma de investigación de 15 semanas (p. 85); desarrollo en 4 sprints de 2 semanas cada uno (Figura 29, p. 102); acta de entregables del Sprint 4 aceptada el 26/09/22 (p. 199). No informa cuánto tiempo usaron la app los participantes antes de la encuesta.",
+  "intervencion_o_solucion": "App móvil de monitoreo y seguimiento nutricional (épicas EP01-EP07, 17 historias de usuario, pp. 97-99): inicio de sesión, registro y verificación de correo; formulario de entrada (peso, talla, edad, sexo, actividad física) para calcular el gasto energético total (GET) con la ecuación de Harris-Benedict y factores de actividad de 1.2 a 1.9 (pp. 51, 83); metas de macronutrientes derivadas del GET (proteínas 12-15 %, carbohidratos 50-55 %, grasas 30-35 %, pp. 83-84); listado y categorización de alimentos para registrar lo consumido en el día; consulta del progreso diario (kcal, macronutrientes, hidratación, frutas y verduras); reportes gráficos semanales, mensuales y anuales de ingesta calórica, macronutrientes, hidratación y frutas/verduras; recordatorios para desayuno, almuerzo y cena; publicaciones de nutrición y estilo de vida (portal BioTrendies); menú lateral, perfil, modo nocturno y configuración (Figuras 82-90, pp. 201-209). No genera planes de alimentación ni usa precios de alimentos.",
+  "componentes": {
+    "orientacion_alimentaria": true,
+    "adopcion_habitos_o_adherencia": "parcial",
+    "costo_precio_alimentos": false,
+    "ubicacion": false
+  },
+  "tecnicas_o_tecnologia": "Desarrollo: marco SCRUM según SBOK (fases Inicio, Planificación y estimación, Implementación, Revisión y retrospectiva, Lanzamiento), elegido frente a XP, ASD, FDD y DSDM (Tabla 6, p. 63); priorización MoSCoW y análisis de Kano; 4 sprints de 2 semanas; Scrumboard y Sprint Burndown Chart; pruebas funcionales por sprint (Tablas 25-28). Stack: Flutter y Dart (pp. 51-52); Firebase aparece solo en el presupuesto ('Capacitación Flutter y Firebase', Tabla 8, p. 88). Presupuesto total S/ 41,420.00 (Tabla 11, p. 91). Elementos de cambio de conducta presentes pero no nombrados como BCT: autorregistro (self-monitoring) de ingesta, agua y frutas/verduras, retroalimentación con reportes de progreso, recordatorios (prompts/cues) y contenido educativo. Instrumento: encuesta de 10 ítems en escala Likert de 1 (Muy malo) a 5 (Muy bueno) en Microsoft Forms (p. 58); validez por juicio de un experto en nutrición; alfa de Cronbach: VI 0,910 (4 ítems), VD 0,885 (6 ítems), total 0,852 (10 ítems) (Tablas 2, 4 y 5, pp. 60-61). Análisis: Shapiro-Wilk y rho de Spearman.",
+  "resultados_clave": [
+    "Normalidad Shapiro-Wilk (n = 24): Aplicación móvil, estadístico 0.835, Sig. 0.001 (no normal); Dieta saludable, estadístico 0.940, Sig. 0.167 (normal) (Tabla 34, p. 210). Por eso se usó la correlación no paramétrica de Spearman.",
+    "Hipótesis general: rho de Spearman = 0.782**, Sig. (bilateral) = 0.000, N = 24; correlación 'directa' y 'alta'; se acepta H1 (Tabla 35, pp. 212-213).",
+    "HE1, aporte de nutrientes: rho = 0.480*, Sig. = 0.018, N = 24; correlación moderada (Tabla 36, p. 213).",
+    "HE2, ingesta calórica: rho = 0.431*, Sig. = 0.035, N = 24; correlación moderada (Tabla 37, p. 214).",
+    "HE3, hábitos alimenticios: rho = 0.450*, Sig. = 0.027, N = 24; correlación moderada (Tabla 38, p. 216).",
+    "No hay valores pre y post: la prueba de hipótesis es una correlación transversal entre percepciones de la app y de la dieta, no una comparación antes-después.",
+    "Descriptivos por dimensión (n = 24): Usabilidad, Bueno 13 (54.2 %) y Muy bueno 11 (45.8 %) (Tabla 39, p. 217); Experiencia de usuario, Bueno 14 (58.3 %) y Muy bueno 10 (41.7 %) (Tabla 40, p. 218); Aporte de nutrientes, Regular 3 (12.5 %), Bueno 13 (54.2 %) y Muy bueno 8 (33.3 %) (Tabla 41, p. 219); Ingesta calórica, Regular 8 (33.3 %), Bueno 7 (29.2 %) y Muy bueno 9 (37.5 %) (Tabla 42, p. 220); Hábitos alimenticios, Bueno 10 (41.7 %) y Muy bueno 14 (58.3 %) (Tabla 43, p. 221).",
+    "Puntaje general: Bueno 15 (62.5 %) y Muy bueno 9 (37.5 %) (Tabla 44, p. 222; Resumen, p. 17).",
+    "Conclusiones (pp. 227-228): se dan por confirmadas la HG y las tres HE con los descriptivos (HG: Bueno 15 / Muy bueno 9; HE1: 13 / 8 / 3; HE2: 7 / 9 / 8; HE3: 10 / 14). El autor afirma una 'mejoría significativa' tras la implementación (p. 222).",
+    "Recomendaciones (pp. 228-229): ampliar el desarrollo de forma iterativa y colaborativa; incorporar micronutrientes; probar otras ecuaciones de estimación de kcal además de Harris-Benedict; adaptar las recomendaciones de ingesta diaria de frutas y verduras de las organizaciones de salud."
+  ],
+  "datos_para_grafica": {
+    "correlaciones_spearman_n24": [
+      {"hipotesis": "General (app-dieta saludable)", "rho": 0.782, "p": 0.000},
+      {"hipotesis": "HE1 aporte de nutrientes", "rho": 0.480, "p": 0.018},
+      {"hipotesis": "HE2 ingesta calórica", "rho": 0.431, "p": 0.035},
+      {"hipotesis": "HE3 hábitos alimenticios", "rho": 0.450, "p": 0.027}
+    ],
+    "distribucion_porcentual_por_dimension_n24": {
+      "Usabilidad": {"Regular": 0, "Bueno": 54.2, "Muy bueno": 45.8},
+      "Experiencia de usuario": {"Regular": 0, "Bueno": 58.3, "Muy bueno": 41.7},
+      "Aporte de nutrientes": {"Regular": 12.5, "Bueno": 54.2, "Muy bueno": 33.3},
+      "Ingesta calórica": {"Regular": 33.3, "Bueno": 29.2, "Muy bueno": 37.5},
+      "Hábitos alimenticios": {"Regular": 0, "Bueno": 41.7, "Muy bueno": 58.3},
+      "General": {"Regular": 0, "Bueno": 62.5, "Muy bueno": 37.5}
+    }
+  },
+  "limitaciones": [
+    "El autor no tiene un apartado de limitaciones. Solo la retrospectiva del proyecto señala aspectos por mejorar: acortar las reuniones diarias, mejorar el diseño de pruebas funcionales y escribir código más limpio (Tabla 33, p. 200).",
+    "Las recomendaciones dejan ver límites del alcance (pp. 228-229): sin micronutrientes, una sola ecuación de GET (Harris-Benedict) y sin metas oficiales de frutas y verduras.",
+    "Limitaciones metodológicas no declaradas por el autor (observación del extractor): diseño correlacional transversal sin pretest ni grupo control; N = 24; resultados medidos por percepción (encuesta Likert de 10 ítems), sin medidas objetivas de ingesta, peso o IMC; las variables 'aplicación móvil' y 'dieta saludable' se miden con el mismo cuestionario."
+  ],
+  "aporte_a_la_tesis": "Es un antecedente nacional directo, de Lima Metropolitana y desarrollado con SCRUM, que respalda el uso de Flutter y del cálculo del GET (Harris-Benedict y distribución de macronutrientes) para personalizar metas, junto con autorregistro, recordatorios y reportes de progreso. Deja varias brechas que la plataforma propuesta cubre: no genera planes de alimentación, no considera el costo de los alimentos (precios SISAP) ni la ubicación, no mide resultados antropométricos (IMC, circunferencia de cintura, % de grasa) y su diseño correlacional transversal no permite inferir efectos, frente al diseño pre-experimental pre-post de 12 semanas propuesto.",
+  "verificacion": "(1) El resumen describe un 'alcance explicativo' y una 'optimización' tras la implementación, pero el diseño es no experimental correlacional con una sola medición, así que no hay valores pre/post (pp. 17, 54, 211). (2) La discusión cita tablas equivocadas: la HG remite a 'Tabla 37' (es la 35), la HE1 a 'Tabla 38' (es la 36), la HE2 a 'Tabla 39' (es la 37) y la HE3 a 'Tabla 40' (es la 38) (pp. 225-226). El índice de tablas también numera mal la HE3 como 'Tabla 40'. (3) Las cifras de Spearman y los porcentajes coinciden entre resultados, discusión y resumen (62.5 % y 37.5 %). (4) Se describe el muestreo como 'probabilístico aleatorio simple', pero la población es de solo 25 personas y la muestra de 24. (5) El PDF no muestra la universidad en texto; aparece en el logo de la portada (Universidad Tecnológica del Perú). El PDF no trae URL de repositorio y una búsqueda web rápida no la encontró, por eso la cita no lleva URL. Ficha: Facultad de Ingeniería; carrera de Ingeniería de Software; título de Ingeniero de Software; asesor Silva Ubaldo, Lizardo (ORCID 0000-0001-7208-0044); Lima, enero de 2023; 241 páginas.",
+  "ficha_tesis": {
+    "universidad": "Universidad Tecnológica del Perú (UTP), según el logo de la portada",
+    "facultad": "Facultad de Ingeniería",
+    "carrera": "Ingeniería de Software (Título Profesional de Ingeniero de Software)",
+    "asesor": "Silva Ubaldo, Lizardo (0000-0001-7208-0044)",
+    "anio": "2023 (portada: 'Enero del 2023'); el estudio corresponde a 2022",
+    "problema_general": "¿En qué medida la implementación de una aplicación móvil basado en marco SCRUM se relaciona con optimizar la dieta saludable en las personas de Lima Metropolitana, 2022? (p. 21)",
+    "problemas_especificos": [
+      "¿En qué medida el aplicativo móvil se relaciona con optimizar el aporte de nutrientes de la dieta saludable en las personas de Lima?",
+      "¿... la ingesta calórica ...?",
+      "¿... los hábitos alimenticios ...?"
+    ],
+    "objetivos_especificos": [
+      "O.E.01 Determinar la relación del aporte de nutrientes con el aplicativo móvil para optimizar la dieta saludable en las personas de Lima.",
+      "O.E.02 Determinar la relación de la ingesta calórica con el aplicativo móvil ...",
+      "O.E.03 Determinar la relación de los hábitos alimenticios con el aplicativo móvil ..."
+    ],
+    "hipotesis_general": "La implementación de una aplicación móvil basado en marco SCRUM se relaciona significativamente con optimizar la dieta saludable en las personas de Lima Metropolitana, 2022 (p. 22).",
+    "hipotesis_especificas": "HE1-HE3: la implementación del aplicativo móvil se relaciona significativamente con optimizar el aporte de nutrientes / la ingesta calórica / los hábitos alimenticios de la dieta saludable en las personas (p. 22).",
+    "variables_dimensiones_indicadores": {
+      "VI_aplicacion_movil": {
+        "Usabilidad": ["Tiempo de inicio de la aplicación móvil", "Tiempo de respuesta"],
+        "Experiencia de usuario": ["Funcionalidad", "Accesibilidad"]
+      },
+      "VD_dieta_saludable": {
+        "Aporte de nutrientes": ["# de g de proteínas", "# de g de carbohidratos", "# de g de grasas"],
+        "Ingesta calórica": ["# de kcal del gasto energético total (Harris-Benedict)"],
+        "Hábitos alimenticios": ["# de g del consumo de frutas y verduras", "# de litros del consumo de agua"]
+      },
+      "escala": "Ordinal tipo Likert de 1 a 5 (Figura 6, p. 57)"
+    },
+    "instrumento": "Encuesta o cuestionario de 10 ítems en Microsoft Forms; validación por juicio de experto en nutrición; alfa de Cronbach 0,852",
+    "metodologia_desarrollo": "SCRUM (SBOK), 4 sprints de 2 semanas",
+    "tecnologias": "Flutter, Dart; Firebase (mencionado en presupuesto)",
+    "prueba_hipotesis": "Rho de Spearman (tras Shapiro-Wilk); sin pre/post"
+  }
+}

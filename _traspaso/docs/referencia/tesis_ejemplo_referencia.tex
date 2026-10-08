@@ -1,0 +1,1738 @@
+%==============================================================================
+%  TESIS - UNIVERSIDAD NACIONAL DE INGENIERIA - FIIS
+%  "Diseño de una Plataforma para la Creación de Agentes Conversacionales de
+%   Ventas Personalizados con Capacidades Multimodales para
+%   Microemprendimientos en Redes Sociales"
+%
+%  Autor: Miller Joaquin Obispo Velasquez
+%
+%  COMPILACION:
+%    - Con pdfLaTeX: usa Helvetica (metricamente equivalente a Arial).
+%    - Con XeLaTeX o LuaLaTeX: usa Arial real (recomendado si el jurado exige
+%      literalmente la tipografia Arial). Requiere tener Arial instalada.
+%==============================================================================
+\documentclass[12pt,a4paper,oneside]{report}
+
+%------------------------------------------------------------------ Tipografia
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T1]{fontenc}
+  \usepackage{helvet}                    % Helvetica ~ Arial
+  \renewcommand{\familydefault}{\sfdefault}
+\else
+  \usepackage{fontspec}
+  \setmainfont{Arial}
+\fi
+
+\usepackage[spanish,es-tabla,es-nodecimaldot]{babel}
+
+%--------------------------------------------------------------------- Margenes
+% d) izquierda 4 cm, derecha 2.5 cm  |  b) superior 4 cm  |  c) inferior 2.5 cm
+\usepackage[a4paper,left=4cm,right=2.5cm,top=4cm,bottom=2.5cm,footskip=1.2cm]{geometry}
+
+%---------------------------------------------------------------------- Paquetes
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{afterpage}
+\usepackage[table]{xcolor}
+\usepackage{pdflscape}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,decorations.pathreplacing,calc}
+\definecolor{encabezado}{RGB}{217,217,217}
+\definecolor{general}{RGB}{242,242,242}
+\usepackage[font=normalsize,labelfont=bf,labelsep=period,justification=justified,%
+            singlelinecheck=false,skip=6pt]{caption}
+\usepackage[hidelinks,breaklinks=true]{hyperref}
+\usepackage{xurl}
+\urlstyle{same}
+
+% 1) Interlineado: espacio y medio (cambiar a \doublespacing si se exige doble)
+\onehalfspacing
+% \doublespacing
+
+\setlength{\parindent}{1.25cm}
+\setlength{\emergencystretch}{3em}
+\sloppy
+
+%------------------------------------------------- Numeracion de capitulos en romano
+\renewcommand{\thechapter}{\Roman{chapter}}
+\renewcommand{\thesection}{\arabic{chapter}.\arabic{section}}
+\renewcommand{\thesubsection}{\arabic{chapter}.\arabic{section}.\arabic{subsection}}
+\renewcommand{\thefigure}{\arabic{chapter}.\arabic{figure}}
+\renewcommand{\thetable}{\arabic{chapter}.\arabic{table}}
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{2}
+
+%------------------------------------------------------ Formato de titulos (f, g)
+% f) Capitulos y titulos: Arial 14, MAYUSCULA, negrita, centrado.
+%    "CAPITULO I" centrado y debajo el titulo del capitulo, tambien centrado.
+\titleformat{\chapter}[display]
+  {\centering\fontsize{14}{18}\selectfont\bfseries}
+  {CAPÍTULO \thechapter}
+  {1.2\baselineskip}
+  {\MakeUppercase}
+
+\titleformat{name=\chapter,numberless}[display]
+  {\centering\fontsize{14}{18}\selectfont\bfseries}
+  {}
+  {0pt}
+  {\MakeUppercase}
+
+% a) 8 cm entre el limite superior de la hoja y la primera linea de cada capitulo.
+%    Como el margen superior ya es de 4 cm, se agregan 4 cm adicionales.
+\titlespacing*{\chapter}{0pt}{4cm}{1.5\baselineskip}
+\titlespacing*{name=\chapter,numberless}{0pt}{4cm}{1.5\baselineskip}
+
+% g) Subtitulos: Arial 12, MAYUSCULA, negrita.
+\titleformat{\section}
+  {\fontsize{12}{15}\selectfont\bfseries\filright}
+  {\thesection}{0.6em}{\MakeUppercase}
+\titlespacing*{\section}{0pt}{1.6\baselineskip}{0.8\baselineskip}
+
+% Sub-subtitulos: Arial 12 negrita (si el jurado exige mayuscula tambien aqui,
+% agregar \MakeUppercase como cuarto argumento, igual que en \section).
+\titleformat{\subsection}
+  {\fontsize{12}{15}\selectfont\bfseries\filright}
+  {\thesubsection}{0.6em}{}
+\titlespacing*{\subsection}{0pt}{1.2\baselineskip}{0.6\baselineskip}
+
+\titleformat{\subsubsection}
+  {\fontsize{12}{15}\selectfont\bfseries\itshape\filright}
+  {}{0pt}{}
+\titlespacing*{\subsubsection}{0pt}{1\baselineskip}{0.5\baselineskip}
+
+%----------------------------------------- j) Numeracion al pie, margen derecho
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[R]{\fontsize{11}{13}\selectfont\thepage}
+
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \fancyfoot[R]{\fontsize{11}{13}\selectfont\thepage}%
+}
+
+%--------------------------------------------------- l) Nota al pie de figuras
+% Uso: \notafig{Texto de la nota.}{Elaboración propia.}
+\newcommand{\notafig}[2]{%
+  \par\vspace{4pt}%
+  \noindent\parbox{\textwidth}{%
+    \setstretch{1.0}\small\raggedright\setlength{\parindent}{0pt}%
+    \textit{Nota.} #1\par
+    #2\par}%
+}
+
+% Nota al pie de tablas (misma regla l, con ancho adaptable a paginas apaisadas)
+% Uso: \notatab{Texto de la nota.}{Elaboración propia.}
+\newcommand{\notatab}[2]{%
+  \par\vspace{4pt}%
+  \noindent\parbox{\linewidth}{%
+    \setstretch{1.0}\small\raggedright\setlength{\parindent}{0pt}%
+    \textit{Nota.} #1\par
+    #2\par}%
+}
+
+% Marcador de contenido pendiente de desarrollo (borrar en la version final)
+\newcommand{\pendiente}[1]{%
+  \begingroup\color{gray}\itshape\small [Pendiente de desarrollo: #1]\par\endgroup
+}
+
+%---------------------------------------------------- Entorno de referencias APA
+\newenvironment{referenciasapa}
+  {\begingroup
+   \raggedright
+   \setstretch{1.15}
+   \setlength{\parindent}{-1.27cm}
+   \setlength{\leftskip}{1.27cm}
+   \setlength{\parskip}{10pt}}
+  {\par\endgroup}
+
+%==============================================================================
+\begin{document}
+
+%==============================================================================
+%  PORTADA
+%==============================================================================
+\begin{titlepage}
+\thispagestyle{empty}
+\centering
+\setstretch{1.2}
+
+{\fontsize{14}{17}\selectfont\bfseries UNIVERSIDAD NACIONAL DE INGENIERÍA\par}
+\vspace{0.6cm}
+{\fontsize{12}{15}\selectfont FACULTAD DE INGENIERÍA INDUSTRIAL Y DE SISTEMAS\par}
+
+\vspace{1.5cm}
+% Reemplazar por el escudo de la UNI:
+\includegraphics[width=5cm]{escudo_uni.png}
+
+\vspace{2cm}
+{\fontsize{12}{15}\selectfont TESIS PARA OPTAR EL GRADO ACADÉMICO DE BACHILLER EN\\ INGENIERÍA DE SISTEMAS\par}
+
+\vspace{1.5cm}
+{\fontsize{13}{16}\selectfont\bfseries ``Diseño de una Plataforma para la Creación de Agentes Conversacionales de Ventas Personalizados con Capacidades Multimodales para Microemprendimientos en Redes Sociales''\par}
+
+\vspace{2cm}
+{\fontsize{12}{15}\selectfont AUTOR\par}
+\vspace{0.3cm}
+{\fontsize{12}{15}\selectfont Miller Joaquin Obispo Velasquez\par}
+
+\vfill
+{\fontsize{12}{15}\selectfont Lima -- Perú\par}
+{\fontsize{12}{15}\selectfont 2026\par}
+\end{titlepage}
+
+%==============================================================================
+%  PAGINAS PRELIMINARES (numeracion romana)
+%==============================================================================
+\pagenumbering{roman}
+\setcounter{page}{2}
+
+\iffalse
+%------------------------------------------------------------------- Dedicatoria
+\chapter*{DEDICATORIA}
+\addcontentsline{toc}{chapter}{DEDICATORIA}
+\vspace{2cm}
+\begin{flushright}
+\begin{minipage}{0.6\textwidth}
+\itshape
+
+\end{minipage}
+\end{flushright}
+
+%---------------------------------------------------------------- Agradecimiento
+\chapter*{AGRADECIMIENTO}
+\addcontentsline{toc}{chapter}{AGRADECIMIENTO}
+
+
+\fi
+
+%----------------------------------------------------------------------- Resumen
+% El resumen se incorporará en el último entregable.
+\iffalse
+\chapter*{RESUMEN}
+\addcontentsline{toc}{chapter}{RESUMEN}
+\fi
+
+
+%------------------------------------------------------- Descriptores tematicos
+\chapter*{DESCRIPTORES TEMÁTICOS}
+\addcontentsline{toc}{chapter}{DESCRIPTORES TEMÁTICOS}
+
+\begin{itemize}[leftmargin=1.5cm,itemsep=2pt]
+  \item Agentes conversacionales
+  \item Diseño de arquitectura de software
+  \item Inteligencia artificial generativa
+  \item Generación aumentada por recuperación (RAG)
+  \item Visión por computador
+  \item Sistemas de recomendación conversacional multimodal
+  \item Microemprendimientos (MYPE)
+  \item Comercio conversacional en redes sociales
+\end{itemize}
+
+%------------------------------------------------------------------------ Indice
+\renewcommand{\contentsname}{ÍNDICE}
+\renewcommand{\listfigurename}{ÍNDICE DE FIGURAS}
+\renewcommand{\listtablename}{ÍNDICE DE TABLAS}
+{\setstretch{1.15}
+\tableofcontents
+\newpage
+\addcontentsline{toc}{chapter}{ÍNDICE DE FIGURAS}
+\listoffigures
+\newpage
+\addcontentsline{toc}{chapter}{ÍNDICE DE TABLAS}
+\listoftables
+}
+
+%==============================================================================
+%  CAPITULO I
+%==============================================================================
+\cleardoublepage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+\chapter{Introducción}
+
+Esta investigación parte de una situación frecuente en el Perú: muchos microemprendedores venden sus productos por redes sociales y dedican buena parte de su tiempo a responder mensajes uno por uno. Este canal de venta sigue creciendo, pero las herramientas para gestionarlo son escasas, costosas o demasiado complicadas para quien no tiene formación técnica (Business Empresarial, 2025; Cámara Peruana de Comercio Electrónico, 2025).
+
+%------------------------------------------------------------------------------
+\section{Generalidades}
+
+\subsection{Contexto}
+
+El sector empresarial peruano está conformado, casi en su totalidad, por micro y pequeñas empresas. Según el Ministerio de la Producción (2025), al cierre de 2024 operaban en el país 2.33 millones de mipyme formales, lo que representó un aumento de 1.6\% respecto del año anterior. Estas unidades constituyen el 99.3\% de las empresas formales, generan el 89.1\% del empleo privado y aportan el 22.7\% del valor total de ventas del sector formal. Dentro de este conjunto, las microempresas son ampliamente mayoritarias, pues concentran cerca del 96\% de las unidades y alrededor del 71\% del empleo privado del país (Ministerio de la Producción, 2025).
+
+El canal digital ha crecido con rapidez. La Cámara Peruana de Comercio Electrónico (CAPECE) reporta que en 2024 el comercio electrónico peruano movió aproximadamente US\$15\,600 millones, una cifra 21.2\% mayor que la del año previo y equivalente al 5.5\% del PBI; ese mismo año, 18.7 millones de peruanos compraron en línea (Cámara Peruana de Comercio Electrónico, 2025). Para este estudio, el dato más relevante es cómo se vende: de los cerca de 335\,000 comercios que operan por internet, solo el 8\% tiene una tienda virtual propia, y la mayoría vende directamente por redes sociales y aplicaciones de mensajería, en lo que el propio gremio denomina ``ecommerce conversacional'' (Cámara Peruana de Comercio Electrónico, 2025).
+
+En 2025, el Perú tiene alrededor de 30 millones de usuarios de redes sociales, y más del 80\% de la población las usa a diario; entre las más empleadas figuran Facebook, TikTok y WhatsApp (eBIZ Latin America, 2025). Es lógico que los microemprendimientos vendan en estas plataformas, porque ahí están sus clientes.
+
+En estos canales, la venta se construye dentro de una conversación. El cliente pregunta, negocia, pide fotos adicionales y confirma su pedido por mensajes en lenguaje natural, sin recorrer un catálogo ni llenar un formulario. La literatura describe esta dinámica como una elicitación dinámica de preferencias mediante interacciones de múltiples turnos y de ciclo cerrado, en la que las preferencias del comprador se precisan a lo largo del diálogo (Wu, 2024). En términos técnicos, lo que el microemprendedor hace a mano cada día equivale a operar un sistema de recomendación conversacional en tiempo real.
+
+\subsection{Justificación de la investigación}
+
+\subsubsection{Justificación económica}
+
+Los microemprendimientos peruanos necesitan crecer con recursos humanos y financieros limitados, y automatizar la atención al cliente con agentes conversacionales les ofrece una forma concreta de hacerlo. Según Lupiyoadi et al. (2025), la adopción de inteligencia artificial mejora la competitividad, la eficiencia y la capacidad de innovación de las micro, pequeñas y medianas empresas, y pesa cada vez más en su desempeño. En entornos productivos, los asistentes virtuales basados en RAG ya han reemplazado a la atención basada en reglas y sostienen un volumen mucho mayor de interacciones sin intervención humana directa (Yang et al., 2025). Para un microemprendimiento, esto significa atender a sus clientes también de noche, los fines de semana y los feriados sin ampliar la nómina, porque un chatbot puede operar sin interrupciones (Rizomyliotis et al., 2022).
+
+También hay evidencia sobre los ingresos. Los enfoques multimodales, que integran señales visuales y textuales, elevan la relevancia y la precisión de las recomendaciones frente a los enfoques unimodales (Balachandran y Masum, 2025a), lo que permite convertir más consultas en ventas. Además, los asistentes de compra basados en IA generativa influyen de forma positiva en la experiencia del usuario, en su satisfacción y en su decisión de volver a comprar (Xie, 2026), algo importante para negocios que viven de clientes recurrentes.
+
+Las capacidades multimodales tienen otro uso. La visión por computador aplicada a las imágenes de productos extrae de forma automática características como el color, la forma y la textura, que pueden alimentar modelos de predicción de ventas y dar datos más representativos para las decisiones comerciales (Liu y She, 2024). En el diseño propuesto, los atributos visuales que se extraen de las imágenes también son información que el negocio podría usar para conocer mejor lo que buscan sus clientes, algo que las soluciones basadas solo en texto no ofrecen. Su uso para predecir la demanda queda fuera del alcance de esta investigación.
+
+\subsubsection{Justificación social}
+
+Históricamente, las herramientas de automatización inteligente han estado al alcance de organizaciones con alta capacidad técnica y presupuestal. En el Perú, solo el 35\% de las MYPE ha implementado alguna solución digital, y más del 60\% sigue operando con procesos predominantemente manuales (Business Empresarial, 2025). A las limitaciones de infraestructura tecnológica se suma la complejidad de las herramientas disponibles, que suelen requerir conocimientos especializados ajenos al perfil habitual del microemprendedor.
+
+Los estudios de adopción tecnológica ayudan a precisar qué necesita este usuario. En una extensión del modelo UTAUT aplicada a MIPYMEs y startups, la intención de adoptar inteligencia artificial en las MIPYMEs dependió de la utilidad esperada, de la inteligencia percibida de la herramienta y de las condiciones facilitadoras, es decir, de contar con recursos y soporte para usarla; estas últimas influyeron además en el uso efectivo (Lupiyoadi et al., 2025). Para estos negocios, por tanto, una herramienta de IA debe ser útil y, a la vez, venir acompañada del soporte necesario para ponerla en marcha.
+
+Esta necesidad coincide con lo que se ha llamado democratización de la inteligencia artificial: ampliar su desarrollo y su uso más allá de los especialistas mediante plataformas sin código que reducen las barreras técnicas (Sundberg y Holmström, 2023). Esta investigación propone una plataforma pensada para el microemprendedor peruano, que muchas veces gestiona su negocio desde dispositivos móviles y sin formación en ingeniería de sistemas. El proyecto se alinea con iniciativas nacionales como el Programa Tu Empresa del Ministerio de la Producción, que promueve la digitalización accesible de las MYPE (Ministerio de la Producción, 2020), y con los lineamientos del PNUD en el Perú, que tratan la reducción de la brecha digital como un eje de competitividad e inclusión económica (Programa de las Naciones Unidas para el Desarrollo [PNUD], 2024).
+
+\subsection{Delimitación de la investigación}
+
+Este trabajo se circunscribe al diseño, es decir, a la arquitectura y a la especificación de componentes, de una plataforma para la creación de agentes conversacionales de ventas con capacidades multimodales (texto e imagen), orientada a los microemprendimientos peruanos que comercializan sus productos a través de redes sociales y aplicaciones de mensajería, principalmente Facebook, Instagram, WhatsApp y TikTok.
+
+\subsubsection{Delimitación temática}
+
+El estudio se centra en automatizar la atención al cliente durante la etapa de preventa, esto es, resolver consultas sobre disponibilidad, características y precios de los productos, así como recomendar artículos a partir de texto e imágenes. Quedan fuera del alcance la gestión de pagos en línea, la logística de despacho, los procesos de posventa y la integración con sistemas de facturación electrónica, aspectos que podrán abordarse en investigaciones posteriores. El trabajo abarca el diseño completo de la solución y su validación. En este marco, el producto mínimo viable (PMV), entendido como la versión de un producto que permite obtener el mayor aprendizaje validado sobre sus usuarios con el menor esfuerzo (Ries, 2011), se define de acuerdo con la naturaleza de diseño de la investigación y está compuesto por dos entregables:
+
+\begin{itemize}[leftmargin=1.2cm,itemsep=6pt]
+  \item La especificación de la arquitectura de la plataforma, que comprende sus componentes, las interfaces entre ellos y el modelo de despliegue, y sobre la cual se evalúan los escenarios de calidad y el juicio de expertos.
+  \item Un prototipo navegable de alta fidelidad del módulo de personalización sin código, que reproduce las pantallas y el flujo con los que el microemprendedor crea y configura su agente, y sobre el cual se aplica la prueba de usabilidad.
+\end{itemize}
+
+El prototipo no es funcional: simula la interfaz de configuración, pero no ejecuta los modelos de lenguaje ni el componente de visión por computador, cuyo comportamiento se evalúa sobre la especificación mediante escenarios de calidad construidos con consultas reales. La implementación de la plataforma, su despliegue y la prueba de campo con negocios reales quedan fuera del alcance del estudio.
+
+\subsubsection{Delimitación espacial}
+
+El levantamiento de requisitos se apoyará en un grupo reducido e intencional de microemprendimientos ubicados en Lima Metropolitana, pertenecientes a categorías con alto componente visual, como moda, calzado, accesorios y afines, por ser las que más se benefician del procesamiento multimodal de imágenes. La validación del diseño se realizará mediante juicio de expertos, escenarios de calidad y una prueba de usabilidad del prototipo navegable. Los resultados se interpretarán dentro de este contexto específico y, en esta etapa, no pretenden generalizarse al universo total de MYPE del país.
+
+%------------------------------------------------------------------------------
+\section{Descripción del problema de investigación}
+
+\subsection{Situación actual}
+
+En la actualidad, la atención al cliente de estos microemprendimientos recae casi por completo en las personas. Uno o varios encargados atienden los mensajes, resuelven dudas sobre precios y disponibilidad y coordinan los pedidos en tiempo real a través de chats individuales; en muchos casos, el propio dueño es la única persona que atiende (Malvin et al., 2022). El resultado son tiempos de respuesta elevados, sobre todo fuera del horario laboral (en una microempresa que vende por WhatsApp, el promedio fue de 18.55 minutos por mensaje; Malvin et al., 2022), información inconsistente cuando varios operadores atienden un mismo canal y una carga de trabajo que, a partir de cierto punto, impide que el negocio crezca sin incorporar más personal.
+
+Atender estos mensajes exige interpretar enunciados en lenguaje natural para identificar lo que el cliente desea en cada momento, y esa preferencia puede cambiar con cada mensaje (Fan et al., 2023). El microemprendedor cumple a la vez varias funciones que la investigación reciente modela como módulos distintos de un sistema de recomendación conversacional: estima lo que el cliente busca a partir de señales parciales, contrasta esa estimación con su inventario y corrige su interpretación según lo conversado (Wu, 2024). Todo esto ocurre en pocos segundos y, a menudo, en varios chats a la vez, por lo que los errores son casi inevitables.
+
+Muchas consultas incluyen además una imagen. Los clientes suelen enviar fotos de productos de referencia para pedir algo parecido o verificar la disponibilidad, sobre todo en moda, calzado, accesorios y decoración, rubros en los que el color, la forma, la textura y el estilo pesan tanto como el precio. La investigación sobre recomendación en moda muestra que en estos rubros importa más la compatibilidad entre productos que su similitud genérica, y que las características visuales son las que más aportan al desempeño de los algoritmos (Deldjoo et al., 2024). Como los chatbots disponibles no analizan imágenes dentro de la conversación, estas consultas vuelven a manos de una persona y se pierde buena parte del beneficio de automatizar.
+
+\subsection{Limitaciones de las soluciones existentes}
+
+Existen herramientas para automatizar la mensajería, como ManyChat, Tidio o los bots nativos de WhatsApp Business API, entre otras, pero se ajustan poco al perfil de usuario que interesa a esta investigación. Las cifras de adopción lo reflejan: solo alrededor de un tercio de las MYPE peruanas ha implementado alguna solución digital en su operación (Business Empresarial, 2025). Las razones más frecuentes se agrupan en cuatro limitaciones:
+
+\begin{itemize}[leftmargin=1.2cm,itemsep=6pt]
+  \item Requieren conocimientos técnicos para su configuración, una barrera para quienes no tienen formación en tecnología (Business Empresarial, 2025), en un segmento cuya adopción de inteligencia artificial depende de contar con recursos y soporte para usarla (Lupiyoadi et al., 2025).
+  \item Operan sobre árboles de decisión que no se adaptan a consultas imprevistas (Vu et al., 2026), mientras que los asistentes basados en modelos de lenguaje y en generación aumentada por recuperación (RAG) atienden un rango mucho más amplio de situaciones (Yang et al., 2025).
+  \item No procesan las imágenes que los clientes envían durante la compra, aunque combinar información visual y textual supera de forma significativa a los enfoques de una sola modalidad en la recomendación de productos (Balachandran y Masum, 2025a).
+  \item No permiten adaptar la herramienta a cada negocio (catálogo, precios, políticas de envío y tono), pese a que los desafíos de la recomendación conversacional varían según la categoría de producto (Liu et al., 2023).
+\end{itemize}
+
+Hay además una limitación menos visible: la mayoría de los sistemas conversacionales se ha construido sobre datos sintéticos o generados en laboratorio, que se parecen poco a las conversaciones reales entre clientes y vendedores del comercio informal peruano (Liu et al., 2023). Esa distancia ayuda a explicar por qué estas herramientas fallan ante las preguntas espontáneas, ambiguas y cargadas de contexto local que son habituales en este entorno.
+
+\subsection{Impacto del problema}
+
+Esta situación afecta las ventas y la relación con el cliente. La utilidad percibida y la capacidad de resolver las consultas definen la experiencia del cliente con un chatbot, y esa experiencia determina su satisfacción (Rizomyliotis et al., 2022); si la primera interacción es lenta, inconsistente o no puede procesar lo que el cliente pregunta, la satisfacción y la recompra se resienten (Xie, 2026). Los microemprendimientos que atienden sin estas herramientas pierden ventas y dependen del trabajo de una persona para crecer, un costo mayor en negocios donde el vínculo afectivo del cliente pesa en su satisfacción (Rizomyliotis et al., 2022).
+
+\subsection{Formulación del problema}
+
+En resumen, los microemprendimientos peruanos que venden por redes sociales gestionan a mano un canal complejo, que consume mucho tiempo y es difícil de escalar, mientras que las herramientas de automatización disponibles son poco accesibles, rígidas e incapaces de procesar la información visual del intercambio comercial. Esta investigación se ocupa de esa distancia entre un canal de venta cada vez más importante y las herramientas disponibles para atenderlo.
+
+A partir de este diagnóstico, el problema general se formula de la siguiente manera:
+
+\begin{quote}
+\itshape ¿Cómo diseñar una plataforma que permita a los microemprendimientos crear agentes conversacionales de ventas personalizados, capaces de procesar texto e imágenes, para automatizar de manera eficiente y accesible la atención al cliente en redes sociales?
+\end{quote}
+
+\subsubsection{Problemas específicos}
+
+De la pregunta general se desprenden cuatro problemas específicos que orientan el desarrollo de la investigación:
+
+\begin{enumerate}[leftmargin=1.2cm,itemsep=6pt]
+  \item ¿Qué arquitectura permite integrar un motor conversacional basado en modelos de lenguaje con un componente de visión por computador de forma eficiente y desplegable en entornos con recursos limitados?
+  \item ¿Cómo lograr que la plataforma se adapte al contexto específico de cada negocio sin exigir conocimientos técnicos al microemprendedor?
+  \item ¿Qué estrategia de diseño para el procesamiento multimodal de las imágenes que envían los clientes permitiría mejorar la calidad y la resolución de las consultas frente a un enfoque basado únicamente en texto?
+  \item ¿Cómo validar que el diseño de arquitectura propuesto satisface los requisitos funcionales y de calidad esperados y resulta factible como base para una implementación posterior?
+\end{enumerate}
+
+%------------------------------------------------------------------------------
+\section{Objetivos del estudio}
+
+\subsection{Objetivo general}
+
+Diseñar la arquitectura de una plataforma que permita a los microemprendimientos crear agentes conversacionales de ventas personalizados, capaces de procesar texto e imágenes, con el fin de automatizar la atención al cliente en redes sociales de manera eficiente y accesible.
+
+\subsection{Objetivos específicos}
+
+\begin{enumerate}[leftmargin=1.2cm,itemsep=6pt]
+  \item Diseñar la arquitectura de la plataforma, integrando el motor conversacional, apoyado en un enfoque de generación aumentada por recuperación que combine la recuperación de información y la generación de lenguaje, con el componente de visión por computador destinado al análisis de imágenes de productos.
+  \item Diseñar un módulo de personalización adaptable a cada negocio, que permita configurar el catálogo, los precios, las políticas de envío y el tono de comunicación sin requerir conocimientos técnicos del usuario.
+  \item Diseñar el componente multimodal para el análisis de imágenes, definiendo una estrategia de fusión de representaciones visuales y textuales orientada a mejorar la relevancia de las recomendaciones frente a los enfoques unimodales.
+  \item Validar el diseño propuesto mediante juicio de expertos y la evaluación de su adecuación a los requisitos funcionales y de calidad, verificando su factibilidad como base para una implementación posterior.
+\end{enumerate}
+
+%------------------------------------------------------------------------------
+\section{Matriz de consistencia}
+\label{sec:matriz}
+
+La matriz de consistencia permite verificar que los problemas, los objetivos, la variable de estudio con sus dimensiones e indicadores y la metodología estén alineados. Esta sección precisa primero el tratamiento de las hipótesis y luego define y operacionaliza la variable de estudio. Después presenta la matriz, en la que cada problema específico se corresponde, fila por fila, con un objetivo, una dimensión y sus indicadores, y termina con la definición de cada indicador.
+
+\subsection{Consideración sobre las hipótesis}
+\label{subsec:sinhipotesis}
+
+La presente investigación no formula hipótesis. La formulación de hipótesis depende del alcance del estudio: resulta necesaria en las investigaciones correlacionales y explicativas, cuyo propósito es probar una relación o un efecto entre variables, mientras que no se requiere en los estudios cuyo propósito no es pronosticar un hecho o un valor (Hernández-Sampieri y Mendoza, 2018). Este trabajo es de nivel propositivo y se inscribe en el paradigma de la investigación en ciencias del diseño, orientado a construir y evaluar un artefacto (Hevner et al., 2004): su producto es el diseño de una arquitectura, que no se implementa ni se somete a experimentación, por lo que no existe un efecto observable que pueda contrastarse. En su lugar, la validez de la propuesta se establece mediante criterios de validación definidos de antemano, que se presentan en la sección~\ref{subsec:criterios}.
+
+\subsection{Variable de estudio, dimensiones e indicadores}
+\label{subsec:variables}
+
+Al no plantearse una relación causal, la investigación trabaja con una única variable de estudio: el diseño de la plataforma para la creación de agentes conversacionales de ventas personalizados con capacidades multimodales. Esta variable se descompone en cuatro dimensiones, cada una asociada a un objetivo específico:
+
+\begin{itemize}[leftmargin=1.2cm,itemsep=6pt]
+  \item \textbf{D1. Arquitectura y motor conversacional basado en RAG (OE1):} integración de los componentes y eficiencia de la arquitectura en entornos con recursos limitados.
+  \item \textbf{D2. Personalización sin código (OE2):} capacidad del microemprendedor para configurar su agente sin conocimientos técnicos.
+  \item \textbf{D3. Procesamiento multimodal de imágenes (OE3):} capacidad del diseño para interpretar las imágenes y resolver las consultas de preventa dentro de la conversación.
+  \item \textbf{D4. Validez y factibilidad del diseño (OE4):} adecuación del diseño a los requisitos y su factibilidad como base para una implementación posterior.
+\end{itemize}
+
+Cada indicador adopta una medida publicada. Las dimensiones D1 y D2 emplean las medidas de calidad del producto de la norma ISO/IEC 25023 (International Organization for Standardization [ISO], 2016b) y las de calidad en uso de la ISO/IEC 25022 (ISO, 2016a); la usabilidad percibida se mide con la escala SUS (Brooke, 1996); la validez del diseño, con el coeficiente V de Aiken (Aiken, 1985); y los escenarios y riesgos arquitectónicos, con el método ATAM (Kazman et al., 2000). El costo por conversación, que las normas no contemplan, se toma de la evaluación de plataformas conversacionales de Vu et al. (2026), y los indicadores de D3 aplican la medida de tareas completadas de la ISO/IEC 25022 a las consultas del corpus, tratadas como tareas del agente.
+
+Como la plataforma no se implementa, estas medidas se aplican sobre la especificación del diseño, el corpus de consultas reales y el prototipo navegable, y no sobre la plataforma en operación; por ello, los tiempos, las capacidades y los costos de D1 se expresan como valores estimados a partir del modelo de despliegue. La Tabla~\ref{tab:operacionalizacion} presenta la operacionalización de la variable, y la sección~\ref{subsec:indicadores} define cada indicador.
+
+\subsection{Criterios de validación}
+\label{subsec:criterios}
+
+El cumplimiento de los objetivos se verificará con los siguientes criterios. Los valores objetivo de los indicadores de D1 y D3 (tiempo de respuesta, concurrencia, costo por conversación y proporción de consultas resueltas) se fijarán en el Capítulo~III como escenarios de calidad, a partir de los requisitos obtenidos en el levantamiento de información. Para D2, el prototipo navegable del módulo de personalización deberá alcanzar un puntaje SUS igual o superior a 68, valor que se emplea como promedio de referencia de la escala (Sauro y Lewis, 2016). Para D4, todos los criterios evaluados por el panel deberán obtener un coeficiente V de Aiken igual o superior a 0.80 (Aiken, 1985; Escurra, 1988), y deberá satisfacerse al menos el 80\% de los escenarios de calidad definidos. El objetivo general se considerará alcanzado si se cumplen los criterios de las cuatro dimensiones.
+
+\subsection{Matriz de consistencia de la investigación}
+
+La Tabla~\ref{tab:matriz} integra los elementos anteriores. Cada fila relaciona un problema con su objetivo y con la dimensión e indicadores que permiten verificar su cumplimiento; la metodología común a toda la investigación se desarrolla en la sección~\ref{sec:metodologia}.
+
+\newgeometry{left=1.5cm,right=1.5cm,top=2.5cm,bottom=2.5cm,footskip=0.8cm}
+\begin{landscape}
+\begingroup
+\setstretch{1.0}\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.1}
+\setlength{\extrarowheight}{1pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.1cm}
+                  |>{\raggedright\arraybackslash}p{2.9cm}
+                  |>{\raggedright\arraybackslash}p{2.9cm}
+                  |>{\raggedright\arraybackslash}p{2.1cm}
+                  |>{\raggedright\arraybackslash}p{4.1cm}
+                  |>{\raggedright\arraybackslash}p{5.9cm}
+                  |>{\raggedright\arraybackslash}p{2.6cm}|}
+\caption{Operacionalización de la variable de estudio.}
+\label{tab:operacionalizacion}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Variable} & \textbf{Definición conceptual} & \textbf{Definición operacional} & \textbf{Dimensión} & \textbf{Indicadores (unidad)} & \textbf{Fórmula} & \textbf{Fuente de la medida}\\
+\hline
+\endfirsthead
+\caption[]{Operacionalización de la variable de estudio (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Variable} & \textbf{Definición conceptual} & \textbf{Definición operacional} & \textbf{Dimensión} & \textbf{Indicadores (unidad)} & \textbf{Fórmula} & \textbf{Fuente de la medida}\\
+\hline
+\endhead
+\hline
+\endfoot
+\textbf{Variable de estudio:} Diseño de la plataforma para la creación de agentes conversacionales de ventas personalizados con capacidades multimodales
+&
+Especificación, a nivel de arquitectura, de un artefacto de software que permite a un microemprendimiento crear y configurar agentes conversacionales de ventas capaces de interpretar texto e imágenes y de responder con base en la información del propio negocio mediante generación aumentada por recuperación (Lewis et al., 2020; Gao et al., 2023), con el fin de automatizar la atención al cliente en la etapa de preventa.
+&
+Se operacionaliza en cuatro dimensiones, tres correspondientes a los componentes del diseño y una a su validación. Sus indicadores adoptan medidas publicadas y se aplican sobre la especificación del diseño, el corpus de consultas reales y el prototipo navegable, mediante matrices de trazabilidad, escenarios de calidad, la prueba de usabilidad y el juicio de expertos.
+&
+\textbf{D1.} Arquitectura y motor conversacional basado en RAG
+&
+D1.1 Completitud funcional de la arquitectura (\percentsign).\newline
+D1.2 Acoplamiento de componentes (\percentsign).\newline
+D1.3 Tiempo medio de respuesta estimado (s).\newline
+D1.4 Capacidad de acceso simultáneo (conversaciones).\newline
+D1.5 Costo estimado por conversación (S/).
+&
+D1.1 = (1 $-$ A/B) \(\times\) 100; A = requisitos funcionales sin componente asignado; B = requisitos funcionales especificados.\newline
+D1.2 = (A/B) \(\times\) 100; A = componentes que pueden modificarse sin impacto en otros; B = componentes especificados como independientes.\newline
+D1.3 = \(\Sigma\)\,A\textsubscript{i} / n; A\textsubscript{i} = tiempo de respuesta estimado de la tarea i; n = tareas del escenario típico.\newline
+D1.4 = \(\Sigma\)\,A\textsubscript{i} / n; A\textsubscript{i} = máximo de conversaciones simultáneas en el escenario de carga i; n = escenarios de carga.\newline
+D1.5 = C / N; C = costo mensual de infraestructura y de uso de modelos; N = conversaciones mensuales.
+&
+D1.1: ISO/IEC 25023, FCp-1-G (ISO, 2016b).\newline
+D1.2: ISO/IEC 25023, MMo-1-G (ISO, 2016b).\newline
+D1.3: ISO/IEC 25023, PTb-1-G (ISO, 2016b).\newline
+D1.4: ISO/IEC 25023, PCa-2-G (ISO, 2016b).\newline
+D1.5: Vu et al. (2026).
+\\ \cline{4-7}
+& & &
+\textbf{D2.} Personalización sin código
+&
+D2.1 Completitud funcional del módulo de personalización (\percentsign).\newline
+D2.2 Tareas de configuración completadas (\percentsign).\newline
+D2.3 Errores por tarea de configuración (n).\newline
+D2.4 Tiempo de la tarea de configuración (min).\newline
+D2.5 Usabilidad percibida del prototipo navegable (SUS, 0--100).
+&
+D2.1 = (1 $-$ A/B) \(\times\) 100; A = parámetros del negocio que no pueden configurarse sin código; B = parámetros requeridos (catálogo, precios, políticas de envío y tono).\newline
+D2.2 = (A/B) \(\times\) 100; A = tareas completadas correctamente sin ayuda; B = tareas intentadas.\newline
+D2.3 = \(\Sigma\)\,A\textsubscript{j} / m; A\textsubscript{j} = errores del participante j en la tarea; m = participantes.\newline
+D2.4 = \(\Sigma\)\,T\textsubscript{j} / m; T\textsubscript{j} = tiempo del participante j para completar la tarea con éxito; m = participantes que la completan.\newline
+D2.5 = 2.5 \(\times\) [\(\Sigma\)(ítems impares $-$ 1) + \(\Sigma\)(5 $-$ ítems pares)].
+&
+D2.1: ISO/IEC 25023, FCp-1-G (ISO, 2016b).\newline
+D2.2: ISO/IEC 25022, Ef-1-G (ISO, 2016a).\newline
+D2.3: ISO/IEC 25022, Ef-3-G (ISO, 2016a).\newline
+D2.4: ISO/IEC 25022, Ey-1-G (ISO, 2016a).\newline
+D2.5: Brooke (1996).
+\\ \cline{4-7}
+& & &
+\textbf{D3.} Procesamiento multimodal de imágenes
+&
+D3.1 Consultas del corpus resolubles sin intervención humana (\percentsign).\newline
+D3.2 Consultas con imagen resolubles dentro de la conversación (\percentsign).\newline
+D3.3 Ganancia frente a un diseño solo textual en consultas con imagen (puntos porcentuales).
+&
+D3.1 = (A/B) \(\times\) 100; A = consultas cuya resolución completa soporta el diseño; B = consultas analizadas del corpus.\newline
+D3.2 = (A/B) \(\times\) 100; A = consultas con imagen resolubles dentro de la conversación; B = consultas con imagen del corpus.\newline
+D3.3 = D3.2\textsubscript{multimodal} $-$ D3.2\textsubscript{solo texto}; ambos calculados sobre las mismas consultas con imagen.
+&
+D3.1 y D3.2: ISO/IEC 25022, Ef-1-G, aplicada a las consultas como tareas del agente (ISO, 2016a).\newline
+D3.3: diferencia entre dos valores de D3.2.
+\\ \cline{4-7}
+& & &
+\textbf{D4.} Validez y factibilidad del diseño
+&
+D4.1 Coeficiente V de Aiken por criterio: pertinencia, coherencia, suficiencia y factibilidad (0--1).\newline
+D4.2 Escenarios de calidad satisfechos (\percentsign).\newline
+D4.3 Riesgos arquitectónicos identificados (n).
+&
+D4.1 = S / [n(c $-$ 1)]; S = \(\Sigma\)(valoración $-$ valor mínimo); n = expertos; c = valores de la escala.\newline
+D4.2 = (A/B) \(\times\) 100; A = escenarios satisfechos; B = escenarios definidos en el árbol de utilidad.\newline
+D4.3 = n.º de riesgos registrados en la evaluación de escenarios.
+&
+D4.1: Aiken (1985); Escurra (1988).\newline
+D4.2 y D4.3: Kazman et al. (2000).
+\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{RAG = generación aumentada por recuperación; SUS = System Usability Scale. ISO/IEC 25022 e ISO/IEC 25023 son las normas de medición de la calidad en uso y de la calidad del producto de software, respectivamente; los códigos (FCp-1-G, Ef-1-G, etc.) identifican cada medida en la norma. Como la implementación queda fuera del alcance del estudio, las medidas se aplican sobre la especificación, el corpus y el prototipo navegable, y los tiempos, capacidades y costos de D1 son estimaciones. Ítems impares y pares = respuestas de 1 a 5 al cuestionario SUS. Las técnicas e instrumentos se detallan en la sección~\ref{sec:metodologia}.}{Elaboración propia, con medidas tomadas de las fuentes indicadas en la última columna.}
+
+\vspace{18pt}
+\begingroup
+\setstretch{1.0}\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.1}
+\setlength{\extrarowheight}{1pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{5.6cm}
+                  |>{\raggedright\arraybackslash}p{5.6cm}
+                  |>{\raggedright\arraybackslash}p{4.3cm}
+                  |>{\raggedright\arraybackslash}p{7.5cm}|}
+\caption{Matriz de consistencia de la investigación.}
+\label{tab:matriz}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Problemas} & \textbf{Objetivos} & \textbf{Variable y dimensiones} & \textbf{Indicadores}\\
+\hline
+\endfirsthead
+\caption[]{Matriz de consistencia de la investigación (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Problemas} & \textbf{Objetivos} & \textbf{Variable y dimensiones} & \textbf{Indicadores}\\
+\hline
+\endhead
+\hline
+\endfoot
+%--------------------------------------------------------------- General
+\rowcolor{general}
+\textbf{Problema general}\newline
+¿Cómo diseñar una plataforma que permita a los microemprendimientos crear agentes conversacionales de ventas personalizados, capaces de procesar texto e imágenes, para automatizar de manera eficiente y accesible la atención al cliente en redes sociales?
+&
+\textbf{Objetivo general}\newline
+Diseñar la arquitectura de una plataforma que permita a los microemprendimientos crear agentes conversacionales de ventas personalizados, capaces de procesar texto e imágenes, con el fin de automatizar la atención al cliente en redes sociales de manera eficiente y accesible.
+&
+\textbf{Variable de estudio:} Diseño de la plataforma para la creación de agentes conversacionales de ventas personalizados con capacidades multimodales.
+&
+Dimensiones D1 a D4 (detalle en las filas siguientes y en la Tabla~\ref{tab:operacionalizacion}).\newline
+El objetivo general se considera alcanzado si se cumplen los criterios de validación de las cuatro dimensiones (sección~\ref{subsec:criterios}).
+\\ \hline
+%--------------------------------------------------------------- E1
+\textbf{PE1}\newline
+¿Qué arquitectura permite integrar un motor conversacional basado en modelos de lenguaje con un componente de visión por computador de forma eficiente y desplegable en entornos con recursos limitados?
+&
+\textbf{OE1}\newline
+Diseñar la arquitectura de la plataforma, integrando el motor conversacional, apoyado en un enfoque de generación aumentada por recuperación que combine la recuperación de información y la generación de lenguaje, con el componente de visión por computador destinado al análisis de imágenes de productos.
+&
+\textbf{D1.} Arquitectura y motor conversacional basado en RAG
+&
+D1.1 Completitud funcional de la arquitectura (\percentsign)\newline
+D1.2 Acoplamiento de componentes (\percentsign)\newline
+D1.3 Tiempo medio de respuesta estimado (s)\newline
+D1.4 Capacidad de acceso simultáneo (conversaciones)\newline
+D1.5 Costo estimado por conversación (S/)
+\\ \hline
+%--------------------------------------------------------------- E2
+\textbf{PE2}\newline
+¿Cómo lograr que la plataforma se adapte al contexto específico de cada negocio sin exigir conocimientos técnicos al microemprendedor?
+&
+\textbf{OE2}\newline
+Diseñar un módulo de personalización adaptable a cada negocio, que permita configurar el catálogo, los precios, las políticas de envío y el tono de comunicación sin requerir conocimientos técnicos del usuario.
+&
+\textbf{D2.} Personalización sin código
+&
+D2.1 Completitud funcional del módulo de personalización (\percentsign)\newline
+D2.2 Tareas de configuración completadas (\percentsign)\newline
+D2.3 Errores por tarea de configuración (n)\newline
+D2.4 Tiempo de la tarea de configuración (min)\newline
+D2.5 Usabilidad percibida del prototipo navegable (SUS, 0--100); criterio: $\geq$~68
+\\ \hline
+%--------------------------------------------------------------- E3
+\textbf{PE3}\newline
+¿Qué estrategia de diseño para el procesamiento multimodal de las imágenes que envían los clientes permitiría mejorar la calidad y la resolución de las consultas frente a un enfoque basado únicamente en texto?
+&
+\textbf{OE3}\newline
+Diseñar el componente multimodal para el análisis de imágenes, definiendo una estrategia de fusión de representaciones visuales y textuales orientada a mejorar la relevancia de las recomendaciones frente a los enfoques unimodales.
+&
+\textbf{D3.} Procesamiento multimodal de imágenes
+&
+D3.1 Consultas del corpus resolubles sin intervención humana (\percentsign)\newline
+D3.2 Consultas con imagen resolubles dentro de la conversación (\percentsign)\newline
+D3.3 Ganancia frente a un diseño solo textual en consultas con imagen (puntos porcentuales)
+\\ \hline
+%--------------------------------------------------------------- E4
+\textbf{PE4}\newline
+¿Cómo validar que el diseño de arquitectura propuesto satisface los requisitos funcionales y de calidad esperados y resulta factible como base para una implementación posterior?
+&
+\textbf{OE4}\newline
+Validar el diseño propuesto mediante juicio de expertos y la evaluación de su adecuación a los requisitos funcionales y de calidad, verificando su factibilidad como base para una implementación posterior.
+&
+\textbf{D4.} Validez y factibilidad del diseño\par\vspace{3pt}
+(Evalúa en conjunto las dimensiones D1, D2 y D3.)
+&
+D4.1 V de Aiken por criterio: pertinencia, coherencia, suficiencia y factibilidad (0--1); criterio: $\geq$~0.80\newline
+D4.2 Escenarios de calidad satisfechos (\percentsign); criterio: $\geq$~80\%\newline
+D4.3 Riesgos arquitectónicos identificados (n)
+\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{PE = problema específico; OE = objetivo específico; D = dimensión; SUS = System Usability Scale. Sin columna de hipótesis por tratarse de una investigación de nivel propositivo (sección~\ref{subsec:sinhipotesis}).}{Elaboración propia.}
+\end{landscape}
+\restoregeometry
+
+\subsection{Definición de los indicadores}
+\label{subsec:indicadores}
+
+Las Tablas~\ref{tab:operacionalizacion} y~\ref{tab:matriz} resumen los indicadores. A continuación se define cada uno: qué mide, cómo se obtiene el dato y cómo se interpreta.
+
+\subsubsection{D1. Arquitectura y motor conversacional basado en RAG}
+
+\textbf{D1.1 Completitud funcional de la arquitectura.} Mide qué proporción de los requisitos funcionales obtenidos en el levantamiento de requisitos queda asignada a al menos un componente de la arquitectura. Se calcula con la medida FCp-1-G de la ISO/IEC 25023 (ISO, 2016b) sobre una matriz de trazabilidad entre requisitos y componentes, donde A es el número de requisitos sin componente asignado y B el total de requisitos especificados. Un valor de 100\% indica que ningún requisito queda sin atender en el diseño.
+
+\textbf{D1.2 Acoplamiento de componentes.} Evalúa la modularidad de la arquitectura: qué proporción de los componentes que deben ser independientes puede modificarse sin afectar a otros. Se aplica la medida MMo-1-G (ISO, 2016b) sobre la vista de componentes y sus interfaces. Interesa sobre todo en el motor conversacional y en el componente de visión, cuyos modelos pueden cambiar de versión o de proveedor, una dificultad que Yang et al. (2025) identificaron al mantener su asistente basado en RAG.
+
+\textbf{D1.3 Tiempo medio de respuesta estimado.} Estima cuánto tarda la plataforma en responder una consulta del escenario típico, desde que recibe el mensaje hasta que envía la respuesta. Sigue la medida PTb-1-G (ISO, 2016b): para cada tarea del escenario se suman los tiempos estimados de sus etapas (recepción, análisis de la imagen, recuperación y generación) y se promedia sobre las n tareas. El valor objetivo se fija en el Capítulo~III como escenario de calidad.
+
+\textbf{D1.4 Capacidad de acceso simultáneo.} Estima cuántas conversaciones puede atender la plataforma al mismo tiempo con el modelo de despliegue propuesto. Sigue la medida PCa-2-G (ISO, 2016b): en cada escenario de carga se determina el máximo de conversaciones simultáneas que soporta el componente más limitado, y el indicador es el promedio entre escenarios.
+
+\textbf{D1.5 Costo estimado por conversación.} Expresa el costo operativo de atender una conversación, métrica que Vu et al. (2026) emplean para comparar configuraciones de agentes conversacionales. Se obtiene al dividir el costo mensual estimado de infraestructura y de uso de modelos entre el número de conversaciones mensuales de un microemprendimiento típico, según los volúmenes registrados en el levantamiento de requisitos, y permite juzgar si la solución es asequible para este segmento.
+
+\subsubsection{D2. Personalización sin código}
+
+\textbf{D2.1 Completitud funcional del módulo de personalización.} Mide qué proporción de los parámetros que un negocio necesita configurar (catálogo, precios, políticas de envío y tono de comunicación) puede configurarse sin escribir código. Aplica la medida FCp-1-G (ISO, 2016b) sobre la especificación del módulo y el prototipo navegable; un valor de 100\% indica que ningún parámetro requerido exige conocimientos técnicos.
+
+\textbf{D2.2 Tareas de configuración completadas.} En la prueba de usabilidad, cada microemprendedor de M1 recibe tareas de configuración, como cargar productos o definir las políticas de envío, y se registra si las completa correctamente sin ayuda. El indicador sigue la medida Ef-1-G de la ISO/IEC 25022 (ISO, 2016a) y expresa la eficacia del módulo.
+
+\textbf{D2.3 Errores por tarea de configuración.} Cuenta, durante las mismas tareas, las acciones incorrectas de cada participante, como completar un campo equivocado o abandonar un paso, y las promedia entre participantes. Sigue la medida Ef-3-G (ISO, 2016a) y ayuda a ubicar las pantallas del prototipo que generan confusión.
+
+\textbf{D2.4 Tiempo de la tarea de configuración.} Registra el tiempo que cada participante emplea en completar con éxito la configuración de un agente y lo promedia entre quienes la completan, según la medida Ey-1-G (ISO, 2016a). Mide la eficiencia del módulo e indica si la configuración inicial es viable para un microemprendedor con poco tiempo disponible.
+
+\textbf{D2.5 Usabilidad percibida del prototipo navegable.} Al terminar las tareas, cada participante responde el cuestionario SUS, de diez ítems con escala de 1 a 5, cuyo puntaje se calcula con la fórmula de Brooke (1996) y va de 0 a 100. El prototipo cumple el criterio si el promedio es igual o superior a 68, valor de referencia de la escala (Sauro y Lewis, 2016).
+
+\subsubsection{D3. Procesamiento multimodal de imágenes}
+
+\textbf{D3.1 Consultas del corpus resolubles sin intervención humana.} Para cada consulta de preventa del corpus M2 se verifica, recorriendo la especificación, si el diseño cuenta con los componentes y los datos necesarios para resolverla por completo sin derivarla a una persona. El indicador adapta la medida de tareas completadas (Ef-1-G) de la ISO/IEC 25022 (ISO, 2016a), al tratar cada consulta como una tarea del agente, y se registra en la ficha de codificación de consultas.
+
+\textbf{D3.2 Consultas con imagen resolubles dentro de la conversación.} Aplica el mismo procedimiento solo a las consultas en las que el cliente envía una imagen, por ejemplo una foto de referencia para pedir un producto parecido. Mide de forma directa la capacidad del componente multimodal, que es el aporte central del OE3.
+
+\textbf{D3.3 Ganancia frente a un diseño solo textual.} Compara el valor de D3.2 del diseño propuesto con el que obtendría una variante del mismo diseño sin el componente de visión, sobre las mismas consultas con imagen. La diferencia, en puntos porcentuales, indica cuántas consultas adicionales resuelve el enfoque multimodal y responde a lo planteado en el PE3.
+
+\subsubsection{D4. Validez y factibilidad del diseño}
+
+\textbf{D4.1 Coeficiente V de Aiken.} Cada experto del panel M3 valora el diseño en cuatro criterios (pertinencia, coherencia, suficiencia y factibilidad) con una escala ordinal en la ficha de validación. Para cada criterio se calcula el coeficiente V de Aiken (1985), que va de 0 a 1, y se considera válido el criterio que alcanza un valor igual o superior a 0.80 (Escurra, 1988).
+
+\textbf{D4.2 Escenarios de calidad satisfechos.} Siguiendo el método ATAM (Kazman et al., 2000), los requisitos de calidad se expresan como escenarios concretos, con su estímulo, su contexto y la respuesta esperada, y se priorizan en un árbol de utilidad. El indicador es la proporción de escenarios que la arquitectura satisface según el análisis, y el criterio es alcanzar al menos el 80\%.
+
+\textbf{D4.3 Riesgos arquitectónicos identificados.} Cuenta las decisiones de diseño que, durante la evaluación de escenarios, podrían impedir que se cumpla un requisito de calidad; ATAM registra estos riesgos como uno de sus resultados principales (Kazman et al., 2000). El indicador no tiene un valor objetivo, pero cada riesgo se documenta junto con la forma de mitigarlo.
+
+
+%------------------------------------------------------------------------------
+\section{Antecedentes investigativos}
+\label{sec:antecedentes}
+
+Los antecedentes se construyeron mediante una búsqueda bibliográfica reproducible, con el fin de actualizar la literatura sobre el problema y la solución propuesta, comparar los estudios con criterios comunes e identificar una brecha sustentada en la evidencia. La sección describe cómo se buscaron y seleccionaron los estudios, los compara en una matriz, los sintetiza críticamente por líneas de investigación y formula la brecha que la propuesta busca cubrir.
+
+%..............................................................................
+\subsection{Estrategia de búsqueda}
+\label{subsec:estrategia}
+
+\subsubsection{Bases de datos y periodo}
+
+La búsqueda se realizó en cuatro bases de datos académicas: Scopus, Web of Science (colección principal), IEEE Xplore y SpringerLink. Las tres primeras se consultaron mediante el acceso institucional de la Universidad Nacional de Ingeniería; SpringerLink permite buscar y exportar resultados sin suscripción. Se eligieron por cubrir, en conjunto, las principales revistas y conferencias de ciencias de la computación, sistemas de información y comercio electrónico.
+
+Las búsquedas se ejecutaron los días 23 y 24 de septiembre de 2026 y se limitaron a publicaciones de 2021 a 2026. Este periodo cubre la consolidación de la generación aumentada por recuperación (Lewis et al., 2020) y la difusión de los modelos de lenguaje conversacionales a partir de 2022, que son la base tecnológica de la propuesta, y corresponde a una ventana de cinco años.
+
+\subsubsection{Consultas}
+
+Se formularon seis consultas, una por cada línea de investigación relacionada con el problema o con la solución. Cada consulta combina, mediante operadores booleanos, bloques de conceptos con sus sinónimos en inglés; se emplearon comillas para las frases exactas y el truncamiento (*) para cubrir variantes de una misma palabra. La Tabla~\ref{tab:consultas} presenta las cadenas en la sintaxis de Scopus; en las demás bases se conservaron los mismos bloques de conceptos y se ajustó la sintaxis a los operadores y límites de cada una.
+
+\begingroup
+\setstretch{1.0}\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{1.1cm}
+                  |>{\raggedright\arraybackslash}p{3.2cm}
+                  |>{\raggedright\arraybackslash}p{9.1cm}|}
+\caption{Consultas de búsqueda por línea de investigación (sintaxis de Scopus).}
+\label{tab:consultas}\\
+\hline
+\rowcolor{encabezado}
+\textbf{ID} & \textbf{Línea de investigación} & \textbf{Cadena de búsqueda}\\
+\hline
+\endfirsthead
+\caption[]{Consultas de búsqueda por línea de investigación (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{ID} & \textbf{Línea de investigación} & \textbf{Cadena de búsqueda}\\
+\hline
+\endhead
+\hline
+\endfoot
+Q1 & L1. Recomendación conversacional multimodal &
+\footnotesize\texttt{TITLE-ABS-KEY ( ( \textquotedbl{}conversational recommend*\textquotedbl{} OR \textquotedbl{}interactive recommend*\textquotedbl{} OR \textquotedbl{}dialog-based recommend*\textquotedbl{} OR \textquotedbl{}conversational shopping\textquotedbl{} ) AND ( multimodal OR \textquotedbl{}multi-modal\textquotedbl{} OR visual OR image* ) )}\\ \hline
+Q2 & L2. Visión por computador y multimodalidad en comercio electrónico &
+\footnotesize\texttt{TITLE-ABS-KEY ( ( multimodal OR \textquotedbl{}multi-modal\textquotedbl{} OR \textquotedbl{}vision-language\textquotedbl{} OR \textquotedbl{}computer vision\textquotedbl{} OR \textquotedbl{}visual search\textquotedbl{} ) AND ( \textquotedbl{}product recommend*\textquotedbl{} OR \textquotedbl{}product retrieval\textquotedbl{} OR \textquotedbl{}product search\textquotedbl{} ) AND ( \textquotedbl{}e-commerce\textquotedbl{} OR ecommerce OR retail OR fashion ) )}\\ \hline
+Q3 & L3. Asistentes conversacionales basados en RAG &
+\footnotesize\texttt{TITLE-ABS-KEY ( ( \textquotedbl{}retrieval-augmented generation\textquotedbl{} OR \textquotedbl{}retrieval augmented generation\textquotedbl{} ) AND ( chatbot* OR \textquotedbl{}virtual assistant*\textquotedbl{} OR \textquotedbl{}conversational agent*\textquotedbl{} OR \textquotedbl{}shopping assistant*\textquotedbl{} ) AND ( \textquotedbl{}e-commerce\textquotedbl{} OR ecommerce OR \textquotedbl{}customer service\textquotedbl{} OR \textquotedbl{}customer support\textquotedbl{} OR retail ) )}\\ \hline
+Q4b & L4. Adopción de chatbots e IA generativa en micro y pequeñas empresas &
+\footnotesize\texttt{TITLE-ABS-KEY ( ( chatbot* OR \textquotedbl{}conversational agent*\textquotedbl{} OR \textquotedbl{}virtual assistant*\textquotedbl{} OR \textquotedbl{}generative AI\textquotedbl{} OR \textquotedbl{}generative artificial intelligence\textquotedbl{} OR \textquotedbl{}large language model*\textquotedbl{} OR ChatGPT ) AND ( SMEs OR SME OR MSME* OR \textquotedbl{}small business*\textquotedbl{} OR \textquotedbl{}small and medium-sized enterprise*\textquotedbl{} OR microenterprise* OR \textquotedbl{}micro-enterprise*\textquotedbl{} ) AND ( adoption OR acceptance OR UTAUT OR \textquotedbl{}intention to use\textquotedbl{} ) )}\\ \hline
+Q5b & L5. Plataformas sin código para crear agentes conversacionales &
+\footnotesize\texttt{TITLE-ABS-KEY ( ( \textquotedbl{}no-code\textquotedbl{} OR \textquotedbl{}no code\textquotedbl{} OR \textquotedbl{}low-code\textquotedbl{} OR \textquotedbl{}low code\textquotedbl{} OR \textquotedbl{}end-user development\textquotedbl{} OR \textquotedbl{}chatbot builder*\textquotedbl{} OR \textquotedbl{}bot builder*\textquotedbl{} ) AND ( chatbot* OR \textquotedbl{}conversational agent*\textquotedbl{} OR \textquotedbl{}virtual assistant*\textquotedbl{} OR \textquotedbl{}large language model*\textquotedbl{} ) )}\\ \hline
+Q6 & L6. Comercio social y conversacional en pequeños negocios &
+\footnotesize\texttt{TITLE-ABS-KEY ( ( \textquotedbl{}social commerce\textquotedbl{} OR \textquotedbl{}conversational commerce\textquotedbl{} OR WhatsApp OR Instagram ) AND ( chatbot* OR \textquotedbl{}conversational agent*\textquotedbl{} OR \textquotedbl{}artificial intelligence\textquotedbl{} ) AND ( SMEs OR SME OR MSME* OR \textquotedbl{}small business*\textquotedbl{} OR entrepreneur* OR microenterprise* ) )}\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{A todas las cadenas se añadió el filtro de años \texttt{AND PUBYEAR > 2020} \texttt{AND PUBYEAR < 2027}. La búsqueda se aplicó al título, el resumen y las palabras clave.}{Elaboración propia.}
+
+Las líneas L5 y L6 se incluyeron para cubrir, respectivamente, la personalización sin código que plantea el segundo objetivo específico y el contexto de venta por redes sociales en el que se sitúa el problema.
+
+\subsubsection{Reformulación de dos consultas}
+
+Las versiones iniciales de las consultas de las líneas L4 y L5 resultaron demasiado amplias. La consulta Q4 original, que aceptaba el término ``inteligencia artificial'' en general, devolvió 2\,021 registros tras filtros en las cuatro bases, en su mayoría referidos a usos de la inteligencia artificial ajenos a la atención al cliente, como la gestión de cadenas de suministro, las finanzas o la ciberseguridad de las pequeñas empresas; entre los registros con resumen, solo alrededor del 15\% mencionaba chatbots o inteligencia artificial generativa. La consulta Q5 original devolvió 857 registros, porque el término \textit{chatbot platform} recuperaba cualquier chatbot aplicado, aunque no tuviera relación con el desarrollo sin código. Ambas se reformularon antes de revisar los resultados: Q4b exige un término referido a chatbots o a inteligencia artificial generativa, y Q5b elimina \textit{chatbot platform} y exige un término de desarrollo sin código o de bajo código. Las consultas originales y sus resultados se conservan en el registro de búsqueda, pero sus registros no pasaron a la depuración.
+
+\subsubsection{Registro de la búsqueda}
+
+Cada búsqueda se registró con su fecha, la cadena exacta, los filtros aplicados, el número de resultados antes y después de los filtros y el número de registros exportados. Los filtros fueron: periodo 2021--2026; tipo de documento artículo de revista, artículo de conferencia o revisión; idioma inglés o español; y, en SpringerLink, que busca en el texto completo, la disciplina Ciencias de la Computación. La Tabla~\ref{tab:resultados_busqueda} resume los resultados por base y consulta.
+
+\begin{table}[!htb]
+\centering
+\caption{Resultados de la búsqueda por base de datos y consulta.}
+\label{tab:resultados_busqueda}
+\setstretch{1.0}\small
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\rowcolor{encabezado}
+\textbf{Consulta} & \textbf{Scopus} & \textbf{Web of Science} & \textbf{IEEE Xplore} & \textbf{SpringerLink} & \textbf{Total}\\
+\hline
+Q1 & 82 / 59 & 26 / 18 & 12 / 10 & 236 / 83 & 356 / 170\\
+Q2 & 161 / 142 & 28 / 28 & 54 / 45 & 338 / 108 & 581 / 323\\
+Q3 & 72 / 64 & 5 / 5 & 74 / 68 & 354 / 104 & 505 / 241\\
+Q4b & 197 / 140 & 78 / 78 & 47 / 40 & 1\,156 / 174 & 1\,478 / 432\\
+Q5b & 381 / 330 & 93 / 91 & 70 / 50 & 676 / 182 & 1\,220 / 653\\
+Q6 & 23 / 17 & 3 / 3 & 4 / 4 & 448 / 25 & 478 / 49\\
+\hline
+\textbf{Total} & \textbf{916 / 752} & \textbf{233 / 223} & \textbf{261 / 217} & \textbf{3\,208 / 676} & \textbf{4\,618 / 1\,868}\\
+\hline
+\end{tabular}
+\notafig{Cada celda indica los resultados brutos / los resultados tras aplicar los filtros. No se incluyen las consultas Q4 y Q5 originales, reemplazadas por Q4b y Q5b.}{Elaboración propia.}
+\end{table}
+
+
+
+%..............................................................................
+\subsection{Criterios de selección}
+\label{subsec:criterios_seleccion}
+
+Los criterios de inclusión y de exclusión se definieron antes de revisar los resultados y se aplicaron de manera uniforme a todos los registros. Se presentan en la Tabla~\ref{tab:criterios_seleccion}.
+
+\begingroup
+\setstretch{1.0}\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{1.35cm}
+                  |>{\raggedright\arraybackslash}p{6.65cm}
+                  |>{\raggedright\arraybackslash}p{5.4cm}|}
+\caption{Criterios de inclusión y exclusión.}
+\label{tab:criterios_seleccion}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Código} & \textbf{Criterio} & \textbf{Justificación}\\
+\hline
+\endfirsthead
+\caption[]{Criterios de inclusión y exclusión (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Código} & \textbf{Criterio} & \textbf{Justificación}\\
+\hline
+\endhead
+\hline
+\endfoot
+\multicolumn{3}{|l|}{\cellcolor{general}\textbf{Criterios de inclusión}}\\ \hline
+IC1 & Artículo de revista revisada por pares, artículo de conferencia revisado por pares, revisión sistemática o tesis de grado o posgrado. & Asegura la calidad de las fuentes; las tesis se admiten por el detalle metodológico que ofrecen y para cubrir el contexto nacional.\\ \hline
+IC2 & Publicado entre 2021 y 2026. & Periodo de consolidación de RAG y de los modelos de lenguaje conversacionales.\\ \hline
+IC3 & Escrito en inglés o en español. & Idiomas que el investigador puede evaluar con rigor.\\ \hline
+IC4 & Relación directa con el problema (atención al cliente o venta conversacional; micro y pequeñas empresas) o con la solución (agentes conversacionales, recomendación conversacional, multimodalidad en comercio, RAG, personalización sin código). & Evita incluir trabajos que solo comparten palabras clave.\\ \hline
+IC5 & Texto completo accesible y metadatos verificables (DOI o identificador persistente). & Permite extraer los datos de la comparación y verificar la referencia.\\ \hline
+\multicolumn{3}{|l|}{\cellcolor{general}\textbf{Criterios de exclusión}}\\ \hline
+EC1 & El tema se menciona solo de manera lateral. & Mantiene la relación directa exigida por IC4.\\ \hline
+EC2 & Duplicado o versión no definitiva (preprint con versión publicada, resumen extendido, póster). & Se conserva la versión publicada.\\ \hline
+EC3 & Información metodológica insuficiente (sin datos, método o métricas identificables), como actas de congresos, presentaciones de talleres o pósteres. & Impide la comparación con criterios comunes.\\ \hline
+EC4 & Fuente no científica (blog, nota de prensa, informe comercial). & Se exige literatura revisada por pares.\\ \hline
+EC5 & Dominio sin transferencia al comercio o a la atención al cliente (por ejemplo, salud, educación, banca o gestión interna), salvo que el componente estudiado sea directamente reutilizable. & Mantiene el foco en el problema de la tesis.\\ \hline
+EC6 & Sin acceso al texto completo tras intentar la biblioteca, el repositorio y el autor. & Contraparte de IC5; se registra por transparencia.\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{IC = criterio de inclusión; EC = criterio de exclusión.}{Elaboración propia.}
+
+%..............................................................................
+\subsection{Depuración y selección de los estudios}
+\label{subsec:depuracion}
+
+La selección se realizó en cinco etapas sucesivas: identificación, depuración, revisión de título y resumen, revisión del texto completo e inclusión. La razón de cada exclusión se registró con el código del criterio correspondiente, de modo que cada decisión puede verificarse. La Tabla~\ref{tab:depuracion} resume el número de registros en cada etapa.
+
+\begin{table}[!htb]
+\centering
+\caption{Registros en cada etapa de la depuración.}
+\label{tab:depuracion}
+\setstretch{1.0}\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{2.8cm}|>{\raggedright\arraybackslash}p{7.6cm}|r|}
+\hline
+\rowcolor{encabezado}
+\textbf{Etapa} & \textbf{Detalle} & \textbf{N.º}\\
+\hline
+Identificación & Registros exportados de las cuatro bases de datos & 1\,828\\
+ & Estudios identificados en una búsqueda exploratoria previa & 10\\
+\hline
+Depuración & Duplicados eliminados (mismo DOI o mismo título) & $-$367\\
+\hline
+Revisión de título y resumen & Registros revisados & 1\,471\\
+ & Excluidos por EC1 (tema lateral) & $-$1\,051\\
+ & Excluidos por EC5 (dominio sin transferencia) & $-$200\\
+ & Excluidos por EC3 (información metodológica insuficiente) & $-$22\\
+\hline
+Revisión del texto completo & Estudios elegibles & 198\\
+ & Seleccionados para la lectura del texto completo & 25\\
+ & Excluidos por EC6 (sin acceso al texto completo) & $-$1\\
+\hline
+Inclusión & Estudios incluidos & 24\\
+\hline
+\end{tabular}
+\notafig{EC = criterio de exclusión.}{Elaboración propia.}
+\end{table}
+
+\subsubsection{Identificación y depuración}
+
+Las cuatro bases de datos aportaron 1\,828 registros exportados, a los que se sumaron 10 estudios identificados en una búsqueda exploratoria previa. Los registros se unificaron y se eliminaron los duplicados, identificados por coincidencia del DOI o, cuando este faltaba, del título normalizado; cuando un mismo estudio aparecía en varias bases, se conservó un solo registro. De este modo se eliminaron 367 duplicados, entre ellos dos estudios de la búsqueda exploratoria que también aparecieron en las búsquedas (Balachandran y Masum, 2025a; Fan et al., 2023), y quedaron 1\,471 registros únicos.
+
+\subsubsection{Revisión de título y resumen}
+
+Los 1\,471 registros se revisaron por título y, cuando este no permitía decidir, por su resumen. Se excluyeron 1\,273 registros. El motivo más frecuente fue EC1 (1\,051 registros): muchos estudios contienen los términos de búsqueda pero tratan otros problemas, como la recomendación de contenidos audiovisuales, la seguridad de los modelos de lenguaje o la adopción de inteligencia artificial en procesos internos. El segundo motivo fue EC5 (200 registros), que agrupa chatbots y asistentes aplicados a salud, educación, banca o gestión interna, cuyos requisitos difieren de los de la atención comercial. Por último, 22 registros se excluyeron por EC3, principalmente actas de congresos y presentaciones de talleres sin método identificable. Superaron esta etapa 198 estudios, distribuidos en las seis líneas de investigación.
+
+\subsubsection{Revisión del texto completo}
+
+Se seleccionaron para la lectura completa los estudios que cumplían dos condiciones: abordar al menos dos componentes de la propuesta (por ejemplo, conversación y comercio, multimodalidad y recuperación, o chatbots y micro o pequeñas empresas) y situarse en un contexto comercial o de pequeños negocios. Además, se procuró que cada una de las seis líneas de investigación quedara representada por al menos un estudio. Los demás estudios elegibles se conservan en el registro de depuración. Esta selección es una limitación de la revisión, como también lo es que la búsqueda no siguiera un protocolo formal de revisión sistemática como PRISMA 2020 (Page et al., 2021): los antecedentes reúnen la literatura más cercana a la propuesta, pero no todos los estudios elegibles.
+
+De los 25 estudios seleccionados, uno se excluyó por EC6, porque su texto completo no estaba disponible en acceso abierto ni mediante el acceso institucional. Los 24 restantes se evaluaron con su texto completo, se les aplicaron nuevamente los criterios de inclusión y exclusión, y de cada uno se registraron los datos necesarios para la matriz de comparación. Todos cumplieron los criterios y se incluyeron en los antecedentes: seis de la línea L1, siete de L2, cuatro de L3, dos de L4, cuatro de L5 y uno de L6. Los 24 estudios se comparan en la matriz de la sección~\ref{subsec:matriz_comparacion} y se analizan en la síntesis de la sección~\ref{subsec:sintesis}.
+
+%..............................................................................
+\subsection{Matriz de comparación de trabajos relacionados}
+\label{subsec:matriz_comparacion}
+
+Los 24 estudios incluidos se compararon mediante criterios comunes, adaptados de la matriz empleada en la revisión sistemática de Li et al. (2025) sobre aplicaciones de modelos multimodales de gran escala en dominios específicos. Esa matriz compara los estudios por dominio, modelo de lenguaje, modalidad, técnica de adaptación y disponibilidad del código. Se realizaron dos ajustes: el criterio ``modelo de lenguaje'' se generalizó a ``modelo o técnica principal'', para incluir estudios que no emplean modelos de lenguaje de gran escala, y se agregaron los criterios ``datos o muestra'' y ``resultados'', necesarios para comparar el contexto y el desempeño de cada estudio. En los estudios de adopción o de comportamiento del consumidor y en las revisiones de la literatura, que no proponen una solución técnica, los criterios que no corresponden se registran como ``No aplica''. La Tabla~\ref{tab:matriz_comparacion} presenta la comparación; la última fila sitúa la propuesta frente a los estudios revisados.
+
+\afterpage{%
+\begin{landscape}
+\begingroup
+\setstretch{1.0}\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\extrarowheight}{1.5pt}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.6cm}
+                  |>{\raggedright\arraybackslash}p{3.1cm}
+                  |>{\raggedright\arraybackslash}p{3.4cm}
+                  |>{\raggedright\arraybackslash}p{1.5cm}
+                  |>{\raggedright\arraybackslash}p{1.9cm}
+                  |>{\raggedright\arraybackslash}p{2.7cm}
+                  |>{\raggedright\arraybackslash}p{4.6cm}
+                  |>{\raggedright\arraybackslash}p{1.5cm}|}
+\caption{Matriz de comparación de trabajos relacionados.}
+\label{tab:matriz_comparacion}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Estudio} & \textbf{Dominio y contexto} & \textbf{Modelo o técnica principal} & \textbf{Modalidad} & \textbf{Adaptación} & \textbf{Datos / muestra} & \textbf{Resultados} & \textbf{Código}\\
+\hline
+\endfirsthead
+\caption[]{Matriz de comparación de trabajos relacionados (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Estudio} & \textbf{Dominio y contexto} & \textbf{Modelo o técnica principal} & \textbf{Modalidad} & \textbf{Adaptación} & \textbf{Datos / muestra} & \textbf{Resultados} & \textbf{Código}\\
+\hline
+\endhead
+\hline
+\endfoot
+\multicolumn{8}{|l|}{\cellcolor{general}\textbf{L1. Recomendación conversacional multimodal}}\\*\noalign{\hrule height\arrayrulewidth}
+Fan et al. (2023) \newline UaMC & Recomendación conversacional de películas. & Grafo de conocimiento multimodal (ResNet-50, Sentence-BERT) y DialoGPT. & Texto e imagen & Fine-tuning y \textit{prompts} & ReDial (10\,006 conv.) e INSPIRED. & Recall@50 = 0.452; supera a ChatGPT con LangChain (Recall@20: 0.254 frente a 0.015). & No reportado\\ \hline
+Liu et al. (2023) \newline U-NEED & Preventa real en comercio electrónico chino (5 categorías). & Conjunto de datos y líneas base (BERT, GPT-2). & Texto & Fine-tuning & 7\,698 diálogos anotados. & F1 máx. = 0.798; el desempeño varía por categoría. & Sí\\ \hline
+Wu (2024) \newline Tesis doctoral & Recomendación interactiva de moda con críticas del usuario. & POMDP y aprendizaje por refuerzo (4 modelos). & Texto e imagen & No aplica & Shoes y Fashion IQ; usuarios simulados. & Mejoras significativas; MMRAN +17--28\% al 5.º turno. & Sí\\ \hline
+Guo et al. (2026) \newline VOGUE & Moda; diálogos reales comprador--asistente. & MLLM comerciales frente a asistentes humanos. & Texto e imagen & \textit{Zero-shot} & 60 diálogos; 36 artículos. & Correlación con el comprador: 0.636 (humanos) frente a 0.083 (GPT-5-mini). & Sí\\ \hline
+Jeon et al. (2025) \newline LaViC & Belleza, moda y hogar. & LLaVA-v1.6 con imágenes condensadas. & Texto e imagen & Autodestilación y LoRA & 19\,000 conv. de Reddit. & HR@1 hasta +54.2\%; las imágenes sin tratar degradan el modelo. & Sí\\ \hline
+Su et al. (2024) \newline SeMANTIC & Moda con pocos datos de entrenamiento. & Codificador del estado del diálogo. & Texto e imagen & Semisuper\-visado & MMD; 5\% anotado. & NDCG@5 = 75.87; supera a una base entrenada con todos los datos. & Sí\\ \hline
+\multicolumn{8}{|l|}{\cellcolor{general}\textbf{L2. Visión por computador y multimodalidad en comercio electrónico}}\\*\noalign{\hrule height\arrayrulewidth}
+Balachandran y Masum (2025a) \newline BiLens & Búsqueda por imagen en comercio electrónico de moda. & Florence-2, BERT y ViT con fusión temprana. & Texto e imagen & Sin adaptación & 1\,000 imágenes (Amazon); Myntra. & Precisión = 0.81; la fusión supera a los enfoques unimodales. & No reportado\\ \hline
+Liu y She (2024) & Predicción de ventas con imágenes de producto. & ResNet-101, atención y BiLSTM. & Imagen y ventas & Supervisado & 6 conjuntos públicos. & MAE = 0.065; R\textsuperscript{2} y RMSE peores que algunas bases. & No reportado\\ \hline
+Balachandran y Masum (2025b) \newline VisioRAG & Búsqueda visual en comercio electrónico. & ViT, Florence-2, Gemini con RAG y FAISS. & Texto e imagen & Fine-tuning (ViT) y RAG & 1\,000 imágenes (Amazon). & Precision@5 = 0.93 con RAG; Recall@5 baja de 0.23 a 0.17. & No reportado\\ \hline
+Jadav (2025) & Búsqueda de productos e ingesta del catálogo. & BLIP, Sentence Transformers, Pinecone y OPT-350M. & Texto e imagen & RAG & 50 productos; 12 usuarios. & Top-1 = 86\%; latencia media de 1.9 s. & Sin enlace\\ \hline
+Vy et al. (2025) & Búsqueda conversacional de moda (Vietnam). & Predictor de atributos y recuperador multimodal (Qwen2-VL, CLIP). & Texto e imagen & LoRA & Cerca de 1\,300 productos. & MRR = 0.663; éxito en cinco turnos o menos: 65\%. & Anunciado\\ \hline
+Shirkhani et al. (2023) \newline Revisión & Recomendación de moda basada en imágenes. & Revisión narrativa. & Imagen y texto & No aplica & 144 referencias. & Brecha entre fotos de usuarios y de tiendas. & No aplica\\ \hline
+De la Torre Ganoza y Reyes Herrera (2023) \newline Tesis & Reconocimiento de productos en 	extit{retail} (Perú). & Revisión sistemática. & Imagen & No aplica & 20 artículos. & El reconocimiento depende del ángulo, la luz y el ruido. & No aplica\\ \hline
+\multicolumn{8}{|l|}{\cellcolor{general}\textbf{L3. Asistentes conversacionales basados en RAG}}\\*\noalign{\hrule height\arrayrulewidth}
+Yang et al. (2025) \newline RAGVA & Atención al cliente de Transurban (Australia). & LLM con RAG y filtros de seguridad. & Texto & RAG & Documentos; grupo focal de 9. & Guía en 3 pasos y 8 desafíos; sin métricas cuantitativas. & No\\ \hline
+Xie et al. (2026) & Pequeñas empresas; tienda deportiva (Australia). & Plataforma RAG multiinquilino sin código. & Texto & RAG & 250 consultas y 250 ataques. & Detección de ataques de 1\% a 100\% (F1 = 99.8). & Sí\\ \hline
+Huynh et al. (2025) & Restaurante (Vietnam). & LLaMA 3.2-1B con recuperación híbrida. & Texto & Fine-tuning y RAG & 8\,601 pares de pregunta y respuesta. & Fidelidad de 0.672 a 0.737; sin prueba con usuarios. & No reportado\\ \hline
+Xie (2026) & Consumidores de Taobao (China). & Encuesta; SEM-ANN-NCA. & No aplica & No aplica & 360 usuarios. & Experiencia y personalización influyen en satisfacción y recompra. & No aplica\\ \hline
+\multicolumn{8}{|l|}{\cellcolor{general}\textbf{L4. Adopción de chatbots e inteligencia artificial en micro y pequeñas empresas}}\\*\noalign{\hrule height\arrayrulewidth}
+Lupiyoadi et al. (2025) & MIPYME y \textit{startups} (Indonesia). & UTAUT e inteligencia percibida; PLS-SEM. & No aplica & No aplica & 322 encuestados. & En MIPYME influyen desempeño, condiciones facilitadoras e inteligencia percibida. & No aplica\\ \hline
+Rizomyliotis et al. (2022) & Pequeñas empresas familiares (Reino Unido). & Ecuaciones estructurales. & Texto & No aplica & 408 clientes. & R\textsuperscript{2} = 0.869 (experiencia) y 0.742 (satisfacción). & No aplica\\ \hline
+\multicolumn{8}{|l|}{\cellcolor{general}\textbf{L5. Plataformas sin código para crear agentes conversacionales}}\\*\noalign{\hrule height\arrayrulewidth}
+Salim et al. (2025) \newline QA Chatbot Builder & Chatbots de preguntas y respuestas. & Aplicación web: datos, fine-tuning, RAG y despliegue. & Texto & Fine-tuning y RAG & Ejemplo ilustrativo. & Sin evaluación cuantitativa. & Sí\\ \hline
+Vu et al. (2026) & Plataforma híbrida de propósito general. & Árbol de decisión y LLM. & Texto & \textit{Prompts} & 44 autores; 30 usuarios. & SUS = 79.7; 92\% de tareas completadas. & No reportado\\ \hline
+Quiles et al. (2026) \newline Bot-Craft & Chatbots orientados a tareas. & Bajo código con asistente GPT-4o-mini. & Texto & \textit{Prompts} & 7 participantes técnicos. & SUS = 83.57; exactitud del código de 75\% a 43\%. & Sí\\ \hline
+Conrardy et al. (2026) & Personalización de agentes. & Canal de bajo código (BESSER). & Texto & \textit{Prompts} & 8 participantes. & SUS = 92.50 (técnicos) y 78.75 (no técnicos). & Sí\\ \hline
+\multicolumn{8}{|l|}{\cellcolor{general}\textbf{L6. Comercio social y conversacional en pequeños negocios}}\\*\noalign{\hrule height\arrayrulewidth}
+Malvin et al. (2022) & Microempresa de frutas por WhatsApp (Indonesia). & TF-IDF y SVM con respuestas fijas. & Texto & Supervisado & 640 mensajes reales. & Exactitud = 87.81\%; respuesta de 18.55 min a 0.8 s. & No reportado\\ \hline
+\rowcolor{general}
+\textbf{Propuesta} & Preventa de microemprendimientos peruanos en redes sociales. & LLM con RAG sobre el catálogo, visión por computador y módulo sin código. & Texto e imagen & RAG, sin fine-tuning & Consultas reales (Lima); expertos; microemprendedores. & Se evaluarán escenarios de calidad, SUS y V de Aiken. & Diseño\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{HR@1 = tasa de acierto en la primera posición; LoRA = adaptación de bajo rango; MAE = error absoluto medio; MLLM = modelo multimodal de lenguaje de gran escala; MRR = rango recíproco medio; POMDP = proceso de decisión de Markov parcialmente observable; RAG = generación aumentada por recuperación; SUS = escala de usabilidad del sistema; SVM = máquina de vectores de soporte; ViT = Vision Transformer. Los valores se tomaron del texto completo de cada estudio; en BiLens se consignan los reportados en el resumen del artículo.}{Elaboración propia, con criterios adaptados de Li et al. (2025).}
+\end{landscape}}
+
+%..............................................................................
+\subsection{Síntesis crítica por líneas de investigación}
+\label{subsec:sintesis}
+
+\subsubsection{L1. Recomendación conversacional multimodal}
+
+Los estudios de esta línea coinciden en dos puntos: la preferencia del comprador se construye a lo largo de la conversación, y la información visual mejora la recomendación. Fan et al. (2023) lo muestran con UaMC, cuyo desempeño cae al eliminar las imágenes de su grafo de conocimiento y que supera ampliamente a ChatGPT conectado a una base local mediante LangChain; un modelo general, sin una recuperación y una representación adecuadas del catálogo, no basta para recomendar en un dominio específico. Wu (2024) formula el mismo problema como un proceso de decisión de Markov parcialmente observable, en el que el sistema solo conoce de forma incompleta lo que busca el usuario, y sus cuatro modelos de aprendizaje por refuerzo superan a las líneas base en conjuntos de moda.
+
+Tres estudios recientes precisan en qué condiciones los modelos multimodales de gran escala pueden asumir esta tarea. Jeon et al. (2025) muestran que entregar las imágenes a un modelo de visión y lenguaje sin un tratamiento específico empeora la recomendación, y que condensarlas en pocos \textit{embeddings} la mejora con claridad. Guo et al. (2026) encuentran que los modelos multimodales comerciales, usados sin adaptación, apenas reproducen las calificaciones que el comprador asigna a los productos (correlación de 0.083, frente a 0.636 de los asistentes humanos) y no generalizan la preferencia más allá de los artículos mencionados. Su et al. (2024), por su parte, obtienen buenos resultados anotando el estado del diálogo, es decir, los atributos que pidió el comprador, en solo el 5\% de las conversaciones.
+
+Estos resultados indican que un modelo multimodal general, usado tal cual, no basta para recomendar productos: necesita una representación explícita de lo que el comprador ha pedido y un tratamiento adecuado de las imágenes. Para una solución que no contempla entrenar modelos, ello orienta el diseño hacia el registro de las preferencias expresadas en la conversación y hacia la conversión de las imágenes en atributos o descripciones antes de consultar el catálogo.
+
+Esta evidencia, sin embargo, proviene de condiciones distintas a las del comercio conversacional informal. UaMC usa conversaciones sobre películas y pósteres oficiales; los modelos de Wu (2024) se evalúan con usuarios simulados, cuyo realismo el propio autor señala como un desafío; y VOGUE y LaViC emplean conversaciones reales, pero con imágenes del catálogo de Amazon y no con las que envía el comprador. Liu et al. (2023) documentan esa distancia y construyen U-NEED con diálogos reales de preventa; su hallazgo principal es que los desafíos varían según la categoría de producto, pero el conjunto es solo textual y no permite estudiar las consultas con imagen.
+
+\subsubsection{L2. Visión por computador y multimodalidad en comercio electrónico}
+
+Balachandran y Masum (2025a) aportan la evidencia más directa a favor de combinar información visual y textual en la búsqueda de productos: BiLens describe con texto la imagen de consulta, fusiona esa descripción con los rasgos visuales y supera de forma significativa a los enfoques de una sola modalidad, con modelos preentrenados y sin ajuste, lo que conviene a una solución de bajo costo; su limitación es que solo usa imágenes de alta resolución. En VisioRAG, los mismos autores (Balachandran y Masum, 2025b) añaden RAG para refinar la descripción y elevan la precisión, aunque a costa de recuperar menos productos relevantes. Jadav (2025) aplica una idea similar a la incorporación automática del catálogo, pero con consultas solo textuales y un prototipo de 50 productos. Vy et al. (2025) llevan la multimodalidad a la conversación, pues el comprador parte de una imagen de referencia y la refina en varios turnos, aunque solo con ropa de mujer de una tienda y con parte de la retroalimentación generada de forma sintética. Ninguno de estos trabajos publica su código.
+
+Todos estos trabajos usan imágenes de catálogo, y esa limitación importa. Shirkhani et al. (2023) señalan la amplia diferencia entre las fotografías que toman los usuarios y las imágenes profesionales de las tiendas, y De la Torre Ganoza y Reyes Herrera (2023) concluyen, en el contexto nacional, que el reconocimiento de productos depende del ángulo de la toma, del entrenamiento del modelo y de las condiciones de luz y ruido. Ambas observaciones describen bien las fotografías que intercambian compradores y microemprendedores. Liu y She (2024), por último, usan rasgos visuales para predecir ventas, pero su evidencia es débil: no describen el origen de los datos de ventas y su modelo es inferior a varias líneas base en R\textsuperscript{2} y RMSE, por lo que aquí se toma solo como indicio del valor de los rasgos visuales.
+
+\subsubsection{L3. Asistentes conversacionales basados en RAG}
+
+Yang et al. (2025) documentan el reemplazo de un asistente basado en reglas por uno basado en RAG en la empresa Transurban y proponen una guía de ingeniería con ocho desafíos. Tres de ellos se relacionan con esta propuesta: el manejo de datos multimodales, que resuelven convirtiendo las imágenes a texto; la actualización del sistema cuando cambian los modelos; y la falta de métricas de evaluación. El estudio no reporta métricas cuantitativas y se sitúa en una gran empresa con equipo de ingeniería propio.
+
+Dos estudios llevan este tipo de asistente a pequeños negocios. Xie et al. (2026) presentan una plataforma de código abierto en la que pequeñas empresas despliegan, sin código, chatbots RAG sobre sus propios documentos, con equipos de bajo costo, datos aislados por negocio y defensas contra la inyección de instrucciones que detectaron todos los ataques de prueba. Huynh et al. (2025) desarrollan un chatbot para un restaurante con un modelo de lenguaje pequeño, ajustado y cuantizado para ejecutarse en equipos modestos sin una pérdida apreciable de fidelidad.
+
+Ninguno de los dos evalúa el sistema con clientes reales ni procesa imágenes, y la solución de Huynh et al. (2025) exige ajustar el modelo para cada negocio, algo que un microemprendimiento no puede hacer por su cuenta. Xie et al. (2026) destacan además un requisito que los demás estudios no abordan: cuando un servicio atiende a varios negocios, debe proteger los datos de cada uno y los de sus clientes, lo que en el Perú se enmarca en la Ley N.º 29733, de Protección de Datos Personales (Congreso de la República del Perú, 2011).
+
+Desde la perspectiva del comprador, Xie (2026) encuentra, con 360 usuarios del asistente de compras de Taobao, que la experiencia de uso y la personalización influyen en la satisfacción y en la intención de recompra. Esto justifica que la calidad de la interacción sea un criterio de diseño, aunque la evidencia proviene de una gran plataforma.
+
+\subsubsection{L4. Adopción de chatbots e inteligencia artificial en micro y pequeñas empresas}
+
+Lupiyoadi et al. (2025) extienden el modelo UTAUT con la inteligencia percibida y lo contrastan con MIPYMEs y \textit{startups} de Indonesia. En las MIPYMEs, la intención de adoptar inteligencia artificial depende de la expectativa de desempeño, las condiciones facilitadoras y la inteligencia percibida, mientras que la expectativa de esfuerzo solo resulta significativa en las \textit{startups}. El estudio mide la adopción de la inteligencia artificial en general, pero indica que en los negocios más pequeños pesa más contar con recursos y soporte que la facilidad de uso por sí sola.
+
+Rizomyliotis et al. (2022) estudian a clientes de pequeñas empresas familiares del Reino Unido que atienden con chatbots textuales. La experiencia del cliente depende de factores funcionales (utilidad, resolución de problemas y personalización) y humanoides (presencia social, emociones y antropomorfismo) y determina su satisfacción, aunque ese efecto se atenúa en los clientes con un vínculo afectivo fuerte con el negocio. Para un microemprendimiento, esto sugiere que el agente debe resolver bien las consultas y adaptarse al trato del negocio, sin reemplazar por completo la atención del propietario. El estudio se limita a un solo país y a chatbots de solo texto.
+
+\subsubsection{L5. Plataformas sin código para crear agentes conversacionales}
+
+Los estudios de esta línea buscan que personas sin formación en programación puedan crear agentes conversacionales, y difieren en cuánto delegan en el modelo de lenguaje. Salim et al. (2025) integran en una aplicación web todo el ciclo de un chatbot de preguntas y respuestas, pero no evalúan su usabilidad ni los chatbots creados. Vu et al. (2026) combinan un árbol de decisión diseñado visualmente, que asegura pasos obligatorios como el consentimiento para el tratamiento de datos, con un modelo de lenguaje que atiende solo los turnos abiertos, y esta configuración híbrida completa más tareas que sus variantes puras. Quiles et al. (2026) generan la especificación del chatbot con un asistente basado en GPT-4o-mini, cuya exactitud cae a medida que las solicitudes se vuelven más largas, y Conrardy et al. (2026) generan automáticamente agentes adaptados al perfil de cada usuario final; los autores de este último advierten que sus participantes eran conocidos del supervisor del estudio.
+
+Las plataformas revisadas superan el valor de referencia de 68 puntos en la escala SUS en todos los casos en que se midió, pero la línea presenta tres límites. Primero, la usabilidad se evaluó con muestras pequeñas y, en su mayoría, con participantes de formación técnica; cuando se distinguió entre perfiles, quienes no tenían formación técnica otorgaron puntuaciones menores (Conrardy et al., 2026). Segundo, cuanto más se delega en el modelo de lenguaje la construcción del agente, menos confiable es el resultado en las solicitudes complejas (Quiles et al., 2026), lo que favorece configuraciones acotadas, como las de Vu et al. (2026). Tercero, todas las plataformas son textuales y de propósito general: ninguna incorpora el catálogo de un negocio ni el análisis de imágenes, que son centrales en la venta por redes sociales. La única que se dirige expresamente a pequeños negocios, la de Xie et al. (2026), comparte esta última limitación.
+
+\subsubsection{L6. Comercio social y conversacional en pequeños negocios}
+
+Malvin et al. (2022) presentan el único estudio revisado que se sitúa en una microempresa que vende por mensajería: un negocio de frutas de Indonesia, atendido por su dueña, cuyo chatbot de WhatsApp clasifica cada mensaje en una de ocho intenciones y responde con textos predefinidos. El estudio confirma que la demora en responder es un problema concreto de este tipo de venta y que buena parte de las consultas son preguntas recurrentes. Sus límites son los de los chatbots anteriores a los modelos de lenguaje de gran escala: el sistema solo entiende las palabras de sus datos de entrenamiento, falla ante abreviaturas, errores de tipeo o preguntas con varias intenciones, no procesa imágenes y obliga a cada negocio a etiquetar sus mensajes y redactar sus respuestas; además, su evaluación con usuarios no informa el tamaño de la muestra. La recuperación sobre el catálogo, el análisis de imágenes y la configuración sin código que propone esta investigación apuntan a estos límites.
+
+%..............................................................................
+\subsection{Brecha de investigación}
+\label{subsec:brecha}
+
+La comparación de los estudios revisados permite identificar la brecha que la propuesta busca cubrir. La Tabla~\ref{tab:brechas} la descompone según su tipo.
+
+\begingroup
+\setstretch{1.0}\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.3cm}
+                  |>{\raggedright\arraybackslash}p{6.3cm}
+                  |>{\raggedright\arraybackslash}p{5.0cm}|}
+\caption{Tipos de brecha identificados en los estudios revisados.}
+\label{tab:brechas}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Tipo} & \textbf{Evidencia} & \textbf{Cómo la aborda la propuesta}\\
+\hline
+\endfirsthead
+\caption[]{Tipos de brecha identificados (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Tipo} & \textbf{Evidencia} & \textbf{Cómo la aborda la propuesta}\\
+\hline
+\endhead
+\hline
+\endfoot
+Teórica &
+Los modelos de adopción explican la intención del negocio de adoptar inteligencia artificial en general (Lupiyoadi et al., 2025), y los de experiencia del cliente explican su satisfacción con el chatbot (Rizomyliotis et al., 2022; Xie, 2026); sin embargo, ambas perspectivas se han estudiado por separado, y ningún estudio revisado las vincula con las características de diseño de una herramienta sin código para microemprendimientos. &
+Traduce los factores de ambas perspectivas en requisitos e indicadores del diseño: las condiciones facilitadoras, como la guía y el soporte dentro de la herramienta, y la facilidad de configuración, por el lado del negocio, y la resolución de consultas y la personalización, por el lado del cliente.\\ \hline
+Tecnológica &
+Los estudios multimodales no son conversacionales (BiLens, VisioRAG, Jadav) o no analizan imágenes enviadas por el comprador (UaMC, Wu, LaViC, VOGUE, Vy et al.); el estudio con diálogos reales de preventa es solo textual (U-NEED); tanto los asistentes RAG para pequeños negocios (Xie et al., 2026; Huynh et al., 2025) como las plataformas sin código (L5) son solo textuales; y el único chatbot estudiado en una microempresa que vende por WhatsApp clasifica intenciones con respuestas predefinidas (Malvin et al., 2022). &
+Integra en un solo diseño, configurable sin código, la recuperación sobre el catálogo del negocio y el análisis de las imágenes que el cliente envía durante la conversación.\\ \hline
+Contextual &
+La evidencia proviene de grandes plataformas o empresas de China, Australia e Indonesia; del comercio electrónico de Amazon, Myntra, Reddit y Tiki; y de pequeños negocios del Reino Unido, Australia, Vietnam e Indonesia. El único estudio en una microempresa que vende por mensajería es de Indonesia y es anterior a los modelos de lenguaje de gran escala (Malvin et al., 2022); ninguno se sitúa en microemprendimientos latinoamericanos que venden por redes sociales. &
+Toma como población a microemprendimientos peruanos que venden por redes sociales y mensajería.\\ \hline
+Empírica &
+Las imágenes evaluadas son de alta calidad o de catálogo (BiLens, VisioRAG, UaMC, Wu, LaViC, Vy et al.), aunque las fotografías cotidianas difieren de ellas (Shirkhani et al., 2023; De la Torre Ganoza y Reyes Herrera, 2023). Además, los modelos multimodales generales, sin un tratamiento específico, no infieren adecuadamente la preferencia del comprador (Guo et al., 2026; Jeon et al., 2025). &
+Construye los escenarios de calidad con consultas reales de microemprendimientos, incluidas las fotografías que envían los compradores, y convierte las imágenes en atributos antes de consultar el catálogo.\\ \hline
+Metodológica &
+Evaluación sobre conjuntos de referencia, con usuarios simulados o con grupos focales, sin métricas de operación; menos de la mitad de los 19 estudios que proponen o evalúan una solución técnica publica su código (nueve), y ninguno de la línea L2; la usabilidad de las plataformas sin código se midió con muestras de 7 a 44 participantes, en su mayoría con formación técnica (Conrardy et al., 2026; Quiles et al., 2026); y algunos resultados no respaldan del todo la superioridad declarada (Liu y She, 2024; Balachandran y Masum, 2025b). &
+Define de antemano indicadores, fórmulas y criterios de validación (Tabla~\ref{tab:operacionalizacion}), y evalúa la usabilidad del módulo de personalización con microemprendedores, que son sus usuarios reales.\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{Las brechas se clasifican en teóricas, metodológicas, empíricas, tecnológicas y contextuales.}{Elaboración propia.}
+\vspace{8pt}
+
+En síntesis, la literatura muestra que combinar información visual y textual mejora la búsqueda y la recomendación de productos, que los asistentes basados en RAG pueden ofrecerse a pequeños negocios con recursos limitados y que las plataformas sin código permiten crear agentes con una usabilidad aceptable. Estos resultados, sin embargo, se obtienen por separado, con imágenes de catálogo y en contextos distintos al de los microemprendimientos que venden por redes sociales, donde la única experiencia documentada emplea respuestas fijas (Malvin et al., 2022). Esta investigación diseñará una plataforma que integra la recuperación sobre el catálogo del negocio, el análisis de las imágenes que envían los compradores y una configuración sin código, y evaluará su diseño con consultas reales de microemprendimientos peruanos.
+
+%==============================================================================
+%  CAPITULO II
+%==============================================================================
+\chapter{Marcos teórico y conceptual}
+
+Este capítulo presenta los conocimientos en los que se apoya la investigación. El marco teórico cubre tanto el dominio del problema como las técnicas con las que se propone resolverlo, y se organiza en siete temas: el comercio conversacional y la adopción tecnológica en microempresas; los sistemas de recomendación conversacional; el procesamiento del lenguaje natural y los modelos de lenguaje de gran escala; la generación aumentada por recuperación; la visión por computador; los modelos multimodales de visión y lenguaje; y los agentes conversacionales basados en inteligencia artificial generativa. Después se definen los principales conceptos empleados y se expone el marco metodológico.
+
+%------------------------------------------------------------------------------
+\section{Marco teórico}
+
+\subsection{El dominio del problema: comercio conversacional y microempresas}
+
+\subsubsection{Microempresas y comercio electrónico conversacional}
+
+En el Perú, una microempresa se define principalmente por su nivel de ventas anuales, que no debe superar las 150 unidades impositivas tributarias (Congreso de la República del Perú, 2013). Junto con las pequeñas y medianas empresas, las microempresas representan la gran mayoría de las unidades formales y concentran buena parte del empleo privado (Ministerio de la Producción, 2025). Tienen recursos humanos y financieros limitados, dependen mucho del propietario en la operación diaria y sus procesos están poco digitalizados (Business Empresarial, 2025; Malvin et al., 2022), rasgos que condicionan el tipo de tecnología que pueden adoptar (Lupiyoadi et al., 2025).
+
+El comercio electrónico (e-commerce) es la compraventa de bienes y servicios a través de medios digitales (Laudon y Traver, 2021). En su forma clásica se apoya en una tienda virtual con catálogo y carrito de compra, en la que el cliente navega, selecciona y paga por su cuenta. El comercio conversacional (conversational commerce o c-commerce), en cambio, construye la venta dentro de una conversación en aplicaciones de mensajería, con frecuencia mediada por chatbots (Sidlauskiene et al., 2023). Cuando la actividad comercial se apoya en las redes sociales se habla además de comercio social (social commerce) (Liang y Turban, 2011). En el comercio conversacional, el cliente pregunta, negocia, solicita imágenes adicionales y confirma su pedido mediante mensajes en lenguaje natural, y lo que desea se va precisando a lo largo del diálogo. En el Perú, la mayor parte del comercio digital de los pequeños emprendedores ocurre bajo esta modalidad y no en tiendas virtuales propias (Cámara Peruana de Comercio Electrónico, 2025). Esta forma de operar define los requisitos de cualquier solución que pretenda asistir a los microemprendimientos.
+
+\subsubsection{Adopción tecnológica: el modelo UTAUT}
+
+La adopción de una tecnología depende de su capacidad técnica y también de cómo la perciben sus usuarios potenciales. El marco más consolidado para explicarla es la teoría unificada de aceptación y uso de la tecnología (UTAUT), formulada por Venkatesh et al. (2003) a partir de la integración de ocho modelos previos. La UTAUT identifica cuatro constructos que determinan la intención de uso y el uso efectivo de una tecnología: la expectativa de desempeño, entendida como el grado en que el usuario cree que la herramienta mejorará su rendimiento; la expectativa de esfuerzo, es decir, la facilidad de uso percibida; la influencia social, que se refiere a la presión del entorno para utilizarla; y las condiciones facilitadoras, esto es, la disponibilidad de recursos y de soporte para emplearla. El modelo incorpora además variables moderadoras como la edad, el género y la experiencia (véase la Figura~\ref{fig:utaut}).
+
+\begin{figure}[htbp]
+\centering
+\caption{Modelo de la teoría unificada de aceptación y uso de la tecnología (UTAUT).}
+\label{fig:utaut}
+\includegraphics[width=0.85\textwidth]{figuras/utaut.jpg}
+\notafig{El modelo integra cuatro constructos determinantes de la intención de uso y del uso efectivo de la tecnología, moderados por el género, la edad, la experiencia y la voluntariedad de uso.}{Elaboración propia, adaptada de Venkatesh et al. (2003).}
+\end{figure}
+
+Diversas extensiones recientes han adaptado la UTAUT al contexto de la inteligencia artificial en micro, pequeñas y medianas empresas, e incorporan constructos como la \textit{inteligencia percibida}. En las MIPYMEs, la intención de adoptar inteligencia artificial depende de la expectativa de desempeño, de la inteligencia percibida y de las condiciones facilitadoras, que influyen además en el uso efectivo; la expectativa de esfuerzo, en cambio, solo resulta significativa en las startups (Lupiyoadi et al., 2025). Este hallazgo se complementa con modelos que describen el ciclo posterior a la adopción, como el modelo de gestión de motivación y expectativas, que conecta la calidad de la interacción inicial con la confirmación de expectativas, la satisfacción y la recompra del cliente (Xie, 2026). Este marco justifica que la plataforma propuesta combine una configuración simple con guía y soporte para el microemprendedor.
+
+\subsection{Sistemas de recomendación conversacional}
+
+\subsubsection{De los sistemas de recomendación tradicionales a los conversacionales}
+
+Un sistema de recomendación es un programa que sugiere ítems relevantes a un usuario a partir de información sobre sus preferencias (Ricci et al., 2022). Las técnicas clásicas suelen agruparse en tres familias: el \textit{filtrado basado en contenido}, que recomienda ítems similares a los que el usuario valoró de forma positiva según sus atributos; el \textit{filtrado colaborativo}, que aprovecha el comportamiento de usuarios con gustos afines; y los \textit{enfoques híbridos}, que combinan los dos anteriores. Estos sistemas operan de manera estática, ya que infieren la preferencia a partir del historial acumulado y entregan una lista de recomendaciones en un solo paso, sin interactuar con el usuario durante el proceso (Gao et al., 2021).
+
+Un sistema de recomendación conversacional (CRS, por sus siglas en inglés) supera esa limitación, pues obtiene y refina las preferencias mediante un diálogo de múltiples turnos. Según la revisión de Gao et al. (2021), un CRS se caracteriza por interactuar en lenguaje natural, elicitar de forma explícita o implícita las preferencias del usuario y ejecutar acciones, ya sea preguntar o recomendar, sobre la base de la información acumulada en cada momento. Al dialogar, el sistema reduce la asimetría de información propia de la búsqueda: puede aclarar dudas, proponer alternativas y corregir el rumbo según la respuesta del usuario, mientras que un recomendador estático tiene un solo intento.
+
+\subsubsection{Elicitación dinámica de preferencias e interacción multiturno}
+
+El rasgo distintivo de un CRS es la elicitación dinámica de preferencias a través de interacciones de múltiples turnos y de ciclo cerrado: el sistema recomienda, observa la realimentación del usuario y ajusta su siguiente acción, repitiendo el ciclo hasta satisfacer la necesidad (Gao et al., 2021; véase la Figura~\ref{fig:crs}). Una dificultad central es la observabilidad parcial, pues en cada turno el sistema dispone solo de un retrato incompleto de lo que el usuario desea, y esa preferencia puede variar con cada mensaje (Fan et al., 2023). Además, la realimentación adopta formas diversas, que van desde valoraciones explícitas hasta críticas en lenguaje natural sobre un ítem mostrado, lo que obliga al sistema a interpretar enunciados ambiguos y cargados de contexto (Wu, 2024).
+
+\begin{figure}[htbp]
+\centering
+\caption{Ciclo de interacción de un sistema de recomendación conversacional.}
+\label{fig:crs}
+\includegraphics[width=0.9\textwidth]{figuras/crs.jpg}
+\notafig{El sistema alterna entre preguntar por atributos y recomendar ítems, y actualiza su estimación de la preferencia del usuario en cada turno.}{Elaboración propia, adaptada de Gao et al. (2021).}
+\end{figure}
+
+El uso de datos reales de preventa ha permitido caracterizar estas dificultades con mayor precisión. El conjunto U-NEED, construido a partir de diálogos reales entre clientes y vendedores, evidenció que tareas como la comprensión del diálogo, la elicitación de necesidades y la recomendación presentan desafíos distintos según la categoría de producto, lo que refuerza la necesidad de adaptar el sistema a cada dominio (Liu et al., 2023).
+
+\subsubsection{Formalización como proceso de decisión y arquitectura por módulos}
+
+Para manejar la incertidumbre derivada de la observabilidad parcial, la investigación reciente formaliza la recomendación conversacional como un \textit{proceso de decisión de Markov parcialmente observable} (POMDP), en el que el sistema debe elegir, en cada turno, la acción que maximiza la probabilidad de satisfacer al usuario a partir de un estado que solo conoce de forma incompleta (Wu, 2024). Sobre esta base, el razonamiento del sistema suele descomponerse en módulos: un \textit{estimador}, que infiere la preferencia del usuario a partir de las señales recibidas; un \textit{generador}, que contrasta esa estimación con el inventario para ordenar las recomendaciones; y un \textit{evaluador}, que juzga la calidad de la estimación a la luz del historial. Esta descomposición, abordada con técnicas de aprendizaje por refuerzo y aprendizaje multimodal (Wu, 2024), describe en términos técnicos lo que el microemprendedor hace de manera intuitiva al atender a sus clientes.
+
+\subsection{Procesamiento del lenguaje natural y modelos de lenguaje de gran escala}
+
+\subsubsection{La arquitectura Transformer y el mecanismo de atención}
+
+El procesamiento del lenguaje natural (PLN) es la rama de la inteligencia artificial que estudia la interacción entre las máquinas y el lenguaje humano (Jurafsky y Martin, 2026). Su avance más influyente de la última década fue la arquitectura Transformer, introducida por Vaswani et al. (2017). A diferencia de las redes recurrentes, que procesan el texto de forma secuencial, el Transformer se apoya en el mecanismo de autoatención (self-attention), que pondera la relevancia de cada elemento de la secuencia respecto de todos los demás. De manera intuitiva, para cada palabra el modelo calcula tres representaciones, denominadas consulta, clave y valor, y, mediante su comparación, determina a qué otras palabras debe prestar atención para construir una representación contextual. Este diseño permite capturar dependencias de largo alcance y, al prescindir de la recurrencia, paralelizar el cómputo y entrenar el modelo sobre volúmenes de texto mucho mayores (Vaswani et al., 2017; véase la Figura~\ref{fig:transformer}).
+
+\begin{figure}[htbp]
+\centering
+\caption{Arquitectura Transformer de codificador y decodificador.}
+\label{fig:transformer}
+\includegraphics[width=0.6\textwidth]{figuras/transformer.jpg}
+\notafig{La arquitectura combina bloques de atención multicabeza y redes feed-forward, tanto en el codificador como en el decodificador.}{Elaboración propia, adaptada de Vaswani et al. (2017).}
+\end{figure}
+
+\subsubsection{Representación del texto: tokens y embeddings}
+
+Para que un modelo procese texto, este se divide primero en unidades llamadas \textit{tokens}, que pueden ser palabras o fragmentos de palabras, y luego cada token se transforma en un vector numérico denominado \textit{embedding}. Estos vectores ubican las unidades de lenguaje en un espacio de alta dimensión, en el que la proximidad refleja la similitud semántica (Jurafsky y Martin, 2026). Los \textit{embeddings contextuales} mejoraron este esquema: en ellos, la representación de una palabra depende de la oración en la que aparece. El modelo BERT, basado en Transformers bidireccionales, popularizó este enfoque y mejoró de forma notable el desempeño en numerosas tareas de comprensión del lenguaje (Devlin et al., 2019). La calidad de los embeddings influye tanto en los modelos generativos como en la recuperación de información que se describe más adelante.
+
+\subsubsection{Preentrenamiento, ajuste fino y aprendizaje en contexto}
+
+Los modelos de lenguaje de gran escala (LLM) se construyen en dos etapas. En primer lugar, se realiza un preentrenamiento autosupervisado sobre grandes corpus de texto, en el que el modelo aprende a predecir las palabras siguientes y, con ello, una representación general del lenguaje. En segundo lugar, y de manera opcional, se aplica un ajuste fino (fine-tuning) sobre datos específicos de una tarea (Devlin et al., 2019). Brown et al. (2020) mostraron que, al aumentar la escala del modelo y de los datos, surgen capacidades de aprendizaje en contexto (in-context learning), de modo que el modelo resuelve tareas nuevas a partir de unos pocos ejemplos incluidos en la instrucción (prompt), sin necesidad de reentrenarse. Esta propiedad sustenta la práctica de la ingeniería de instrucciones (prompt engineering) y es la que permite especializar el comportamiento de un agente conversacional simplemente ajustando su instrucción y el contexto que se le proporciona (Brown et al., 2020).
+
+\subsubsection{Capacidades y limitaciones de los modelos de lenguaje}
+
+Los LLM tienen una notable fluidez y capacidad de generalización, pero también limitaciones bien documentadas (Gao et al., 2023). Su conocimiento queda fijado en el momento del entrenamiento, por lo que ignoran información posterior o propia de un dominio cerrado; pueden producir respuestas plausibles pero falsas, fenómeno conocido como alucinación; y su razonamiento no es trazable, de modo que resulta difícil verificar de dónde proviene una afirmación. Para un agente de ventas, estas limitaciones son críticas, porque el catálogo, los precios y las políticas de un negocio cambian con frecuencia y no forman parte del conocimiento paramétrico del modelo. La generación aumentada por recuperación, que se describe a continuación, aborda este problema.
+
+\subsection{Generación aumentada por recuperación (RAG)}
+
+\subsubsection{Fundamento y arquitectura general}
+
+La generación aumentada por recuperación (RAG), propuesta por Lewis et al. (2020), combina el conocimiento paramétrico de un modelo generativo con el conocimiento no paramétrico contenido en una base de datos externa. El sistema recupera fragmentos de información relevantes para la consulta y los entrega al modelo como contexto, de modo que la respuesta queda fundamentada en datos verificables y actualizables, sin depender solo de lo memorizado durante el entrenamiento ni reentrenar el modelo. Una arquitectura RAG tiene dos componentes: un recuperador (retriever), que localiza la información pertinente, y un generador (generator), por lo general un LLM, que redacta la respuesta a partir de esa información (Gao et al., 2023).
+
+\subsubsection{Representación vectorial y búsqueda por similitud}
+
+El recuperador moderno opera sobre representaciones vectoriales. La base de conocimiento, que puede incluir catálogos, descripciones y políticas, se divide en fragmentos (chunks); cada fragmento se transforma en un embedding y se almacena en una base de datos vectorial. Cuando llega una consulta, esta también se convierte en un embedding, y el sistema busca los fragmentos cuyos vectores son más cercanos, con medidas como la similitud del coseno y algoritmos de búsqueda de vecinos más cercanos aproximados (ANN), que recuperan de forma eficiente los $k$ fragmentos más relevantes entre millones de candidatos. Como esta recuperación densa se basa en el significado y no en la coincidencia exacta de palabras, permite responder con precisión a preguntas formuladas de maneras muy diversas (Gao et al., 2023).
+
+\subsubsection{El flujo de un sistema RAG}
+
+El funcionamiento de un sistema RAG se organiza en cuatro etapas (véase la Figura~\ref{fig:rag}). En la indexación, la base de conocimiento se fragmenta, se convierte en embeddings y se almacena en la base vectorial. En la recuperación, la consulta del usuario se vectoriza y se obtienen los fragmentos más similares. En la aumentación, esos fragmentos se insertan, junto con la consulta, en la instrucción que recibirá el modelo. Por último, en la generación, el LLM redacta una respuesta fundamentada en el contexto recuperado. Este flujo permite que un agente conversacional responda con base en el catálogo, los precios y las políticas específicas de cada negocio, sin que esa información tenga que estar incorporada en los parámetros del modelo (Gao et al., 2023; Lewis et al., 2020).
+
+\begin{figure}[htbp]
+\centering
+\caption{Flujo general de un sistema de generación aumentada por recuperación (RAG).}
+\label{fig:rag}
+\includegraphics[width=0.9\textwidth]{figuras/rag.jpg}
+\notafig{El flujo comprende la indexación de la base de conocimiento, la recuperación de fragmentos relevantes, su incorporación al prompt y la generación de la respuesta.}{Elaboración propia, adaptada de Gao et al. (2023).}
+\end{figure}
+
+\subsubsection{Paradigmas y evaluación}
+
+La literatura distingue una progresión de paradigmas (Gao et al., 2023). El \textit{Naive RAG} aplica el flujo básico de recuperar y generar. El \textit{Advanced RAG} incorpora optimizaciones antes de la recuperación, como la reescritura de la consulta, y después de ella, como el reordenamiento o re-ranking de los fragmentos recuperados, con el fin de elevar la precisión del contexto. El \textit{Modular RAG} reorganiza estos elementos en módulos intercambiables que dan lugar a arquitecturas más flexibles. La evaluación de estos sistemas suele atender a tres dimensiones: la \textit{fidelidad}, es decir, que la respuesta se ajuste al contexto recuperado; la \textit{relevancia de la respuesta}, esto es, que conteste lo que se preguntó; y la \textit{relevancia del contexto}, que se refiere a que se recupere lo pertinente. En un entorno productivo, un asistente basado en RAG reemplazó a uno basado en reglas y amplió de forma notable el rango de situaciones que podían atenderse (Yang et al., 2025).
+
+\subsection{Visión por computador y representación de imágenes}
+
+\subsubsection{Tareas de la visión por computador}
+
+La visión por computador es el campo que dota a las máquinas de la capacidad de extraer información a partir de imágenes. Entre sus tareas fundamentales se encuentran la clasificación, que consiste en asignar una etiqueta a una imagen; la detección de objetos, que localiza y clasifica los elementos dentro de la imagen; la segmentación, que delimita regiones; y la recuperación de imágenes por contenido, que busca imágenes similares a una de consulta (Szeliski, 2022). En el comercio electrónico, estas tareas permiten extraer de forma automática atributos como el color, la forma y la textura de un producto, información que puede emplearse tanto para recomendar como para anticipar la demanda (Liu y She, 2024).
+
+\subsubsection{Redes neuronales convolucionales y arquitecturas residuales}
+
+Durante la última década, la herramienta dominante en visión por computador han sido las redes neuronales convolucionales (CNN). Estas redes aplican filtros, denominados convoluciones, que detectan patrones locales como bordes, texturas y formas, y los combinan, capa a capa, en representaciones cada vez más abstractas; por su parte, las operaciones de submuestreo (pooling) reducen la dimensión y aportan cierta invarianza a la posición (LeCun et al., 2015). Al aumentar la profundidad de estas redes aparece el problema de la degradación del entrenamiento, que He et al. (2016) resolvieron con las redes residuales (ResNet), mediante conexiones de salto (skip connections) que facilitan el flujo del gradiente y permiten entrenar redes muy profundas. Variantes como ResNet-101 se emplean habitualmente como extractores de características visuales en aplicaciones de comercio electrónico (Liu y She, 2024).
+
+\subsubsection{Vision Transformers}
+
+Una evolución reciente es el Vision Transformer (ViT), propuesto por Dosovitskiy et al. (2021), que adapta la arquitectura Transformer al dominio visual. En lugar de aplicar convoluciones, el ViT divide la imagen en fragmentos (patches) de tamaño fijo, los trata como una secuencia de tokens, de manera análoga a las palabras de una oración, y les aplica el mecanismo de autoatención (véase la Figura~\ref{fig:vit}). Este enfoque alcanza o supera el desempeño de las CNN cuando se dispone de suficientes datos de entrenamiento, y facilita la integración con los modelos de lenguaje porque comparte con ellos el procesamiento basado en atención (Dosovitskiy et al., 2021).
+
+\begin{figure}[htbp]
+\centering
+\caption{Extracción de características visuales: red convolucional frente a Vision Transformer.}
+\label{fig:vit}
+\includegraphics[width=0.95\textwidth]{figuras/cnn_vit.jpg}
+\notafig{La red convolucional extrae características mediante bloques residuales, mientras que el Vision Transformer divide la imagen en parches y aplica autoatención sobre la secuencia resultante.}{Elaboración propia, adaptada de He et al. (2016) y Dosovitskiy et al. (2021).}
+\end{figure}
+
+\subsection{Modelos multimodales de visión y lenguaje}
+
+\subsubsection{Modelos de visión-lenguaje y modelos multimodales de gran escala}
+
+La \textit{multimodalidad} designa la capacidad de un sistema para procesar de manera conjunta información de distinta naturaleza, como el texto y las imágenes (Baltrušaitis et al., 2019). Un antecedente importante es el modelo CLIP, que, mediante \textit{aprendizaje contrastivo}, aprende un espacio de representación común para imágenes y textos a partir de grandes cantidades de pares imagen--descripción, de modo que una imagen y su descripción quedan próximas en dicho espacio (Radford et al., 2021). Sobre esta base se han desarrollado los \textit{modelos de visión-lenguaje} (VLM) y los \textit{modelos multimodales de gran escala} (MLLM), que por lo general combinan un codificador visual, un módulo de proyección que alinea las representaciones visuales con el espacio del lenguaje y un LLM que razona sobre ambas modalidades (Yin et al., 2024). Yin et al. (2024) revisan las arquitecturas y las estrategias de alineamiento de los MLLM, y Lin (2025) documenta la rápida expansión de este campo a partir del análisis de cerca de 26\,000 publicaciones.
+
+\subsubsection{Estrategias de fusión multimodal}
+
+Una decisión de diseño importante es cómo combinar las modalidades. En la \textit{fusión temprana} (early fusion), las representaciones visual y textual se integran antes de la inferencia y se procesan de manera conjunta; en la \textit{fusión tardía} (late fusion), cada modalidad se procesa por separado y sus resultados se combinan al final; y los esquemas \textit{híbridos} combinan ambos enfoques (Baltrušaitis et al., 2019). En los modelos multimodales de gran escala es frecuente, además, una \textit{fusión intermedia}, en la que las representaciones de cada modalidad se integran dentro del modelo, por ejemplo mediante capas de atención cruzada (Yin et al., 2024). La Figura~\ref{fig:fusion} contrasta la fusión temprana, la intermedia y la tardía. Una fusión adecuada de las representaciones visuales y textuales supera de forma estadísticamente significativa a los enfoques unimodales en la recomendación de productos de comercio electrónico (Balachandran y Masum, 2025a), lo que fundamenta la elección de un enfoque multimodal para el componente de análisis de imágenes de la plataforma.
+
+\begin{figure}[htbp]
+\centering
+\caption{Estrategias de fusión de representaciones visuales y textuales.}
+\label{fig:fusion}
+\includegraphics[width=0.95\textwidth]{figuras/fusion.jpg}
+\notafig{Se contrastan la fusión temprana, la fusión intermedia basada en mecanismos de atención y la fusión tardía por combinación de predicciones.}{Elaboración propia, adaptada de Baltrušaitis et al. (2019) y Yin et al. (2024).}
+\end{figure}
+
+\subsubsection{Aplicaciones: descripción de imágenes y recomendación multimodal}
+
+Dos aplicaciones de estos modelos son útiles para el problema estudiado. La descripción de imágenes (image captioning) genera texto que describe el contenido de una imagen, y la respuesta visual a preguntas permite consultar sobre ella en lenguaje natural (Baltrušaitis et al., 2019). En el marco propuesto por Balachandran y Masum (2025a), por ejemplo, un modelo de lenguaje genera descripciones a partir de la imagen de consulta y un Vision Transformer extrae sus características visuales; ambas representaciones se fusionan para recuperar productos relevantes. Con este enfoque, la imagen que un cliente envía durante la conversación puede usarse como consulta sobre el catálogo del negocio.
+
+\subsection{Agentes conversacionales basados en inteligencia artificial generativa}
+
+Un agente conversacional o chatbot es un sistema que sostiene un diálogo con el usuario en lenguaje natural (Adamopoulou y Moussiades, 2020). En sus inicios, estos sistemas se construyeron sobre reglas y flujos predefinidos, es decir, árboles de decisión que guían la conversación por rutas fijas; aunque resultan predecibles, fallan ante consultas imprevistas o que se salen del guion (Adamopoulou y Moussiades, 2020; Vu et al., 2026). Los agentes basados en modelos de lenguaje generativos superan esa rigidez, pues producen respuestas flexibles y contextualmente relevantes, y cuando se combinan con recuperación (RAG) pueden fundamentar esas respuestas en información específica y actualizada del negocio (Yang et al., 2025). En su forma más avanzada, un agente puede orquestar varias capacidades dentro de una misma conversación, como consultar el catálogo, interpretar una imagen o recomendar un producto (Jeon et al., 2025; Vy et al., 2025). Aplicado a la venta, este tipo de agente actúa, en la práctica, como un sistema de recomendación conversacional que atiende la etapa de preventa, y su diseño debe cuidar la calidad de la interacción, de la que dependen la satisfacción y la fidelización del cliente (Xie, 2026).
+
+%------------------------------------------------------------------------------
+\section{Marco conceptual}
+
+A continuación se definen los principales conceptos, en el sentido con que se usan en esta investigación.
+
+\begin{enumerate}[label=\alph*),leftmargin=1.2cm,itemsep=3pt]
+\item \textbf{Microempresa:} unidad empresarial cuyas ventas anuales no superan las 150 unidades impositivas tributarias (Congreso de la República del Perú, 2013).
+\item \textbf{Comercio electrónico (e-commerce):} compraventa de bienes y servicios a través de medios digitales (Laudon y Traver, 2021).
+\item \textbf{Comercio conversacional (c-commerce):} modalidad de comercio digital en la que la venta se construye dentro de una conversación en aplicaciones de mensajería (Sidlauskiene et al., 2023); cuando se apoya en redes sociales se habla de comercio social (Liang y Turban, 2011).
+\item \textbf{UTAUT:} teoría que explica la intención de uso y el uso efectivo de una tecnología mediante la expectativa de desempeño, la expectativa de esfuerzo, la influencia social y las condiciones facilitadoras (Venkatesh et al., 2003).
+\item \textbf{Sistema de recomendación:} programa que sugiere ítems relevantes a un usuario a partir de sus preferencias (Ricci et al., 2022).
+\item \textbf{Sistema de recomendación conversacional (CRS):} sistema que obtiene y refina las preferencias del usuario mediante un diálogo de múltiples turnos en lenguaje natural (Gao et al., 2021).
+\item \textbf{Elicitación dinámica de preferencias:} ciclo en el que el sistema recomienda, observa la realimentación del usuario y ajusta su siguiente acción (Wu, 2024).
+\item \textbf{POMDP:} proceso de decisión de Markov parcialmente observable; formaliza la recomendación conversacional cuando el sistema solo conoce de forma incompleta lo que busca el usuario (Wu, 2024).
+\item \textbf{Procesamiento del lenguaje natural (PLN):} rama de la inteligencia artificial que estudia la interacción entre las máquinas y el lenguaje humano (Jurafsky y Martin, 2026).
+\item \textbf{Transformer:} arquitectura basada en autoatención que pondera la relevancia de cada elemento de una secuencia respecto de los demás (Vaswani et al., 2017).
+\item \textbf{Token y embedding:} el token es la unidad en que se divide el texto, y el embedding, el vector numérico que lo representa según su significado (Devlin et al., 2019).
+\item \textbf{Modelo de lenguaje de gran escala (LLM):} modelo preentrenado sobre grandes corpus de texto, capaz de resolver tareas nuevas a partir de instrucciones y ejemplos (Brown et al., 2020).
+\item \textbf{Alucinación:} respuesta plausible pero falsa producida por un modelo de lenguaje (Gao et al., 2023).
+\item \textbf{Generación aumentada por recuperación (RAG):} enfoque que recupera información relevante de una base externa y la entrega al modelo como contexto para fundamentar su respuesta (Lewis et al., 2020).
+\item \textbf{Base de datos vectorial:} almacén de embeddings en el que se buscan los fragmentos más cercanos a una consulta por similitud (Gao et al., 2023).
+\item \textbf{Visión por computador:} campo que permite a las máquinas extraer información de imágenes mediante tareas como la clasificación, la detección y la recuperación por contenido (Szeliski, 2022).
+\item \textbf{CNN y ResNet:} redes que extraen patrones de una imagen mediante convoluciones (LeCun et al., 2015); las ResNet añaden conexiones de salto para entrenar redes profundas (He et al., 2016).
+\item \textbf{Vision Transformer (ViT):} arquitectura que divide la imagen en parches y les aplica autoatención (Dosovitskiy et al., 2021).
+\item \textbf{Fusión multimodal:} forma de combinar información de distinta naturaleza, como texto e imágenes, de manera temprana, intermedia o tardía (Baltrušaitis et al., 2019).
+\item \textbf{Agente conversacional (chatbot):} sistema que sostiene un diálogo con el usuario en lenguaje natural (Adamopoulou y Moussiades, 2020).
+\item \textbf{Producto mínimo viable (PMV):} versión de un producto que permite obtener el mayor aprendizaje validado sobre sus usuarios con el menor esfuerzo (Ries, 2011); en esta investigación lo forman la especificación de la arquitectura y el prototipo navegable.
+\item \textbf{Prototipo navegable de alta fidelidad:} representación interactiva de la interfaz que permite recorrer sus pantallas sin que la funcionalidad esté implementada (Rudd et al., 1996).
+\item \textbf{Etapa de preventa:} fase en la que el cliente consulta disponibilidad, características y precios, y recibe recomendaciones, antes del pago y el despacho (Liu et al., 2023).
+\end{enumerate}
+
+%------------------------------------------------------------------------------
+\section{Marco metodológico}
+\label{sec:metodologia}
+
+\subsection{Tipo, nivel y diseño de investigación}
+
+La investigación es de tipo aplicada y de carácter tecnológico, ya que busca resolver un problema concreto mediante el diseño de una solución tecnológica, y se inscribe en el paradigma de la investigación en ciencias del diseño (design science research), orientado a construir y evaluar un artefacto, en este caso la arquitectura de la solución (Hevner et al., 2004). El enfoque es mixto (Hernández-Sampieri y Mendoza, 2018), pues es cualitativo en el levantamiento de requisitos y en el análisis de las entrevistas, y cuantitativo en la medición de los indicadores y en la consolidación de las valoraciones de la validación.
+
+El nivel de investigación es propositivo, porque el estudio formula y fundamenta una propuesta de solución para la atención al cliente de los microemprendimientos; la fase de validación incorpora además un componente descriptivo. El diseño es no experimental y transversal (Hernández-Sampieri y Mendoza, 2018), porque no se manipulan variables ni se implementa la plataforma en un entorno real: la propuesta se evalúa en un único momento mediante escenarios de calidad, la prueba de usabilidad del prototipo navegable y el juicio de expertos. La implementación, el despliegue y la prueba de campo quedan fuera del alcance del estudio.
+
+\subsection{Método de investigación}
+
+El desarrollo se organiza en fases sucesivas, cada una alineada con uno o más de los objetivos específicos planteados:
+
+\begin{enumerate}[leftmargin=1.2cm,itemsep=6pt]
+  \item \textbf{Análisis del problema y levantamiento de requisitos.} A partir de entrevistas a microemprendedores y del análisis de historiales de conversación reales, se caracteriza el proceso actual de atención y se definen los requisitos funcionales y de calidad de la plataforma.
+  \item \textbf{Diseño de la arquitectura general (OE1).} Se diseña la arquitectura general, que integra el motor conversacional basado en generación aumentada por recuperación y el componente de visión por computador, con criterios de eficiencia y de despliegue en entornos de recursos limitados.
+  \item \textbf{Diseño detallado del módulo de personalización (OE2).} Se especifica el módulo que permite configurar el catálogo, los precios, las políticas de envío y el tono de comunicación sin requerir conocimientos técnicos. Su interfaz se representa primero en bocetos de baja fidelidad y luego en un prototipo navegable de alta fidelidad, sin funcionalidad de inteligencia artificial, sobre el que se aplica la prueba de usabilidad (Rudd et al., 1996).
+  \item \textbf{Diseño del componente multimodal (OE3).} Se define el análisis de las imágenes de producto y la estrategia de fusión visual--textual que alimenta las recomendaciones.
+  \item \textbf{Especificación e integración del diseño.} Se definen las interfaces entre los componentes y el modelo de despliegue propuesto, de modo que la arquitectura quede completamente especificada.
+  \item \textbf{Validación del diseño (OE4).} Se valida la propuesta mediante juicio de expertos, escenarios de calidad, la prueba de usabilidad del prototipo navegable y la verificación de su adecuación a los requisitos.
+  \item \textbf{Análisis de resultados y conclusiones.} Se verifica el cumplimiento de los criterios de validación, se interpretan los hallazgos y se formulan las conclusiones y recomendaciones.
+\end{enumerate}
+
+Las fases 2 a 5 corresponden a la construcción del artefacto y la fase 6, a su evaluación. Si algún criterio de validación no se cumple, el diseño se ajusta y se vuelve a evaluar, siguiendo el ciclo de construcción y evaluación propio de la investigación en ciencias del diseño (Hevner et al., 2004). La Figura~\ref{fig:metodo} representa este flujo, junto con el producto que se obtiene en cada fase.
+
+\begin{figure}[!htbp]
+\centering
+\caption{Método de investigación: fases, productos y ciclo de construcción y evaluación.}
+\label{fig:metodo}
+\begin{tikzpicture}[
+  font=\sffamily\footnotesize,
+  node distance=4.5mm,
+  every node/.append style={execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
+  fase/.style={draw=black!70, fill=black!7, rounded corners=2pt, text width=64mm,
+               minimum height=11mm, align=center, inner sep=3pt, line width=0.6pt},
+  prod/.style={draw=black!55, dashed, rounded corners=2pt, text width=38mm,
+               minimum height=9mm, align=center, inner sep=2.5pt, font=\sffamily\scriptsize},
+  deci/.style={draw=black!70, fill=white, diamond, aspect=2.6, inner sep=1pt,
+               align=center, text width=34mm, line width=0.6pt},
+  lim/.style={draw=black!70, fill=black!18, rounded corners=8pt, text width=38mm,
+              minimum height=7mm, align=center, font=\sffamily\footnotesize\bfseries},
+  flecha/.style={-{Stealth[length=2.2mm]}, line width=0.6pt, black!75},
+  enlace/.style={-{Stealth[length=1.6mm]}, dashed, black!50, line width=0.5pt}
+]
+\node[lim] (ini) {Inicio};
+\node[fase, below=of ini] (f1) {\textbf{1. Análisis del problema y levantamiento de requisitos}\\[1pt]
+      {\scriptsize Entrevistas (M1) y análisis documental del corpus (M2)}};
+\node[fase, below=of f1] (f2) {\textbf{2. Diseño de la arquitectura general (OE1)}\\[1pt]
+      {\scriptsize Motor conversacional con RAG y componente de visión}};
+\node[fase, below=of f2] (f3) {\textbf{3. Diseño del módulo de personalización (OE2)}\\[1pt]
+      {\scriptsize Bocetos de baja fidelidad y prototipo navegable}};
+\node[fase, below=of f3] (f4) {\textbf{4. Diseño del componente multimodal (OE3)}\\[1pt]
+      {\scriptsize Estrategia de fusión visual y textual}};
+\node[fase, below=of f4] (f5) {\textbf{5. Especificación e integración del diseño}\\[1pt]
+      {\scriptsize Interfaces entre componentes y modelo de despliegue}};
+\node[fase, below=of f5] (f6) {\textbf{6. Validación del diseño (OE4)}\\[1pt]
+      {\scriptsize Juicio de expertos (M3), escenarios de calidad y SUS (M1)}};
+\node[deci, below=4mm of f6] (d) {¿Se cumplen los criterios de validación?};
+\node[fase, below=4mm of d] (f7) {\textbf{7. Análisis de resultados y conclusiones}};
+\node[lim, below=of f7] (fin) {Fin};
+
+\foreach \a/\b in {ini/f1, f1/f2, f2/f3, f3/f4, f4/f5, f5/f6, f6/d}
+  \draw[flecha] (\a) -- (\b);
+\draw[flecha] (d) -- node[right, font=\sffamily\scriptsize]{Sí} (f7);
+\draw[flecha] (f7) -- (fin);
+
+% ciclo de ajuste
+\draw[flecha] (d.west) -- node[above, font=\sffamily\scriptsize]{No} ++(-8mm,0) |- (f2.west);
+\node[font=\sffamily\scriptsize, align=center, anchor=east] at ([xshift=-9mm]f4.west) {Ajuste\\del diseño};
+
+% productos
+\foreach \f/\t in {
+  f1/{Requisitos funcionales y de calidad; corpus codificado},
+  f2/{Vista de componentes de la arquitectura},
+  f3/{Prototipo navegable de alta fidelidad (PMV)},
+  f4/{Especificación del componente multimodal},
+  f5/{Especificación de la arquitectura (PMV)},
+  f6/{V de Aiken, puntaje SUS y escenarios satisfechos},
+  f7/{Conclusiones y recomendaciones}}{
+  \node[prod, right=6mm of \f] (p\f) {\t};
+  \draw[enlace] (\f.east) -- (p\f.west);
+}
+
+% ciclo de ciencias del diseño
+\draw[decorate, decoration={brace, amplitude=5pt, mirror}, line width=0.6pt, black!70]
+  ([xshift=-24mm]f2.north west) -- ([xshift=-24mm]f5.south west)
+  node[midway, left=6pt, rotate=90, anchor=south, font=\sffamily\scriptsize\bfseries]{Construcción};
+\draw[decorate, decoration={brace, amplitude=5pt, mirror}, line width=0.6pt, black!70]
+  ([xshift=-24mm]f6.north west) -- ([xshift=-24mm]d.south -| f6.west)
+  node[midway, left=6pt, rotate=90, anchor=south, font=\sffamily\scriptsize\bfseries]{Evaluación};
+\end{tikzpicture}
+\notafig{Las fases 2 a 5 construyen el artefacto y la fase 6 lo evalúa; si algún criterio de validación no se cumple, el diseño se ajusta y se vuelve a evaluar. Los recuadros punteados indican el producto de cada fase; la especificación de la arquitectura y el prototipo navegable conforman el producto mínimo viable (PMV). M1, M2 y M3 corresponden a las muestras descritas en la sección de población y muestra.}{Elaboración propia, basada en el ciclo de construcción y evaluación de Hevner et al. (2004).}
+\end{figure}
+
+\subsection{Población y muestra}
+
+La población está constituida por el conjunto de microemprendimientos peruanos que venden sus productos a través de redes sociales y aplicaciones de mensajería y que enfrentan el problema descrito. Para el estudio se consideran tres muestras intencionales, es decir, no probabilísticas (Hernández-Sampieri y Mendoza, 2018):
+
+\begin{itemize}[leftmargin=1.2cm,itemsep=6pt]
+  \item \textbf{M1. Microemprendimientos:} entre cinco y ocho microemprendimientos de Lima Metropolitana pertenecientes a rubros con alto componente visual, como moda, calzado y accesorios, hasta alcanzar la saturación de la información (Hernández-Sampieri y Mendoza, 2018). Participan en el levantamiento de requisitos y en la prueba de usabilidad del prototipo navegable.
+  \item \textbf{M2. Corpus de consultas:} consultas de preventa extraídas de los historiales de conversación facilitados por los microemprendimientos de M1, previo consentimiento informado y anonimización de los datos personales, conforme a la Ley N.º~29733 (Congreso de la República del Perú, 2011). Sirve para construir los escenarios de calidad y medir los indicadores de resolución de consultas.
+  \item \textbf{M3. Panel de expertos:} cinco especialistas en arquitectura de software, inteligencia artificial y comercio electrónico, encargados de la validación del diseño.
+\end{itemize}
+
+El muestreo intencional se justifica por las condiciones del estudio, que requieren tanto negocios representativos del perfil de interés como especialistas capaces de evaluar la calidad de la propuesta.
+
+\subsection{Fuente de datos}
+
+La fuente de datos es principalmente primaria, ya que parte del estudio consiste en obtener los datos de forma directa: las entrevistas a microemprendedores durante el levantamiento de requisitos y las valoraciones recogidas en el juicio de expertos durante la validación. Esta fuente se complementa con fuentes secundarias, como los conjuntos de datos públicos de recomendación conversacional que sustentan las decisiones de diseño y las estadísticas oficiales empleadas para caracterizar el contexto del problema (Cámara Peruana de Comercio Electrónico, 2025; Ministerio de la Producción, 2025).
+
+\subsection{Técnicas e instrumentos}
+
+Las técnicas e instrumentos se seleccionaron en función de los indicadores definidos en la Tabla~\ref{tab:operacionalizacion}:
+
+\begin{itemize}[leftmargin=1.2cm,itemsep=6pt]
+  \item \textbf{Entrevista semiestructurada}, aplicada a M1 mediante una guía de entrevista, para caracterizar el proceso actual de atención y obtener los requisitos de la plataforma.
+  \item \textbf{Análisis documental}, aplicado a M2 mediante una ficha de registro y codificación de consultas, para clasificar las consultas de preventa por tipo y medir los indicadores D3.1 a D3.3. Esta técnica se aplica también a la especificación del diseño, mediante una matriz de trazabilidad y una lista de verificación, para medir los indicadores D1.1, D1.2 y D2.1.
+  \item \textbf{Juicio de expertos}, aplicado a M3 mediante una ficha de validación, en la que cada experto valora la pertinencia, coherencia, suficiencia y factibilidad del diseño (indicador D4.1), siguiendo el procedimiento de cuantificación de la validez de contenido por criterio de jueces (Escurra, 1988).
+  \item \textbf{Evaluación basada en escenarios de calidad}, adaptada del método ATAM (Kazman et al., 2000), mediante una plantilla de escenarios y un árbol de utilidad, para medir los indicadores de eficiencia de la dimensión D1 (D1.3 a D1.5) y los indicadores D4.2 y D4.3.
+  \item \textbf{Prueba de usabilidad}, aplicada a M1 sobre el prototipo navegable del módulo de personalización mediante el cuestionario System Usability Scale, SUS (Brooke, 1996), para medir el indicador D2.5; durante la prueba se registran además las tareas completadas, los errores y el tiempo de cada participante al configurar un agente (indicadores D2.2 a D2.4).
+\end{itemize}
+
+\subsection{Método de análisis de datos}
+
+Las entrevistas se analizarán mediante codificación temática (Braun y Clarke, 2006), con el fin de identificar las tareas, las dificultades y los requisitos del proceso de atención. Las consultas del corpus se clasificarán por tipo (disponibilidad, características, precio, recomendación y consulta con imagen) y se analizarán con estadística descriptiva (frecuencias y porcentajes). La validez del diseño se cuantificará con el coeficiente V de Aiken (Aiken, 1985), y se considerará válido cada criterio que obtenga un valor igual o superior a 0.80 (Escurra, 1988); la usabilidad del prototipo navegable se medirá con el puntaje SUS, que se contrastará con el valor de referencia de 68 (Sauro y Lewis, 2016); y el cumplimiento de los escenarios de calidad se expresará como el porcentaje de escenarios satisfechos. Finalmente, el cumplimiento de cada objetivo se determinará comparando estos resultados con los criterios de validación establecidos en la sección~\ref{subsec:criterios}.
+
+\iffalse
+%==============================================================================
+%  CAPITULO III
+%==============================================================================
+\chapter{Desarrollo del trabajo de investigación}
+
+Este capítulo presenta el desarrollo del diseño de la plataforma, siguiendo las fases descritas en el marco metodológico. Cada sección corresponde a uno de los objetivos específicos planteados en el Capítulo~I: la especificación de requisitos y la arquitectura general (OE1), el módulo de personalización sin código (OE2), el componente multimodal de análisis de imágenes (OE3) y la integración y el modelo de despliegue que completan la especificación de la solución.
+
+%------------------------------------------------------------------------------
+\section{Análisis y especificación de requisitos}
+
+\subsection{Caracterización del proceso actual de atención}
+
+
+
+\subsection{Requisitos funcionales y de calidad de la plataforma}
+
+
+
+%------------------------------------------------------------------------------
+\section{Diseño de la arquitectura general de la plataforma (OE1)}
+
+\subsection{Visión general de la arquitectura}
+
+
+
+\subsection{Diseño del motor conversacional basado en RAG}
+
+
+
+%------------------------------------------------------------------------------
+\section{Diseño del módulo de personalización sin código (OE2)}
+
+\subsection{Modelo de configuración del negocio}
+
+
+
+\subsection{Prototipo navegable de la interfaz}
+
+
+
+%------------------------------------------------------------------------------
+\section{Diseño del componente multimodal de análisis de imágenes (OE3)}
+
+\subsection{Procesamiento de las imágenes enviadas por el cliente}
+
+
+
+\subsection{Estrategia de fusión visual--textual}
+
+
+
+%------------------------------------------------------------------------------
+\section{Especificación, integración y modelo de despliegue}
+
+\subsection{Interfaces entre componentes}
+
+
+
+\subsection{Modelo de despliegue propuesto}
+
+
+
+%==============================================================================
+%  CAPITULO IV
+%==============================================================================
+\chapter{Análisis y discusión de resultados}
+
+En este capítulo se presentan los resultados de la validación del diseño propuesto y se discuten a la luz de los objetivos planteados y de los antecedentes revisados. Conforme al alcance del trabajo, la validación se apoya en el juicio de expertos y en la evaluación basada en escenarios de calidad, y no en un experimento de campo, dado que la implementación y el despliegue quedan fuera del alcance de esta investigación.
+
+%------------------------------------------------------------------------------
+\section{Validación del diseño propuesto}
+
+\subsection{Diseño de la validación}
+
+
+
+\subsection{Resultados del juicio de expertos}
+
+
+
+\subsection{Resultados de la evaluación basada en escenarios de calidad}
+
+
+
+\subsection{Resultados de la evaluación de los prototipos de interfaz}
+
+
+
+%------------------------------------------------------------------------------
+\section{Discusión de resultados}
+
+\subsection{Cumplimiento de los criterios de validación}
+
+
+
+\subsection{Adecuación del diseño a los requisitos y a los objetivos}
+
+
+
+\subsection{Contraste con los antecedentes revisados}
+
+
+
+\subsection{Limitaciones del estudio}
+
+La revisión de la literatura que sustenta los antecedentes no siguió un protocolo formal de revisión sistemática como PRISMA 2020 (Page et al., 2021), y la lectura del texto completo se limitó a los estudios más cercanos a la propuesta; por ello, los antecedentes no reúnen la totalidad de los 198 estudios elegibles.
+
+
+%==============================================================================
+%  CONCLUSIONES
+%==============================================================================
+\chapter*{CONCLUSIONES}
+\addcontentsline{toc}{chapter}{CONCLUSIONES}
+
+
+
+\begin{enumerate}[leftmargin=1.2cm,itemsep=8pt]
+  \item Conclusión referida al objetivo específico 1 (arquitectura general de la plataforma).
+  \item Conclusión referida al objetivo específico 2 (módulo de personalización sin código).
+  \item Conclusión referida al objetivo específico 3 (componente multimodal de análisis de imágenes).
+  \item Conclusión referida al objetivo específico 4 (validación del diseño).
+  \item Conclusión general referida al objetivo general de la investigación.
+\end{enumerate}
+
+%==============================================================================
+%  RECOMENDACIONES
+%==============================================================================
+\chapter*{RECOMENDACIONES}
+\addcontentsline{toc}{chapter}{RECOMENDACIONES}
+
+
+
+\begin{enumerate}[leftmargin=1.2cm,itemsep=8pt]
+  \item Se recomienda que las investigaciones que continúen esta línea actualicen el estado del arte mediante una revisión sistemática que aplique la metodología PRISMA 2020 (Page et al., 2021), con evaluación de la calidad de los estudios y lectura del texto completo de todos los estudios elegibles.
+  \item Recomendación 2.
+  \item Recomendación 3.
+\end{enumerate}
+
+\fi
+
+%==============================================================================
+%  REFERENCIAS BIBLIOGRAFICAS
+%==============================================================================
+\chapter*{REFERENCIAS BIBLIOGRÁFICAS}
+\addcontentsline{toc}{chapter}{REFERENCIAS BIBLIOGRÁFICAS}
+
+\begin{referenciasapa}
+
+Adamopoulou, E., y Moussiades, L. (2020). Chatbots: History, technology, and applications. \textit{Machine Learning with Applications, 2}, 100006. \url{https://doi.org/10.1016/j.mlwa.2020.100006}
+
+Aiken, L. R. (1985). Three coefficients for analyzing the reliability and validity of ratings. \textit{Educational and Psychological Measurement, 45}(1), 131--142. \url{https://doi.org/10.1177/0013164485451012}
+
+Balachandran, A., y Masum, M. (2025a). A multimodal framework for enhancing e-commerce information management using vision transformers and large language models. \textit{International Journal of Information Management Data Insights, 5}(1), 100355. \url{https://doi.org/10.1016/j.jjimei.2025.100355}
+
+Balachandran, A., y Masum, M. (2025b). VisioRAG: A multimodal framework for enhancing recommendation system using vision transformers and RAG. En \textit{2025 IEEE Conference on Artificial Intelligence (CAI)}. IEEE. \url{https://doi.org/10.1109/CAI64502.2025.00025}
+
+Baltrušaitis, T., Ahuja, C., y Morency, L.-P. (2019). Multimodal machine learning: A survey and taxonomy. \textit{IEEE Transactions on Pattern Analysis and Machine Intelligence, 41}(2), 423--443. \url{https://doi.org/10.1109/TPAMI.2018.2798607}
+
+Braun, V., y Clarke, V. (2006). Using thematic analysis in psychology. \textit{Qualitative Research in Psychology, 3}(2), 77--101. \url{https://doi.org/10.1191/1478088706qp063oa}
+
+Brooke, J. (1996). SUS: A ``quick and dirty'' usability scale. En P. W. Jordan, B. Thomas, B. A. Weerdmeester y I. L. McClelland (Eds.), \textit{Usability evaluation in industry} (pp. 189--194). Taylor \& Francis.
+
+Brown, T. B., Mann, B., Ryder, N., Subbiah, M., Kaplan, J., Dhariwal, P., Neelakantan, A., Shyam, P., Sastry, G., Askell, A., y otros. (2020). Language models are few-shot learners. En \textit{Advances in Neural Information Processing Systems} (Vol. 33, pp. 1877--1901). \url{https://doi.org/10.48550/arXiv.2005.14165}
+
+Business Empresarial. (2025, 18 de mayo). \textit{Las tres principales brechas tecnológicas que frenan a las MyPEs peruanas}. \url{https://www.businessempresarial.com.pe/las-tres-principales-brechas-tecnologicas-que-frenan-a-las-mypes-peruanas/}
+
+Cámara Peruana de Comercio Electrónico (CAPECE). (2025). \textit{Observatorio Ecommerce Perú 2024--2025}. \url{https://www.capece.org.pe/observatorio-ecommerce/}
+
+Congreso de la República del Perú. (2011, 3 de julio). \textit{Ley N.º 29733, Ley de Protección de Datos Personales}. Diario Oficial El Peruano.
+
+Congreso de la República del Perú. (2013, 2 de julio). \textit{Ley N.º 30056, Ley que modifica diversas leyes para facilitar la inversión, impulsar el desarrollo productivo y el crecimiento empresarial}. Diario Oficial El Peruano.
+
+Conrardy, A., Capozucca, A., y Cabot, J. (2026). A low-code approach for the automatic personalization of conversational agents. En \textit{Web Engineering: 26th International Conference, ICWE 2026} (Lecture Notes in Computer Science). Springer. \url{https://doi.org/10.1007/978-3-032-29372-5_4}
+
+De la Torre Ganoza, R. J., y Reyes Herrera, A. (2023). \textit{Aplicación de reconocimiento de imágenes para productos en el sector retail} [Trabajo de investigación para optar el grado de bachiller en Ingeniería de Sistemas, Universidad Peruana de Ciencias Aplicadas]. Repositorio Académico UPC. \url{http://hdl.handle.net/10757/667951}
+
+Deldjoo, Y., Nazary, F., Ramisa, A., McAuley, J., Pellegrini, G., Bellogín, A., y Di Noia, T. (2024). A review of modern fashion recommender systems. \textit{ACM Computing Surveys, 56}(4), Artículo 87, 1--37. \url{https://doi.org/10.1145/3624733}
+
+Devlin, J., Chang, M.-W., Lee, K., y Toutanova, K. (2019). BERT: Pre-training of deep bidirectional transformers for language understanding. En \textit{Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)} (pp. 4171--4186). \url{https://doi.org/10.18653/v1/N19-1423}
+
+Dosovitskiy, A., Beyer, L., Kolesnikov, A., Weissenborn, D., Zhai, X., Unterthiner, T., Dehghani, M., Minderer, M., Heigold, G., Gelly, S., Uszkoreit, J., y Houlsby, N. (2021). An image is worth 16x16 words: Transformers for image recognition at scale. En \textit{International Conference on Learning Representations (ICLR 2021)}. \url{https://doi.org/10.48550/arXiv.2010.11929}
+
+eBIZ Latin America. (2025, 30 de junio). \textit{El 80\% de peruanos usa redes sociales} (con datos de Statista). \url{https://ebiz.pe/noticias/el-80-de-peruanos-usa-redes-sociales/}
+
+Escurra, L. M. (1988). Cuantificación de la validez de contenido por criterio de jueces. \textit{Revista de Psicología, 6}(1--2), 103--111. \url{https://doi.org/10.18800/psico.198801-02.008}
+
+Fan, S., Wang, Y., Pang, X., Chen, L., Han, P., y Shang, S. (2023). UaMC: User-augmented conversation recommendation via multi-modal graph learning and context mining. \textit{World Wide Web, 26}(6), 4109--4129. \url{https://doi.org/10.1007/s11280-023-01219-2}
+
+Gao, C., Lei, W., He, X., de Rijke, M., y Chua, T.-S. (2021). Advances and challenges in conversational recommender systems: A survey. \textit{AI Open, 2}, 100--126. \url{https://doi.org/10.1016/j.aiopen.2021.06.002}
+
+Gao, Y., Xiong, Y., Gao, X., Jia, K., Pan, J., Bi, Y., Dai, Y., Sun, J., Wang, M., y Wang, H. (2023). \textit{Retrieval-augmented generation for large language models: A survey} (arXiv:2312.10997). arXiv. \url{https://doi.org/10.48550/arXiv.2312.10997}
+
+Guo, D., Sun, M., Jiang, Y., Liang, J., y Sanner, S. (2026). VOGUE: A multimodal dataset for conversational recommendation in fashion. En \textit{Proceedings of the 34th ACM Conference on User Modeling, Adaptation and Personalization (UMAP '26)} (pp. 310--318). ACM. \url{https://doi.org/10.1145/3774935.3806177}
+
+He, K., Zhang, X., Ren, S., y Sun, J. (2016). Deep residual learning for image recognition. En \textit{Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)} (pp. 770--778). \url{https://doi.org/10.1109/CVPR.2016.90}
+
+Hernández-Sampieri, R., y Mendoza, C. P. (2018). \textit{Metodología de la investigación: Las rutas cuantitativa, cualitativa y mixta}. McGraw-Hill Interamericana Editores.
+
+Hevner, A. R., March, S. T., Park, J., y Ram, S. (2004). Design science in information systems research. \textit{MIS Quarterly, 28}(1), 75--105. \url{https://doi.org/10.2307/25148625}
+
+Huynh, V. T., Ho, T. T., Nguyen, N. M., Bui, N. Y., Dao, N. H., Nguyen, Q. T., y Ngo, H. T. (2025). Developing a RAG-based LLaMA chatbot for restaurant customer service. En \textit{2025 RIVF International Conference on Computing and Communication Technologies (RIVF)}. IEEE. \url{https://doi.org/10.1109/RIVF68649.2025.11365124}
+
+International Organization for Standardization. (2016a). \textit{Systems and software engineering --- Systems and software quality requirements and evaluation (SQuaRE) --- Measurement of quality in use} (ISO/IEC 25022:2016). \url{https://www.iso.org/standard/35746.html}
+
+International Organization for Standardization. (2016b). \textit{Systems and software engineering --- Systems and software quality requirements and evaluation (SQuaRE) --- Measurement of system and software product quality} (ISO/IEC 25023:2016). \url{https://www.iso.org/standard/35747.html}
+
+Jadav, V. (2025). A multi-modal RAG and automated ingestion framework for real-time GenAI product search. En \textit{2025 International Conference on Computer and Applications (ICCA)}. IEEE. \url{https://doi.org/10.1109/ICCA66035.2025.11430893}
+
+Jeon, H., Koide, S., Wang, Y., He, Z., y McAuley, J. (2025). Adapting large vision-language models to visually-aware conversational recommendation. En \textit{Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2 (KDD '25)} (pp. 1037--1048). ACM. \url{https://doi.org/10.1145/3711896.3736828}
+
+Jurafsky, D., y Martin, J. H. (2026). \textit{Speech and language processing: An introduction to natural language processing, computational linguistics, and speech recognition with language models} (3.ª ed., manuscrito en línea). \url{https://web.stanford.edu/~jurafsky/slp3/}
+
+Kazman, R., Klein, M., y Clements, P. (2000). \textit{ATAM: Method for architecture evaluation} (Informe técnico CMU/SEI-2000-TR-004). Software Engineering Institute, Carnegie Mellon University.
+
+Laudon, K. C., y Traver, C. G. (2021). \textit{E-commerce 2021--2022: Business, technology, society} (17.ª ed.). Pearson.
+
+LeCun, Y., Bengio, Y., y Hinton, G. (2015). Deep learning. \textit{Nature, 521}(7553), 436--444. \url{https://doi.org/10.1038/nature14539}
+
+Lewis, P., Perez, E., Piktus, A., Petroni, F., Karpukhin, V., Goyal, N., Küttler, H., Lewis, M., Yih, W.-t., Rocktäschel, T., Riedel, S., y Kiela, D. (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks. En \textit{Advances in Neural Information Processing Systems} (Vol. 33, pp. 9459--9474). \url{https://doi.org/10.48550/arXiv.2005.11401}
+
+Li, S., Wong, K. W., Wang, G., y Duong, T.-T. (2025). A systematic review of multi-modal large language models on domain-specific applications. \textit{Artificial Intelligence Review, 58}(12), 383. \url{https://doi.org/10.1007/s10462-025-11398-1}
+
+Liang, T.-P., y Turban, E. (2011). Introduction to the special issue social commerce: A research framework for social commerce. \textit{International Journal of Electronic Commerce, 16}(2), 5--14. \url{https://doi.org/10.2753/JEC1086-4415160201}
+
+Lin, F. (2025). \textit{Vision language models: A survey of 26K papers} (arXiv:2510.09586). arXiv. \url{https://doi.org/10.48550/arXiv.2510.09586}
+
+Liu, W.-D., y She, X.-S. (2024). Application of computer vision on e-commerce platforms and its impact on sales forecasting. \textit{Journal of Organizational and End User Computing, 36}(1), 1--20. \url{https://doi.org/10.4018/JOEUC.336848}
+
+Liu, Y., Zhang, W., Dong, B., Fan, Y., Wang, H., Feng, F., Chen, Y., Zhuang, Z., Cui, H., Li, Y., y Che, W. (2023). U-NEED: A fine-grained dataset for user needs-centric e-commerce conversational recommendation. En \textit{Proceedings of the 46th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR '23)} (pp. 2723--2732). Association for Computing Machinery. \url{https://doi.org/10.1145/3539618.3591878}
+
+Lupiyoadi, R., Pramesti, M., Ikhsan, R. B., Usman, L. H., Games, D., Kurniawan, y Fakhrorazi, A. (2025). Extending UTAUT with perceived intelligence for the adoption of artificial intelligence in MSMEs and startups in Indonesia: A multi-group analysis. \textit{Journal of Open Innovation: Technology, Market, and Complexity, 11}(4), 100673. \url{https://doi.org/10.1016/j.joitmc.2025.100673}
+
+Malvin, Dylan, C., y Rangkuti, A. H. (2022). WhatsApp chatbot customer service using natural language processing and support vector machine. \textit{International Journal of Emerging Technology and Advanced Engineering, 12}(3), 130--136. \url{https://doi.org/10.46338/ijetae0322_15}
+
+Ministerio de la Producción --- Programa Nacional Tu Empresa. (2020, 22 de junio). \textit{Produce presentó alianza estratégica que impulsará la digitalización de 100\,000 MYPE peruanas}. Plataforma del Estado Peruano. \url{https://www.gob.pe/institucion/produce/noticias/187854-produce-presento-alianza-estrategica-que-impulsara-digitalizacion-de-100-000-mypes-peruanas}
+
+Ministerio de la Producción (PRODUCE). (2025). \textit{Las Mipyme en Cifras 2024}. Observatorio PRODUCEmpresarial. \url{https://www.gob.pe/institucion/produce/noticias/1299194-numero-de-mipyme-en-peru-ascendio-a-2-33-millones-al-cierre-del-2024-alcanzando-un-crecimiento-de-1-6}
+
+Page, M. J., McKenzie, J. E., Bossuyt, P. M., Boutron, I., Hoffmann, T. C., Mulrow, C. D., Shamseer, L., Tetzlaff, J. M., Akl, E. A., Brennan, S. E., y otros. (2021). The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. \textit{BMJ, 372}, n71. \url{https://doi.org/10.1136/bmj.n71}
+
+Programa de las Naciones Unidas para el Desarrollo --- PNUD Perú. (2024). \textit{La transformación digital de las MYPES es clave para impulsar la competitividad y la sostenibilidad en mercados globales}. \url{https://www.undp.org/es/peru/noticias/la-transformacion-digital-de-las-mypes-es-clave-para-impulsar-la-competitividad-y-la-sostenibilidad-en-mercados-globales}
+
+Quiles, Á., Guerra, E., y de Lara, J. (2026). An intelligent low-code platform for building task-oriented LLM-based chatbots. \textit{Journal of Computer Languages, 87}, 101401. \url{https://doi.org/10.1016/j.cola.2026.101401}
+
+Radford, A., Kim, J. W., Hallacy, C., Ramesh, A., Goh, G., Agarwal, S., Sastry, G., Askell, A., Mishkin, P., Clark, J., Krueger, G., y Sutskever, I. (2021). Learning transferable visual models from natural language supervision. En \textit{Proceedings of the 38th International Conference on Machine Learning (ICML)} (Vol. 139, pp. 8748--8763). PMLR. \url{https://doi.org/10.48550/arXiv.2103.00020}
+
+Ricci, F., Rokach, L., y Shapira, B. (Eds.). (2022). \textit{Recommender systems handbook} (3.ª ed.). Springer. \url{https://doi.org/10.1007/978-1-0716-2197-4}
+
+Ries, E. (2011). \textit{The lean startup: How today's entrepreneurs use continuous innovation to create radically successful businesses}. Crown Business.
+
+Rizomyliotis, I., Kastanakis, M. N., Giovanis, A., Konstantoulaki, K., y Kostopoulos, I. (2022). ``How mAy I help you today?'' The use of AI chatbots in small family businesses and the moderating role of customer affective commitment. \textit{Journal of Business Research, 153}, 329--340. \url{https://doi.org/10.1016/j.jbusres.2022.08.035}
+
+Rudd, J., Stern, K., y Isensee, S. (1996). Low vs. high-fidelity prototyping debate. \textit{Interactions, 3}(1), 76--85. \url{https://doi.org/10.1145/223500.223514}
+
+Salim, M. S., Hossain, S. I., Jalal, T., Bose, D. K., y Basher, M. J. I. (2025). LLM based QA chatbot builder: A generative AI-based chatbot builder for question answering. \textit{SoftwareX, 29}, 102029. \url{https://doi.org/10.1016/j.softx.2024.102029}
+
+Sauro, J., y Lewis, J. R. (2016). \textit{Quantifying the user experience: Practical statistics for user research} (2.ª ed.). Morgan Kaufmann.
+
+Shirkhani, S., Mokayed, H., Saini, R., y Chai, H. Y. (2023). Study of AI-driven fashion recommender systems. \textit{SN Computer Science, 4}(5), 514. \url{https://doi.org/10.1007/s42979-023-01932-9}
+
+Sidlauskiene, J., Joye, Y., y Auruskeviciene, V. (2023). AI-based chatbots in conversational commerce and their effects on product and price perceptions. \textit{Electronic Markets, 33}, 24. \url{https://doi.org/10.1007/s12525-023-00633-8}
+
+Su, H., Du, W., Wang, X., y Nguyen, C.-T. (2024). Sample efficiency matters: Training multimodal conversational recommendation systems in a small data setting. En \textit{Proceedings of the 32nd ACM International Conference on Multimedia (MM '24)} (pp. 2223--2232). ACM. \url{https://doi.org/10.1145/3664647.3681217}
+
+Sundberg, L., y Holmström, J. (2023). Democratizing artificial intelligence: How no-code AI can leverage machine learning operations. \textit{Business Horizons, 66}(6), 777--788. \url{https://doi.org/10.1016/j.bushor.2023.04.003}
+
+Szeliski, R. (2022). \textit{Computer vision: Algorithms and applications} (2.ª ed.). Springer. \url{https://doi.org/10.1007/978-3-030-34372-9}
+
+Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., y Polosukhin, I. (2017). Attention is all you need. En \textit{Advances in Neural Information Processing Systems} (Vol. 30, pp. 5998--6008). \url{https://doi.org/10.48550/arXiv.1706.03762}
+
+Venkatesh, V., Morris, M. G., Davis, G. B., y Davis, F. D. (2003). User acceptance of information technology: Toward a unified view. \textit{MIS Quarterly, 27}(3), 425--478. \url{https://doi.org/10.2307/30036540}
+
+Vu, B., Barai, S., Chandna, S., y Jalali, M. (2026). An auditable no-code platform for building and evaluating hybrid conversational agents. \textit{Journal of Information and Telecommunication, 10}(3), 463--489. \url{https://doi.org/10.1080/24751839.2026.2623688}
+
+Vy, H. N. T., Phat, N. T., Huy, N. H. M., Nhut, N. M., y Thuan, N. D. (2025). A dialogue-based multimodal retrieval framework for Vietnamese e-commerce RAG system. En \textit{2025 RIVF International Conference on Computing and Communication Technologies (RIVF)}. IEEE. \url{https://doi.org/10.1109/RIVF68649.2025.11365190}
+
+Wu, Y. (2024). \textit{Effective multi-modal conversational recommendation} [Tesis doctoral, University of Glasgow]. \url{https://doi.org/10.5525/gla.thesis.84149}
+
+Xie, G. (2026). The impact of generative AI shopping assistants on e-commerce consumer motivation and behavior: Consumer-AI interaction design. \textit{International Journal of Information Management, 86}, 102983. \url{https://doi.org/10.1016/j.ijinfomgt.2025.102983}
+
+Xie, J., Li, B., Fu, H., Gao, C., Xu, Z., y Han, F. (2026). Securing LLM-as-a-Service for small businesses: An industry case study of a distributed chatbot deployment platform. En \textit{Proceedings of the 2026 Australasian Information Security Conference (AISC '26)} (pp. 86--91). ACM. \url{https://doi.org/10.1145/3793638.3793648}
+
+Yang, R., Fu, M., Tantithamthavorn, C., Arora, C., Vandenhurk, L., y Chua, J. (2025). RAGVA: Engineering retrieval augmented generation-based virtual assistants in practice. \textit{Journal of Systems and Software, 226}, 112436. \url{https://doi.org/10.1016/j.jss.2025.112436}
+
+Yin, S., Fu, C., Zhao, S., Li, K., Sun, X., Xu, T., y Chen, E. (2024). A survey on multimodal large language models. \textit{National Science Review, 11}(12), nwae403. \url{https://doi.org/10.1093/nsr/nwae403}
+
+\end{referenciasapa}
+
+\iffalse
+%==============================================================================
+%  ANEXOS
+%==============================================================================
+\chapter*{ANEXOS}
+\addcontentsline{toc}{chapter}{ANEXOS}
+
+\subsubsection*{Anexo A. Guía de entrevista a microemprendedores}
+
+
+\subsubsection*{Anexo B. Ficha de registro y codificación de consultas}
+
+
+\subsubsection*{Anexo C. Ficha de validación por juicio de expertos}
+
+
+\subsubsection*{Anexo D. Escenarios de calidad y árbol de utilidad}
+
+
+\subsubsection*{Anexo E. Cuestionario System Usability Scale (SUS)}
+
+
+\subsubsection*{Anexo F. Prototipos de la interfaz del módulo de personalización}
+
+
+\subsubsection*{Anexo G. Registro de la búsqueda y cadenas por base de datos}
+
+
+
+\begingroup
+\setstretch{1.0}\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.1}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{1.55cm}
+                  |>{\raggedright\arraybackslash}p{0.95cm}
+                  |>{\raggedright\arraybackslash}p{7.55cm}
+                  |>{\raggedleft\arraybackslash}p{0.9cm}
+                  |>{\raggedleft\arraybackslash}p{0.9cm}
+                  |>{\raggedleft\arraybackslash}p{0.9cm}|}
+\caption{Registro de la búsqueda: cadenas exactas y resultados por base de datos.}
+\label{tab:registro_busqueda}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Base} & \textbf{ID} & \textbf{Cadena exacta} & \textbf{Brutos} & \textbf{Filtr.} & \textbf{Export.}\\
+\hline
+\endfirsthead
+\caption[]{Registro de la búsqueda (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Base} & \textbf{ID} & \textbf{Cadena exacta} & \textbf{Brutos} & \textbf{Filtr.} & \textbf{Export.}\\
+\hline
+\endhead
+\hline
+\endfoot
+Scopus & Q1 & \texttt{TITLE-ABS-KEY ( ( \textquotedbl{}conversational recommend*\textquotedbl{} OR \textquotedbl{}interactive recommend*\textquotedbl{} OR \textquotedbl{}dialog-based recommend*\textquotedbl{} OR \textquotedbl{}conversational shopping\textquotedbl{} ) AND ( multimodal OR \textquotedbl{}multi-modal\textquotedbl{} OR visual OR image* ) ) AND PUBYEAR > 2020 AND PUBYEAR < 2027} & 82 & 59 & 59\\ \hline
+Scopus & Q2 & \texttt{TITLE-ABS-KEY ( ( multimodal OR \textquotedbl{}multi-modal\textquotedbl{} OR \textquotedbl{}vision-language\textquotedbl{} OR \textquotedbl{}computer vision\textquotedbl{} OR \textquotedbl{}visual search\textquotedbl{} ) AND ( \textquotedbl{}product recommend*\textquotedbl{} OR \textquotedbl{}product retrieval\textquotedbl{} OR \textquotedbl{}product search\textquotedbl{} ) AND ( \textquotedbl{}e-commerce\textquotedbl{} OR ecommerce OR retail OR fashion ) ) AND PUBYEAR > 2020 AND PUBYEAR < 2027} & 161 & 142 & 142\\ \hline
+Scopus & Q3 & \texttt{TITLE-ABS-KEY ( ( \textquotedbl{}retrieval-augmented generation\textquotedbl{} OR \textquotedbl{}retrieval augmented generation\textquotedbl{} ) AND ( chatbot* OR \textquotedbl{}virtual assistant*\textquotedbl{} OR \textquotedbl{}conversational agent*\textquotedbl{} OR \textquotedbl{}shopping assistant*\textquotedbl{} ) AND ( \textquotedbl{}e-commerce\textquotedbl{} OR ecommerce OR \textquotedbl{}customer service\textquotedbl{} OR \textquotedbl{}customer support\textquotedbl{} OR retail ) ) AND PUBYEAR > 2020 AND PUBYEAR < 2027} & 72 & 64 & 64\\ \hline
+Scopus & Q4 (orig.) & \texttt{TITLE-ABS-KEY ( ( \textquotedbl{}artificial intelligence\textquotedbl{} OR \textquotedbl{}generative AI\textquotedbl{} OR chatbot* OR \textquotedbl{}conversational agent*\textquotedbl{} ) AND ( SMEs OR SME OR MSME* OR \textquotedbl{}small business*\textquotedbl{} OR \textquotedbl{}small and medium-sized enterprise*\textquotedbl{} OR microenterprise* OR \textquotedbl{}micro-enterprise*\textquotedbl{} ) AND ( adoption OR acceptance OR UTAUT OR \textquotedbl{}intention to use\textquotedbl{} ) ) AND PUBYEAR > 2020 AND PUBYEAR < 2027} & 956 & 768 & 0\\ \hline
+Scopus & Q4b & \texttt{TITLE-ABS-KEY ( ( chatbot* OR \textquotedbl{}conversational agent*\textquotedbl{} OR \textquotedbl{}virtual assistant*\textquotedbl{} OR \textquotedbl{}generative AI\textquotedbl{} OR \textquotedbl{}generative artificial intelligence\textquotedbl{} OR \textquotedbl{}large language model*\textquotedbl{} OR ChatGPT ) AND ( SMEs OR SME OR MSME* OR \textquotedbl{}small business*\textquotedbl{} OR \textquotedbl{}small and medium-sized enterprise*\textquotedbl{} OR microenterprise* OR \textquotedbl{}micro-enterprise*\textquotedbl{} ) AND ( adoption OR acceptance OR UTAUT OR \textquotedbl{}intention to use\textquotedbl{} ) ) AND PUBYEAR > 2020 AND PUBYEAR < 2027} & 197 & 140 & 140\\ \hline
+Scopus & Q5 (orig.) & \texttt{TITLE-ABS-KEY ( ( \textquotedbl{}no-code\textquotedbl{} OR \textquotedbl{}low-code\textquotedbl{} OR \textquotedbl{}end-user development\textquotedbl{} OR \textquotedbl{}chatbot builder*\textquotedbl{} OR \textquotedbl{}chatbot platform*\textquotedbl{} ) AND ( chatbot* OR \textquotedbl{}conversational agent*\textquotedbl{} OR \textquotedbl{}large language model*\textquotedbl{} OR LLM* ) ) AND PUBYEAR > 2020 AND PUBYEAR < 2027} & 542 & 466 & 0\\ \hline
+Scopus & Q5b & \texttt{TITLE-ABS-KEY ( ( \textquotedbl{}no-code\textquotedbl{} OR \textquotedbl{}no code\textquotedbl{} OR \textquotedbl{}low-code\textquotedbl{} OR \textquotedbl{}low code\textquotedbl{} OR \textquotedbl{}end-user development\textquotedbl{} OR \textquotedbl{}chatbot builder*\textquotedbl{} OR \textquotedbl{}bot builder*\textquotedbl{} ) AND ( chatbot* OR \textquotedbl{}conversational agent*\textquotedbl{} OR \textquotedbl{}virtual assistant*\textquotedbl{} OR \textquotedbl{}large language model*\textquotedbl{} ) ) AND PUBYEAR > 2020 AND PUBYEAR < 2027} & 381 & 330 & 330\\ \hline
+Scopus & Q6 & \texttt{TITLE-ABS-KEY ( ( \textquotedbl{}social commerce\textquotedbl{} OR \textquotedbl{}conversational commerce\textquotedbl{} OR WhatsApp OR Instagram ) AND ( chatbot* OR \textquotedbl{}conversational agent*\textquotedbl{} OR \textquotedbl{}artificial intelligence\textquotedbl{} ) AND ( SMEs OR SME OR MSME* OR \textquotedbl{}small business*\textquotedbl{} OR entrepreneur* OR microenterprise* ) ) AND PUBYEAR > 2020 AND PUBYEAR < 2027} & 23 & 17 & 17\\ \hline
+Web of Science & Q1 & \texttt{TS=( ( \textquotedbl{}conversational recommend*\textquotedbl{} OR \textquotedbl{}interactive recommend*\textquotedbl{} OR \textquotedbl{}dialog-based recommend*\textquotedbl{} OR \textquotedbl{}conversational shopping\textquotedbl{} ) AND ( multimodal OR \textquotedbl{}multi-modal\textquotedbl{} OR visual OR image* ) )} & 26 & 18 & 18\\ \hline
+Web of Science & Q2 & \texttt{TS=( ( multimodal OR \textquotedbl{}multi-modal\textquotedbl{} OR \textquotedbl{}vision-language\textquotedbl{} OR \textquotedbl{}computer vision\textquotedbl{} OR \textquotedbl{}visual search\textquotedbl{} ) AND ( \textquotedbl{}product recommend*\textquotedbl{} OR \textquotedbl{}product retrieval\textquotedbl{} OR \textquotedbl{}product search\textquotedbl{} ) AND ( \textquotedbl{}e-commerce\textquotedbl{} OR ecommerce OR retail OR fashion ) )} & 28 & 28 & 28\\ \hline
+Web of Science & Q3 & \texttt{TS=( ( \textquotedbl{}retrieval-augmented generation\textquotedbl{} OR \textquotedbl{}retrieval augmented generation\textquotedbl{} ) AND ( chatbot* OR \textquotedbl{}virtual assistant*\textquotedbl{} OR \textquotedbl{}conversational agent*\textquotedbl{} OR \textquotedbl{}shopping assistant*\textquotedbl{} ) AND ( \textquotedbl{}e-commerce\textquotedbl{} OR ecommerce OR \textquotedbl{}customer service\textquotedbl{} OR \textquotedbl{}customer support\textquotedbl{} OR retail ) )} & 5 & 5 & 5\\ \hline
+Web of Science & Q4 (orig.) & \texttt{TS=( ( \textquotedbl{}artificial intelligence\textquotedbl{} OR \textquotedbl{}generative AI\textquotedbl{} OR chatbot* OR \textquotedbl{}conversational agent*\textquotedbl{} ) AND ( SMEs OR SME OR MSME* OR \textquotedbl{}small business*\textquotedbl{} OR \textquotedbl{}small and medium-sized enterprise*\textquotedbl{} OR microenterprise* OR \textquotedbl{}micro-enterprise*\textquotedbl{} ) AND ( adoption OR acceptance OR UTAUT OR \textquotedbl{}intention to use\textquotedbl{} ) )} & 437 & 437 & 0\\ \hline
+Web of Science & Q4b & \texttt{TS=( ( chatbot* OR \textquotedbl{}conversational agent*\textquotedbl{} OR \textquotedbl{}virtual assistant*\textquotedbl{} OR \textquotedbl{}generative AI\textquotedbl{} OR \textquotedbl{}generative artificial intelligence\textquotedbl{} OR \textquotedbl{}large language model*\textquotedbl{} OR ChatGPT ) AND ( SMEs OR SME OR MSME* OR \textquotedbl{}small business*\textquotedbl{} OR \textquotedbl{}small and medium-sized enterprise*\textquotedbl{} OR microenterprise* OR \textquotedbl{}micro-enterprise*\textquotedbl{} ) AND ( adoption OR acceptance OR UTAUT OR \textquotedbl{}intention to use\textquotedbl{} ) )} & 78 & 78 & 78\\ \hline
+Web of Science & Q5 (orig.) & \texttt{TS=( ( \textquotedbl{}no-code\textquotedbl{} OR \textquotedbl{}low-code\textquotedbl{} OR \textquotedbl{}end-user development\textquotedbl{} OR \textquotedbl{}chatbot builder*\textquotedbl{} OR \textquotedbl{}chatbot platform*\textquotedbl{} ) AND ( chatbot* OR \textquotedbl{}conversational agent*\textquotedbl{} OR \textquotedbl{}large language model*\textquotedbl{} OR LLM* ) )} & 149 & 149 & 0\\ \hline
+Web of Science & Q5b & \texttt{TS=( ( \textquotedbl{}no-code\textquotedbl{} OR \textquotedbl{}no code\textquotedbl{} OR \textquotedbl{}low-code\textquotedbl{} OR \textquotedbl{}low code\textquotedbl{} OR \textquotedbl{}end-user development\textquotedbl{} OR \textquotedbl{}chatbot builder*\textquotedbl{} OR \textquotedbl{}bot builder*\textquotedbl{} ) AND ( chatbot* OR \textquotedbl{}conversational agent*\textquotedbl{} OR \textquotedbl{}virtual assistant*\textquotedbl{} OR \textquotedbl{}large language model*\textquotedbl{} ) )} & 93 & 91 & 91\\ \hline
+Web of Science & Q6 & \texttt{TS=( ( \textquotedbl{}social commerce\textquotedbl{} OR \textquotedbl{}conversational commerce\textquotedbl{} OR WhatsApp OR Instagram ) AND ( chatbot* OR \textquotedbl{}conversational agent*\textquotedbl{} OR \textquotedbl{}artificial intelligence\textquotedbl{} ) AND ( SMEs OR SME OR MSME* OR \textquotedbl{}small business*\textquotedbl{} OR entrepreneur* OR microenterprise* ) )} & 3 & 3 & 3\\ \hline
+IEEE Xplore & Q1 & \texttt{(\textquotedbl{}conversational recommendation\textquotedbl{} OR \textquotedbl{}conversational recommender\textquotedbl{} OR \textquotedbl{}interactive recommendation\textquotedbl{} OR \textquotedbl{}dialog-based recommendation\textquotedbl{}) AND (multimodal OR \textquotedbl{}multi-modal\textquotedbl{} OR visual OR image)} & 12 & 10 & 10\\ \hline
+IEEE Xplore & Q2 & \texttt{(multimodal OR \textquotedbl{}multi-modal\textquotedbl{} OR \textquotedbl{}vision-language\textquotedbl{} OR \textquotedbl{}computer vision\textquotedbl{} OR \textquotedbl{}visual search\textquotedbl{}) AND (\textquotedbl{}product recommendation\textquotedbl{} OR \textquotedbl{}product retrieval\textquotedbl{} OR \textquotedbl{}product search\textquotedbl{}) AND (\textquotedbl{}e-commerce\textquotedbl{} OR retail OR fashion)} & 54 & 45 & 45\\ \hline
+IEEE Xplore & Q3 & \texttt{(\textquotedbl{}retrieval-augmented generation\textquotedbl{} OR \textquotedbl{}retrieval augmented generation\textquotedbl{}) AND (chatbot OR \textquotedbl{}virtual assistant\textquotedbl{} OR \textquotedbl{}conversational agent\textquotedbl{} OR \textquotedbl{}shopping assistant\textquotedbl{}) AND (\textquotedbl{}e-commerce\textquotedbl{} OR \textquotedbl{}customer service\textquotedbl{} OR \textquotedbl{}customer support\textquotedbl{} OR retail)} & 74 & 68 & 68\\ \hline
+IEEE Xplore & Q4 (orig.) & \texttt{(\textquotedbl{}artificial intelligence\textquotedbl{} OR \textquotedbl{}generative AI\textquotedbl{} OR chatbot) AND (SMEs OR MSMEs OR \textquotedbl{}small business\textquotedbl{} OR \textquotedbl{}small and medium enterprises\textquotedbl{} OR microenterprise) AND (adoption OR acceptance OR UTAUT)} & 239 & 213 & 0\\ \hline
+IEEE Xplore & Q4b & \texttt{(chatbot OR \textquotedbl{}conversational agent\textquotedbl{} OR \textquotedbl{}virtual assistant\textquotedbl{} OR \textquotedbl{}generative AI\textquotedbl{} OR \textquotedbl{}large language model\textquotedbl{} OR ChatGPT) AND (SMEs OR MSMEs OR \textquotedbl{}small business\textquotedbl{} OR \textquotedbl{}small and medium enterprises\textquotedbl{} OR microenterprise) AND (adoption OR acceptance OR UTAUT)} & 47 & 40 & 25\\ \hline
+IEEE Xplore & Q5 (orig.) & \texttt{(\textquotedbl{}no-code\textquotedbl{} OR \textquotedbl{}low-code\textquotedbl{} OR \textquotedbl{}end-user development\textquotedbl{} OR \textquotedbl{}chatbot builder\textquotedbl{} OR \textquotedbl{}chatbot platform\textquotedbl{}) AND (chatbot OR \textquotedbl{}conversational agent\textquotedbl{} OR \textquotedbl{}large language model\textquotedbl{})} & 90 & 69 & 0\\ \hline
+IEEE Xplore & Q5b & \texttt{(\textquotedbl{}no-code\textquotedbl{} OR \textquotedbl{}no code\textquotedbl{} OR \textquotedbl{}low-code\textquotedbl{} OR \textquotedbl{}low code\textquotedbl{} OR \textquotedbl{}end-user development\textquotedbl{} OR \textquotedbl{}chatbot builder\textquotedbl{}) AND (chatbot OR \textquotedbl{}conversational agent\textquotedbl{} OR \textquotedbl{}virtual assistant\textquotedbl{} OR \textquotedbl{}large language model\textquotedbl{})} & 70 & 50 & 25\\ \hline
+IEEE Xplore & Q6 & \texttt{(\textquotedbl{}social commerce\textquotedbl{} OR \textquotedbl{}conversational commerce\textquotedbl{} OR WhatsApp OR Instagram) AND (chatbot OR \textquotedbl{}conversational agent\textquotedbl{} OR \textquotedbl{}artificial intelligence\textquotedbl{}) AND (SMEs OR MSMEs OR \textquotedbl{}small business\textquotedbl{} OR entrepreneurs)} & 4 & 4 & 4\\ \hline
+SpringerLink & Q1 & \texttt{(\textquotedbl{}conversational recommendation\textquotedbl{} OR \textquotedbl{}conversational recommender\textquotedbl{} OR \textquotedbl{}interactive recommendation\textquotedbl{}) AND (multimodal OR image)} & 236 & 83 & 83\\ \hline
+SpringerLink & Q2 & \texttt{(multimodal OR \textquotedbl{}computer vision\textquotedbl{} OR \textquotedbl{}visual search\textquotedbl{}) AND (\textquotedbl{}product recommendation\textquotedbl{} OR \textquotedbl{}product retrieval\textquotedbl{}) AND (\textquotedbl{}e-commerce\textquotedbl{} OR fashion)} & 338 & 108 & 108\\ \hline
+SpringerLink & Q3 & \texttt{\textquotedbl{}retrieval-augmented generation\textquotedbl{} AND (chatbot OR \textquotedbl{}virtual assistant\textquotedbl{} OR \textquotedbl{}conversational agent\textquotedbl{}) AND (\textquotedbl{}e-commerce\textquotedbl{} OR \textquotedbl{}customer service\textquotedbl{})} & 354 & 104 & 104\\ \hline
+SpringerLink & Q4 (orig.) & \texttt{(\textquotedbl{}artificial intelligence\textquotedbl{} OR chatbot) AND (SMEs OR MSMEs OR \textquotedbl{}small business\textquotedbl{}) AND (adoption OR UTAUT)} & 7\,327 & 603 & 0\\ \hline
+SpringerLink & Q4b & \texttt{(chatbot OR \textquotedbl{}conversational agent\textquotedbl{} OR \textquotedbl{}generative AI\textquotedbl{} OR \textquotedbl{}large language model\textquotedbl{}) AND (SMEs OR MSMEs OR \textquotedbl{}small business\textquotedbl{}) AND (adoption OR UTAUT)} & 1\,156 & 174 & 174\\ \hline
+SpringerLink & Q5 (orig.) & \texttt{(\textquotedbl{}no-code\textquotedbl{} OR \textquotedbl{}low-code\textquotedbl{}) AND (chatbot OR \textquotedbl{}conversational agent\textquotedbl{} OR \textquotedbl{}large language model\textquotedbl{})} & 647 & 173 & 0\\ \hline
+SpringerLink & Q5b & \texttt{(\textquotedbl{}no-code\textquotedbl{} OR \textquotedbl{}low-code\textquotedbl{} OR \textquotedbl{}chatbot builder\textquotedbl{}) AND (chatbot OR \textquotedbl{}conversational agent\textquotedbl{} OR \textquotedbl{}large language model\textquotedbl{})} & 676 & 182 & 182\\ \hline
+SpringerLink & Q6 & \texttt{(\textquotedbl{}social commerce\textquotedbl{} OR \textquotedbl{}conversational commerce\textquotedbl{} OR WhatsApp) AND (chatbot OR \textquotedbl{}artificial intelligence\textquotedbl{}) AND (SMEs OR \textquotedbl{}small business\textquotedbl{})} & 448 & 25 & 25\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{Brutos = resultados antes de aplicar filtros; Filtr. = resultados tras los filtros; Export. = registros que pasaron a la depuración. Las consultas Q4 y Q5 originales se reemplazaron por Q4b y Q5b por su amplitud, por lo que sus registros no se exportaron a la depuración. En IEEE Xplore, Q4b y Q5b se exportaron parcialmente.}{Elaboración propia.}
+
+\fi
+
+\end{document}

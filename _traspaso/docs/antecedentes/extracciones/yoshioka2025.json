@@ -1,0 +1,75 @@
+{
+  "id": "yoshioka2025",
+  "cita_apa_completa": "Yoshioka Vargas, A. M., Zea León, M. del P., Girón Cruz, L. E., González Gómez, D. E., Barona Montoya, S. A., Rankin-Cortázar, S., & González Rodríguez, C. E. (2026). Cost and affordability of three levels of diet quality for urban households in Colombia. Public Health Nutrition, 29, Article e70, 1–13. https://doi.org/10.1017/S1368980025000564",
+  "pais_contexto": "Colombia (hogares urbanos de Cali; datos de septiembre de 2022; ciudad con Gini 0.512)",
+  "objetivo": "Determinar el costo mínimo y la asequibilidad de tres niveles de calidad de dieta (adecuada en calorías, adecuada en nutrientes y recomendada según las GABA de Colombia) para hogares urbanos de Cali.",
+  "tipo_estudio": "Observacional transversal de modelado de dietas de costo mínimo (programación lineal) y análisis de asequibilidad con encuestas de hogares",
+  "muestra": "Ingreso per cápita y gasto en alimentos de 885 hogares urbanos de Cali (Gran Encuesta Integrada de Hogares, GEIH, septiembre 2022, con factores de expansión) y participación del gasto en alimentos de la Encuesta de Calidad de Vida 2022. Hogar representativo: mujer y hombre moderadamente activos de 31-50 años y niña de 9-13 años (p. 1, 3-4).",
+  "duracion": "Corte transversal: precios del tercer trimestre de 2022 y datos de hogares de septiembre de 2022 (p. 2, 4).",
+  "intervencion_o_solucion": "Cálculo de tres métricas de dieta de costo mínimo diferenciadas por edad, sexo y condición fisiológica: CoCA (costo de adecuación calórica; PL que elige el almidón más barato por kcal para cubrir el EER), CoNA (costo de adecuación de nutrientes; PL que cubre el EER y los límites mínimos y máximos de macronutrientes y 13 micronutrientes) y CoRD (costo de la dieta recomendada; selección de los 12 ítems más baratos por porción comestible según grupos de las GABA, con 2-4 ítems por grupo y cantidades de intercambios recomendadas). Los costos individuales se suman para el hogar representativo y se comparan con el gasto en alimentos per cápita por percentil de ingreso (razón costo/gasto y % de hogares que no pueden costear cada dieta).",
+  "componentes": {
+    "orientacion_alimentaria": "parcial",
+    "adopcion_habitos_o_adherencia": false,
+    "costo_precio_alimentos": true,
+    "ubicacion": "parcial"
+  },
+  "tecnicas_o_tecnologia": "Fuente de precios: precios mayoristas y abastecimiento del SIPSA (Sistema de Información de Precios y Abastecimiento del Sector Agropecuario, DANE) de CAVASA y cuatro plazas satélite mayoristas de Cali; alimentos 'disponibles localmente' = abastecimiento mensual en kg por encima del primer cuartil; precios minoristas estimados aplicando el margen (mark-up) de un gran supermercado local del 3T-2022, supuesto constante dentro de cada categoría; precios por 100 g de porción comestible. Composición: Tabla de Composición de Alimentos Colombianos. Requerimientos: EER con ENSIN 2015, SABE, Resolución 3803 de 2016 (RIEN) y ecuaciones del IOM; AMDR para macronutrientes; EAR como límite inferior y UL como superior; Na con AI. Método: programación lineal (min Σ pj·xj s.a. Σ ej·xj = EER; Σ ajk·xj ≥ Lk y ≤ Uk; xj ≥ 0) para CoCA y CoNA; identificación de nutrientes limitantes; CoRD por selección de los ítems de menor precio por porción en cada grupo GABA. Asequibilidad: GEIH y Encuesta de Calidad de Vida por percentil de ingreso per cápita (ley de Engel). Ubicación: a nivel de ciudad (mercados mayoristas de Cali), no a nivel de tienda o usuario. Moneda: USD y COP (≈ 3,845 COP/USD implícito).",
+  "resultados_clave": [
+    "CoCA: la solución óptima es una variedad de arroz a 0.31 USD (1192.07 COP) por 1000 kcal; CoCA máximo 0.87 USD (3278.2 COP) en mujeres de 14-18 años y 0.89 USD (3379.8 COP) en hombres de 19-30 años; promedio ponderado 0.71 USD (2680.5 COP)/día (p. 4-5, Figura 1).",
+    "CoNA diario máximo en 14-18 años: 1.91 USD (7228.2 COP) hombres y 1.87 USD (7088.3 COP) mujeres; lactantes de 31-50 años 1.64 USD (6223.2 COP); gestantes <18 años 2.07 USD (7845.5 COP); promedio ponderado 1.66 USD (6266.16 COP)/día (p. 4-5, Figura 2).",
+    "Mediana del CoNA por 1000 kcal: 0.75 USD (RIC 0.68-0.83); promedio 0.76 USD (2861.1 COP); en ≥18 años las mujeres tienen mayor CoNA por 1000 kcal que los hombres (p. 4-5).",
+    "Nutrientes limitantes en todos los grupos: vitamina C, vitamina A, vitamina B12 y Ca; Fe en gestantes; Zn en hombres; Mg en ≤8 y ≥31 años (p. 4-6, Tabla 3).",
+    "CoRD: máximo 2.83 USD (10 697.40 COP) en mujeres de 14-18 años y 2.98 USD (11 284.4 COP) en hombres de 19-30 años; promedio ponderado 2.34 USD (8860.11 COP)/día; hombres vs. mujeres 31-50: 2.82 USD vs. 1.98 USD (p. 7, Figura 3).",
+    "Hogar representativo (Tabla 4): costo total diario CoCA 2.08, CoNA 4.92, CoRD 6.86 USD; per cápita CoCA 0.69, CoNA 1.64, CoRD 2.29 USD; CoRD/CoCA 3.29 y CoRD/CoNA 1.39 (p. 8).",
+    "Asequibilidad: 42.66% de los hogares del percentil 10 no pueden costear el CoCA (4.27% de todos los hogares urbanos); 100% de los hogares de los percentiles 10-20 no pueden costear el CoNA; 40.97% en el percentil 30; 24.10% de todos los hogares no pueden costear el CoNA; todos los hogares de los percentiles 10-30 no pueden costear el CoRD y ~39.23% del percentil 40 sí pueden; 36.08% de los hogares urbanos no pueden costear la dieta recomendada; solo 63.92% pueden costearla (p. 7-8, Figura 4).",
+    "Razón costo/gasto: CoCA = 1.01 veces el gasto alimentario per cápita en P10, 26% en P50 y ~15% en P80; CoNA >2 veces en P10 y 1.18 en P20; CoRD = ~87% del gasto en P50 (p. 7, Figura 5).",
+    "Supuesto de destinar 100% del ingreso a alimentos: en P10, 13.71% no pueden costear el CoCA, 42.22% el CoNA y más de 67% la dieta saludable; CoNA = 93% del gasto; el CoRD aún excede el gasto per cápita 1.29 veces (p. 7).",
+    "CoRD fue en promedio 1.4 (DE 0.18) veces el CoNA y el CoNA 2.4 (DE 0.26) veces el CoCA; tres grupos (carnes/huevos/leguminosas/nueces/semillas; lácteos; frutas y verduras) suman ~70% del CoRD (p. 9-10).",
+    "Línea de pobreza extrema en Cali: 58.36 USD (220 911.40 COP)/mes; CoNA mensual per cápita 49.84 USD (188 649.10 COP), >80% de ese umbral; CoRD 69.51 USD (261 114.50 COP), 1.2 veces el umbral (p. 9).",
+    "La dieta recomendada cubre ~83.2% de los límites inferiores de requerimientos (±10%) (p. 8)."
+  ],
+  "datos_para_grafica": {
+    "moneda_unidad": "USD (y COP) por persona por día, salvo indicación; Cali, sept. 2022",
+    "costo_diario_per_capita_hogar_representativo": {"CoCA": 0.69, "CoNA": 1.64, "CoRD": 2.29},
+    "costo_diario_total_hogar_3_miembros": {"CoCA": 2.08, "CoNA": 4.92, "CoRD": 6.86},
+    "costo_diario_por_miembro": [
+      {"miembro": "Hombre 31-50", "CoCA": 0.84, "CoNA": 1.75, "CoRD": 2.82},
+      {"miembro": "Mujer 31-50", "CoCA": 0.61, "CoNA": 1.49, "CoRD": 1.98},
+      {"miembro": "Niña 9-13", "CoCA": 0.63, "CoNA": 1.68, "CoRD": 2.06}
+    ],
+    "promedios_ponderados_diarios_USD": {"CoCA": 0.71, "CoNA": 1.66, "CoRD": 2.34},
+    "pct_hogares_que_no_pueden_costear_por_percentil": [
+      {"percentil": 10, "CoCA": 42.66, "CoNA": 100, "CoRD": 100},
+      {"percentil": 20, "CoCA": 0, "CoNA": 100, "CoRD": 100},
+      {"percentil": 30, "CoCA": 0, "CoNA": 40.97, "CoRD": 100},
+      {"percentil": 40, "CoCA": 0, "CoNA": 0, "CoRD": 60.77, "nota_CoRD": "calculado: el texto indica que ~39.23% del P40 sí puede costearla"},
+      {"percentil": "50-100", "CoCA": 0, "CoNA": 0, "CoRD": 0, "nota": "según Figura 4 y texto (solo los hogares sobre el P40 pueden costear la CoRD); valores 0 inferidos de la figura"}
+    ],
+    "pct_total_hogares_urbanos_que_no_pueden_costear": {"CoCA": 4.27, "CoNA": 24.10, "CoRD": 36.08},
+    "razon_costo_per_capita_vs_gasto_alimentario_por_percentil_Figura5": {
+      "percentil": [10, 20, 30, 40, 50, 60, 70, 80, 90, 100],
+      "CoCA": [1.01, 0.5, 0.41, 0.31, 0.26, 0.22, 0.2, 0.15, 0.13, 0.06],
+      "CoNA": [2.37, 1.18, 0.96, 0.73, 0.62, 0.52, 0.46, 0.36, 0.31, 0.14],
+      "CoRD": [3.31, 1.65, 1.34, 1.02, 0.87, 0.73, 0.64, 0.5, 0.43, 0.2],
+      "nota": "valores leídos de las etiquetas de la Figura 5; los de P10 (1.01, >2) , P20 (1.18), P50 (26%, 87%) y P80 (~15%) están confirmados en el texto"
+    },
+    "ingreso_y_gasto_alimentario_mensual_per_capita_por_percentil_USD_Tabla2": {
+      "percentil": [10, 20, 30, 40, 50, 60, 70, 80, 90, 100],
+      "ingreso_media": [53.09, 106.47, 142.61, 186.69, 226.19, 270.00, 333.53, 432.18, 609.27, 1346.45],
+      "gasto_alimentos_media": [20.70, 41.52, 51.34, 67.21, 79.17, 94.50, 106.73, 138.30, 158.41, 350.08],
+      "pct_gasto_en_alimentos": [39, 39, 36, 36, 35, 35, 32, 32, 26, 26]
+    },
+    "escenario_100pct_ingreso_a_alimentos_P10": {"no_pueden_CoCA_pct": 13.71, "no_pueden_CoNA_pct": 42.22, "no_pueden_CoRD_pct": ">67"},
+    "comparacion_linea_pobreza_extrema_mensual_USD": {"linea_pobreza_extrema": 58.36, "CoNA_mensual": 49.84, "CoRD_mensual": 69.51},
+    "variacion_de_precios": "No se mide variación temporal; se excluyen alimentos con abastecimiento bajo el primer cuartil (estacionalidad); márgenes minoristas supuestos constantes por categoría"
+  },
+  "limitaciones": [
+    "El conjunto de alimentos disponibles se definió desde la oferta; se beneficiaría de datos de demanda (alimentos y cantidades consumidas) y de restricciones de patrones culturales (p. 11).",
+    "Suponer patrones de consumo invariables al mejorar la calidad de la dieta es problemático; en Colombia hay fuerte desalineación entre patrones actuales y recomendaciones, sobre todo en hogares de menor ingreso (p. 11).",
+    "Márgenes minoristas supuestos constantes dentro de cada categoría por falta de datos públicos; puede introducir desviaciones; se recomiendan modelos de precios dinámicos (p. 11).",
+    "La distribución de ingreso no incluye registros administrativos complementarios (pensiones, transferencias condicionadas): 4.66% en pobreza extrema y 18.65% en pobreza monetaria vs. 5.6% y 19.80% oficiales (p. 11).",
+    "Las dietas individualizadas dan una cota inferior del costo del hogar frente al enfoque de dieta compartida (p. 11)."
+  ],
+  "aporte_a_la_tesis": "Es el antecedente latinoamericano más cercano: usa precios de un sistema público de información de precios de mercados mayoristas (SIPSA, análogo al SISAP de Lima), programación lineal con requerimientos por edad y sexo y guías alimentarias nacionales, y cuantifica qué porcentaje de hogares por percentil de ingreso no puede costear cada nivel de dieta. Justifica que la plataforma optimice costos con precios locales, pero deja como brecha la personalización individual, la ubicación a nivel de mercado/tienda, la aceptabilidad cultural y la adopción de hábitos, que el propio estudio señala como limitantes.",
+  "verificacion": "El PDF indica 'Cite this article ... (2026). Public Health Nutrition 29: e70, 1–13', aunque fue publicado en línea en 2025 (recibido dic. 2023, aceptado abril 2025); se citó como 2026. El resumen dice que 'solo los que están sobre el percentil 40 pueden costear el CoRD', mientras el texto precisa que ~39.23% de los hogares del percentil 40 sí pueden costearlo. El resumen y el texto coinciden en 42.66% (P10, CoCA). En la Figura 2 el promedio del CoNA por 1000 kcal es 0.76 USD, mientras el texto da una mediana de 0.75 USD."
+}

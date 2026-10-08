@@ -1,0 +1,58 @@
+{
+  "id": "hu2021",
+  "cita_apa_completa": "Hu, E. A., Pasupuleti, M., Nguyen, V., Langheier, J., & Shurney, D. (2021). Sustaining weight loss among adults with obesity using a digital meal planning and food purchasing platform for 12, 24, and 36 months: A longitudinal study. Nutrition Journal, 20, Article 8. https://doi.org/10.1186/s12937-021-00666-9",
+  "pais_contexto": "Estados Unidos; usuarios de la plataforma comercial Foodsmart (Zipongo, Inc.) ofrecida por planes de salud y empleadores, enero 2013-abril 2020. Estudio financiado por Foodsmart; todos los autores son o fueron empleados de la empresa.",
+  "objetivo": "Examinar la efectividad de una herramienta digital de nutrición, planificación de comidas y compra de alimentos (Foodsmart) en la pérdida de peso sostenida a 12, 24 y 36 meses en usuarios con obesidad, e identificar factores asociados.",
+  "tipo_estudio": "Observacional longitudinal retrospectivo (sin grupo control), con regresión logística multivariada.",
+  "muestra": "n=1740 adultos con obesidad (IMC ≥30 kg/m2) seleccionados de 888.999 usuarios registrados (con ≥3 registros de peso separados ≥1 mes). Edad media 48 ± 11 años; 16% hombres (84% mujeres); peso basal 225 ± 40 lb; IMC basal 37 ± 6 kg/m2; obesidad clase 1: 51%, clase 2: 25%, clase 3: 24% (p. 2, 4; Tabla 1).",
+  "duracion": "Tiempo de inscripción medio y mediano de 25 meses (25 ± 10), hasta 55 meses; análisis por permanencia >12, >24 y >36 meses (p. 4, 7).",
+  "intervencion_o_solucion": "Foodsmart: plataforma digital (web, iOS, Android) con dos componentes. FoodSmart: 'Nutriquiz' (cuestionario de frecuencia de consumo de 53 ítems adaptado del Diet History Questionnaire del NCI) que da retroalimentación inmediata sobre áreas de mejora y genera planificación personalizada de comidas y recetas; puede repetirse para monitorear dieta y peso. FoodsMart: modifica el entorno de compra mediante planificación de comidas, lista de compras en la app, pedido y entrega en línea integrados de comestibles, kits de comida y comidas preparadas, y descuentos personalizados en opciones más saludables para ahorrar dinero; incluye recompensas e incentivos (p. 2, 6-7).",
+  "componentes": {
+    "orientacion_alimentaria": true,
+    "adopcion_habitos_o_adherencia": true,
+    "costo_precio_alimentos": "parcial",
+    "ubicacion": false
+  },
+  "tecnicas_o_tecnologia": "Fundamentada en el modelo de etapas de cambio (precontemplación, contemplación, preparación, acción, mantenimiento; 'Theory of Change'): retroalimentación dietética, planificación personalizada de comidas/recetas según gustos, lista de compras, pedido en línea, recompensas y descuentos (nudges hacia opciones saludables), automonitoreo de dieta y peso. Puntaje de calidad de dieta 'Nutriscore' (0-70; 7 componentes derivados del AHEI-2010 y del CSIRO Healthy Diet Score). Estadística: chi-cuadrado y regresión logística multivariada en Stata 16. No describe algoritmo de optimización de precios ni uso de precios reales de mercado.",
+  "resultados_clave": [
+    "Cambio medio de peso: −6,2 (DE 19,8) lb, equivalente a −2,5 ± 8,6% (Tabla 1, p. 4; resumen p. 1).",
+    "39,3% (684/1740) perdió ≥5% del peso inicial en el primer período y 22,4% (389/1740) sostuvo la pérdida de peso (p. 1, 4).",
+    "Pérdida sostenida según tiempo de inscripción: >12 meses 21,7%; >24 meses 22,8%; >36 meses 23,8% (p. 4).",
+    "Quienes sostuvieron la pérdida: −28,5 ± 17,2 lb (−12,1 ± 6,6%); quienes no la sostuvieron: +0,3 ± 15,4 lb (0,2 ± 7,0%) (Tabla 1, p. 4).",
+    "Predictores (regresión logística multivariada): obesidad clase 2 OR 1,69 (IC95%: 1,27–2,24; P<0,001); clase 3 OR 2,23 (IC95%: 1,68–2,97; P<0,001); Nutriscore basal por cada 2 puntos OR 1,06 (IC95%: 1,02–1,09; P<0,001); cambio en Nutriscore por cada 2 puntos OR 1,10 (IC95%: 1,07–1,14; P<0,001); sexo masculino OR 1,33 (0,98–1,81; P=0,1); edad OR 1,01 (1,00–1,02; P=0,2) (Tabla 2, p. 6).",
+    "Nutriscore: basal 30,3 ± 8,5, final 33,7 ± 8,6, cambio 3,3 ± 7,9 en total; cambio 5,2 ± 8,0 en quienes sostuvieron la pérdida vs 2,8 ± 7,8 en quienes no (Tabla 1, p. 4)."
+  ],
+  "datos_para_grafica": {
+    "duracion": "media/mediana de 25 meses de inscripción (hasta 55 meses)",
+    "grupo_control": null,
+    "cambio_peso_total": {"lb": -6.2, "DE_lb": 19.8, "porcentaje": -2.5, "DE_porcentaje": 8.6, "kg": null, "nota": "El artículo reporta libras; no reporta kg."},
+    "cambio_peso_por_subgrupo": {
+      "sostuvo_perdida_n389": {"lb": -28.5, "porcentaje": -12.1},
+      "no_sostuvo_n1351": {"lb": 0.3, "porcentaje": 0.2}
+    },
+    "diferencia_entre_grupos_IC95": null,
+    "pct_perdida_ge5": "39,3% (684/1740)",
+    "pct_perdida_sostenida_por_tiempo": {"total": 22.4, "mas_12_meses": 21.7, "mas_24_meses": 22.8, "mas_36_meses": 23.8},
+    "OR_perdida_sostenida": [
+      {"factor": "Obesidad clase 2 vs 1", "OR": 1.69, "IC95": [1.27, 2.24]},
+      {"factor": "Obesidad clase 3 vs 1", "OR": 2.23, "IC95": [1.68, 2.97]},
+      {"factor": "Nutriscore basal (+2 pts)", "OR": 1.06, "IC95": [1.02, 1.09]},
+      {"factor": "Cambio en Nutriscore (+2 pts)", "OR": 1.10, "IC95": [1.07, 1.14]}
+    ],
+    "cintura": null,
+    "imc_cambio": null,
+    "grasa": null,
+    "retencion_abandono": {
+      "nota": "No se reporta tasa de abandono; selección de 1740 de 888.999 usuarios registrados (0,2%). Exclusiones: 562.276 sin peso; 25.946 con valores extremos; 200.308 sin obesidad; 98.729 con <3 pesos o <1 mes entre registros (p. 2)."
+    }
+  },
+  "limitaciones": [
+    "Estudio observacional sin grupo de intervención ni control: no permite concluir causalidad entre la plataforma y la pérdida de peso sostenida (p. 6).",
+    "Talla, peso y dieta autorreportados (p. 6).",
+    "Muy pocos usuarios registraron su peso tres veces, con posible sesgo de selección hacia usuarios más preocupados por su salud y peso (p. 6).",
+    "Tiempo entre registros de peso no estandarizado (p. 6-7).",
+    "Sin datos de actividad física, raza, nivel socioeconómico, enfermedades previas, medicación ni estado menopáusico (p. 7)."
+  ],
+  "aporte_a_la_tesis": "Es el antecedente más cercano a la propuesta, pues integra orientación alimentaria personalizada (FFQ + planificación de comidas y recetas) con el entorno de compra (lista de compras, pedido en línea, descuentos para ahorrar dinero), y muestra que la mejora de la calidad de la dieta se asocia con mayor pérdida de peso sostenida. Brechas: no usa precios reales de mercados ni optimiza costos, no usa ubicación/geolocalización de mercados, es observacional sin control con datos autorreportados, y no mide cintura ni grasa; la tesis puede aportar precios reales (SISAP) y ubicación en un contexto de Lima.",
+  "verificacion": "Las cifras del resumen coinciden con el texto. El resumen dice 'over a median of 25 months' y el texto indica que la media y la mediana de inscripción fueron 25 meses. Inconsistencia interna: los cortes de obesidad en Métodos (clase 1: 30-34,9; clase 2: 35-39,9; clase 3: ≥40 kg/m2; p. 3) difieren de los de la Tabla 1 (30,1-35; 35,1-40; >40,1 kg/m2; p. 4). El título y la conclusión hablan de pérdida sostenida 'a 12, 24 y 36 meses', pero son cortes por tiempo acumulado de inscripción, no mediciones programadas."
+}

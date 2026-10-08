@@ -1,0 +1,132 @@
+{
+ "id": "ahmadyar2025",
+ "cita_apa_completa": "Ahmadyar, K., Szypula, J., Bogosian, A., & Tapper, K. (2025). Effects of information length and implementation intentions on adherence to weight management strategies: Experimental study. JMIR mHealth and uHealth, 13, e65260. https://doi.org/10.2196/65260",
+ "pais_contexto": "Reino Unido: pacientes de Oviva, proveedor comercial digital de manejo de peso financiado por el NHS; datos recogidos agosto–noviembre 2023 (pp. 3, 5)",
+ "objetivo": "Investigar el efecto de la longitud de la explicación y de las intenciones de implementación sobre la adherencia a estrategias breves de manejo de peso, y su moderación por necesidad de cognición y habilidades de planificación.",
+ "tipo_estudio": "Experimento aleatorizado entre grupos 2×2×4 (longitud de información × intenciones de implementación × estrategia; 16 grupos), preregistrado en OSF, con componente cualitativo opcional",
+ "muestra": "N = 200 inscritos (análisis principal n = 169 con ≥7 encuestas diarias; seguimiento n = 140 según el texto). Edad media 52 años (DE 11.2; rango 23–79), 63% mujeres (126/199), IMC medio 35.5 kg/m2 (DE 7.3; rango 25.3–64.9), 78% blancos (155/197), 51% con título universitario o superior. Criterios: ≥18 años, smartphone, IMC >25, interés en bajar o no subir de peso, sin dieta de reemplazo de comidas; reclutados al terminar o casi terminar programas de Oviva (9 meses de prevención de diabetes, 12 semanas de nivel 2 o educación en diabetes) (pp. 3, 5)",
+ "duracion": "2 semanas (14 encuestas diarias) (p. 3)",
+ "intervencion_o_solucion": "En la app de investigación Avicenna Research (antes Ethica Data) se entregó una de 4 estrategias breves: atender a las propiedades sensoriales de la comida, atender a la sensación de saciedad, comer verduras o ensalada antes del resto de la comida, o hacer 5 minutos de actividad física tras comer; en formato corto (~70-100 palabras, orientado a la acción) o largo (~600-700 palabras, con fundamento), y con indicaciones para formar intenciones de implementación 'si-entonces' o con consejos ('tips') equivalentes. Notificación diaria (hora elegida entre 6 y 11 p. m.) preguntando si usó la estrategia; vales de hasta £20 (pp. 3-5).",
+ "componentes": {
+  "orientacion_alimentaria": "parcial",
+  "adopcion_habitos_o_adherencia": true,
+  "costo_precio_alimentos": false,
+  "ubicacion": false
+ },
+ "tecnicas_o_tecnologia": "BCT: intenciones de implementación / planificación de la acción ('si X, entonces Y'; modelo Rubicón de fases de acción), instrucciones sobre cómo realizar la conducta, información sobre consecuencias (versión larga), prompts/recordatorios diarios, autorregistro diario de adherencia. Medidas: SSRQ (subescala de metas, 10 ítems), NCS forma corta (6 ítems), medidas alternativas de 1 ítem, SRBAI (automaticidad, 4 ítems), escalas visuales analógicas. Análisis en SPSS 28 con bootstrap de 5000 remuestreos, regresión lineal, PROCESS modelo 1, ANOVA, regresión logística y ordinal; análisis de contenido cualitativo (pp. 3-5).",
+ "resultados_clave": [
+  "Adherencia con información corta: 74% (DE 25%) vs. larga: 69% (DE 23%); b = −5.70, SE 3.74, IC95% −13.00 a 1.77, P = .13; d de Cohen = 0.24 (p. 7)",
+  "Sin moderación por necesidad de cognición: b = 5.50, SE 4.72, IC95% −3.82 a 14.82, P = .25 (p. 7)",
+  "Adherencia con intenciones de implementación: 71% (DE 27%) vs. consejos: 72% (DE 21%); b = −1.34, SE 3.71, IC95% −8.61 a 5.84, P = .73 (p. 7)",
+  "Interacción intenciones de implementación × habilidades de planificación (SSRQ): b = −1.21, SE 0.58, IC95% −2.34 a −0.07, P = .04; Johnson-Neyman: beneficio con SSRQ < 13.01 y perjuicio con SSRQ > 48.88, pero cada región solo abarcó 0.6% (1/169) de la muestra (p. 7)",
+  "Medida alternativa de planificación: buenos planificadores 76% (DE 25%) vs. malos 68% (DE 23%), F1,165 = 3.97, P = .048; buenos planificadores: intenciones 71% vs. consejos 81%; malos planificadores: intenciones 71% vs. consejos 66%; interacción F1,165 = 4.66, P = .03 (p. 8)",
+  "ANOVA exploratoria con medida alternativa de necesidad de cognición: efecto principal de la longitud significativo, F1,165 = 4.97, P = .03; baja necesidad de cognición: corto 83% vs. largo 66%; alta: 72% vs. 69% (p. 8)",
+  "Facilidad para recordar mayor con formato corto: 83% (DE 22%) vs. 74% (DE 25%); b = −9.08, P = .02; recordar el fundamento fue más probable con formato largo: OR 3.08, IC95% 1.18-8.05, P = .02 (p. 8)",
+  "Automaticidad (SRBAI) sin diferencias: intenciones 17.0 (DE 7.1) vs. consejos 17.4 (DE 6.6); t138 = 0.35, P = .73 (p. 8)",
+  "Adherencia por estrategia: sensorial 72% (DE 28%), saciedad 68% (DE 25%), verduras primero 61% (DE 30%), actividad física 70% (DE 29%); F3,196 = 1.53, P = .21 (p. 8)",
+  "Cualitativo (n = 120): app fácil de usar; muchos pidieron recordatorios para usar la estrategia; la mayoría olvidaba aplicarla; barreras: responsabilidades familiares y laborales, salud, viajes y restricciones económicas (pp. 8-9)",
+  "Implicación: limitar la información a ≤100 palabras orientadas a la acción, con enlaces opcionales para ampliar (p. 9)"
+ ],
+ "datos_para_grafica": {
+  "adherencia_por_condicion_pct": [
+   {
+    "condicion": "Información corta",
+    "media": 74,
+    "DE": 25
+   },
+   {
+    "condicion": "Información larga",
+    "media": 69,
+    "DE": 23
+   },
+   {
+    "condicion": "Intenciones de implementación",
+    "media": 71,
+    "DE": 27
+   },
+   {
+    "condicion": "Consejos (tips)",
+    "media": 72,
+    "DE": 21
+   }
+  ],
+  "adherencia_por_estrategia_pct": [
+   {
+    "estrategia": "Atención sensorial",
+    "media": 72,
+    "DE": 28
+   },
+   {
+    "estrategia": "Atención a la saciedad",
+    "media": 68,
+    "DE": 25
+   },
+   {
+    "estrategia": "Verduras primero",
+    "media": 61,
+    "DE": 30
+   },
+   {
+    "estrategia": "Actividad física tras comer",
+    "media": 70,
+    "DE": 29
+   }
+  ],
+  "moderacion_planificacion_medida_alternativa_pct": [
+   {
+    "grupo": "Buenos planificadores (n = 74)",
+    "intenciones": 71,
+    "consejos": 81
+   },
+   {
+    "grupo": "Malos planificadores (n = 95)",
+    "intenciones": 71,
+    "consejos": 66
+   }
+  ],
+  "moderacion_necesidad_cognicion_medida_alternativa_pct": [
+   {
+    "grupo": "Baja necesidad de cognición (n = 37)",
+    "corto": 83,
+    "largo": 66
+   },
+   {
+    "grupo": "Alta necesidad de cognición (n = 132)",
+    "corto": 72,
+    "largo": 69
+   }
+  ],
+  "flujo_y_abandono_Figura1": {
+   "invitados": 2925,
+   "encuesta_elegibilidad": 491,
+   "elegibles": 364,
+   "rechazaron": 153,
+   "inscritos": 211,
+   "retirados_por_inactividad": 11,
+   "encuesta_basal": 200,
+   "ninguna_encuesta_diaria": 5,
+   "completaron_1_a_6_encuestas": 26,
+   "completaron_7_a_14_encuestas": 169,
+   "seguimiento_completado": 146,
+   "perdidos_en_seguimiento": 49,
+   "pct_analisis_principal_sobre_200": 84.5,
+   "nota": "Porcentaje calculado (169/200); el texto dice n = 140 para el seguimiento y la Figura 1 dice 146"
+  },
+  "temas_cualitativos_barreras": [
+   "Usabilidad de la app (positiva)",
+   "Practicidad de la estrategia (fácil de usar pero difícil de recordar)",
+   "Beneficios percibidos (hábitos, actividad física, bienestar, algo de pérdida de peso)",
+   "Barreras personales: responsabilidades familiares y laborales, problemas de salud, viajes, restricciones económicas"
+  ]
+ },
+ "limitaciones": [
+  "Los participantes ya habían completado (o casi) el programa de manejo de peso, por lo que probablemente estaban más motivados, tenían más práctica y mayor adherencia; los menos adherentes pudieron abandonar antes (p. 10)",
+  "El estudio no tenía potencia para detectar el efecto pequeño de la longitud de la información (d = 0.24) (pp. 9-10)",
+  "Duración de solo 2 semanas, posiblemente insuficiente para diferencias en automaticidad (p. 9)",
+  "El control activo ('tips') también especificaba vínculos señal-acción, lo que reduce la ventaja de las intenciones de implementación; se requiere un grupo control adicional (pp. 9-10)",
+  "Sin medidas directas de alfabetización en salud ni capacidad cognitiva (p. 9)",
+  "La adherencia y el peso fueron autorreportados (pp. 4-5)"
+ ],
+ "aporte_a_la_tesis": "Sugiere que la plataforma presente cada recomendación en ≤100 palabras orientadas a la acción, con detalle opcional, porque la información corta se recordó mejor y tendió a una mayor adherencia (74% vs. 69%). Respalda adaptar las intenciones de implementación según la habilidad de planificación del usuario (útiles en malos planificadores) usando medidas breves de 1 ítem, y añadir recordatorios de uso de la estrategia, que los participantes echaron en falta. Brecha: no mide cambio de peso ni considera costo o ubicación de los alimentos, aunque las restricciones económicas aparecieron como barrera.",
+ "verificacion": "El resumen da DE 23% para la adherencia con información corta, pero el texto (p. 7 y p. 8) da DE 25%. El texto dice que los análisis de seguimiento se limitaron a n = 140, mientras la Figura 1 reporta 146 participantes con seguimiento. En la discusión (p. 9) se afirma que la ANOVA exploratoria de longitud fue significativa con P = .048, pero en resultados (p. 8) esa ANOVA tiene P = .03 (P = .048 corresponde al efecto de la medida alternativa de planificación). El % de mujeres es 63% (126/199) en la muestra total y 65% en la muestra analizada (Tabla 1)."
+}

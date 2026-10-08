@@ -1,0 +1,46 @@
+{
+  "id": "amiri2024",
+  "cita_apa_completa": "Amiri, M., Sarani Rad, F., & Li, J. (2024). Delighting palates with AI: Reinforcement learning's triumph in crafting personalized meal plans with high user acceptance. Nutrients, 16(3), Article 346. https://doi.org/10.3390/nu16030346",
+  "pais_contexto": "Estados Unidos (North Dakota State University); datos de recetas e interacciones de Food.com (Kaggle).",
+  "objetivo": "Proponer y evaluar CFRL, un algoritmo que combina aprendizaje por refuerzo y filtrado colaborativo para generar planes de comidas personalizados que equilibren nutrición, preferencias y aceptación del usuario.",
+  "tipo_estudio": "Desarrollo de sistema/algoritmo con evaluación computacional offline (caso de uso simulado + comparación cuantitativa con métodos base); sin participantes humanos reales.",
+  "muestra": "Sin participantes humanos. Datos: más de 180 000 recetas y más de 700 000 interacciones de usuarios (reseñas) de Food.com (2000–2018), filtradas a recetas con ≥10 interacciones de usuarios distintos; partición 70% entrenamiento / 30% prueba; comparación con 1000 usuarios y 10 corridas; un caso de uso con perfil imaginario (mujer de 45 años, intolerancia al gluten, dieta baja en sodio, preferencia por cocina estadounidense) (pp. 10–13).",
+  "duracion": "No aplica (simulación). Entrenamiento de 300 episodios; caso de uso evaluado hasta el episodio 150 y el último episodio (pp. 11–13).",
+  "intervencion_o_solucion": "CFRL (Personalized Adaptive Meal Recommendation): filtrado colaborativo por factorización matricial (SVD; R = U × M^T) para predecir puntajes de aceptación y construir un estado latente compartido (MDP basado en CF), más un agente de aprendizaje por refuerzo (Q-learning/Deep Q-Network, arquitectura actor-crítico, política ε-greedy) que selecciona comidas maximizando una recompensa ponderada r = w_r·r_u + w_n·n + w_p·p (calificación del usuario, puntaje nutricional Prerow Value y puntaje de preferencia TOPSIS-AHP con criterios de nutrición, sabor, costo y conveniencia). Integra 'human-in-the-loop': las calificaciones y comentarios del usuario actualizan la matriz usuario-comida y los valores Q. Interfaz prevista: datos personales (edad, sexo, peso, talla, condición de salud, restricciones), calificación de comidas, progreso e ingesta nutricional.",
+  "componentes": {
+    "orientacion_alimentaria": true,
+    "adopcion_habitos_o_adherencia": "parcial",
+    "costo_precio_alimentos": "parcial",
+    "ubicacion": false
+  },
+  "tecnicas_o_tecnologia": "Filtrado colaborativo con SVD (factorización matricial, también se menciona NMF); aprendizaje por refuerzo (Q-learning, Deep Q-Network con red feed-forward de 3 capas ocultas de 128, 64 y 32 unidades, ReLU, salida lineal, pérdida MSE, optimizador Adam lr 0.01; lr 0.01, gamma 0.95, epsilon 1.0 decreciente en la sección 3.3); actor-crítico; reward shaping por decisión multicriterio; Prerow Value (lógica difusa con valores de pertenencia por nutriente) para adecuación nutricional; TOPSIS + AHP para preferencia (criterios: nutrición, sabor, costo, conveniencia); búsqueda en malla (grid search). Pesos de recompensa: PV 0.4, aceptación 0.3, preferencia 0.3; 300 episodios, gamma 0.99, lr 25 × 10^−4 (sección 4). Clasifica enfoques previos: basados en reglas, sistemas expertos, CF, basados en contenido, híbridos, redes neuronales/deep learning, basados en restricciones (calorías, restricciones, presupuesto) y algoritmos evolutivos (pp. 3–4).",
+  "resultados_clave": [
+    "CFRL obtuvo el mayor puntaje de aceptación, 4.5, 'significantly higher than nutrition-based and nutrition- and preference-based methods (p-value < 0.001, ANOVA test)' (p. 13).",
+    "Puntaje de preferencia de CFRL 0.84, significativamente mayor que el método basado en CF (0.6, p-value < 0.0001), pero menor que el método basado en nutrición y preferencia (0.86) y el método difuso (0.92) según el texto (pp. 13–14).",
+    "PV de CFRL 0.9, aproximadamente igual al método de nutrición y preferencia y al método difuso (0.85), y significativamente mayor que el método basado en CF (0.42, p-value < 0.0001) (p. 14).",
+    "Tabla 4 (p. 14): CFRL PV 0.9 / preferencia 0.84 / aceptación 4.5; CF-based 0.42 / 0.6 / 4.5; Nutrition-based 0.94 / 0.86 / 2.8; Nutrition- and preference-based 0.85 / 0.92 / 3.8.",
+    "Caso de uso, primer episodio (Tabla 1, p. 12): desayuno preferencia 0.80, PV 0.89, aceptación 3; almuerzo 0.89, 0.73, 3; cena 0.73, 0.89, 5.",
+    "Episodio 150 (Tabla 2, p. 12): desayuno preferencia 1, PV 0.83, aceptación 4; almuerzo 0.89, 0.87, 5; cena 0.88, 0.76, 5.",
+    "Último episodio (Tabla 3, p. 13): desayuno 0.92, 0.81, 5; almuerzo 0.94, 0.95, 5; cena 0.88, 1, 5; PV del plan 0.98549; el plan final considera restricciones de salud, costo y tiempo de cocción.",
+    "Umbrales definidos: PV ≥ 0.7 aceptable y ≥ 0.9 óptimo; preferencia ≥ 0.8 alta satisfacción (p. 11)."
+  ],
+  "datos_para_grafica": {
+    "descripcion": "Comparación de métodos de recomendación (Tabla 4, media de 10 corridas, 1000 usuarios simulados/offline) y evolución del caso de uso por episodio.",
+    "tabla4_comparacion": [
+      {"metodo": "CFRL (RL + CF)", "PV_0_1": 0.9, "preferencia_0_1": 0.84, "aceptacion_1_5": 4.5},
+      {"metodo": "CF-based", "PV_0_1": 0.42, "preferencia_0_1": 0.6, "aceptacion_1_5": 4.5},
+      {"metodo": "Nutrition-based (RL)", "PV_0_1": 0.94, "preferencia_0_1": 0.86, "aceptacion_1_5": 2.8},
+      {"metodo": "Nutrition- and preference-based (TOPSIS)", "PV_0_1": 0.85, "preferencia_0_1": 0.92, "aceptacion_1_5": 3.8}
+    ],
+    "caso_de_uso_aceptacion_media_por_episodio": {"episodio_1": "3, 3, 5 (media 3.67, calculada)", "episodio_150": "4, 5, 5 (media 4.67, calculada)", "ultimo": "5, 5, 5 (media 5.0, calculada)"},
+    "pesos_recompensa": {"PV": 0.4, "aceptacion": 0.3, "preferencia": 0.3}
+  },
+  "limitaciones": [
+    "Las fuentes de datos pueden tener sesgo de selección y no representar la diversidad de usuarios y preferencias (p. 14).",
+    "El diseño del algoritmo puede reforzar preferencias existentes al depender de la retroalimentación y del CF, omitiendo sugerencias novedosas pero relevantes (p. 14).",
+    "El algoritmo puede no generalizar a la población general, ya que depende de retroalimentación que varía entre grupos y contextos (p. 14).",
+    "Trabajo futuro: incorporar disponibilidad local de ingredientes, dinámica temporal, una interfaz de usuario y evaluar impactos en conducta y salud con estudios a largo plazo, ECA o despliegues reales (pp. 14–15)."
+  ],
+  "aporte_a_la_tesis": "Ofrece un modelo concreto de recomendación adaptativa con 'human-in-the-loop' (calificaciones del usuario que recalibran el plan) y de recompensa multicriterio que pondera nutrición (PV), preferencia y aceptación, incluyendo costo como criterio TOPSIS; es directamente análogo a los componentes de recalibración y autorregistro de la plataforma. Su brecha es que no se evaluó con personas reales ni midió peso o adherencia real, no usa precios reales ni ubicación (la disponibilidad local de ingredientes queda como trabajo futuro), lo que la tesis aborda con precios SISAP, geolocalización y un pre-experimento de 12 semanas en adultos con exceso de peso.",
+  "verificacion": "(1) El resumen y la introducción dicen que se comparó con 'four baseline methods', pero la sección 4.2 y la Tabla 4 muestran tres métodos base (más una mención a un 'fuzzy-based method' ausente en la tabla). (2) Los valores del texto no coinciden con la Tabla 4: el texto atribuye 0.86 de preferencia al método de nutrición y preferencia y 0.92 al método difuso, mientras la tabla asigna 0.86 a Nutrition-based y 0.92 a Nutrition- and preference-based; el texto da PV 0.85 al método difuso, la tabla lo da a Nutrition- and preference-based y 0.94 a Nutrition-based. (3) El texto afirma que CFRL obtuvo 'the highest acceptance score of 4.5', pero el método CF-based también tiene 4.5 en la Tabla 4. (4) Hiperparámetros inconsistentes: sección 3.3 lr 0.01 y gamma 0.95; sección 4 gamma 0.99 y lr 25 × 10^−4. (5) La sección comparativa se titula 'Qualitative Study' aunque es cuantitativa. (6) El título habla de 'High User Acceptance', pero la aceptación se deriva de calificaciones históricas de Food.com y perfiles simulados, no de usuarios reclutados."
+}

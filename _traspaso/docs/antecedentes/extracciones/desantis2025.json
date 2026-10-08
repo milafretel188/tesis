@@ -1,0 +1,49 @@
+{
+  "id": "desantis2025",
+  "cita_apa_completa": "De Santis, K. K., Stiens, L., Christianson, L., & Forberger, S. (2025). Recommender systems for obesity prevention: Scoping review of reviews. SAGE Open Medicine, 13, 1–12. https://doi.org/10.1177/20503121251348374",
+  "pais_contexto": "Alemania (Leibniz Institute for Prevention Research and Epidemiology – BIPS, Bremen; proyecto europeo HealthyW8). Contexto internacional: las 10 revisiones incluidas provienen de Europa (n = 6), Asia (n = 2), Australia (n = 1) y Sudamérica (n = 1) (p. 4).",
+  "objetivo": "Describir lo que se sabe sobre los sistemas de recomendación para la prevención de la obesidad según las revisiones sistemáticas publicadas sobre el tema.",
+  "tipo_estudio": "Revisión de alcance (scoping review) de revisiones (umbrella/overview), PRISMA-ScR, protocolo registrado.",
+  "muestra": "10 revisiones con metodología sistemática (8 revisiones sistemáticas y 2 revisiones de alcance) de 148 registros cribados (1269 registros de 7 bases de datos; 146 identificados como revisiones + 2 de Google Scholar); revisiones publicadas entre 2017 y 2023 que incluyeron 308 estudios primarios (publicados 2003–2023); cada revisión incluyó entre 8 y 72 estudios primarios (pp. 1, 3–4).",
+  "duracion": "No aplica (revisión). Búsqueda desde el inicio de las bases hasta el 13 de octubre de 2023 (p. 2).",
+  "intervencion_o_solucion": "Sistemas de recomendación (y nudging digital) para prevención de la obesidad: sistemas tecnológicos que generan recomendaciones personalizadas (p. ej., técnicas de filtrado) sobre nutrición y/o actividad física, entregadas vía apps, wearables, tiendas en línea. La revisión mapea propiedades técnicas, contenido de salud e implementación (evaluación del sistema y aplicación en usuarios).",
+  "componentes": {
+    "orientacion_alimentaria": true,
+    "adopcion_habitos_o_adherencia": "parcial",
+    "costo_precio_alimentos": false,
+    "ubicacion": false
+  },
+  "tecnicas_o_tecnologia": "Sistemas de recomendación (técnicas de filtrado, tipos de sistemas, datos de entrenamiento, plataformas de entrega), nudging digital vía elementos de interfaz, ML/IA mencionados como prometedores; GROOVE para solapamiento (CCA). No se detallan algoritmos concretos ni se comparan sus desempeños: 'no consensus on how to generate the most accurate nutrition recommendations'.",
+  "resultados_clave": [
+    "10 revisiones incluidas (n = 8 revisiones sistemáticas, n = 2 revisiones de alcance) de 148 registros cribados; publicadas entre 2017 y 2023; 308 estudios primarios (p. 1, p. 3–4).",
+    "Solapamiento global bajo en estudios primarios: CCA = 1.29%; 282 estudios primarios (92%) incluidos en 1 revisión, 20 (6%) en 2 revisiones y 6 (2%) en 3 revisiones; ninguno en 4–10 revisiones (p. 4).",
+    "Solapamiento por pares: bajo en 42/45 pares, moderado en 2/45; el mayor solapamiento fue 12% en 1/45 pares (p. 4).",
+    "Población: cualquier humano (n = 6 revisiones) o subgrupos específicos (n = 4; p. ej., adultos mayores, lugar de trabajo, personas con diabetes) (pp. 4–5).",
+    "Concepto: propiedades del sistema de recomendación (n = 8) o implementación del sistema (n = 2); contexto: nutrición (n = 9) o actividad física (n = 4) (p. 5).",
+    "Temas: generación de recomendaciones (propiedades técnicas; n = 9), contenido de salud (p. ej., consejo nutricional; n = 7) e implementación (evaluación del sistema y aplicación en usuarios; n = 5) (pp. 1, 6).",
+    "Brechas de evidencia: necesidad de desarrollo de nuevos sistemas (n = 8), de evaluación del sistema y del usuario (n = 8) y de enfoque en contextos de salud diversos (n = 4) (p. 6).",
+    "Las revisiones reportan que la aplicación en usuarios rara vez se evalúa o se evalúa con métodos heterogéneos, por lo que la efectividad a corto y largo plazo es incierta (p. 6); los sistemas de recomendación en salud se evalúan más a menudo con métodos computacionales sin datos de usuarios que con datos humanos (p. 9).",
+    "Las preferencias personales de los usuarios rara vez se consideran en el diseño y desarrollo de los sistemas (p. 9)."
+  ],
+  "datos_para_grafica": {
+    "descripcion": "Frecuencias absolutas sobre 10 revisiones (n de revisiones que abordan cada categoría) y distribución del solapamiento de estudios primarios.",
+    "tipo_de_revision": {"revision_sistematica": 8, "revision_de_alcance": 2},
+    "region_de_autores": {"Europa": 6, "Asia": 2, "Australia": 1, "Sudamerica": 1},
+    "poblacion": {"cualquier_humano": 6, "subgrupos_especificos": 4},
+    "concepto": {"propiedades_del_sistema": 8, "implementacion": 2},
+    "contexto_salud": {"nutricion": 9, "actividad_fisica": 4},
+    "temas_abordados": {"generacion_de_recomendaciones_tecnica": 9, "contenido_de_salud": 7, "implementacion_evaluacion_y_uso": 5},
+    "brechas_de_evidencia": {"desarrollo_de_nuevos_sistemas": 8, "evaluacion_sistema_y_usuario": 8, "contextos_de_salud_diversos": 4},
+    "estudios_primarios_por_n_revisiones": {"en_1_revision": "282 (92%)", "en_2_revisiones": "20 (6%)", "en_3_revisiones": "6 (2%)", "en_4_a_10": 0},
+    "CCA_global": "1.29%"
+  },
+  "limitaciones": [
+    "Solo se incluyó un número pequeño de revisiones publicadas hasta 2023; se han publicado otras revisiones relevantes desde entonces (p. 10).",
+    "Términos de búsqueda estrechos ('recommender systems', 'obesity prevention'); revisiones con términos más amplios ('ML approaches', 'healthy lifestyle') no se identificaron o se excluyeron (p. 10).",
+    "Búsqueda solo en grandes bases internacionales: no se descarta sesgo de publicación (revistas locales) (p. 10).",
+    "No se evaluó la calidad de las revisiones incluidas porque abordaban propiedades técnicas y no efectividad (p. 10).",
+    "Enfoque amplio sin abordar en detalle propiedades técnicas de los sistemas (p. 10)."
+  ],
+  "aporte_a_la_tesis": "Sustenta que existen múltiples soluciones técnicas para recomendaciones nutricionales en prevención de obesidad (9 de 10 revisiones se centran en nutrición), pero sin consenso sobre el método más preciso y con escasa evaluación en usuarios reales y a largo plazo; esto justifica que la plataforma propuesta se evalúe con usuarios (pre-experimento de 12 semanas con IMC, cintura y % grasa). Ninguna revisión aborda costo/precio de alimentos ni ubicación, y se señala que las preferencias personales y factores culturales/geográficos rara vez se consideran, brecha que cubre la plataforma con precios SISAP y ubicación en Lima.",
+  "verificacion": "Las cifras del resumen (148 registros, 10 revisiones, 308 estudios, CCA = 1.29%, n = 8/2, 6/4, 9/4, 9/7/5, 8/4) coinciden con el texto completo. El resumen menciona brechas 'new system development and evaluation (n = 8)' agrupando dos categorías que en el texto son separadas (desarrollo n = 8 y evaluación n = 8). Los detalles por revisión (Figuras 3–5 y Suplementos) no están en el texto extraído."
+}

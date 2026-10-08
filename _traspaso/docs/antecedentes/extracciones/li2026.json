@@ -1,0 +1,108 @@
+{
+ "id": "li2026",
+ "cita_apa_completa": "Li, C. Y., Jiao, Z. Z., Zhang, L. Q., Li, H., Wang, M. Y., Guo, W. H., Wang, Y. X., & Wang, Y. (2026). Application of just-in-time adaptive interventions in dietary health management: Systematic review. Journal of Medical Internet Research, 28, e92139. https://doi.org/10.2196/92139",
+ "pais_contexto": "China (Changchun University of Chinese Medicine); estudios incluidos de EE. UU. (15), Países Bajos (2), Finlandia (1), Nueva Zelanda (1) y Rumania (1) (p. 6)",
+ "objetivo": "Revisar sistemáticamente la aplicación, las características y la eficacia de las intervenciones adaptativas justo a tiempo (JITAI) en el manejo de la salud alimentaria.",
+ "tipo_estudio": "Revisión sistemática con síntesis narrativa (sin metaanálisis; PRISMA 2020, SWiM, PRISMA-S; PROSPERO CRD420261285292); calidad con MMAT 2018 y reporte con mERA",
+ "muestra": "20 estudios con 2948 participantes (11 ECA y 9 no aleatorizados); tamaños de 5 a 602 participantes. Poblaciones: sobrepeso u obesidad (n = 10), enfermedades crónicas (n = 4), trastornos de la conducta alimentaria (n = 3) y población general en manejo dietario (n = 3) (pp. 1, 6). No se reportan edad media, % mujeres ni IMC agregados en el texto principal (están en la Tabla S2 del Apéndice 4).",
+ "duracion": null,
+ "intervencion_o_solucion": "JITAI dietarias en plataformas digitales que usan datos en tiempo real o casi real para adaptar contenido, momento o intensidad: apps de smartphone, SMS, retroalimentación por wearables y notificaciones activadas por contexto. 16 sistemas distintos: OnTrack, SMARTER, CBT+, LowSalt4Life, myBPmyLife, sipIT, Sweetch, ThinkSlim, Nudge app, tenedor aumentado con retroalimentación vibrotáctil, Automatic Ingestion Monitor, programa de pérdida de peso por celular, DietMatePro, EMI por celular para frutas y verduras, EMI de autocompasión y app acompañante con FatSecret (pp. 1, 7).",
+ "componentes": {
+  "orientacion_alimentaria": true,
+  "adopcion_habitos_o_adherencia": true,
+  "costo_precio_alimentos": false,
+  "ubicacion": "parcial"
+ },
+ "tecnicas_o_tecnologia": "Marco JITAI de Nahum-Shani (resultados proximales y distales, puntos de decisión, reglas de decisión, opciones de intervención, variables de adaptación). Disparo: solo iniciado por el usuario (1 estudio), solo pasivo por el sistema (7) y combinado activo+pasivo (12); disparos por horarios fijos, horarios aleatorizados, sensores, contexto, geolocalización (LowSalt4Life), conducta de ingesta detectada por dispositivo y puntos de decisión microaleatorizados. Algoritmos: aprendizaje automático (5 estudios) y lógica basada en reglas/umbrales (12 estudios). Combinado = autorregistro, evaluación ecológica momentánea (EMA), reporte de emociones o metas seguidas de retroalimentación automática (pp. 7-8).",
+ "resultados_clave": [
+  "20 estudios, 2948 participantes; 11 ECA y 9 no aleatorizados; 7995 registros identificados, 134 a texto completo, 6 añadidos por búsqueda de citas (pp. 1, 4-6)",
+  "Beneficios más consistentes en resultados conductuales proximales: consumo de frutas y verduras, conductas de restricción de sodio, automaticidad de la ingesta de líquidos, autorregistro, conductas alimentarias, velocidad de ingesta y respuesta a notificaciones (pp. 1, 7)",
+  "Resultados clínicos distales (peso, IMC, circunferencia de cintura, presión arterial, glucosa, HbA1c, síntomas de TCA) inconsistentes; la mayoría de estudios no mostró ventajas claras entre grupos (pp. 1, 7)",
+  "En sobrepeso/obesidad, los efectos se reflejaron sobre todo en regulación de la conducta alimentaria, autorregistro y algunos indicadores de peso a corto plazo; la evidencia de pérdida de peso sostenida es inconsistente (p. 7)",
+  "Barreras de implementación: incompatibilidad de dispositivos, variabilidad en alfabetización digital, limitaciones de geolocalización o señal y carga por notificaciones frecuentes (pp. 1, 9)",
+  "La eficacia depende menos de la complejidad algorítmica que de entregar apoyo útil, contextual y aceptable en el momento oportuno; algunos estudios mejoraron la respuesta a notificaciones o el compromiso sin mejoras clínicas (p. 9)",
+  "mERA: reporte incompleto en interoperabilidad, seguridad y privacidad de datos, costo, mantenimiento e implementación real (p. 6)",
+  "No se calcularon efectos combinados, heterogeneidad ni certeza GRADE (p. 4)"
+ ],
+ "datos_para_grafica": {
+  "estudios_por_poblacion": [
+   {
+    "poblacion": "Sobrepeso u obesidad",
+    "n": 10,
+    "pct": 50
+   },
+   {
+    "poblacion": "Enfermedades crónicas",
+    "n": 4,
+    "pct": 20
+   },
+   {
+    "poblacion": "Trastornos de la conducta alimentaria",
+    "n": 3,
+    "pct": 15
+   },
+   {
+    "poblacion": "Población general (manejo dietario)",
+    "n": 3,
+    "pct": 15
+   }
+  ],
+  "mecanismo_de_disparo": [
+   {
+    "tipo": "Combinado activo + pasivo",
+    "n": 12,
+    "pct": 60
+   },
+   {
+    "tipo": "Solo pasivo (iniciado por el sistema)",
+    "n": 7,
+    "pct": 35
+   },
+   {
+    "tipo": "Solo iniciado por el usuario",
+    "n": 1,
+    "pct": 5
+   }
+  ],
+  "logica_de_decision": [
+   {
+    "tipo": "Basada en reglas/umbrales/variables contextuales",
+    "n": 12
+   },
+   {
+    "tipo": "Aprendizaje automático",
+    "n": 5
+   },
+   {
+    "nota": "Conteo de referencias citadas en p. 8; 3 estudios no clasificados explícitamente"
+   }
+  ],
+  "diseno": {
+   "ECA": 11,
+   "no_aleatorizados": 9
+  },
+  "paises": {
+   "EE. UU.": 15,
+   "Países Bajos": 2,
+   "Finlandia": 1,
+   "Nueva Zelanda": 1,
+   "Rumania": 1
+  },
+  "reporte_de_caracteristicas": {
+   "nivel_educativo": 8,
+   "nivel_economico_u_ocupacional": 6,
+   "raza_o_etnia": 16,
+   "metodo_de_reclutamiento": 17
+  },
+  "tasas_de_abandono": null,
+  "efectos_cuantitativos": "No se reportan tamaños de efecto agregados (síntesis narrativa)"
+ },
+ "limitaciones": [
+  "No existe una definición consensuada de JITAI; la terminología inconsistente pudo causar omisión o mala clasificación de estudios (p. 9)",
+  "Solo se buscaron bases biomédicas, no literatura de interacción humano-computador ni tecnología de salud digital (p. 9)",
+  "Los efectos pueden depender de la alfabetización digital; incompatibilidad de dispositivos o software y limitaciones de señal pueden sesgar datos y afectar la generalización (p. 9)",
+  "Síntesis narrativa sin metaanálisis: no permite comparar cuantitativamente tamaños de efecto ni evaluar formalmente la certeza de la evidencia (p. 9)"
+ ],
+ "aporte_a_la_tesis": "Respalda que los recordatorios y la retroalimentación adaptativa de la plataforma (activada por autorregistro, horario o contexto) mejoran sobre todo conductas proximales como el autorregistro y la ingesta de frutas y verduras, más que el peso, lo que justifica medir la adopción de hábitos como mediador y fijar expectativas modestas para IMC y cintura en 12 semanas. Muestra que la geolocalización ya se usa como disparador (LowSalt4Life), pero no para ubicar alimentos asequibles, y que ningún JITAI integra precios de alimentos; también alerta sobre la carga de notificaciones y la alfabetización digital.",
+ "verificacion": "Las cifras del resumen (20 estudios, 2948 participantes) coinciden con el texto. El resumen enumera mejoras en peso, IMC, circunferencia de cintura, presión arterial, glucosa e indicadores bioquímicos, pero el texto principal no da cifras para ninguno (están en el Apéndice 4). Discrepancia menor de fechas: el resumen dice que la búsqueda inicial fue el 20/08/2025 y se actualizó el 16/03/2026, mientras la sección 'Information Sources' solo menciona el 16/03/2026. Flujo: 134 a texto completo − 120 excluidos = 14 + 6 por búsqueda de citas = 20. La duración de las intervenciones no se reporta en el texto principal."
+}

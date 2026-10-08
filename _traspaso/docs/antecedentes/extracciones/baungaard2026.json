@@ -1,0 +1,59 @@
+{
+  "id": "baungaard2026",
+  "cita_apa_completa": "Baungaard, C., Aceves-Martins, M., Horgan, G., Little, D., Hillier, J., & de Roos, B. (2026). Application of acceptability in dietary optimisation models: A systematic review. Public Health Nutrition, 29, Article e147, 1–21. https://doi.org/10.1017/S1368980026102717",
+  "pais_contexto": "Reino Unido (Rowett Institute, University of Aberdeen; Escocia). Estudios incluidos mayoritariamente europeos (datos recolectados en países europeos n = 41; p. 4), además de Brasil, China, Irán, India, Japón, Egipto, Nueva Zelanda y estudios multipaís (Tabla 2, pp. 5–6).",
+  "objetivo": "Resumir y evaluar críticamente cómo se define y aplica la aceptabilidad de la dieta en los modelos de optimización dietaria.",
+  "tipo_estudio": "Revisión sistemática (PRISMA, PICOS) con estrategia híbrida (Medline/Embase + snowballing hacia atrás y hacia adelante) y síntesis narrativa/análisis temático reflexivo.",
+  "muestra": "49 estudios de optimización dietaria en población adulta publicados 2013–2025 (23 de bases de datos y 26 por snowballing; 12 hacia atrás y 14 hacia adelante) (pp. 1–4, Figura 1).",
+  "duracion": "No aplica (revisión). Búsquedas: mayo 2023, mayo 2023–abril 2024 y abril 2024–junio 2025 (p. 4).",
+  "intervencion_o_solucion": "Modelos matemáticos de optimización de dietas (LP, programación cuadrática, multiobjetivo/Pareto, goal programming, no lineales, análisis envolvente de datos, IBDO) que incorporan la aceptabilidad mediante: función objetivo de mínima desviación respecto de la dieta observada, límites inferiores/superiores por alimento (percentiles 5–95, 80–120 %), límites a la desviación del peso total de la dieta, restricciones por alimento o grupo, sustituibilidad, diversidad, elasticidad-precio y patrones de comida.",
+  "componentes": {
+    "orientacion_alimentaria": true,
+    "adopcion_habitos_o_adherencia": "parcial",
+    "costo_precio_alimentos": "parcial",
+    "ubicacion": "parcial"
+  },
+  "tecnicas_o_tecnologia": "Programación lineal (n = 23), programación cuadrática (n = 4), combinación de modelos (goal + LP o lineal + no lineal; n = 5), multiobjetivo/optimización de Pareto (n = 4); además, no lineal multistart, análisis envolvente de datos (DEA), IBDO (Individual Diet Including Global Objectives Optimization), modelo jerárquico. Funciones objetivo: minimizar desviación de la dieta observada (absoluta, relativa o cuadrática), minimizar costo, GEI, huella hídrica; maximizar puntajes nutricionales (NRF, NRD). Restricciones: DRV/RDI/EAR, guías alimentarias (FBDG), precio de alimentos (EUR, BRL, NZD, INR, etc.), GEI, agua, suelo, límites planetarios. Análisis de la aceptabilidad con el marco de tres vías de elección alimentaria de Sobal y Bisogni (traducción, deducción, inducción).",
+  "resultados_clave": [
+    "Se incluyeron 49 estudios; las definiciones de aceptabilidad variaron considerablemente y surgieron seis temas, siendo la minimización de la desviación de la dieta observada y los límites inferiores/superiores de ingesta los más usados (resumen, p. 1).",
+    "'Only 25 % of studies assessed the impact of acceptability models, objective functions and/or constraints, on the dietary output to some degree' (resumen, p. 1).",
+    "36 estudios definieron la aceptabilidad en algún grado; 13 la mencionaron sin definirla (p. 4).",
+    "Seis temas de definición: cultura (el más común), familiaridad, factibilidad, teórico, específico del contexto y palatabilidad (Tabla 3, p. 7).",
+    "Fuente de datos dietarios: encuestas nacionales (n 35), hojas de balance de alimentos (n 4), encuestas locales (n 2), estadísticas nacionales (n 2), cohortes (n 2), transversales (n 2); un estudio combinó datos nacionales y datos de supermercado en línea (p. 4).",
+    "Método de recolección: recordatorio de 24 h (n 11), diario de 7 días (n 7), combinación (n 7), diario de 4 días (n 5), diario de 2 días (n 4), hojas de balance (n 4), no claro (n 3), diario de 3 días (n 2), FFQ (n 2), estadísticas nacionales (n 2), recordatorio de 30 días (n 1), menú base (n 1) (p. 4).",
+    "Número de alimentos de entrada: desde 10 grupos hasta 1950 ítems; diferencia media de 8 años entre la recolección de datos y la publicación (p. 4).",
+    "Enfoque: poblacional (n = 41), individual (n = 7), ambos (n = 1) (p. 4).",
+    "Modelo: LP (n 23), programación cuadrática (n 4), combinación (n 5), multiobjetivo/Pareto (n 4) (p. 4).",
+    "Resultado del modelo: dietas (n 46), patrones dietarios (n 2), menú (n 1) (p. 4).",
+    "Función objetivo más prevalente: minimizar cambios respecto de la dieta observada (n 31); sin objetivos relacionados con aceptabilidad (n 17); combinación de dos objetivos de aceptabilidad (n 1) (p. 4).",
+    "Promedio de una restricción de aceptabilidad por modelo; más usada: límites (boundaries) (n 32), seguida de limitar la desviación (n 15) y restringir alimentos o grupos individuales (n 12) (Figura 2, p. 4).",
+    "Vías: la inducción (datos de ciudadanos) se usó solo para decidir los datos de entrada (n 49); deducción para límites (n 18) y restricciones (n 14); traducción para supuestos (n 3), definiciones (n 6), modelos (n 7) y funciones objetivo (n 9) (p. 14).",
+    "Los impactos de la aceptabilidad pudieron deducirse en 18 estudios (Tabla 6): dietas más basadas en plantas, menos carne de rumiantes; no comprometió drásticamente el contenido nutricional y aumentó puntajes de salud/nutrición frente a la dieta observada (p. 14).",
+    "Ejemplos de impacto en costo (Tabla 6): Masino et al. redujo el costo en 1·62 euros (hombres) y 2·36 euros (mujeres); Sugimoto et al. 6 % (hombres) y 2 % (mujeres) menos costoso; Wilson et al. costo mayor de hasta $6·75/d frente a otras dietas optimizadas de bajo costo; Lucas et al. £1·05 menos que la dieta base; Verly-Jr et al. (44) aumento de costo R$6·7 (moderado) vs R$6·24 (riguroso) y R$5·99 (flexible) (pp. 15–17).",
+    "Solo tres estudios incluyeron evaluaciones ad hoc de aceptabilidad (puntajes de distancia salud/ambiente, Diet Similarity Index, contextualización con tendencias); la aceptabilidad real sigue desconocida sin evaluaciones empíricas con la población objetivo (p. 18).",
+    "Wilson et al. introdujo una restricción de 'habilidades culinarias' que excluía alimentos que requieren mayor habilidad (harina, lentejas, sémola, cuscús, arvejas secas) (p. 18).",
+    "Cinco recomendaciones: (1) definir aceptabilidad con teoría social/conductual; (2) adaptar los datos de entrada al público objetivo con datos locales o de consumidores y segmentación; (3) justificar los parámetros; (4) evaluar el impacto de la aceptabilidad; (5) contextualizar resultados con pruebas empíricas o análisis de tendencias (p. 19)."
+  ],
+  "datos_para_grafica": {
+    "descripcion": "Frecuencias sobre 49 estudios de optimización dietaria que incorporan aceptabilidad.",
+    "tipo_de_modelo_segun_texto": {"programacion_lineal": 23, "programacion_cuadratica": 4, "combinacion_GP_LP_o_lineal_no_lineal": 5, "multiobjetivo_Pareto": 4, "otros_no_desglosados": 13},
+    "tipo_de_modelo_conteo_propio_Tabla5": {"lineal_incl_jerarquico_lineal": 23, "cuadratica": 4, "combinacion": 4, "multiobjetivo": 5, "no_lineal_incl_multistart_y_no_lineal_multiobjetivo": 7, "analisis_envolvente_de_datos_DEA": 4, "IBDO_otro": 1, "no_claro": 1, "total": 49, "nota": "Conteo propio de la columna 'Model' de la Tabla 5; difiere levemente del texto (combinación 5 y multiobjetivo 4)."},
+    "funcion_objetivo": {"minimizar_desviacion_dieta_observada": 31, "sin_objetivo_de_aceptabilidad": 17, "combinacion_de_dos_objetivos_de_aceptabilidad": 1},
+    "restricciones_de_aceptabilidad": {"limites_inferior_superior": 32, "limitar_desviacion": 15, "restringir_alimentos_o_grupos": 12, "promedio_por_modelo": 1},
+    "enfoque": {"poblacional": 41, "individual": 7, "ambos": 1},
+    "salida": {"dieta": 46, "patron_dietario": 2, "menu": 1},
+    "definicion_de_aceptabilidad": {"definida_en_algun_grado": 36, "sin_definicion": 13},
+    "evaluacion_impacto_aceptabilidad": {"segun_resumen": "25 %", "impactos_deducibles_Tabla6": "18/49", "evaluacion_ad_hoc_de_aceptabilidad": 3, "evaluacion_empirica_con_poblacion_objetivo": 0},
+    "fuente_de_datos": {"encuesta_nacional": 35, "hoja_de_balance": 4, "encuesta_local": 2, "estadisticas_nacionales": 2, "cohorte": 2, "transversal": 2, "nacional_mas_supermercado_en_linea": 1},
+    "costo_en_el_modelo_conteo_propio_Tabla5": {"restriccion_economica_listada": 16, "costo_en_funcion_objetivo_sin_restriccion_economica_listada": 4, "total_con_costo": 20, "nota": "Conteo propio aproximado (Tabla 5); no reportado por los autores."}
+  },
+  "limitaciones": [
+    "El snowballing pudo agrupar estudios alrededor de ciertos autores y omitir trabajos relevantes (p. 19).",
+    "No se consideraron grupos poblacionales específicos, aunque la aceptabilidad varía por edad, sexo y otros factores (p. 19).",
+    "Los datos se sintetizaron narrativamente y se ponderaron por igual sin importar tipo y calidad del estudio (p. 3).",
+    "Los impactos de la aceptabilidad fueron difíciles de determinar porque la mayoría de los estudios no evaluaron ni compararon sus modelos de aceptabilidad (p. 14).",
+    "El costo de la dieta se trató como restricción separada y quedó fuera del alcance de la definición de aceptabilidad (p. 2)."
+  ],
+  "aporte_a_la_tesis": "Aporta los mecanismos concretos para que los planes generados sean aceptables: minimizar la desviación respecto de la ingesta habitual, límites por alimento (p. ej., percentiles 5–95 u 80–120 %) y restricciones por grupo, que la plataforma puede usar junto con precios SISAP y nutrientes. La brecha central es que casi ningún modelo se probó empíricamente con usuarios (3 evaluaciones ad hoc; impacto evaluado en ~25 %), el 84 % (41/49) son poblacionales y la inducción con datos de usuarios solo se usó como insumo; la tesis aporta un enfoque individual, con autorregistro/recalibración y evaluación real en 43 adultos de Lima.",
+  "verificacion": "El resumen indica que 'Only 25 % of studies assessed the impact', pero en resultados los autores deducen impactos en 18 de 49 estudios (36,7 %) y señalan que solo 3 hicieron evaluaciones ad hoc; no se explica el cálculo del 25 %. Los conteos de modelos del texto (LP 23, cuadrática 4, combinación 5, multiobjetivo 4) suman 36 y no explican los 13 restantes (no lineales, DEA, IBDO, no claro), y la Tabla 5 sugiere combinación 4 y multiobjetivo 5. La Tabla 1 indica 'últimos 10 años desde mayo 2013' y el resumen 2013–2025. El texto dice que el forward snowballing se hizo en junio 2023 aunque las búsquedas se extendieron a junio 2025."
+}

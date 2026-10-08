@@ -1,0 +1,51 @@
+{
+  "id": "masters2025",
+  "cita_apa_completa": "Masters, W. A., Wallingford, J. K., Gilbert, R. D., Martinez, E. M., Bai, Y., Sokourenko, K., & Herforth, A. W. (2025). Are healthy foods affordable? The past, present, and future of measuring food access using least-cost diets. Annual Review of Resource Economics, 17, 65–84. https://doi.org/10.1146/annurev-resource-121523-015144",
+  "pais_contexto": "Global (análisis de 168-173 países con datos del International Comparison Program; ejemplos de EE. UU., Nigeria, Etiopía, Ghana, Tanzania, Malawi, Uganda, América Latina y el Caribe)",
+  "objetivo": "Describir la historia, la práctica actual y las perspectivas de medir el acceso de una población a alimentos saludables mediante dietas de menor costo con alimentos disponibles localmente, para distinguir la inasequibilidad de las dietas saludables de otras causas de malnutrición.",
+  "tipo_estudio": "Revisión narrativa (Annual Review) con búsqueda sistemática no exhaustiva de estudios de dietas de costo mínimo y análisis descriptivo de datos globales FAO/Banco Mundial",
+  "muestra": "Búsqueda en Google Scholar: 363 estudios candidatos → 42 a texto completo → 26 usaron minimización de costos + 28 identificados por citas = 54 estudios publicados entre 1945 y 2023 (p. 75). Análisis global: costos de dieta para 168 (2017) y 173 (2021) países; gasto alimentario real para 168 (2017) y 166 (2021) países (p. 75).",
+  "duracion": "No aplica (revisión; periodo cubierto 1945-2023 para estudios; datos de 2017 y 2021 para la comparación global)",
+  "intervencion_o_solucion": "Métrica Cost and Affordability of a Healthy Diet (CoAHD) basada en el Healthy Diet Basket (HDB): al menos 11 ítems locales de 6 grupos alimentarios calibrados a 2,330 kcal/día (2 almidones básicos de 580 kcal c/u; 1 leguminosa/nuez/semilla 300 kcal; aceites/grasas 300 kcal; 2 alimentos de origen animal 150 kcal c/u; 2 frutas 80 kcal c/u; 3 verduras 37 kcal c/u) (p. 74). El costo se calcula eligiendo por orden de rango el ítem más barato de cada grupo (sin programación lineal), y la asequibilidad se compara con la distribución de ingresos de encuestas de hogares restando el gasto no alimentario observado alrededor de las líneas de pobreza. También describe el modelo clásico de programación lineal de costo mínimo para adecuación de nutrientes (ecuaciones 1-5, p. 73) y el toolkit Food Prices for Nutrition (plantillas Excel, código Stata y R, base de >500 productos emparejados con composición).",
+  "componentes": {
+    "orientacion_alimentaria": "parcial",
+    "adopcion_habitos_o_adherencia": false,
+    "costo_precio_alimentos": true,
+    "ubicacion": "parcial"
+  },
+  "tecnicas_o_tecnologia": "Fuentes de precios: principalmente precios de ítems del IPC (CPI) nacional (mensuales, para variación dentro de países) y precios PPP del International Comparison Program (promedio nacional anual, base del monitoreo global); también sistemas de información de mercados/alerta temprana, precios publicados en línea, escaneo de códigos de barras y web scraping (ONS del Reino Unido, Cavallo & Kryvtsov 2024) (p. 68-69, 78). Composición: FoodData Central, INFOODS, EuroFIR. Método: (a) programación lineal min Σi pic × qicg sujeta a energía = EER, nutrientes ≥ LB y ≤ UB, q ≥ 0 (p. 73); (b) para el HDB, selección por orden de rango del ítem más barato por grupo alimentario. Asequibilidad: ingreso de encuestas de hogares (World Bank) menos gasto no alimentario en torno a las líneas de pobreza internacionales. Ubicación: se resuelve a nivel nacional (PPP) o subnacional/regional con precios mensuales del IPC (p. ej., Nigeria desde enero 2024), no a nivel de tienda o usuario.",
+  "resultados_clave": [
+    "Búsqueda de literatura: 54 estudios de dietas de costo mínimo publicados entre 1945 y 2023; tras Stigler (1945) solo hubo estudios ocasionales hasta que aparecen casi cada año desde 2012; restricciones por grupos de alimentos se introducen en 2016 y 2018 (p. 75-76, Figura 1).",
+    "Líneas de pobreza internacionales (octubre 2024): $2.15/día en países de ingreso bajo, $3.65 en ingreso mediano bajo, $6.85 en ingreso mediano alto y $24.36 en ingreso alto; gasto no alimentario promedio alrededor de esos niveles: $0.80, $1.61, $3.70 y $13.20, respectivamente, en dólares de 2017 PPP (p. 70).",
+    "Los ítems de menor costo en las cantidades necesarias para una dieta saludable cuestan típicamente unos $3-4/día en dólares estadounidenses constantes a precios PPP, y ese nivel no se correlaciona con el ingreso nacional (p. 76).",
+    "Las dietas saludables de costo mínimo cuestan en general entre $2.50 y $5.00 por día; el gasto alimentario nacional promedio va de alrededor de $1 a más de $10 por día y el ingreso nacional de menos de $5 a más de $100 por día (p. 76).",
+    "Dentro de los países, la variación estacional o espacial y los picos de precios hacen fluctuar el costo mínimo de la dieta en términos reales por un factor de alrededor de dos; el gasto alimentario real puede variar por un factor de diez o más (p. 76).",
+    "Incluir más de ~100 ítems en la lista de precios PPP no cambia las dietas de costo mínimo estimadas, porque los ítems adicionales suelen ser opciones más caras de cada grupo (p. 69).",
+    "Los precios en finca o de commodities suelen representar menos de un tercio del costo minorista de los alimentos incluso en países de ingreso bajo y mediano (p. 78).",
+    "El costo relativamente alto de las dietas saludables en América Latina y el Caribe ha motivado análisis e incidencia para mejorar la producción y distribución de opciones de menor precio (p. 77)."
+  ],
+  "datos_para_grafica": {
+    "moneda_unidad": "USD de 2017 a PPP por persona por día",
+    "costo_dieta_saludable_minima_global": {"rango_tipico": "3-4", "rango_general": "2.50-5.00", "nota": "no correlacionado con el ingreso nacional (Figura 2, 2017 y 2021)"},
+    "gasto_alimentario_real_nacional": {"rango": "~1 a >10"},
+    "lineas_de_pobreza_y_gasto_no_alimentario": [
+      {"grupo_ingreso_pais": "bajo", "linea_pobreza": 2.15, "gasto_no_alimentario": 0.80},
+      {"grupo_ingreso_pais": "mediano bajo", "linea_pobreza": 3.65, "gasto_no_alimentario": 1.61},
+      {"grupo_ingreso_pais": "mediano alto", "linea_pobreza": 6.85, "gasto_no_alimentario": 3.70},
+      {"grupo_ingreso_pais": "alto", "linea_pobreza": 24.36, "gasto_no_alimentario": 13.20}
+    ],
+    "composicion_HDB_kcal_dia": {"total": 2330, "almidones": "2 x 580", "leguminosas_nueces_semillas": "1 x 300", "aceites_grasas": 300, "origen_animal": "2 x 150", "frutas": "2 x 80", "verduras": "3 x 37"},
+    "variacion_de_precios": "costo mínimo de la dieta fluctúa en términos reales por un factor de ~2 dentro de los países (estacional/espacial/picos de precios)",
+    "estudios_costo_minimo_acumulados": {"periodo": "1945-2023", "n": 54},
+    "porcentaje_hogares_que_no_pueden_costear_por_percentil": null
+  },
+  "limitaciones": [
+    "La búsqueda de estudios fue 'no exhaustiva pero sistemática', solo en inglés y excluyó resúmenes de congresos y tesis (p. 75).",
+    "Los precios del IPC por ítem no suelen ser públicos y sus descripciones pueden no permitir identificar la composición; los precios PPP se compilan solo cada pocos años y dan un único promedio nacional por ítem (p. 69).",
+    "Las listas de alimentos suelen omitir comidas preparadas, alimentos listos para consumir, producción propia y donaciones (p. 69).",
+    "Sesgo potencial: los precios recogidos para medir inflación incluyen ítems premium, mientras que medir acceso requiere las opciones más baratas en mercados que atienden a poblaciones en riesgo; errores por sistemas en papel (p. 78).",
+    "No existe aún una forma práctica de medir los costos de preparación de comidas (tiempo, cocción) entre alimentos y platos (p. 78-79)."
+  ],
+  "aporte_a_la_tesis": "Aporta el marco conceptual y la justificación económica para usar precios minoristas reales y modelos de costo mínimo (programación lineal o selección por rango en el HDB) como medida de acceso a dietas saludables, y señala que en América Latina estas dietas son relativamente caras. Deja la brecha de llevar estas métricas, hoy agregadas a nivel nacional o regional con datos IPC/PPP, a recomendaciones individuales con precios de mercados locales (como SISAP en Lima) y a considerar la elección alimentaria y la adopción de hábitos más allá del precio.",
+  "verificacion": "El resumen no reporta cifras. En el PDF el símbolo de sumatoria de las ecuaciones 1-4 aparece como '6i' por la extracción de texto (Σi). La afirmación de '$3-4/day' (p. 76) y la de '$2.50 and $5.00 per day' (p. 76) aparecen en el mismo apartado como rango típico y rango general, respectivamente."
+}

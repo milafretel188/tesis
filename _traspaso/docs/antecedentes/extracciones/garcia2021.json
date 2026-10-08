@@ -1,0 +1,42 @@
+{
+  "id": "garcia2021",
+  "cita_apa_completa": "Garcia, M. B., Mangaba, J. B., & Tanchoco, C. C. (2021). Acceptability, usability, and quality of a personalized daily meal plan recommender system: The case of Virtual Dietitian. En 2021 IEEE 13th International Conference on Humanoid, Nanotechnology, Information Technology, Communication and Control, Environment, and Management (HNICEM). IEEE. https://doi.org/10.1109/HNICEM54116.2021.9732056",
+  "pais_contexto": "Filipinas (Metro Manila; FEU Institute of Technology, University of Makati, Nutrition Foundation of the Philippines).",
+  "objetivo": "Evaluar (fase alfa, fase 2) la aceptabilidad, usabilidad y calidad de la versión revisada de Virtual Dietitian, un sistema recomendador de planes diarios de comidas personalizados, con usuarios no expertos.",
+  "tipo_estudio": "Desarrollo de sistema + evaluación con usuarios mediante métodos mixtos (diseño convergente paralelo), transversal, sin grupo control.",
+  "muestra": "397 usuarios no expertos; 18–25 años n = 261 (65.74%), 26–30 años n = 130 (32.75%), 31–35 años n = 6 (1.51%); con sobrepeso n = 204 (51.39%), obesidad n = 27 (6.80%), normal n = 124 (31.23%), bajo peso n = 42 (10.58%); sedentarios n = 135 (34.01%). No se reporta % de mujeres, edad media ni IMC medio (Tabla II, p. 4 del PDF).",
+  "duracion": "Evaluación puntual (encuesta en línea vía Google Forms/Google Meet durante COVID-19); forma parte de un estudio de desarrollo de dos años. No se reporta duración de uso.",
+  "intervencion_o_solucion": "Virtual Dietitian (VD): sistema web de nutrición basado en conocimiento, fundamentado en el Nutrition Care Process and Model (NCPM), que recomienda planes de comidas diarios personalizados según preferencias, restricciones y metas personales; calcula el gasto energético total diario (TDEE) y distribuye calorías entre comidas (mínimo dos comidas si TDEE < 1500 kcal; una si TDEE < 750 kcal); muestra distribución de macronutrientes por plan en un diario; base de datos de alimentos y recetas con fuente de datos nutricionales; galería de recetas y colecciones; generador de lista de compras; widget de IMC e historial de peso; página de ajustes de preferencias/restricciones.",
+  "componentes": {
+    "orientacion_alimentaria": true,
+    "adopcion_habitos_o_adherencia": "parcial",
+    "costo_precio_alimentos": false,
+    "ubicacion": false
+  },
+  "tecnicas_o_tecnologia": "Sistema basado en conocimiento (base de conocimiento + motor de inferencia) con razonamiento basado en reglas y algoritmo de encadenamiento hacia adelante (forward chaining) para filtrar recetas según preferencias y restricciones; técnica de recomendación no especificada en detalle; NCPM como marco. Evaluación: Acceptability Questionnaire (adaptado de myfood24), AQEL (25 ítems; 5 factores: desarrollo de habilidades, cambio de conducta, adquisición de conocimiento, función de la app y propósito), SUS en versión totalmente positiva con escala adjetival; SPSS, Kruskal-Wallis H, Dunn con corrección de Bonferroni; análisis documental de respuestas abiertas.",
+  "resultados_clave": [
+    "Aceptabilidad: 87% de los encuestados gustó del diseño y la disposición de VD; 96% encontró muy útiles las bases de datos de alimentos y recetas (p. 4 del PDF).",
+    "69% coincidió en que los planes de comidas generados se basaban en sus preferencias; usuarios reportaron recetas repetidas ('sometimes same recipes in one meal plan', 'meal plan seems like same after a few days') (p. 4 del PDF).",
+    "95% estuvo muy de acuerdo en que puede ver y seguir fácilmente su IMC e historial de peso; 75% encontró muy útil coleccionar recetas; 77% encontró muy útil el generador de lista de compras; 95% estuvo muy de acuerdo en que usar VD para lograr sus metas de peso y condición física es aceptable (p. 4 del PDF).",
+    "Calidad (AQEL): cambio de conducta 4.02 ± 0.21; conocimiento 4.39 ± 0.19; función de la app 4.89 ± 0.34; desarrollo de habilidades 3.96 ± 0.40 (pp. 4–5 del PDF).",
+    "Usabilidad (SUS): 83.4 en fase 1 (expertos) y 87.1 en fase 2; ítems: le gustaría usarlo 79 (Good), simple 81 (Excellent), fácil de usar 80 (Good), funciones integradas 86 (Excellent), sin soporte técnico 92 (Excellent), sin aprender algo nuevo 89 (Excellent), se aprende rápido 91 (Excellent), intuitivo 92 (Excellent), consistente 89 (Excellent), confianza 92 (Excellent) (p. 5 del PDF).",
+    "Kruskal-Wallis H: diferencias significativas entre todos los puntajes de evaluación y variables del perfil (condición de vivienda, actividad física, estado nutricional, ingreso mensual del hogar, comidas diarias promedio) (p < 0.05) (p. 5 del PDF).",
+    "Trabajo futuro: incluir enfermedades como variable; precios dinámicos de cada alimento para calcular presupuesto y filtrar comidas según la restricción presupuestaria del usuario, lo que requiere coordinación público-privada para mantener precios actualizados según el mercado (p. 6 del PDF)."
+  ],
+  "datos_para_grafica": {
+    "descripcion": "Porcentajes de aceptabilidad por característica y puntajes de calidad/usabilidad (n = 397).",
+    "aceptabilidad_pct": {"diseno_y_layout": 87, "bases_de_datos_alimentos_recetas_utiles": 96, "plan_basado_en_preferencias": 69, "seguimiento_IMC_y_peso": 95, "colecciones_de_recetas_utiles": 75, "lista_de_compras_util": 77, "aceptable_para_metas_de_peso": 95},
+    "AQEL_media_DE": {"cambio_de_conducta": "4.02 ± 0.21", "conocimiento": "4.39 ± 0.19", "funcion_app": "4.89 ± 0.34", "desarrollo_de_habilidades": "3.96 ± 0.40", "proposito": null},
+    "SUS_global": {"fase1_expertos": 83.4, "fase2": 87.1},
+    "SUS_por_item": {"uso_frecuente": 79, "simple": 81, "facil": 80, "integrado": 86, "sin_soporte_tecnico": 92, "sin_aprender_nuevo": 89, "aprendizaje_rapido": 91, "intuitivo": 92, "consistente": 89, "confianza": 92},
+    "perfil_estado_nutricional": {"bajo_peso": "42 (10.58%)", "normal": "124 (31.23%)", "sobrepeso": "204 (51.39%)", "obesidad": "27 (6.80%)"}
+  },
+  "limitaciones": [
+    "No se incluyó el estado de salud/enfermedades como factor para validar que cada comida no dañe la salud; se añadió un aviso de que la app asume usuarios sanos (Tabla I, p. 3 del PDF).",
+    "La base de datos de recetas debe ampliarse para mayor variedad en los planes (p. 4 del PDF).",
+    "El análisis por perfil de usuario (Kruskal-Wallis) no formaba parte del objetivo y fue suplementario (p. 5 del PDF).",
+    "Precios dinámicos/presupuesto no factibles por el momento (p. 6 del PDF)."
+  ],
+  "aporte_a_la_tesis": "Antecedente directo de sistema recomendador de planes de comidas personalizados (TDEE, preferencias, restricciones, lista de compras, seguimiento de IMC y peso) evaluado con usuarios (n = 397, 58% con sobrepeso u obesidad) que muestra alta aceptabilidad y usabilidad (SUS 87.1), y que la plataforma puede usar como referencia de instrumentos (SUS, AQEL). Su brecha es explícita: no incorpora precios de alimentos ni presupuesto (lo propone como trabajo futuro), ni ubicación, ni mide efectos sobre peso, IMC o cintura; la tesis cubre esto con precios SISAP, ubicación y un pre-experimento de 12 semanas.",
+  "verificacion": "El texto no especifica a qué escala corresponden los porcentajes (p. ej., 'strongly agreed' vs 'agreed'). El factor 'app function' aparece duplicado (dos veces 4.89 ± 0.34) y no se reporta el puntaje del factor 'purpose' de AQEL. No queda claro si el SUS de 87.1 (fase 2) corresponde a usuarios no expertos o a expertos. El resumen y el texto coinciden en n = 397. El PDF (6 páginas) no muestra el rango de páginas de las actas; la cita APA omite páginas por ello (verificar en IEEE Xplore)."
+}

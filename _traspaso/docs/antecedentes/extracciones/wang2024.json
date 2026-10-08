@@ -1,0 +1,202 @@
+{
+ "id": "wang2024",
+ "cita_apa_completa": "Wang, J., Mahe, J., Huo, Y., Huang, W., Liu, X., Zhao, Y., Huang, J., Shi, F., Li, Z., Jiang, D., Li, Y., Perceval, G., Zhao, L., & Zhang, L. (2024). Framework development for reducing attrition in digital dietary interventions: Systematic review and thematic synthesis. Journal of Medical Internet Research, 26, e58735. https://doi.org/10.2196/58735",
+ "pais_contexto": "Australia/China (Monash University y Suzhou); estudios incluidos de EE. UU. (n = 9), Australia (n = 4), Bélgica (n = 2), globales (n = 2), Letonia, Irlanda, Alemania y China (n = 1 cada uno) (p. 6)",
+ "objetivo": "Revisar sistemáticamente la literatura sobre el abandono (attrition) en intervenciones dietarias digitales para identificar sus causas y soluciones e integrarlas con conceptos de teoría conductual en un marco teórico (modelo fuerza-recurso).",
+ "tipo_estudio": "Revisión sistemática con metaanálisis de tasas de abandono (efectos aleatorios) y síntesis temática cualitativa (ENTREQ, PRISMA; PROSPERO CRD42024512902)",
+ "muestra": "21 estudios incluidos de 442 identificados (12 ECA y 9 observacionales), publicados 2013–2023; metaanálisis con 9 ECA y 8 estudios observacionales (4 excluidos por datos faltantes). 5 estudios no especificaron sexo; la mayoría con predominio de mujeres (pp. 4, 6). No se reporta el n total de participantes.",
+ "duracion": "Intervenciones de 28 días a 4 meses en 13 estudios y de 6 a 12 meses en 7 estudios; 1 no especificado (p. 6)",
+ "intervencion_o_solucion": "Intervenciones dietarias digitales (SMS, apps móviles, programas web, correo electrónico, redes sociales) con objetivos diversos: frutas y verduras (n = 5), alimentación saludable general (n = 5), atracón (n = 2), carbohidratos, dieta mediterránea, suplementos orales, micronutrientes y líquidos, diabetes tipo 2, alcohol, bebidas azucaradas, factores dietarios del dolor, velocidad de ingesta en obesidad (n = 1 cada uno) (p. 6). El producto del estudio es el 'modelo fuerza-recurso' (sistema de fuerza impulsora + sistema de recursos de apoyo) (pp. 9, 12).",
+ "componentes": {
+  "orientacion_alimentaria": true,
+  "adopcion_habitos_o_adherencia": true,
+  "costo_precio_alimentos": "parcial",
+  "ubicacion": false
+ },
+ "tecnicas_o_tecnologia": "Metaanálisis de proporciones con modelo de efectos aleatorios en RStudio 4.3.2; síntesis temática con NVivo 12 (codificación línea a línea → temas descriptivos → temas analíticos); evaluación de calidad con el marco de Walsh y Downe (34 criterios). 17 de los 21 estudios usaron teorías o técnicas conductuales. Teorías integradas en el marco: modelo conductual integrado, modelo reflexivo-impulsivo, teoría social cognitiva y teoría de conservación de recursos (pp. 4, 6).",
+ "resultados_clave": [
+  "Tasas medias de abandono: 35% (IC95%: 20-52) en grupos control, 38% (IC95%: 19-59) en grupos de intervención y 40% (IC95%: 21-62) en estudios observacionales (p. 6)",
+  "Heterogeneidad alta: I2 = 94%, 97% y 99%; τ2 = 0.0604, 0.0940 y 0.0922, respectivamente, todas P < .001 (p. 6)",
+  "Sensibilidad: abandono de 34%-45% en grupos de intervención y 35%-47% en observacionales al omitir un estudio cada vez (p. 7)",
+  "Sin sesgo de publicación significativo: intervención Begg P = .47, Egger P = .20; observacional Begg P = .39, Egger P = .70 (p. 7)",
+  "El abandono superó el 20% en 14 estudios, con un máximo de 78.2% (p. 6)",
+  "Síntesis temática: 29 temas descriptivos, 7 analíticos y 19 subtemas sobre razones de abandono; 20 temas descriptivos, 8 analíticos y 7 subtemas sobre soluciones; 13 temas fusionados y 15 temas integrados con teorías conductuales (p. 9)",
+  "El grupo de intervención mostró un abandono marginalmente mayor que el control con IC superpuestos, lo que sugiere que las intervenciones estudiadas no redujeron el abandono (p. 14)",
+  "Calidad: 7 estudios con valor alto, 8 moderado y 6 bajo para la síntesis (p. 6)",
+  "Recomendaciones: diseño fácil de usar, activación de factores conductuales, alfabetización (digital y en salud), ajuste fuerza-recurso, apoyo social, adaptación personalizada y seguimiento dinámico (pp. 1, 13)"
+ ],
+ "datos_para_grafica": {
+  "abandono_por_tipo_de_grupo": [
+   {
+    "grupo": "Control (ECA)",
+    "k_estudios": 9,
+    "abandono_pct": 35,
+    "ic95": [
+     20,
+     52
+    ],
+    "I2_pct": 94,
+    "tau2": 0.0604
+   },
+   {
+    "grupo": "Intervención (ECA)",
+    "k_estudios": 9,
+    "abandono_pct": 38,
+    "ic95": [
+     19,
+     59
+    ],
+    "I2_pct": 97,
+    "tau2": 0.094
+   },
+   {
+    "grupo": "Observacional",
+    "k_estudios": 8,
+    "abandono_pct": 40,
+    "ic95": [
+     21,
+     62
+    ],
+    "I2_pct": 99,
+    "tau2": 0.0922
+   }
+  ],
+  "abandono_por_estudio_forest_plots": {
+   "nota": "Leído de las Figuras 2-4 (pp. 7-8), proporciones",
+   "control": {
+    "Silina 2017": 0.06,
+    "Browne 2020": 0.25,
+    "Schulz 2013": 0.44,
+    "Linardon 2022": 0.67,
+    "Plaete 2016": 0.59,
+    "Cheung 2019": 0.6,
+    "Jiang 2023": 0.17,
+    "Dawson 2021": 0.14,
+    "Kaul 2022": 0.31
+   },
+   "intervencion": {
+    "Silina 2017": 0.03,
+    "Browne 2020": 0.62,
+    "Schulz 2013": 0.53,
+    "Linardon 2022": 0.66,
+    "Plaete 2016": 0.72,
+    "Cheung 2019": 0.52,
+    "Jiang 2023": 0.08,
+    "Dawson 2021": 0.1,
+    "Kaul 2022": 0.39
+   },
+   "observacional": {
+    "Rom 2023": 0.26,
+    "Paxton 2017": 0.35,
+    "Young 2021": 0.7,
+    "Whitley 2020": 0.05,
+    "Coa & Patrick 2016": 0.43,
+    "Hawkes 2023": 0.63,
+    "Van der Mispel 2017": 0.78,
+    "Grutzmacher 2019": 0.14
+   }
+  },
+  "temas_de_abandono_razones": {
+   "nota": "Tabla 2 (p. 10); el artículo no reporta frecuencias por tema (evidencia en el Apéndice multimedia 9)",
+   "Motivacion": [
+    "Mayor motivación autónoma",
+    "Disminución de la motivación"
+   ],
+   "Actitud": [
+    "Falta de interés",
+    "Cronograma estricto",
+    "Utilidad limitada",
+    "Duda sobre la eficacia",
+    "Sentimiento de conexión con la meta",
+    "Expectativa más clara"
+   ],
+   "Norma_subjetiva_o_injuntiva": [
+    "Sin contacto directo",
+    "Con relación paciente-proveedor"
+   ],
+   "Señal": [
+    "Activado por mensajes de baja (stop)"
+   ],
+   "Refuerzo": [
+    "Retroalimentación tardía",
+    "Retroalimentación positiva",
+    "Sin reembolso",
+    "Retroalimentación inmediata"
+   ],
+   "Recursos": [
+    "Tareas abrumadoras (carga cognitiva)",
+    "Problemas técnicos o de usabilidad",
+    "Guía limitada",
+    "Alfabetización tecnológica limitada",
+    "Falta de apoyo social",
+    "Más/pocos servicios de salud",
+    "Barreras económicas",
+    "Mayores ingresos",
+    "Falta de tiempo",
+    "Problemas de salud o de vida"
+   ],
+   "Diferencias_individuales": [
+    "Barreras culturales",
+    "Nivel educativo bajo",
+    "Nivel educativo alto"
+   ]
+  },
+  "temas_de_soluciones": {
+   "nota": "Tabla 3 (p. 11)",
+   "Impulsar y mantener la motivación": [
+    "Reforzar la motivación autónoma",
+    "Reforzar la autoafirmación"
+   ],
+   "Mejorar la actitud": [
+    "Hacer las intervenciones divertidas",
+    "Educar sobre la intervención"
+   ],
+   "Ofrecer norma subjetiva": [
+    "Derivación por profesionales de salud"
+   ],
+   "Refuerzo inmediato": [
+    "Fijar marcadores de progreso",
+    "Dar información inmediata"
+   ],
+   "Recursos ajustados": [
+    "Hacerla fácil",
+    "Mejorar la usabilidad",
+    "Dar guía",
+    "Abordar barreras económicas",
+    "Mejorar el estado emocional"
+   ],
+   "Apoyo social": [
+    "Ánimo entre pares"
+   ],
+   "Personalización": [
+    "Estrategias focalizadas",
+    "Refinar mensajes de texto",
+    "Solicitar retroalimentación del usuario",
+    "Cribar participantes",
+    "Considerar características de los participantes",
+    "Abordar la barrera cultural"
+   ],
+   "Intervención dinámica": [
+    "Seguimiento personalizado"
+   ]
+  },
+  "conteos_estudios": {
+   "total": 21,
+   "ECA": 12,
+   "observacionales": 9,
+   "calidad_alta": 7,
+   "calidad_moderada": 8,
+   "calidad_baja": 6,
+   "con_teoria_o_BCT": 17,
+   "abandono_mayor_20pct": 14
+  }
+ },
+ "limitaciones": [
+  "Posible omisión de estudios porque muchos no enfatizan el abandono en las palabras clave indexadas, pese a la búsqueda en texto completo en 7 bases (p. 14)",
+  "Heterogeneidad alta en el metaanálisis por diferencias entre estudios; falta estandarización de protocolos y componentes (p. 14)",
+  "El marco teórico requiere validación empírica y puede no abarcar escenarios futuros con nuevas herramientas digitales (p. 14)",
+  "No se exploraron plenamente factores poblacionales (diversidad cultural, estructuras sociales, patrones de comunicación) relevantes para la equidad digital (p. 14)"
+ ],
+ "aporte_a_la_tesis": "Aporta una línea base de abandono esperado (35%-40%) en intervenciones dietarias digitales, útil para justificar el tamaño muestral y las estrategias de retención en el pre-experimento de 43 adultos durante 12 semanas. El modelo fuerza-recurso reconoce las barreras económicas y la guía limitada como causas de abandono y recomienda ajustar las metas a los recursos (p. ej., dieta balanceada en personas con pocos recursos), lo que respalda los planes con precios reales SISAP, los recordatorios, el refuerzo inmediato y la recalibración de la plataforma. Brecha: ninguna intervención revisada incorporó precios de alimentos ni ubicación, y la revisión no evalúa pérdida de peso.",
+ "verificacion": "Las cifras del resumen (442 estudios, 21 incluidos, 35%/38%/40%, I2 94%-99%) coinciden con el texto completo. Matices: el resumen no aclara que el metaanálisis usó solo 9 ECA y 8 observacionales (4 estudios excluidos por datos faltantes). La Tabla 1 da tasas a un decimal (p. ej., Hawkes 63.5%, Van der Mispel 78.2%) que en los forest plots aparecen redondeadas a dos decimales de proporción."
+}

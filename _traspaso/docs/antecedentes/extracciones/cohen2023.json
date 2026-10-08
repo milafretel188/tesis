@@ -1,0 +1,69 @@
+{
+  "id": "cohen2023",
+  "cita_apa_completa": "Cohen, D. A., Estrada, E., Montes, M., Voorhees, A., Inzhakova, G., Rios, C., Hsieh, T., Tayag, J., Castillo, A., & Hashmi, S. (2023). Food prescription pilots: Feasibility, acceptability and affordability of improving diet through menu planning and grocery delivery. Journal of Human Nutrition and Dietetics, 36(4), 1556–1563. https://doi.org/10.1111/jhn.13142",
+  "pais_contexto": "Estados Unidos (miembros de Kaiser Permanente del sur de California, Los Ángeles; 2020-2022)",
+  "objetivo": "Evaluar la factibilidad, aceptabilidad e impacto de 'prescripciones de alimentos' que reducen la exposición a puntos de venta comerciales mediante la entrega a domicilio de los víveres junto con planes de menú semanales y recetas de bajo costo.",
+  "tipo_estudio": "Serie de 5 estudios piloto pre-post de prueba de concepto (sin grupo control), muestreo por conveniencia",
+  "muestra": "37 miembros de Kaiser Permanente interesados en mejorar su dieta o bajar de peso (resumen). Piloto 1: 5 mujeres latinas posparto (edad media 32.4); pilotos de pérdida de peso: 32 participantes (8 por piloto; edad media total 41.1; hogares de 2 adultos con IMC ≥ 27): piloto 2 edad 39.6, piloto 3 (latinos) 35.7, piloto 4 (diabetes tipo 2, HbA1c > 8.0) 47.8, piloto 5 (pago de US$80/semana) 50.1 (Tabla 1, p. 4-6, 13). No se reporta % de mujeres ni IMC medio.",
+  "duracion": "1 semana (piloto 1), 4 semanas (pilotos 2, 3 y 5) y 6 semanas (piloto 4); realizados entre septiembre 2020 y febrero/marzo 2022 (Tabla 1).",
+  "intervencion_o_solucion": "Prescripción de alimentos: planes de menú semanales (desayuno, almuerzo, cena y refrigerio) con recetas, diseñados para cubrir >90% de las RDA (22 nutrientes) a bajo costo, en línea con las asignaciones de SNAP, y entrega a domicilio de todos los víveres necesarios (excepto básicos de despensa: especias, condimentos y aceites). Piloto 1: 2,000 kcal/día. Pilotos de peso: 1,500 kcal/día siguiendo las guías de sostenibilidad EAT-Lancet (2 porciones de pescado y aves/semana, ≤1 de carne roja, lácteos ≤1 taza/día; Ca 700 mg/día), cena doble para sobras; piloto 3 con recetas mexicanas/latinas; piloto 4 con <50 g de carbohidratos por comida, preparación <30 min y cocción por lotes; piloto 5 con menú simplificado (4-5 días de cocina) y pago de US$80/semana por los participantes. Medición: ASA24 (recordatorios de 24 h) para HEI; peso, talla y presión arterial; HbA1c en piloto 4; entrevista de salida.",
+  "componentes": {
+    "orientacion_alimentaria": true,
+    "adopcion_habitos_o_adherencia": true,
+    "costo_precio_alimentos": true,
+    "ubicacion": "parcial"
+  },
+  "tecnicas_o_tecnologia": "Fuente de precios: costos reales de compra de víveres registrados por el equipo de estudio, que compró en múltiples tiendas aprovechando ofertas y especiales; no se usó API, scraping, encuestas ni IPC. Método: planificación de menús con software de análisis de nutrientes para alcanzar >90% de las RDA dentro de un presupuesto tipo SNAP (sin programación lineal reportada). Técnicas conductuales/arquitectura de elección: reestructuración del entorno alimentario del hogar, reducción de la exposición a la mercadotecnia y a compras por impulso, planificación anticipada de comidas, provisión directa de alimentos, recetas, control de porciones. Ubicación: se reclutó a participantes que vivían cerca de la tienda donde se compraban los víveres o de la clínica; se probó un servicio comercial de compra y entrega (US$5.99 de envío + 10%) con problemas logísticos.",
+  "resultados_clave": [
+    "En todos los pilotos el HEI mejoró +21.1 puntos (IC95% 15.9 a 26.3) (resumen); Tabla 1: +21.09 (IC95% +15.92 a +26.27; p < 0.0001), de 49.8 basal a 72.2 en la intervención y 63.2 post-intervención (p. 1, 13).",
+    "Pérdida de peso promedio en los pilotos de peso: 10.3 lb en hombres y 5.7 lb en mujeres; IC95% todos los participantes (−10.20, −5.43), p < 0.0001 (Tabla 1, p. 13).",
+    "Piloto 1 (posparto, 1 semana): azúcar añadido −67%, consumo de fruta más del doble, verduras +79%, grasa sólida −22%; HEI de 60.5 a 66 (+10.68; IC95% −3.620 a +24.972; p = 0.10); costo real de víveres US$120 (p. 4, 13).",
+    "Piloto 2 (4 semanas): todos bajaron de peso; hombres −13 lb (rango 5.5-17.9), mujeres −6.8 lb (4.9-9.6); fruta +97.7%, grasa sólida −70.0%, azúcar añadido −51.6%; HEI de 49 a 78 (+30.36; p < 0.0001); costo promedio US$77.35/semana para dos personas (Tabla 1: $77.30) (p. 5, 13).",
+    "Piloto 3 (latinos, 4 semanas): 5 de 8 bajaron de peso; hombres −10 lb (0-18), mujeres −5 lb (0-10); HEI de 51.3 a 63.0 (no significativo; Tabla 1: 51.4 a 63.0, +11.97, p = 0.13); costo US$88.00/semana (p. 5, 13).",
+    "Piloto 4 (diabetes tipo 2, 6 semanas): la mitad bajó de peso (10-18 lb); peso hombres −4.9, mujeres −4.5 lb (p = 0.21); HEI de 50.7 a 70.7 (+20.01; p = 0.007); HbA1c 8.9→8.2, 9.8→9.6, 11.8→9.9, 13→10.2; costo US$95.62/semana (p. 6, 13-14).",
+    "Piloto 5 (pago de US$80/semana, 4 semanas): todos bajaron de peso (5-17 lb); hombres −13.4 lb, mujeres −6.4 lb; HEI de 48.2 a 77.0 (+28.42; p = 0.0002); costo real promedio US$98.27/semana para 2 adultos (p. 6, 13).",
+    "Costo semanal promedio de víveres en todos los pilotos: US$89.80 (Tabla 1); la presión arterial no cambió significativamente (122/74 a 119/71) (p. 6, 13).",
+    "Máximo SNAP para una familia de 4: US$939 por mes, ~US$2.61 por comida (p. 3).",
+    "La mayoría consideró el programa el más fácil que habían probado para bajar de peso; quejas por exceso de comida, carga de preparación y recetas complejas (p. 1, 5-7)."
+  ],
+  "datos_para_grafica": {
+    "moneda_unidad": "USD por semana para el hogar (piloto 1: hogar de 4-5 personas, 1 semana; pilotos 2-5: 2 adultos); peso en libras",
+    "costo_semanal_viveres_por_piloto": [
+      {"piloto": "1 Latina posparto (2000 kcal)", "fecha": "Sept 2020", "costo_USD_semana": 120, "nota": "hogar de 4-5 personas"},
+      {"piloto": "2 Primer menú pérdida de peso", "fecha": "Feb 2021", "costo_USD_semana": 77.30, "nota": "texto: 77.35; 2 adultos"},
+      {"piloto": "3 Menú mexicano", "fecha": "Jun 2021", "costo_USD_semana": 88.00},
+      {"piloto": "4 Menú diabéticos", "fecha": "Sept 2021", "costo_USD_semana": 95.62},
+      {"piloto": "5 Pérdida de peso con pago de US$80/semana", "fecha": "Feb/Mar 2022", "costo_USD_semana": 98.27},
+      {"piloto": "Promedio total", "costo_USD_semana": 89.80}
+    ],
+    "referencia_SNAP": {"familia_4_mensual_USD": 939, "por_comida_USD": 2.61},
+    "cambio_peso_lb_por_piloto": [
+      {"piloto": "2", "hombres": -13.0, "mujeres": -6.8, "IC95_todos": "(-13.90, -5.68)", "p": "<0.0008"},
+      {"piloto": "3", "hombres": -10.0, "mujeres": -5.0, "IC95_todos": "(-12.42, -1.68)", "p": "0.02"},
+      {"piloto": "4", "hombres": -4.9, "mujeres": -4.5, "IC95_todos": "(-12.50, 3.30)", "p": "0.21"},
+      {"piloto": "5", "hombres": -13.4, "mujeres": -6.4, "IC95_todos": "(-13.32, -6.32)", "p": "<0.0003"},
+      {"piloto": "Total", "hombres": -10.3, "mujeres": -5.7, "IC95_todos": "(-10.20, -5.43)", "p": "<0.0001"}
+    ],
+    "HEI_basal_intervencion_post": [
+      {"piloto": "1", "basal": 60.5, "intervencion": 66.0, "post": 55.1, "cambio": 10.68, "p": 0.10},
+      {"piloto": "2", "basal": 49.0, "intervencion": 78.0, "post": 61.1, "cambio": 30.36, "p": "<0.0001"},
+      {"piloto": "3", "basal": 51.4, "intervencion": 63.0, "post": 65.1, "cambio": 11.97, "p": 0.13},
+      {"piloto": "4", "basal": 50.7, "intervencion": 70.7, "post": 68.8, "cambio": 20.01, "p": 0.007},
+      {"piloto": "5", "basal": 48.2, "intervencion": 77.0, "post": 63.8, "cambio": 28.42, "p": 0.0002},
+      {"piloto": "Total", "basal": 49.8, "intervencion": 72.2, "post": 63.2, "cambio": 21.09, "IC95": "(15.92, 26.27)", "p": "<0.0001"}
+    ],
+    "porcentaje_hogares_que_no_pueden_costear_por_percentil": null,
+    "variacion_de_precios": null
+  },
+  "limitaciones": [
+    "Tamaños de muestra pequeños y duración limitada de la intervención (p. 7).",
+    "Hogares limitados a dos personas; queda por ver cómo escalar a hogares de distinto tamaño y requerimiento calórico (p. 7).",
+    "Los costos no incluyeron básicos de despensa (condimentos, especias, aceites) ni el costo de compra y entrega del equipo (p. 8).",
+    "Las compras se hicieron en California, con producción fresca local todo el año, lo que podría explicar el bajo costo de frutas y verduras; obtener precios razonables exigió comprar en varias tiendas aprovechando ofertas (p. 7-8).",
+    "Con dietas hipocalóricas y poca carne y lácteos es difícil cubrir vitamina E, omega 6, calcio y B12; se requirió software de análisis nutricional; los menús usaron talla y peso estándar, quizás inferiores a los de algunos participantes (p. 8).",
+    "Se desconoce si la adherencia se mantendría una vez pasada la novedad; necesidad de nuevas recetas para mantener el compromiso (p. 8).",
+    "Los primeros 4 pilotos dieron los alimentos gratis; el servicio comercial de compra/entrega tuvo problemas logísticos (p. 8)."
+  ],
+  "aporte_a_la_tesis": "Es el antecedente más cercano en resultados clínicos: muestra que planes de menú semanales de bajo costo (dentro de presupuestos SNAP) con recetas y víveres disponibles mejoran la calidad de la dieta (HEI +21.1) y reducen el peso en 4-6 semanas, con adherencia apoyada en la reestructuración del entorno. Deja como brechas la ausencia de grupo control, la muestra pequeña, el costeo manual sin precios automatizados ni optimización, la falta de personalización antropométrica y la escasa escalabilidad, aspectos que la plataforma digital con precios SISAP, ubicación y BCT pretende resolver.",
+  "verificacion": "El resumen reporta 37 participantes (5 del piloto 1 + 32 de los pilotos de peso según Tabla 1). El resumen presenta '95% C.I. −10.2, −5.4' junto a las pérdidas por sexo, pero en la Tabla 1 ese IC corresponde a todos los participantes (−10.20, −5.43). El texto del piloto 2 indica un costo de $77.35/semana y la Tabla 1 $77.30; el texto del piloto 3 indica HEI basal 51.3 y la Tabla 1 51.4. Para el piloto 4 el texto dice que la mitad perdió 10-18 lb, mientras la Tabla 1 muestra promedios de −4.9 (hombres) y −4.5 lb (mujeres) con rangos que incluyen aumentos."
+}
