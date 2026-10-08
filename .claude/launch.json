@@ -4,7 +4,7 @@
     {
       "name": "backend",
       "runtimeExecutable": "app/backend/.venv/Scripts/python.exe",
-      "runtimeArgs": ["-m", "uvicorn", "app.main:app", "--app-dir", "app/backend", "--port", "8000"],
+      "runtimeArgs": ["-m", "uvicorn", "app.main:app", "--app-dir", "app/backend", "--port", "8000", "--reload", "--reload-dir", "app/backend/app"],
       "port": 8000
     },
     {

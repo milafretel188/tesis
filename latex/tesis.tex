@@ -2631,13 +2631,13 @@ c_r = \sum_{i \in I_r} q_{ri}\, \frac{p_i}{f_i}
 
 \noindent donde $q_{ri}$ es la cantidad del ingrediente $i$ en la preparación, $p_i$ su precio por kilogramo y $f_i$ su fracción comestible.
 
-El plan semanal se obtiene resolviendo un modelo de programación lineal entera. La variable $y_{dmr} \in \{0,1\}$ indica si la preparación $r$ se asigna a la comida $m$ (desayuno, refrigerios, almuerzo y cena) del día $d$. El modelo minimiza el costo, con una penalización por la falta de preferencia:
+El plan semanal se obtiene resolviendo un modelo de programación lineal entera. La variable $y_{dmrs} \in \{0,1\}$ indica si la preparación $r$ se asigna, en el tamaño $s$, a la comida $m$ (desayuno, almuerzo, cena y un refrigerio) del día $d$. El tamaño $s \in \{0{,}75;\ 1;\ 1{,}25;\ 1{,}5\}$ es la fracción de la porción estándar de la receta y permite ajustar la energía a metas distintas sin multiplicar el catálogo; la energía, los nutrientes y el costo de cada comida se multiplican por $s$. El modelo minimiza el costo, con una penalización por la falta de preferencia:
 
 \begin{equation}
-\min \sum_{d,m,r} \left(c_r - \lambda\, g_r\right) y_{dmr}
+\min \sum_{d,m,r,s} \left(s\, c_r - \lambda\, g_r\right) y_{dmrs}
 \end{equation}
 
-\noindent sujeto a: (a) una preparación por comida, compatible con el tipo de comida; (b) energía diaria entre 0,9$E$ y 1,1$E$; (c) proteínas, grasas y carbohidratos dentro de sus rangos, expresados como restricciones lineales sobre la energía; (d) costo diario menor o igual que el presupuesto $B$ del usuario; (e) al menos cinco porciones diarias de frutas y verduras; (f) variedad: cada preparación aparece como máximo dos veces por semana; y (g) exclusión de las preparaciones con alérgenos o rechazadas por el usuario. En la función objetivo, $g_r$ es la valoración que el usuario da a la preparación y $\lambda$ un peso que equilibra costo y preferencia.
+\noindent sujeto a: (a) una preparación por comida, compatible con el tipo de comida; (b) energía diaria entre 0,9$E$ y 1,1$E$; (c) proteínas, grasas y carbohidratos dentro de sus rangos, expresados como restricciones lineales sobre la energía; (d) costo diario menor o igual que el presupuesto $B$ del usuario; (e) al menos cinco porciones diarias de frutas y verduras; (f) variedad: cada preparación aparece como máximo dos veces por semana; y (g) exclusión de las preparaciones con alérgenos o rechazadas por el usuario. En la función objetivo, $g_r$ es la valoración que el usuario da a la preparación y $\lambda$ un peso que equilibra costo y preferencia. Una porción de frutas y verduras equivale a 80~g. El modelo se resuelve con PuLP y el solver CBC, con un límite de 3~segundos por resolución y una tolerancia del 1\,\% respecto del costo óptimo, para cumplir el tiempo de respuesta de RNF02.
 
 Si el modelo no tiene solución porque el presupuesto es insuficiente, la plataforma relaja la restricción de variedad y, si aún no hay solución, informa al usuario el presupuesto mínimo con el que puede cumplir su plan, en lugar de ofrecer un plan nutricionalmente inadecuado.
 
@@ -2647,7 +2647,7 @@ Para la lista de compras se agregan los ingredientes de la semana ($Q_i$) y se e
 S_k = \sum_{i} Q_i\, p_{ik} + \mu\, \text{dist}(u,k), \qquad k^{*} = \arg\min_{k \in K_u} S_k
 \end{equation}
 
-\noindent donde $p_{ik}$ es el precio mayorista del ingrediente si el mercado $k$ lo vende y el precio minorista si no (ese ingrediente se compra en la zona), dist$(u,k)$ la distancia entre el centroide del distrito del usuario y el mercado, y $\mu$ un factor que convierte la distancia en costo. Como el precio mayorista corresponde a ventas por volumen, el ahorro calculado es un máximo estimado; por eso se sugiere un mercado mayorista solo si su ahorro frente a la zona supera un umbral $U$. La lista se presenta agrupada por lugar de compra, con el costo estimado de cada grupo. \pendiente{fijar $\mu$ y $U$ con valores de referencia del transporte público de Lima.}
+\noindent donde $p_{ik}$ es el precio mayorista del ingrediente si el mercado $k$ lo vende y el precio minorista si no (ese ingrediente se compra en la zona), dist$(u,k)$ la distancia entre el centroide del distrito del usuario y el mercado, y $\mu$ un factor que convierte la distancia en costo; los valores provisionales son $\mu$~=~S/~0,30 por kilómetro y $U$~=~S/~10 semanales. Las coordenadas de los distritos y de los mercados se obtuvieron de OpenStreetMap; las de Santa Anita y el Mercado N.º~2 corresponden al centro de su distrito. Como el precio mayorista corresponde a ventas por volumen, el ahorro calculado es un máximo estimado; por eso se sugiere un mercado mayorista solo si su ahorro frente a la zona supera un umbral $U$. La lista se presenta agrupada por lugar de compra, con el costo estimado de cada grupo. \pendiente{fijar $\mu$ y $U$ con valores de referencia del transporte público de Lima.}
 
 \subsubsection*{4.4 Componentes para la adopción de hábitos}
 
@@ -2734,7 +2734,7 @@ Las pruebas se realizan en cuatro niveles: pruebas unitarias automatizadas de lo
 
 \begingroup
 \estilotabla
-\begin{longtable}{|>{\raggedright\arraybackslash}p{1.1cm}|>{\raggedright\arraybackslash}p{1.2cm}|>{\raggedright\arraybackslash}p{4.4cm}|>{\raggedright\arraybackslash}p{5.0cm}|>{\centering\arraybackslash}p{1.4cm}|}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{1.1cm}|>{\raggedright\arraybackslash}p{1.2cm}|>{\raggedright\arraybackslash}p{4.2cm}|>{\raggedright\arraybackslash}p{4.6cm}|>{\centering\arraybackslash}p{2.0cm}|}
 \caption{Casos de prueba principales.}
 \label{tab:casos_prueba}\\
 \hline
@@ -2748,12 +2748,12 @@ Las pruebas se realizan en cuatro niveles: pruebas unitarias automatizadas de lo
 \textbf{ID} & \textbf{HU} & \textbf{Escenario} & \textbf{Resultado esperado} & \textbf{Estado}\\
 \hline
 \endhead
-CP01 & HU02 & Usuario con dos respuestas positivas en el SCOFF. & No se genera el plan y se muestra la recomendación de consulta profesional. & [ ]\\ \hline
-CP02 & HU04 & Mujer de 35 años, 80 kg, 160 cm, sedentaria. & TMR = 1\,464 kcal; GET = 2\,050 kcal (NAF = 1,40); meta = 1\,550 kcal. & [ ]\\ \hline
-CP03 & HU05 & El portal del SISAP no responde. & Se conservan los últimos precios válidos y se notifica al administrador. & [ ]\\ \hline
-CP04 & HU09 & Perfil con presupuesto de S/ [x] diarios. & El plan cumple la energía $\pm$10\,\%, los macronutrientes y el presupuesto. & [ ]\\ \hline
-CP05 & HU09 & Presupuesto inferior al mínimo factible. & Se informa el presupuesto mínimo y no se genera un plan inadecuado. & [ ]\\ \hline
-CP06 & HU10 & Usuario cuya lista incluye verduras, frutas y abarrotes; se comparan la zona y los tres mercados mayoristas. & Se sugiere el lugar con menor $S_k$ solo si el ahorro supera $U$; la lista se agrupa por lugar de compra. & [ ]\\ \hline
+CP01 & HU02 & Usuario con dos respuestas positivas en el SCOFF. & No se genera el plan y se muestra la recomendación de consulta profesional. & Aprobado\\ \hline
+CP02 & HU04 & Mujer de 35 años, 80 kg, 160 cm, sedentaria. & TMR = 1\,464 kcal; GET = 2\,050 kcal (NAF = 1,40); meta = 1\,550 kcal. & Aprobado\\ \hline
+CP03 & HU05 & El portal del SISAP no responde. & Se conservan los últimos precios válidos y se notifica al administrador. & Aprobado\\ \hline
+CP04 & HU09 & Perfil con presupuesto de S/ [x] diarios. & El plan cumple la energía $\pm$10\,\%, los macronutrientes y el presupuesto. & Aprobado (datos sintéticos)\\ \hline
+CP05 & HU09 & Presupuesto inferior al mínimo factible. & Se informa el presupuesto mínimo y no se genera un plan inadecuado. & Aprobado (datos sintéticos)\\ \hline
+CP06 & HU10 & Usuario cuya lista incluye verduras, frutas y abarrotes; se comparan la zona y los tres mercados mayoristas. & Se sugiere el lugar con menor $S_k$ solo si el ahorro supera $U$; la lista se agrupa por lugar de compra. & Aprobado (datos sintéticos)\\ \hline
 CP07 & HU16 & Adherencia menor de 0,50 durante dos semanas. & El plan de la semana siguiente se simplifica. & [ ]\\ \hline
 CP08 & HU17 & Un ingrediente sube 20\,\% sobre el precio del plan. & Se propone un sustituto del mismo grupo con menor costo. & [ ]\\ \hline
 CP09 & HU18 & Pérdida de 1,3 kg por semana durante dos semanas. & Se emite la alerta y se ajusta la meta energética. & [ ]\\ \hline

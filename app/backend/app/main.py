@@ -1,17 +1,35 @@
 """Punto de entrada de la API. Ejecutar desde app/backend:
 
-    .venv/Scripts/uvicorn app.main:app --reload
+    .venv/Scripts/python -m alembic upgrade head
+    .venv/Scripts/python -m uvicorn app.main:app --reload
 """
+from contextlib import asynccontextmanager
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from . import __version__
 from .config import settings
+from .routers import admin, auth, cribado, perfil, planes, preparaciones, requerimientos
+
+
+@asynccontextmanager
+async def ciclo_de_vida(app: FastAPI):
+    programador = None
+    if settings.programar_extraccion:
+        from .tareas import crear_programador
+        programador = crear_programador()
+        programador.start()
+    yield
+    if programador:
+        programador.shutdown(wait=False)
+
 
 app = FastAPI(
     title="Plataforma de orientación alimentaria",
     version=__version__,
     description="API del MVP evaluado en la tesis (Scrum Solo, historias HU01–HU20).",
+    lifespan=ciclo_de_vida,
 )
 
 app.add_middleware(
@@ -21,8 +39,11 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+for modulo in (auth, cribado, perfil, requerimientos, preparaciones, planes, admin):
+    app.include_router(modulo.router)
 
-@app.get("/api/salud")
+
+@app.get("/api/salud", tags=["general"])
 def salud():
     """Comprobación de que la API está en marcha."""
     return {"estado": "ok", "version": __version__, "entorno": settings.entorno}

@@ -1,0 +1,329 @@
+{
+ "fuente": "OpenStreetMap (Nominatim), datos © colaboradores de OpenStreetMap, licencia ODbL",
+ "consultado": "2026-10-08",
+ "distritos": {
+  "Ancón": {
+   "lat": -11.69678,
+   "lon": -77.11161,
+   "osm": "relation/1944676",
+   "nombre_osm": "Ancón, Lima, Lima Metropolitana, Lima, 15123, Perú"
+  },
+  "Ate": {
+   "lat": -12.03873,
+   "lon": -76.89687,
+   "osm": "relation/1944683",
+   "nombre_osm": "Ate, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Barranco": {
+   "lat": -12.14396,
+   "lon": -77.02027,
+   "osm": "relation/1944691",
+   "nombre_osm": "Barranco, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Breña": {
+   "lat": -12.0597,
+   "lon": -77.05012,
+   "osm": "relation/1944693",
+   "nombre_osm": "Breña, Lima, Lima Metropolitana, Lima, 15083, Perú"
+  },
+  "Carabayllo": {
+   "lat": -11.79499,
+   "lon": -76.98929,
+   "osm": "relation/1944701",
+   "nombre_osm": "Carabayllo, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Chaclacayo": {
+   "lat": -11.99248,
+   "lon": -76.77617,
+   "osm": "relation/1944708",
+   "nombre_osm": "Chaclacayo, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Chorrillos": {
+   "lat": -12.19235,
+   "lon": -77.00896,
+   "osm": "relation/1944714",
+   "nombre_osm": "Chorrillos, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Cieneguilla": {
+   "lat": -12.07317,
+   "lon": -76.77707,
+   "osm": "relation/1944715",
+   "nombre_osm": "Cieneguilla, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Comas": {
+   "lat": -11.93286,
+   "lon": -77.04067,
+   "osm": "relation/1944720",
+   "nombre_osm": "Comas, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "El Agustino": {
+   "lat": -12.04205,
+   "lon": -76.99571,
+   "osm": "relation/1944723",
+   "nombre_osm": "El Agustino, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Independencia": {
+   "lat": -11.98931,
+   "lon": -77.04732,
+   "osm": "relation/1944743",
+   "nombre_osm": "Independencia, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Jesús María": {
+   "lat": -12.07819,
+   "lon": -77.0464,
+   "osm": "relation/1944744",
+   "nombre_osm": "Jesús María, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "La Molina": {
+   "lat": -12.0901,
+   "lon": -76.92268,
+   "osm": "relation/1944745",
+   "nombre_osm": "La Molina, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "La Victoria": {
+   "lat": -12.07399,
+   "lon": -77.0182,
+   "osm": "relation/1944748",
+   "nombre_osm": "La Victoria, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Lima": {
+   "lat": -12.04996,
+   "lon": -77.02914,
+   "osm": "node/4207978089",
+   "nombre_osm": "Banco Central de Reserva del Perú, 441, Jirón Santa Rosa, Urbanización Cercado de Lima, Lima, Lima Metropolitana, Lima, "
+  },
+  "Lince": {
+   "lat": -12.0853,
+   "lon": -77.03699,
+   "osm": "relation/1944757",
+   "nombre_osm": "Lince, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Los Olivos": {
+   "lat": -11.96599,
+   "lon": -77.07307,
+   "osm": "relation/1944759",
+   "nombre_osm": "Los Olivos, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Lurigancho": {
+   "lat": -11.94883,
+   "lon": -76.7627,
+   "osm": "relation/1944761",
+   "nombre_osm": "Lurigancho, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Lurín": {
+   "lat": -12.23817,
+   "lon": -76.78389,
+   "osm": "relation/1944762",
+   "nombre_osm": "Lurín, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Magdalena del Mar": {
+   "lat": -12.09571,
+   "lon": -77.06822,
+   "osm": "relation/1944765",
+   "nombre_osm": "Magdalena del Mar, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Miraflores": {
+   "lat": -12.1215,
+   "lon": -77.02591,
+   "osm": "relation/1944770",
+   "nombre_osm": "Miraflores, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Pachacámac": {
+   "lat": -12.14954,
+   "lon": -76.79128,
+   "osm": "relation/1944779",
+   "nombre_osm": "Pachacámac, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Pucusana": {
+   "lat": -12.46847,
+   "lon": -76.77249,
+   "osm": "relation/1944787",
+   "nombre_osm": "Pucusana, Lima, Lima Metropolitana, Lima, 15866, Perú"
+  },
+  "Pueblo Libre": {
+   "lat": -12.07664,
+   "lon": -77.06786,
+   "osm": "relation/1944764",
+   "nombre_osm": "Pueblo Libre, Lima, Lima Metropolitana, Lima, 15084, Perú"
+  },
+  "Puente Piedra": {
+   "lat": -11.87677,
+   "lon": -77.07467,
+   "osm": "relation/1944788",
+   "nombre_osm": "Puente Piedra, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Punta Hermosa": {
+   "lat": -12.33268,
+   "lon": -76.8257,
+   "osm": "relation/1944789",
+   "nombre_osm": "Punta Hermosa, Lima, Lima Metropolitana, Lima, 15846, Perú"
+  },
+  "Punta Negra": {
+   "lat": -12.36556,
+   "lon": -76.79519,
+   "osm": "relation/1944790",
+   "nombre_osm": "Punta Negra, Lima, Lima Metropolitana, Lima, 15851, Perú"
+  },
+  "Rímac": {
+   "lat": -12.0203,
+   "lon": -77.03546,
+   "osm": "relation/1944796",
+   "nombre_osm": "Rímac, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "San Bartolo": {
+   "lat": -12.38982,
+   "lon": -76.78059,
+   "osm": "relation/1944800",
+   "nombre_osm": "San Bartolo, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "San Borja": {
+   "lat": -12.09645,
+   "lon": -76.99569,
+   "osm": "relation/1944802",
+   "nombre_osm": "San Borja, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "San Isidro": {
+   "lat": -12.0979,
+   "lon": -77.03537,
+   "osm": "relation/1944812",
+   "nombre_osm": "San Isidro, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "San Juan de Lurigancho": {
+   "lat": -11.94875,
+   "lon": -76.97791,
+   "osm": "relation/1944815",
+   "nombre_osm": "San Juan de Lurigancho, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "San Juan de Miraflores": {
+   "lat": -12.15539,
+   "lon": -76.97244,
+   "osm": "relation/1944816",
+   "nombre_osm": "San Juan de Miraflores, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "San Luis": {
+   "lat": -12.07236,
+   "lon": -76.99589,
+   "osm": "relation/1944820",
+   "nombre_osm": "San Luis, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "San Martín de Porres": {
+   "lat": -11.98783,
+   "lon": -77.09826,
+   "osm": "relation/1944821",
+   "nombre_osm": "San Martín de Porres, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "San Miguel": {
+   "lat": -12.07911,
+   "lon": -77.09479,
+   "osm": "relation/1944825",
+   "nombre_osm": "San Miguel, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Santa Anita": {
+   "lat": -12.04327,
+   "lon": -76.96195,
+   "osm": "relation/1944832",
+   "nombre_osm": "Santa Anita, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Santa María del Mar": {
+   "lat": -12.40192,
+   "lon": -76.77371,
+   "osm": "relation/1944839",
+   "nombre_osm": "Santa María del Mar, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Santa Rosa": {
+   "lat": -11.80495,
+   "lon": -77.16,
+   "osm": "relation/1944842",
+   "nombre_osm": "Santa Rosa, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Santiago de Surco": {
+   "lat": -12.1251,
+   "lon": -76.98216,
+   "osm": "relation/1944844",
+   "nombre_osm": "Santiago de Surco, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Surquillo": {
+   "lat": -12.1142,
+   "lon": -77.0105,
+   "osm": "relation/1944852",
+   "nombre_osm": "Surquillo, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Villa El Salvador": {
+   "lat": -12.21689,
+   "lon": -76.94915,
+   "osm": "relation/1944858",
+   "nombre_osm": "Villa El Salvador, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Villa María del Triunfo": {
+   "lat": -12.17664,
+   "lon": -76.91897,
+   "osm": "relation/1944859",
+   "nombre_osm": "Villa María del Triunfo, Lima, Lima Metropolitana, Lima, Perú"
+  },
+  "Bellavista": {
+   "lat": -12.05974,
+   "lon": -77.11116,
+   "osm": "relation/1944692",
+   "nombre_osm": "Bellavista, Callao, Lima Metropolitana, Callao, Perú"
+  },
+  "Callao": {
+   "lat": -11.94893,
+   "lon": -77.12939,
+   "osm": "relation/20300670",
+   "nombre_osm": "Callao, Lima Metropolitana, Callao, Perú"
+  },
+  "Carmen de la Legua Reynoso": {
+   "lat": -12.04306,
+   "lon": -77.09088,
+   "osm": "relation/1944704",
+   "nombre_osm": "Carmen de La Legua-Reynoso, Callao, Lima Metropolitana, Callao, 07006, Perú"
+  },
+  "La Perla": {
+   "lat": -12.0716,
+   "lon": -77.11739,
+   "osm": "relation/1944746",
+   "nombre_osm": "La Perla, Callao, Lima Metropolitana, Callao, Perú"
+  },
+  "La Punta": {
+   "lat": -12.07086,
+   "lon": -77.16304,
+   "osm": "relation/1944747",
+   "nombre_osm": "La Punta, Callao, Lima Metropolitana, Callao, Perú"
+  },
+  "Mi Perú": {
+   "lat": -11.85353,
+   "lon": -77.12036,
+   "osm": "relation/3754773",
+   "nombre_osm": "Mi Perú, Callao, Lima Metropolitana, Callao, 07056, Perú"
+  },
+  "Ventanilla": {
+   "lat": -11.8839,
+   "lon": -77.12323,
+   "osm": "relation/1944857",
+   "nombre_osm": "Ventanilla, Callao, Lima Metropolitana, Callao, 07051, Perú"
+  }
+ },
+ "mercados": {
+  "Gran Mercado Mayorista de Lima": {
+   "lat": -12.03869,
+   "lon": -76.94406,
+   "osm": "way/357292885",
+   "nombre_osm": "Gran Mercado Mayorista de Lima, 808, Avenida de La Cultura, Santa Anita, Ate, Lima, Lima Metropolitana, Lima, 15009, Per",
+   "aproximado_al_distrito": false
+  },
+  "Santa Anita": {
+   "lat": -12.04327,
+   "lon": -76.96195,
+   "osm": "relation/1944832",
+   "nombre_osm": "Santa Anita, Lima, Lima Metropolitana, Lima, Perú",
+   "aproximado_al_distrito": true
+  },
+  "Mercado Mayorista N.° 2 de Frutas": {
+   "lat": -12.07399,
+   "lon": -77.0182,
+   "osm": "relation/1944748",
+   "nombre_osm": "La Victoria, Lima, Lima Metropolitana, Lima, Perú",
+   "aproximado_al_distrito": true
+  }
+ }
+}
