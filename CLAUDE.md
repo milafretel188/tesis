@@ -1,0 +1,107 @@
+# CLAUDE.md
+
+Scraper del portal **SISAP** (MIDAGRI, Perú) para una tesis: precios y abastecimiento de productos
+agrícolas en mercados mayoristas de Lima y precios mayoristas y minoristas por ciudad, más un Excel de
+precios de pescado. El usuario escribe en español; responde en español.
+
+## Ejecutar
+
+```bash
+python -m venv .venv
+.venv/Scripts/python -m pip install -r requirements.txt   # en Mac/Linux: .venv/bin/python
+.venv/Scripts/python main.py
+```
+
+- Ejecutar **siempre desde la raíz del repo**: las rutas son relativas (`sisap/*.json`, `data/`, `logs/`).
+- **pandas 2.x obligatorio** (`<3`): el código usa `inplace` y `df.columns.values[i] = ...`, que dejan de
+  funcionar con el copy-on-write de pandas 3. Los `FutureWarning` de pandas 2.3 son esperables.
+- Duración aproximada: entre 1 y 5 minutos según lo lento que esté SISAP, más unos 2 minutos para
+  descargar el Excel de pescados.
+- Salidas: `data/N_<nombre>_<YYYYMMDD>_0945.csv` (separador `;`, `utf-8-sig`). Log:
+  `logs/SISAP_<YYYYMMDD>.log` (DEBUG en archivo, INFO en consola). `main.py` captura las excepciones de
+  cada scraper y solo las registra, así que **revisar el log** antes de dar una corrida por buena.
+
+## Cómo funciona el portal
+
+La página (`http://sistemas.midagri.gob.pe/sisap/portal2/mayorista/` y `.../ciudades/`) tiene un
+formulario `#consulta` cuyos datos se envían por AJAX a `.../resumenes/filtrar` con
+`__ajax_carga_final=consulta&ajax=true`. La respuesta es un **fragmento HTML** (unos `<h1>` y una
+`<table>` con encabezados `<td>` y `colspan`/`rowspan`), no JSON. Con `periodicidad=intervalo` +
+`desde`/`hasta`, las filas son fechas y las columnas productos. El código hace `pd.read_html` → transpone
+→ toma la primera fila como encabezado.
+
+Cuando no hay datos, el portal responde unos 245 B con "EL SISTEMA sugiere... Verificar y/o cambiar la
+fecha" y sin `<table>`, lo que da `No tables found`. **Es normal** para Junín, Apurímac y Cusco (y para
+Callao en mayorista): no es un bug.
+
+| CSV | Clase | Petición |
+|---|---|---|
+| 1–7 | `sisap/mayorista_scraper.py` → `MayoristaScraper(mercado, desde, hasta)` | `POST /mayorista/resumenes/filtrar`; `mercado`: 15013704 Santa Anita, 15011501 Gran Mercado Mayorista (verduras), 15011502 Mayorista N°2 Frutas, 15010106 Aves vivas; `variables[]=precio_prom` o `volumen` (+ `procedencias[]`) |
+| 8 | `sisap/pesquero_scraper.py` → `PescadosScraper` | **No es SISAP**: Excel de Google Drive, id `1M8-jfB6yrtK5b6UL7HIubNqy5kcLa8U7`, hoja "Mayoristas" |
+| 9 | `sisap/minorista_ciudades_scraper.py` | `GET /ciudades/resumenes/filtrar?region=<ubigeo>&variables[]=min_precio_prom` × 28 regiones |
+| 10 | `sisap/mayorista_ciudades_scraper.py` | ídem con `may_precio_prom` |
+
+Las listas de productos y regiones están en `sisap/helpers.py` (`PRODUCTOS`, `CIUDADES`) y en cadenas
+dentro de `mayorista_scraper.py`. `sisap/ciudades.json` mapea ubigeo → ciudad;
+`sisap/Departamentos.json` mapea provincia → departamento (para abastecimiento).
+
+## Decisiones de procesamiento que importan para la tesis
+
+- **Santa Anita (CSV 1):** el domingo se rellena copiando el sábado (`mayorista_scraper.py:221`). Es un
+  dato imputado, no observado. Los días que faltan se marcan `'nd'` en vez de `'n.d.'` (línea 150).
+- **Mayorista ciudades (CSV 10):** el precio se **divide por la equivalencia** (S/ por kg o lt,
+  `mayorista_ciudades_scraper.py:179`); la unidad queda como `Cajon/1.0`.
+  **Minorista ciudades (CSV 9) no convierte**: deja el precio por unidad con la etiqueta `Unidad/equiv`.
+  Las dos series no se comparan directamente.
+- **Abastecimiento:** los vacíos se ponen en 0, salvo la columna del día de hoy, que queda `n.d.`.
+- **Pescados:** las procedencias con ECUADOR, ARICA, CHILE o IMPORTADO pasan a `IMPORTADO`; se agrupa por
+  fecha, mercado, especie y nacional/importado **sumando KG y con promedio simple de precios (sin ponderar
+  por volumen)**.
+
+## Bugs ya corregidos (no reintroducir)
+
+- Reintentos de los scrapers de ciudades: `resp = None` antes de cada ciudad y `continue` si fallan los
+  3 intentos. Antes se reutilizaba la respuesta de la ciudad anterior; así pasó que Lima salió idéntica a
+  Lambayeque. Timeout subido de 7 s a 30 s.
+- `MayoristaScraper`: usaba `self.count` (inexistente) en lugar de `self.counter`, así que los reintentos
+  nunca funcionaban.
+- `tqdm.notebook` → `tqdm.auto` (el primero falla fuera de Jupyter).
+- El logger antes dependía de un paquete interno externo; ahora es `sisap/logger.py`.
+
+## Bugs pendientes
+
+1. **`OnePL` (leche evaporada en Lima, `minorista_ciudades_scraper.py:83`):** el segundo `try`
+   (línea 125) sobrescribe la fila ya unida con los valores originales; el `except` de la línea 121 usa
+   `e`, que no existe (la variable es `es`). En la última corrida el log mostró "cambio de unidad no
+   exitoso".
+2. **Provincias sin mapear en abastecimiento (`mayorista_scraper.py:277-282`):** si aparece una
+   procedencia que no está en `Departamentos.json`, las listas quedan más cortas, `insert` falla y se
+   exporta un CSV a medio procesar. Solución: agregar la provincia al JSON y/o fallar explícitamente.
+3. **`PescadosScraper` lanza `SystemExit` (`pesquero_scraper.py:173`)**, que el `except Exception` de
+   `main.py` no captura: aborta todo el proceso.
+4. **Mayorista ciudades:** si un solo producto no tiene fila "Equiv. (kg./lt)" (`línea 142`), se
+   descarta la ciudad entera.
+5. **Copias en `build_hist_*/` (`mayorista_scraper_copia.py`, `copiaMinC.py`)** siguen con el bug de
+   reutilizar `resp` y con timeout de 7 s: no recibieron los arreglos de `sisap/`.
+6. Menores: `weekday() == 7` nunca es cierto (`mayorista_scraper.py:212`); hay imports sin usar.
+
+## Histórico (`build_hist_*/`)
+
+`run.ipynb` recorre los meses, llama al scraper copiado y `concat.py` (`ConcatDF`) une el resultado con
+el CSV histórico, alineando productos por nombre normalizado y registrando los productos nuevos en
+`info_productos/info_prod_<fecha>.txt`. `concat.py` lee `../sisap/ciudades.json`, así que se ejecuta desde
+dentro de su carpeta.
+
+`hist_mayorista_2008_2024.csv` (117 MB) **supera el límite de GitHub**: en el repo solo está el `.csv.gz`
+y el `.csv` está en `.gitignore`. pandas lee el `.gz` directamente; para usar `concat.py`, descomprimir
+antes con `gzip -dk`. **Nunca hacer commit del `.csv` sin comprimir.**
+
+## Reglas del repo
+
+- Repo privado `MillerOVel/sisap-scraper`. **No incluir referencias institucionales** de donde provino
+  el código: nombres de organizaciones, códigos internos de proceso o de empleado, autores con código,
+  rutas de servidores internos ni nombres de paquetes internos. Revisar el diff antes de cada push.
+- Mantener el estilo existente: código y comentarios en español, una clase por fuente con
+  `ejecutar()` → `extraer_datos()` → `procesar_datos()` → `exportar_csv()`.
+- Para comprobar que una corrida no repite datos entre ciudades, comparar los bloques de filas por
+  `Ciudad` en los CSV 9 y 10: dos ciudades nunca deberían ser idénticas.

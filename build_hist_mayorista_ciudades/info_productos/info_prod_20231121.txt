@@ -1,0 +1,168 @@
+2023-11-21 
+ producto: naranja tangelo selva, unidadMedidad: Cajon/1.0, ciudad: huanuco
+producto: ajo criollo o napuri, unidadMedidad: Saco mediano/1.0, ciudad: ica
+producto: mandarina malvacea, unidadMedidad: Jaba/1.0, ciudad: ica
+producto: camote morado, unidadMedidad: Saco mediano/1.0, ciudad: junin
+producto: fresa aroma, unidadMedidad: Jaba/1.0, ciudad: junin
+producto: papa peruanita, unidadMedidad: Saco/1.0, ciudad: junin
+producto: palitrosa criolla, unidadMedidad: Cajon/1.0, ciudad: junin
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.0, ciudad: la libertad
+producto: melocoton blanquillo, unidadMedidad: Jaba/1.0, ciudad: moquegua
+producto: pera agua criolla, unidadMedidad: Jaba/1.0, ciudad: moquegua
+producto: uva italia, unidadMedidad: Jaba/1.0, ciudad: moquegua
+producto: mango criollo, unidadMedidad: Caja/1.0, ciudad: tacna
+producto: uva italia, unidadMedidad: Cajon grande/1.0, ciudad: tacna
+producto: fresa aroma, unidadMedidad: Jaba/1.0, ciudad: tumbes
+producto: limon sutil cajon, unidadMedidad: Caja madera/1.0, ciudad: ucayali
+producto: mandarina malvacea, unidadMedidad: Caja/1.0, ciudad: ucayali
+producto: manzana cte/para agua, unidadMedidad: Bolsa/1.0, ciudad: ucayali
+producto: manzana delicia, unidadMedidad: Caja madera/1.0, ciudad: ucayali
+producto: uva italia, unidadMedidad: Caja/1.0, ciudad: ucayali
+producto: aji panca, unidadMedidad: Saco mediano/1.0, ciudad: amazonas
+producto: arveja verde americana, unidadMedidad: Kilogramo/1.0, ciudad: apurimac
+producto: leche evaporada (azul) 400 gramos, unidadMedidad: Cajon chico/1.0, ciudad: apurimac
+producto: papa amarilla, unidadMedidad: Kilogramo/1.0, ciudad: apurimac
+producto: papa canchan, unidadMedidad: Kilogramo/1.0, ciudad: apurimac
+producto: papa peruanita, unidadMedidad: Kilogramo/1.0, ciudad: apurimac
+producto: papa unica, unidadMedidad: Kilogramo/1.0, ciudad: apurimac
+producto: papa yungay, unidadMedidad: Kilogramo/1.0, ciudad: apurimac
+producto: tomate, unidadMedidad: Kilogramo/1.0, ciudad: apurimac
+producto: yuca amarilla, unidadMedidad: Kilogramo/1.0, ciudad: apurimac
+producto: yuca blanca, unidadMedidad: Kilogramo/1.0, ciudad: apurimac
+producto: zanahoria, unidadMedidad: Kilogramo/1.0, ciudad: apurimac
+producto: naranja washington naval, unidadMedidad: Ciento/1.0, ciudad: andahuaylas
+producto: palitrosa criolla, unidadMedidad: Kilogramo/1.0, ciudad: andahuaylas
+producto: mango haden /hayde, unidadMedidad: Jaba/1.0, ciudad: arequipa
+producto: ajo morado, unidadMedidad: Kilogramo/1.0, ciudad: ayacucho
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.0, ciudad: ayacucho
+producto: fresa aroma, unidadMedidad: Jaba/1.0, ciudad: ayacucho
+producto: granadilla (costa), unidadMedidad: Cajon/1.0, ciudad: ayacucho
+producto: granadilla (costa), unidadMedidad: Ciento/1.0, ciudad: ayacucho
+producto: leche fresca, unidadMedidad: Litro/1.0, ciudad: ayacucho
+producto: manzana israel, unidadMedidad: Cajon/1.0, ciudad: ayacucho
+producto: melon coquito, unidadMedidad: Cajon/1.0, ciudad: ayacucho
+producto: naranja tangelo costa, unidadMedidad: Cajon/1.0, ciudad: ayacucho
+producto: olluco largo, unidadMedidad: Kilogramo/1.0, ciudad: ayacucho
+producto: papaya (selva), unidadMedidad: Cajon/1.0, ciudad: ayacucho
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.0, ciudad: ayacucho
+producto: pina hawaiana, unidadMedidad: Unidad/1.0, ciudad: ayacucho
+producto: pina hawaiana, unidadMedidad: Cajon/1.0, ciudad: ayacucho
+producto: platano seda congo, unidadMedidad: Ciento/1.0, ciudad: ayacucho
+producto: uva red globe, unidadMedidad: Cajon/1.0, ciudad: ayacucho
+producto: yuca amarilla, unidadMedidad: Kilogramo/1.0, ciudad: ayacucho
+producto: arveja verde americana, unidadMedidad: Kilogramo/1.0, ciudad: ayacucho
+producto: haba verde serrana, unidadMedidad: Arroba/1.0, ciudad: cajamarca
+producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.0, ciudad: jaen
+producto: mandarina satsuma, unidadMedidad: Cajon/1.0, ciudad: huancavelica
+producto: mango criollo, unidadMedidad: Cajon grande/1.0, ciudad: ica
+producto: papa unica, unidadMedidad: Kilogramo/1.0, ciudad: ica
+producto: uva italia, unidadMedidad: Kilogramo/1.0, ciudad: ica
+producto: aji panca, unidadMedidad: Saco mediano/1.0, ciudad: junin
+producto: arroz corriente, unidadMedidad: Arroba/1.0, ciudad: madre de dios
+producto: garbanzo criollo, unidadMedidad: Saco/1.0, ciudad: puno
+producto: azucar blanca nacional (granel), unidadMedidad: Saco/1.0, ciudad: tacna
+producto: melocoton durazno huayco, unidadMedidad: Jaba/1.0, ciudad: tacna
+producto: platano isla, unidadMedidad: Ciento/1.0, ciudad: tacna
+producto: arveja verde blanca criolla, unidadMedidad: Malla/1.0, ciudad: amazonas
+producto: olluco largo, unidadMedidad: Kilogramo/1.0, ciudad: apurimac
+producto: olluco redondo, unidadMedidad: Kilogramo/1.0, ciudad: apurimac
+producto: papa huayro, unidadMedidad: Kilogramo/1.0, ciudad: apurimac
+producto: aji rocoto, unidadMedidad: Jaba/1.0, ciudad: andahuaylas
+producto: fresa aroma, unidadMedidad: Jaba/1.0, ciudad: andahuaylas
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.0, ciudad: andahuaylas
+producto: granadilla (selva), unidadMedidad: Cajon/1.0, ciudad: andahuaylas
+producto: papa yungay, unidadMedidad: Arroba/1.0, ciudad: andahuaylas
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.0, ciudad: andahuaylas
+producto: leche evaporada (azul) 400 gramos, unidadMedidad: Lata/1.0, ciudad: ayacucho
+producto: leche evaporada (azul) 400 gramos, unidadMedidad: Caja/1.0, ciudad: ayacucho
+producto: mandarina tangerina, unidadMedidad: Cajon/1.0, ciudad: ayacucho
+producto: manzana delicia, unidadMedidad: Cajon chico/1.0, ciudad: ayacucho
+producto: pina criolla (selva), unidadMedidad: Cajon/1.0, ciudad: ayacucho
+producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.0, ciudad: ayacucho
+producto: mango haden /hayde, unidadMedidad: Cajon/1.0, ciudad: ayacucho
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.0, ciudad: cajamarca
+producto: papa huayro, unidadMedidad: Arroba/1.0, ciudad: cajamarca
+producto: pina criolla (selva), unidadMedidad: Bandeja/1.0, ciudad: huancavelica
+producto: cebolla cabeza roja, unidadMedidad: Malla/1.0, ciudad: junin
+producto: granadilla (costa), unidadMedidad: Caja/1.0, ciudad: junin
+producto: manzana cte/para agua, unidadMedidad: Arroba/1.0, ciudad: junin
+producto: pina hawaiana, unidadMedidad: Cajon/1.0, ciudad: junin
+producto: melon coquito, unidadMedidad: Jaba plastica/1.0, ciudad: lambayeque
+producto: olluco redondo, unidadMedidad: Saco/1.0, ciudad: lambayeque
+producto: mandarina primosole, unidadMedidad: Kilogramo/1.0, ciudad: lima
+producto: azucar rubia cana brava, unidadMedidad: Saco/1.0, ciudad: lima
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.0, ciudad: tacna
+producto: manzana israel, unidadMedidad: Caja madera/1.0, ciudad: tacna
+producto: pina criolla (selva), unidadMedidad: Jaba/1.0, ciudad: tacna
+producto: mandarina rio de oro, unidadMedidad: Cajon/1.0, ciudad: ayacucho
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.0, ciudad: ayacucho
+producto: mandarina satsuma, unidadMedidad: Cajon/1.0, ciudad: ayacucho
+producto: naranja washington naval, unidadMedidad: Ciento/1.0, ciudad: ayacucho
+producto: palitrosa fuerte, unidadMedidad: Ciento/1.0, ciudad: ayacucho
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.0, ciudad: la libertad
+producto: melon menta, unidadMedidad: Bandeja/1.0, ciudad: lima
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.0, ciudad: tacna
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.0, ciudad: tacna
+producto: papa huayro, unidadMedidad: Kilogramo/1.0, ciudad: tacna
+producto: uva italia, unidadMedidad: Jaba/1.0, ciudad: tacna
+producto: sandia, unidadMedidad: Kilogramo/1.0, ciudad: apurimac
+producto: lenteja seca, unidadMedidad: Saco/1.0, ciudad: andahuaylas
+producto: pallar, unidadMedidad: Saco/1.0, ciudad: andahuaylas
+producto: palitrosa fuerte, unidadMedidad: Ciento/1.0, ciudad: andahuaylas
+producto: haba verde criolla, unidadMedidad: Arroba/1.0, ciudad: andahuaylas
+producto: huevos rosados, unidadMedidad: Bandeja/1.0, ciudad: ayacucho
+producto: uva alfonso lavalett, unidadMedidad: Jaba/1.0, ciudad: ayacucho
+producto: limon sutil cajon, unidadMedidad: Ciento/1.0, ciudad: cajamarca
+producto: papa amarilla, unidadMedidad: Kilogramo/1.0, ciudad: la libertad
+producto: choclo pardo, unidadMedidad: Ciento/1.0, ciudad: la libertad
+producto: papa huamantanga, unidadMedidad: Arroba/1.0, ciudad: la libertad
+producto: papa perricholi, unidadMedidad: Arroba/1.0, ciudad: la libertad
+producto: melocoton durazno huayco, unidadMedidad: Jaba/1.0, ciudad: moquegua
+producto: haba verde criolla, unidadMedidad: Malla/1.0, ciudad: amazonas
+producto: uva italia, unidadMedidad: Kilogramo/1.0, ciudad: amazonas
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.0, ciudad: andahuaylas
+producto: fresa cama rosa, unidadMedidad: Jaba/1.0, ciudad: andahuaylas
+producto: mandarina rio de oro, unidadMedidad: Ciento/1.0, ciudad: ayacucho
+producto: chirimoya cumbe, unidadMedidad: Ciento/1.0, ciudad: cajamarca
+producto: azucar blanca nacional (granel), unidadMedidad: Saco/1.0, ciudad: huancavelica
+producto: camote amarillo, unidadMedidad: Saco/1.0, ciudad: junin
+producto: leche evaporada (azul) 400 gramos, unidadMedidad: Caja/1.0, ciudad: junin
+producto: manzana cte/para agua, unidadMedidad: Cajon/1.0, ciudad: lima
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.0, ciudad: lima
+producto: manzana cte/para agua, unidadMedidad: Jaba/1.0, ciudad: moquegua
+producto: platano isla, unidadMedidad: Ciento/1.0, ciudad: moquegua
+producto: haba verde criolla, unidadMedidad: Malla mediana/1.0, ciudad: piura
+producto: sandia, unidadMedidad: Unidad/1.0, ciudad: piura
+producto: huevos rosados, unidadMedidad: Jaba/1.0, ciudad: amazonas
+producto: papa amarilla, unidadMedidad: Saco grande/1.0, ciudad: ancash
+producto: platano isla, unidadMedidad: Jaba/1.0, ciudad: arequipa
+producto: manzana israel, unidadMedidad: Saco/1.0, ciudad: ayacucho
+producto: frijol castilla, unidadMedidad: Saco chico/1.0, ciudad: junin
+producto: papa huamantanga, unidadMedidad: Saco normal/1.0, ciudad: junin
+producto: lenteja seca, unidadMedidad: Saco/1.0, ciudad: puno
+producto: platano isla, unidadMedidad: Ciento/1.0, ciudad: ucayali
+producto: papa huayro, unidadMedidad: Saco normal/1.0, ciudad: amazonas
+producto: mandarina satsuma, unidadMedidad: Caja/1.0, ciudad: ancash
+producto: limon sutil bolsa, unidadMedidad: Kilogramo/1.0, ciudad: andahuaylas
+producto: papaya (selva), unidadMedidad: Unidad/1.0, ciudad: andahuaylas
+producto: papa negra andina, unidadMedidad: Saco normal/1.0, ciudad: junin
+producto: platano isla, unidadMedidad: Cajon/1.0, ciudad: junin
+producto: pina criolla (selva), unidadMedidad: Jaba/1.0, ciudad: moquegua
+producto: naranja valencia, unidadMedidad: Malla grande/1.0, ciudad: piura
+producto: granadilla (selva), unidadMedidad: Cajon/1.0, ciudad: ucayali
+producto: camote morado, unidadMedidad: Saco mediano/1.0, ciudad: amazonas
+producto: yuca blanca, unidadMedidad: Kilogramo/1.0, ciudad: ica
+producto: camote amarillo, unidadMedidad: Bolsa/1.0, ciudad: junin
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.0, ciudad: junin
+producto: platano palillo, unidadMedidad: Ciento/1.0, ciudad: la libertad
+producto: mandarina satsuma, unidadMedidad: Jaba/1.0, ciudad: moquegua
+producto: limon sutil bolsa, unidadMedidad: Bolsa/1.0, ciudad: pasco
+producto: cebolla cabeza roja, unidadMedidad: Saco/1.0, ciudad: san martin
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.0, ciudad: san martin
+producto: uva red globe, unidadMedidad: Jaba/1.0, ciudad: tacna
+producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.0, ciudad: andahuaylas
+producto: melocoton durazno huayco, unidadMedidad: Jaba/1.0, ciudad: andahuaylas
+producto: papa huamantanga, unidadMedidad: Arroba/1.0, ciudad: ayacucho
+producto: papa negra andina, unidadMedidad: Arroba/1.0, ciudad: ayacucho
+producto: ajo criollo o napuri, unidadMedidad: Arroba/1.0, ciudad: cajamarca
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.0, ciudad: chota

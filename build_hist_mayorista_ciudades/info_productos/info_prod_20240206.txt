@@ -1,0 +1,1285 @@
+2024-02-06 Productos Nuevos
+producto: aji rocoto, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0, ciudad: junin
+09:45:21 Producto: azucar blanca nacional (granel), unidadMedidad: Bolsa/1.0, Equivalencia: 50.0,  Ciudad: junin
+09:45:21 Producto: azucar rubia nacional (granel), unidadMedidad: Bolsa/1.0, Equivalencia: 50.0,  Ciudad: junin
+09:45:21 Producto: choclo (tipo cusco), unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: junin
+09:45:21 Producto: fideos nicolini tallarin, unidadMedidad: Paquete/1.0, Equivalencia: 10.0,  Ciudad: junin
+09:45:21 Producto: granadilla (costa), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+09:45:21 Producto: huevos rosados, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+09:45:21 Producto: lenteja, unidadMedidad: Saco chico/1.0, Equivalencia: 46.0,  Ciudad: junin
+09:45:21 Producto: limon sutil cajon, unidadMedidad: Cajon grande/1.0, Equivalencia: 20.0,  Ciudad: junin
+09:45:21 Producto: mango criollo, unidadMedidad: Cajon grande/1.0, Equivalencia: 23.0,  Ciudad: junin
+09:45:21 Producto: manzana delicia, unidadMedidad: Cajon/1.0, Equivalencia: 24.0,  Ciudad: junin
+09:45:21 Producto: manzana israel, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+09:45:21 Producto: melocoton blanquillo, unidadMedidad: Jaba/1.0, Equivalencia: 10.0,  Ciudad: junin
+09:45:21 Producto: naranja valencia, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: junin
+09:45:21 Producto: papa amarilla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+09:45:21 Producto: papaya, unidadMedidad: Bandeja/1.0, Equivalencia: 10.0,  Ciudad: junin
+09:45:21 Producto: pina criolla, unidadMedidad: Jaba/1.0, Equivalencia: 14.0,  Ciudad: junin
+09:45:21 Producto: pina hawaiana, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: junin
+09:45:21 Producto: platano isla, unidadMedidad: Ciento1/1.0, Equivalencia: 25.0,  Ciudad: junin
+09:45:21 Producto: platano isla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+09:45:21 Producto: platano palillo, unidadMedidad: Ciento/1.0, Equivalencia: 35.0,  Ciudad: junin
+09:45:21 Producto: platano seda (selva), unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: junin
+09:45:21 Producto: tomate marzano, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: junin
+09:45:21 Producto: zanahoria, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+09:45:21 Producto: uva red globe, unidadMedidad: Jaba/1.0, Equivalencia: 10.0,  Ciudad: junin
+09:45:21 Producto: aji rocoto, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: la libertad
+09:45:21 Producto: arroz corriente, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: la libertad
+09:45:21 Producto: arroz superior, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: la libertad
+09:45:21 Producto: camote amarillo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: la libertad
+09:45:21 Producto: camote morado, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: la libertad
+09:45:21 Producto: choclo (tipo cusco), unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: la libertad
+09:45:21 Producto: fideos nicolini tallarin, unidadMedidad: Paquete/1.0, Equivalencia: 10.0,  Ciudad: la libertad
+09:45:21 Producto: granadilla (costa), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: la libertad
+09:45:21 Producto: lenteja, unidadMedidad: Saco chico/1.0, Equivalencia: 46.0,  Ciudad: la libertad
+09:45:21 Producto: limon sutil cajon, unidadMedidad: Cajon grande/1.0, Equivalencia: 20.0,  Ciudad: la libertad
+09:45:21 Producto: mango criollo, unidadMedidad: Cajon grande/1.0, Equivalencia: 23.0,  Ciudad: la libertad
+09:45:21 Producto: manzana delicia, unidadMedidad: Cajon/1.0, Equivalencia: 24.0,  Ciudad: la libertad
+09:45:21 Producto: melocoton blanquillo, unidadMedidad: Jaba/1.0, Equivalencia: 10.0,  Ciudad: la libertad
+09:45:21 Producto: naranja valencia, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: la libertad
+09:45:21 Producto: papa amarilla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: la libertad
+09:45:21 Producto: papa canchan, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: la libertad
+09:45:21 Producto: papa peruanita, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: la libertad
+09:45:21 Producto: papa yungay, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: la libertad
+09:45:21 Producto: papaya, unidadMedidad: Bandeja/1.0, Equivalencia: 10.0,  Ciudad: la libertad
+09:45:21 Producto: pina criolla, unidadMedidad: Jaba/1.0, Equivalencia: 14.0,  Ciudad: la libertad
+09:45:21 Producto: pina hawaiana, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: la libertad
+09:45:21 Producto: platano isla, unidadMedidad: Ciento1/1.0, Equivalencia: 25.0,  Ciudad: la libertad
+09:45:21 Producto: platano isla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: la libertad
+09:45:21 Producto: platano palillo, unidadMedidad: Ciento/1.0, Equivalencia: 35.0,  Ciudad: la libertad
+09:45:21 Producto: platano seda (selva), unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: la libertad
+09:45:21 Producto: uva italia, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: la libertad
+09:45:21 Producto: yuca amarilla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: la libertad
+09:45:21 Producto: uva red globe, unidadMedidad: Jaba/1.0, Equivalencia: 10.0,  Ciudad: la libertad
+09:45:21 Producto: aji rocoto, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+09:45:21 Producto: arroz superior, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: lima
+09:45:21 Producto: azucar blanca nacional (granel), unidadMedidad: Bolsa/1.0, Equivalencia: 50.0,  Ciudad: lima
+09:45:21 Producto: azucar rubia nacional (granel), unidadMedidad: Bolsa/1.0, Equivalencia: 50.0,  Ciudad: lima
+09:45:21 Producto: camote amarillo, unidadMedidad: Saco mediano/1.0, Equivalencia: 55.0,  Ciudad: lima
+09:45:21 Producto: camote morado, unidadMedidad: Saco mediano/1.0, Equivalencia: 55.0,  Ciudad: lima
+09:45:21 Producto: carne de pollo (eviscerado), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+09:45:21 Producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+09:45:21 Producto: carne fresca de vacuno, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+09:45:21 Producto: cebolla cabeza roja, unidadMedidad: Saco mediano/1.0, Equivalencia: 46.0,  Ciudad: lima
+09:45:21 Producto: choclo pardo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+09:45:21 Producto: choclo (tipo cusco), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+09:45:21 Producto: fideos nicolini tallarin, unidadMedidad: Bolsa/1.0, Equivalencia: 10.0,  Ciudad: lima
+09:45:21 Producto: granadilla (costa), unidadMedidad: Caja/1.0, Equivalencia: 9.0,  Ciudad: lima
+09:45:21 Producto: leche evaporada (azul) 400 gramos, unidadMedidad: Caja/1.0, Equivalencia: 24.0,  Ciudad: lima
+09:45:21 Producto: leche fresca, unidadMedidad: Litro/1.0, Equivalencia: 1.0,  Ciudad: lima
+09:45:21 Producto: melon coquito, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: lima
+09:45:21 Producto: naranja valencia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+09:45:21 Producto: olluco redondo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+09:45:21 Producto: palitrosa fuerte, unidadMedidad: Ciento/1.0, Equivalencia: 29.0,  Ciudad: lima
+09:45:21 Producto: papa amarilla, unidadMedidad: Saco/1.0, Equivalencia: 46.0,  Ciudad: lima
+09:45:21 Producto: papa negra andina, unidadMedidad: Saco/1.0, Equivalencia: 46.0,  Ciudad: lima
+09:45:21 Producto: papa perricholi, unidadMedidad: Saco/1.0, Equivalencia: 46.0,  Ciudad: lima
+09:45:21 Producto: papa unica, unidadMedidad: Saco/1.0, Equivalencia: 46.0,  Ciudad: lima
+09:45:21 Producto: papa yungay, unidadMedidad: Saco/1.0, Equivalencia: 46.0,  Ciudad: lima
+09:45:21 Producto: papaya, unidadMedidad: Bandeja/1.0, Equivalencia: 11.0,  Ciudad: lima
+09:45:21 Producto: pina hawaiana, unidadMedidad: Unidad/1.0, Equivalencia: 2.5,  Ciudad: lima
+09:45:21 Producto: platano bellaco, unidadMedidad: Ciento/1.0, Equivalencia: 14.0,  Ciudad: lima
+09:45:21 Producto: platano isla, unidadMedidad: Ciento/1.0, Equivalencia: 14.0,  Ciudad: lima
+09:45:21 Producto: platano seda (selva), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+09:45:21 Producto: tomate marzano, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: lima
+09:45:21 Producto: uva alfonso lavalett, unidadMedidad: Cajon chico/1.0, Equivalencia: 6.0,  Ciudad: lima
+09:45:21 Producto: yuca blanca, unidadMedidad: Saco/1.0, Equivalencia: 70.0,  Ciudad: lima
+09:45:21 Producto: zanahoria, unidadMedidad: Saco mediano/1.0, Equivalencia: 78.0,  Ciudad: lima
+09:45:21 Producto: fresa aroma, unidadMedidad: Jaba/1.0, Equivalencia: 9.0,  Ciudad: lima
+09:45:21 Producto: aceite cil lata x18 litros, unidadMedidad: Lata/1.0, Equivalencia: 18.0,  Ciudad: loreto
+09:45:21 Producto: aceite clasico botella x 1 litros, unidadMedidad: Caja/1.0, Equivalencia: 12.0,  Ciudad: loreto
+09:45:21 Producto: aji panca, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: loreto
+09:45:21 Producto: arroz extra, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: loreto
+09:45:21 Producto: azucar blanca nacional (granel), unidadMedidad: Bolsa/1.0, Equivalencia: 50.0,  Ciudad: loreto
+09:45:21 Producto: azucar rubia nacional (granel), unidadMedidad: Bolsa/1.0, Equivalencia: 50.0,  Ciudad: loreto
+09:45:21 Producto: camote amarillo, unidadMedidad: Saco mediano/1.0, Equivalencia: 55.0,  Ciudad: loreto
+09:45:21 Producto: camote morado, unidadMedidad: Saco mediano/1.0, Equivalencia: 55.0,  Ciudad: loreto
+09:45:21 Producto: cebolla cabeza roja, unidadMedidad: Saco mediano/1.0, Equivalencia: 46.0,  Ciudad: loreto
+09:45:21 Producto: choclo pardo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: loreto
+09:45:21 Producto: fideos nicolini tallarin, unidadMedidad: Bolsa/1.0, Equivalencia: 10.0,  Ciudad: loreto
+09:45:21 Producto: granadilla (costa), unidadMedidad: Caja/1.0, Equivalencia: 9.0,  Ciudad: loreto
+09:45:21 Producto: leche evaporada (azul) 400 gramos, unidadMedidad: Caja/1.0, Equivalencia: 24.0,  Ciudad: loreto
+09:45:21 Producto: manzana delicia, unidadMedidad: Cajon/1.0, Equivalencia: 24.0,  Ciudad: loreto
+09:45:21 Producto: manzana israel, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: loreto
+09:45:21 Producto: melon coquito, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: loreto
+09:45:21 Producto: olluco redondo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: loreto
+09:45:21 Producto: palitrosa fuerte, unidadMedidad: Ciento/1.0, Equivalencia: 29.0,  Ciudad: loreto
+09:45:21 Producto: papa amarilla, unidadMedidad: Saco/1.0, Equivalencia: 46.0,  Ciudad: loreto
+09:45:21 Producto: papa negra andina, unidadMedidad: Saco/1.0, Equivalencia: 46.0,  Ciudad: loreto
+09:45:21 Producto: papa perricholi, unidadMedidad: Saco/1.0, Equivalencia: 46.0,  Ciudad: loreto
+09:45:21 Producto: papa unica, unidadMedidad: Saco/1.0, Equivalencia: 46.0,  Ciudad: loreto
+09:45:21 Producto: papa yungay, unidadMedidad: Saco/1.0, Equivalencia: 46.0,  Ciudad: loreto
+09:45:21 Producto: papaya, unidadMedidad: Bandeja/1.0, Equivalencia: 11.0,  Ciudad: loreto
+09:45:21 Producto: pina hawaiana, unidadMedidad: Unidad/1.0, Equivalencia: 2.5,  Ciudad: loreto
+09:45:21 Producto: pina hawaiana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: loreto
+09:45:21 Producto: tomate marzano, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: loreto
+09:45:21 Producto: uva alfonso lavalett, unidadMedidad: Cajon chico/1.0, Equivalencia: 6.0,  Ciudad: loreto
+09:45:21 Producto: yuca blanca, unidadMedidad: Saco/1.0, Equivalencia: 70.0,  Ciudad: loreto
+09:45:21 Producto: zanahoria, unidadMedidad: Saco mediano/1.0, Equivalencia: 78.0,  Ciudad: loreto
+09:45:21 Producto: uva red globe, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: loreto
+09:45:21 Producto: fresa aroma, unidadMedidad: Jaba/1.0, Equivalencia: 9.0,  Ciudad: loreto
+09:45:21 Producto: mango criollo, unidadMedidad: Cajon/1.0, Equivalencia: 22.0,  Ciudad: loreto
+09:45:21 Producto: aji escabeche, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: madre de dios
+09:45:21 Producto: aji rocoto, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: madre de dios
+09:45:21 Producto: camote amarillo, unidadMedidad: Saco mediano/1.0, Equivalencia: 55.0,  Ciudad: madre de dios
+09:45:21 Producto: camote morado, unidadMedidad: Saco mediano/1.0, Equivalencia: 55.0,  Ciudad: madre de dios
+09:45:21 Producto: cebolla cabeza roja, unidadMedidad: Saco mediano/1.0, Equivalencia: 46.0,  Ciudad: madre de dios
+09:45:21 Producto: choclo pardo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: madre de dios
+09:45:21 Producto: fideos nicolini tallarin, unidadMedidad: Bolsa/1.0, Equivalencia: 10.0,  Ciudad: madre de dios
+09:45:21 Producto: granadilla (costa), unidadMedidad: Caja/1.0, Equivalencia: 9.0,  Ciudad: madre de dios
+09:45:21 Producto: leche evaporada (azul) 400 gramos, unidadMedidad: Caja/1.0, Equivalencia: 24.0,  Ciudad: madre de dios
+09:45:21 Producto: limon sutil bolsa, unidadMedidad: Bolsa/1.0, Equivalencia: 45.0,  Ciudad: madre de dios
+09:45:21 Producto: manzana delicia, unidadMedidad: Cajon/1.0, Equivalencia: 24.0,  Ciudad: madre de dios
+09:45:21 Producto: melon coquito, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: madre de dios
+09:45:21 Producto: olluco redondo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: madre de dios
+09:45:21 Producto: palitrosa fuerte, unidadMedidad: Ciento/1.0, Equivalencia: 29.0,  Ciudad: madre de dios
+09:45:21 Producto: papa amarilla, unidadMedidad: Saco/1.0, Equivalencia: 46.0,  Ciudad: madre de dios
+09:45:21 Producto: papa negra andina, unidadMedidad: Saco/1.0, Equivalencia: 46.0,  Ciudad: madre de dios
+09:45:21 Producto: papa perricholi, unidadMedidad: Saco/1.0, Equivalencia: 46.0,  Ciudad: madre de dios
+09:45:21 Producto: papa unica, unidadMedidad: Saco/1.0, Equivalencia: 46.0,  Ciudad: madre de dios
+09:45:21 Producto: papa yungay, unidadMedidad: Saco/1.0, Equivalencia: 46.0,  Ciudad: madre de dios
+09:45:21 Producto: papaya, unidadMedidad: Bandeja/1.0, Equivalencia: 11.0,  Ciudad: madre de dios
+09:45:21 Producto: pina hawaiana, unidadMedidad: Unidad/1.0, Equivalencia: 2.5,  Ciudad: madre de dios
+09:45:21 Producto: platano isla, unidadMedidad: Ciento/1.0, Equivalencia: 14.0,  Ciudad: madre de dios
+09:45:21 Producto: tomate marzano, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: madre de dios
+09:45:21 Producto: uva alfonso lavalett, unidadMedidad: Cajon chico/1.0, Equivalencia: 6.0,  Ciudad: madre de dios
+09:45:21 Producto: yuca blanca, unidadMedidad: Saco/1.0, Equivalencia: 70.0,  Ciudad: madre de dios
+09:45:21 Producto: zanahoria, unidadMedidad: Saco mediano/1.0, Equivalencia: 78.0,  Ciudad: madre de dios
+09:45:21 Producto: uva red globe, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: madre de dios
+09:45:21 Producto: mango criollo, unidadMedidad: Cajon/1.0, Equivalencia: 22.0,  Ciudad: madre de dios
+09:45:22 Producto: aceite cil balde x 20 litros, unidadMedidad: Balde/1.0, Equivalencia: 20.0,  Ciudad: ucayali
+09:45:22 Producto: aji panca, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: arroz corriente, unidadMedidad: Saco/1.0, Equivalencia: 49.0,  Ciudad: ucayali
+09:45:22 Producto: arroz extra, unidadMedidad: Saco/1.0, Equivalencia: 49.0,  Ciudad: ucayali
+09:45:22 Producto: arroz superior, unidadMedidad: Saco/1.0, Equivalencia: 49.0,  Ciudad: ucayali
+09:45:22 Producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: fresa aroma, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: frijol canario, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: frijol castilla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: frijol verde canario, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: garbanzo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: haba verde criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: huevos rosados, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: leche evaporada (azul) 400 gramos, unidadMedidad: Caja/1.0, Equivalencia: 48.0,  Ciudad: ucayali
+09:45:22 Producto: lenteja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: limon sutil bolsa, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: mandarina malvacea, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: mandarina satsuma, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: mango edward, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: mango haden /hayde, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: manzana cte/para agua, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: manzana delicia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: manzana israel, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: melon coquito, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: naranja valencia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: naranja washington naval, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: pallar, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: papa peruanita, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: papa unica, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: papaya, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: pera agua criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: pescado jurel fresco, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: platano seda congo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: tomate marzano, unidadMedidad: Cajon/1.0, Equivalencia: 22.0,  Ciudad: ucayali
+09:45:22 Producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: uva italia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: uva red globe, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: yuca blanca, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+09:45:22 Producto: aceite cil balde x 20 litros, unidadMedidad: Balde/1.0, Equivalencia: 20.0,  Ciudad: amazonas
+09:45:22 Producto: arroz corriente, unidadMedidad: Saco/1.0, Equivalencia: 49.0,  Ciudad: amazonas
+09:45:22 Producto: arroz extra, unidadMedidad: Saco/1.0, Equivalencia: 49.0,  Ciudad: amazonas
+09:45:22 Producto: arroz superior, unidadMedidad: Saco/1.0, Equivalencia: 49.0,  Ciudad: amazonas
+09:45:22 Producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+09:45:22 Producto: azucar rubia nacional (granel), unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: amazonas
+09:45:22 Producto: choclo (tipo cusco), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+09:45:22 Producto: fresa aroma, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+09:45:22 Producto: frijol verde canario, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+09:45:22 Producto: granadilla (costa), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+09:45:22 Producto: mandarina satsuma, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+09:45:22 Producto: melon coquito, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+09:45:22 Producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+09:45:22 Producto: naranja washington naval, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+09:45:22 Producto: palitrosa fuerte, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+09:45:22 Producto: papa canchan, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+09:45:22 Producto: papa peruanita, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+09:45:22 Producto: papa unica, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+09:45:22 Producto: pera agua criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+09:45:22 Producto: pescado jurel fresco, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+09:45:22 Producto: platano seda congo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+09:45:22 Producto: sandia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+09:45:22 Producto: tomate marzano, unidadMedidad: Cajon/1.0, Equivalencia: 22.0,  Ciudad: amazonas
+09:45:22 Producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+09:45:22 Producto: uva red globe, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+09:45:22 Producto: aceite alsol balde x 20 litros, unidadMedidad: Balde/1.0, Equivalencia: 20.0,  Ciudad: andahuaylas
+09:45:22 Producto: aceite cil balde x 20 litros, unidadMedidad: Balde/1.0, Equivalencia: 20.0,  Ciudad: andahuaylas
+09:45:22 Producto: arroz corriente, unidadMedidad: Saco mediano/1.0, Equivalencia: 50.0,  Ciudad: andahuaylas
+09:45:22 Producto: arroz extra, unidadMedidad: Saco mediano/1.0, Equivalencia: 50.0,  Ciudad: andahuaylas
+09:45:22 Producto: arroz superior, unidadMedidad: Saco mediano/1.0, Equivalencia: 50.0,  Ciudad: andahuaylas
+09:45:22 Producto: azucar blanca nacional (granel), unidadMedidad: Saco mediano/1.0, Equivalencia: 50.0,  Ciudad: andahuaylas
+09:45:22 Producto: azucar rubia nacional (granel), unidadMedidad: Saco mediano/1.0, Equivalencia: 50.0,  Ciudad: andahuaylas
+09:45:22 Producto: frijol canario, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+09:45:22 Producto: huevos rosados, unidadMedidad: Paquete/1.0, Equivalencia: 11.5,  Ciudad: andahuaylas
+09:45:22 Producto: lenteja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+09:45:22 Producto: limon sutil cajon, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+09:45:22 Producto: mango criollo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+09:45:22 Producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+09:45:22 Producto: naranja valencia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+09:45:22 Producto: pallar, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+09:45:22 Producto: platano seda congo, unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: andahuaylas
+09:45:22 Producto: platano seda (selva), unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: andahuaylas
+09:45:22 Producto: tomate marzano, unidadMedidad: Caja madera/1.0, Equivalencia: 22.0,  Ciudad: andahuaylas
+09:45:22 Producto: vainita americana, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: andahuaylas
+09:45:22 Producto: aceite alsol balde x 20 litros, unidadMedidad: Balde/1.0, Equivalencia: 20.0,  Ciudad: arequipa
+09:45:22 Producto: aceite cil balde x 20 litros, unidadMedidad: Balde/1.0, Equivalencia: 20.0,  Ciudad: arequipa
+09:45:22 Producto: arroz corriente, unidadMedidad: Saco mediano/1.0, Equivalencia: 50.0,  Ciudad: arequipa
+09:45:22 Producto: arroz extra, unidadMedidad: Saco mediano/1.0, Equivalencia: 50.0,  Ciudad: arequipa
+09:45:22 Producto: arroz superior, unidadMedidad: Saco mediano/1.0, Equivalencia: 50.0,  Ciudad: arequipa
+09:45:22 Producto: arveja verde americana, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+09:45:22 Producto: arveja verde blanca serrana, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+09:45:22 Producto: azucar blanca nacional (granel), unidadMedidad: Saco mediano/1.0, Equivalencia: 50.0,  Ciudad: arequipa
+09:45:22 Producto: azucar rubia nacional (granel), unidadMedidad: Saco mediano/1.0, Equivalencia: 50.0,  Ciudad: arequipa
+09:45:22 Producto: camote amarillo, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+09:45:22 Producto: camote morado, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+09:45:22 Producto: choclo (tipo cusco), unidadMedidad: Ciento/1.0, Equivalencia: 45.0,  Ciudad: arequipa
+09:45:22 Producto: fideos cogorno a granel., unidadMedidad: Paquete/1.0, Equivalencia: 10.0,  Ciudad: arequipa
+09:45:22 Producto: fideos nicolini tallarin, unidadMedidad: Paquete/1.0, Equivalencia: 10.0,  Ciudad: arequipa
+09:45:22 Producto: haba verde serrana, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+09:45:22 Producto: huevos rosados, unidadMedidad: Paquete/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+09:45:22 Producto: limon sutil bolsa, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: arequipa
+09:45:22 Producto: limon sutil cajon, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: arequipa
+09:45:22 Producto: mango criollo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: arequipa
+09:45:22 Producto: manzana cte/para agua, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: arequipa
+09:45:22 Producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: arequipa
+09:45:22 Producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: arequipa
+09:45:22 Producto: olluco largo, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+09:45:22 Producto: palitrosa criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: arequipa
+09:45:22 Producto: papa amarilla, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+09:45:22 Producto: papa canchan, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+09:45:22 Producto: papa huayro, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+09:45:22 Producto: papa peruanita, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+09:45:22 Producto: papa unica, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+09:45:22 Producto: papa yungay, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+09:45:22 Producto: papaya, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: arequipa
+09:45:22 Producto: pina criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: arequipa
+09:45:22 Producto: platano seda (selva), unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: arequipa
+09:45:22 Producto: tomate marzano, unidadMedidad: Caja madera/1.0, Equivalencia: 22.0,  Ciudad: arequipa
+09:45:22 Producto: vainita americana, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+09:45:22 Producto: yuca amarilla, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+09:45:22 Producto: yuca blanca, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+09:45:22 Producto: zanahoria, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+09:45:22 Producto: zapallo macre, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: arequipa
+09:45:22 Producto: papa huamantanga, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+09:45:22 Producto: leche fresca, unidadMedidad: Litro/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+09:49:13 Producto: aceite cil lata x18 litros, unidadMedidad: Lata/1.0, Equivalencia: 18.0,  Ciudad: ica
+09:49:13 Producto: camote amarillo, unidadMedidad: Saco/1.0, Equivalencia: 65.0,  Ciudad: ica
+09:49:13 Producto: camote morado, unidadMedidad: Saco/1.0, Equivalencia: 65.0,  Ciudad: ica
+09:49:13 Producto: chirimoya cumbe, unidadMedidad: Cajon/1.0, Equivalencia: 10.0,  Ciudad: ica
+09:49:13 Producto: choclo serrano semilla corriente, unidadMedidad: Unidad/1.0, Equivalencia: 0.25,  Ciudad: ica
+09:49:13 Producto: granadilla (selva), unidadMedidad: Caja/1.0, Equivalencia: 15.0,  Ciudad: ica
+09:49:13 Producto: limon sutil bolsa, unidadMedidad: Bolsa/1.0, Equivalencia: 45.0,  Ciudad: ica
+09:49:13 Producto: limon sutil cajon, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: ica
+09:49:13 Producto: mandarina satsuma, unidadMedidad: Cajon/1.0, Equivalencia: 15.0,  Ciudad: ica
+09:49:13 Producto: mango criollo, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: ica
+09:49:13 Producto: mango haden /hayde, unidadMedidad: Cajon/1.0, Equivalencia: 15.0,  Ciudad: ica
+09:49:13 Producto: manzana cte/para agua, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: ica
+09:49:13 Producto: manzana delicia, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: ica
+09:49:13 Producto: manzana israel, unidadMedidad: Caja/1.0, Equivalencia: 12.0,  Ciudad: ica
+09:49:13 Producto: manzana israel, unidadMedidad: Cajon/1.0, Equivalencia: 15.0,  Ciudad: ica
+09:49:13 Producto: melocoton blanquillo, unidadMedidad: Cajon/1.0, Equivalencia: 10.0,  Ciudad: ica
+09:49:13 Producto: melocoton durazno huayco, unidadMedidad: Cajon/1.0, Equivalencia: 10.0,  Ciudad: ica
+09:49:13 Producto: melon coquito, unidadMedidad: Cajon/1.0, Equivalencia: 14.0,  Ciudad: ica
+09:49:13 Producto: melon coquito, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: ica
+09:49:13 Producto: naranja tangelo selva, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: ica
+09:49:13 Producto: naranja valencia, unidadMedidad: Saco/1.0, Equivalencia: 65.0,  Ciudad: ica
+09:49:13 Producto: naranja washington naval, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: ica
+09:49:13 Producto: palitrosa fuerte, unidadMedidad: Cajon grande/1.0, Equivalencia: 20.0,  Ciudad: ica
+09:49:13 Producto: papa negra andina, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ica
+09:49:13 Producto: papaya, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: ica
+09:49:13 Producto: pina hawaiana, unidadMedidad: Unidad/1.0, Equivalencia: 2.5,  Ciudad: ica
+09:49:13 Producto: platano bellaco, unidadMedidad: Ciento/1.0, Equivalencia: 20.0,  Ciudad: ica
+09:49:13 Producto: platano isla, unidadMedidad: Ciento/1.0, Equivalencia: 20.0,  Ciudad: ica
+09:49:13 Producto: platano palillo, unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: ica
+09:49:13 Producto: tomate marzano, unidadMedidad: Cajon/1.0, Equivalencia: 23.0,  Ciudad: ica
+09:49:13 Producto: uva alfonso lavalett, unidadMedidad: Cajon/1.0, Equivalencia: 10.0,  Ciudad: ica
+09:49:13 Producto: uva italia, unidadMedidad: Cajon/1.0, Equivalencia: 10.0,  Ciudad: ica
+09:49:13 Producto: uva red globe, unidadMedidad: Cajon/1.0, Equivalencia: 10.0,  Ciudad: ica
+09:49:13 Producto: zanahoria, unidadMedidad: Saco/1.0, Equivalencia: 60.0,  Ciudad: ica
+09:49:13 Producto: mango edward, unidadMedidad: Cajon/1.0, Equivalencia: 15.0,  Ciudad: ica
+09:49:14 Producto: aceite cil balde x 20 litros, unidadMedidad: Balde/1.0, Equivalencia: 20.0,  Ciudad: la libertad
+09:49:14 Producto: aji rocoto, unidadMedidad: Jaba/1.0, Equivalencia: 22.5,  Ciudad: la libertad
+09:49:14 Producto: azucar blanca nacional (granel), unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: la libertad
+09:49:14 Producto: azucar rubia nacional (granel), unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: la libertad
+09:49:14 Producto: choclo serrano semilla corriente, unidadMedidad: Ciento/1.0, Equivalencia: 30.0,  Ciudad: la libertad
+09:49:14 Producto: choclo (tipo cusco), unidadMedidad: Ciento/1.0, Equivalencia: 42.0,  Ciudad: la libertad
+09:49:14 Producto: fideos nicolini tallarin, unidadMedidad: Bolsa/1.0, Equivalencia: 10.0,  Ciudad: la libertad
+09:49:14 Producto: granadilla (selva), unidadMedidad: Cajon/1.0, Equivalencia: 13.0,  Ciudad: la libertad
+09:49:14 Producto: huevos rosados, unidadMedidad: Jaba/1.0, Equivalencia: 22.0,  Ciudad: la libertad
+09:49:14 Producto: mandarina satsuma, unidadMedidad: Jaba/1.0, Equivalencia: 16.0,  Ciudad: la libertad
+09:49:14 Producto: mandarina tangerina, unidadMedidad: Jaba/1.0, Equivalencia: 16.0,  Ciudad: la libertad
+09:49:14 Producto: manzana delicia, unidadMedidad: Jaba/1.0, Equivalencia: 16.0,  Ciudad: la libertad
+09:49:14 Producto: melon coquito, unidadMedidad: Jaba/1.0, Equivalencia: 16.0,  Ciudad: la libertad
+09:49:14 Producto: naranja valencia, unidadMedidad: Cajon/1.0, Equivalencia: 22.0,  Ciudad: la libertad
+09:49:14 Producto: olluco largo, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: la libertad
+09:49:14 Producto: palitrosa criolla, unidadMedidad: Cajon/1.0, Equivalencia: 15.0,  Ciudad: la libertad
+09:49:14 Producto: papa canchan, unidadMedidad: Saco normal/1.0, Equivalencia: 100.0,  Ciudad: la libertad
+09:49:14 Producto: papa huamantanga, unidadMedidad: Saco normal/1.0, Equivalencia: 100.0,  Ciudad: la libertad
+09:49:14 Producto: papa huayro, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: la libertad
+09:49:14 Producto: papa negra andina, unidadMedidad: Saco normal/1.0, Equivalencia: 100.0,  Ciudad: la libertad
+09:49:14 Producto: papa perricholi, unidadMedidad: Saco normal/1.0, Equivalencia: 100.0,  Ciudad: la libertad
+09:49:14 Producto: papa peruanita, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: la libertad
+09:49:14 Producto: papa unica, unidadMedidad: Saco normal/1.0, Equivalencia: 100.0,  Ciudad: la libertad
+09:49:14 Producto: papa yungay, unidadMedidad: Saco normal/1.0, Equivalencia: 100.0,  Ciudad: la libertad
+09:49:14 Producto: papaya, unidadMedidad: Cajon/1.0, Equivalencia: 9.0,  Ciudad: la libertad
+09:49:14 Producto: pina criolla, unidadMedidad: Cajon/1.0, Equivalencia: 12.0,  Ciudad: la libertad
+09:49:14 Producto: pina hawaiana, unidadMedidad: Caja/1.0, Equivalencia: 10.0,  Ciudad: la libertad
+09:49:14 Producto: platano isla, unidadMedidad: Cajon/1.0, Equivalencia: 14.0,  Ciudad: la libertad
+09:49:14 Producto: platano seda (selva), unidadMedidad: Cajon/1.0, Equivalencia: 12.0,  Ciudad: la libertad
+09:49:14 Producto: tomate marzano, unidadMedidad: Cajon chico/1.0, Equivalencia: 23.0,  Ciudad: la libertad
+09:49:14 Producto: uva alfonso lavalett, unidadMedidad: Cajon/1.0, Equivalencia: 5.0,  Ciudad: la libertad
+09:49:14 Producto: uva red globe, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: la libertad
+09:49:14 Producto: zanahoria, unidadMedidad: Saco/1.0, Equivalencia: 60.0,  Ciudad: la libertad
+09:49:14 Producto: papa perricholi, unidadMedidad: Saco grande/1.0, Equivalencia: 120.0,  Ciudad: lambayeque
+09:49:14 Producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+09:49:14 Producto: papa perricholi, unidadMedidad: Saco grande/1.0, Equivalencia: 120.0,  Ciudad: lima
+09:49:14 Producto: naranja washington naval, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: loreto
+09:49:14 Producto: papa perricholi, unidadMedidad: Saco grande/1.0, Equivalencia: 120.0,  Ciudad: loreto
+09:49:14 Producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: madre de dios
+09:49:14 Producto: naranja washington naval, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: madre de dios
+09:49:14 Producto: papa perricholi, unidadMedidad: Saco grande/1.0, Equivalencia: 120.0,  Ciudad: madre de dios
+09:49:14 Producto: aceite clasico botella x 1 litros, unidadMedidad: Litro/1.0, Equivalencia: 12.0,  Ciudad: pasco
+09:49:14 Producto: aji escabeche, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: pasco
+09:49:14 Producto: aji rocoto, unidadMedidad: Jaba/1.0, Equivalencia: 50.0,  Ciudad: pasco
+09:49:14 Producto: aji panca, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: pasco
+09:49:14 Producto: ajo criollo o napuri, unidadMedidad: Malla/1.0, Equivalencia: 80.0,  Ciudad: pasco
+09:49:14 Producto: arveja verde americana, unidadMedidad: Saco/1.0, Equivalencia: 80.0,  Ciudad: pasco
+09:49:14 Producto: azucar blanca nacional (granel), unidadMedidad: Bolsa/1.0, Equivalencia: 50.0,  Ciudad: pasco
+09:49:14 Producto: azucar rubia nacional (granel), unidadMedidad: Bolsa/1.0, Equivalencia: 50.0,  Ciudad: pasco
+09:49:14 Producto: camote morado, unidadMedidad: Saco/1.0, Equivalencia: 80.0,  Ciudad: pasco
+09:49:14 Producto: cebolla cabeza roja, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: pasco
+09:49:14 Producto: chirimoya cumbe, unidadMedidad: Canasta/1.0, Equivalencia: 20.0,  Ciudad: pasco
+09:49:14 Producto: choclo serrano semilla corriente, unidadMedidad: Ciento/1.0, Equivalencia: 30.0,  Ciudad: pasco
+09:49:14 Producto: choclo (tipo cusco), unidadMedidad: Ciento/1.0, Equivalencia: 30.0,  Ciudad: pasco
+09:49:14 Producto: fideos nicolini tallarin, unidadMedidad: Bolsa/1.0, Equivalencia: 10.0,  Ciudad: pasco
+09:49:14 Producto: garbanzo, unidadMedidad: Saco chico/1.0, Equivalencia: 20.0,  Ciudad: pasco
+09:49:14 Producto: haba verde serrana, unidadMedidad: Saco/1.0, Equivalencia: 80.0,  Ciudad: pasco
+09:49:14 Producto: lenteja, unidadMedidad: Saco chico/1.0, Equivalencia: 20.0,  Ciudad: pasco
+09:49:14 Producto: naranja valencia, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: pasco
+09:49:14 Producto: naranja washington naval, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: pasco
+09:49:14 Producto: olluco redondo, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: pasco
+09:49:14 Producto: pallar, unidadMedidad: Saco chico/1.0, Equivalencia: 20.0,  Ciudad: pasco
+09:49:14 Producto: palitrosa fuerte, unidadMedidad: Canasta/1.0, Equivalencia: 20.0,  Ciudad: pasco
+09:49:14 Producto: papa amarilla, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: pasco
+09:49:14 Producto: papa canchan, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: pasco
+09:49:14 Producto: papa huayro, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: pasco
+09:49:14 Producto: papa peruanita, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: pasco
+09:49:14 Producto: papa unica, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: pasco
+09:49:14 Producto: platano isla, unidadMedidad: Ciento/1.0, Equivalencia: 20.0,  Ciudad: pasco
+09:49:14 Producto: platano seda (selva), unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: pasco
+09:49:14 Producto: sandia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: pasco
+09:49:14 Producto: tomate marzano, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: pasco
+09:49:14 Producto: uva italia, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: pasco
+09:49:14 Producto: vainita americana, unidadMedidad: Saco/1.0, Equivalencia: 80.0,  Ciudad: pasco
+09:49:14 Producto: yuca blanca, unidadMedidad: Saco/1.0, Equivalencia: 80.0,  Ciudad: pasco
+09:49:14 Producto: zanahoria, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: pasco
+09:49:14 Producto: arroz corriente, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: pasco
+09:49:14 Producto: frijol canario, unidadMedidad: Saco chico/1.0, Equivalencia: 20.0,  Ciudad: pasco
+09:49:14 Producto: frijol castilla, unidadMedidad: Saco chico/1.0, Equivalencia: 20.0,  Ciudad: pasco
+09:49:14 Producto: granadilla (costa), unidadMedidad: Caja mediana/1.0, Equivalencia: 25.0,  Ciudad: pasco
+09:49:14 Producto: leche fresca, unidadMedidad: Litro/1.0, Equivalencia: 1.0,  Ciudad: pasco
+09:49:14 Producto: limon sutil cajon, unidadMedidad: Caja/1.0, Equivalencia: 20.0,  Ciudad: pasco
+09:49:14 Producto: manzana delicia, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: pasco
+09:49:14 Producto: manzana israel, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: pasco
+09:49:14 Producto: melon coquito, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: pasco
+09:49:14 Producto: papaya, unidadMedidad: Jaba/1.0, Equivalencia: 15.0,  Ciudad: pasco
+09:49:14 Producto: pina criolla, unidadMedidad: Jaba/1.0, Equivalencia: 15.0,  Ciudad: pasco
+09:49:14 Producto: mango criollo, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: pasco
+09:49:14 Producto: mango haden /hayde, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: pasco
+09:49:14 Producto: aceite clasico botella x 1 litros, unidadMedidad: Docena/1.0, Equivalencia: 12.0,  Ciudad: tacna
+09:49:14 Producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: azucar blanca nacional (granel), unidadMedidad: Bolsa/1.0, Equivalencia: 50.0,  Ciudad: tacna
+09:49:14 Producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: fideos nicolini tallarin, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: frijol castilla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: frijol verde canario, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: leche evaporada (azul) 400 gramos, unidadMedidad: Lata/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: limon sutil bolsa, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: mango criollo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: mango edward, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: manzana delicia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: manzana israel, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: papaya, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: pera agua criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: pina hawaiana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: platano bellaco, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: platano isla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: platano seda (selva), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: uva italia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: uva red globe, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: zapallo macre, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+09:49:14 Producto: ajo morado, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tumbes
+09:49:14 Producto: cebolla cabeza roja, unidadMedidad: Malla mediana/1.0, Equivalencia: 46.0,  Ciudad: tumbes
+09:49:14 Producto: mandarina tangerina, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tumbes
+09:49:14 Producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tumbes
+09:49:14 Producto: haba verde serrana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tumbes
+09:49:14 Producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+09:49:14 Producto: granadilla (selva), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+09:49:14 Producto: olluco redondo, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+09:49:14 Producto: papa negra andina, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+09:49:14 Producto: manzana israel, unidadMedidad: Saco/1.0, Equivalencia: 40.0,  Ciudad: ayacucho
+09:49:15 Producto: aceite cil lata x18 litros, unidadMedidad: Balde/1.0, Equivalencia: 20.0,  Ciudad: jaen
+09:49:15 Producto: aji escabeche, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: aji rocoto, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: aji panca, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: ajo criollo o napuri, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: camote amarillo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: camote morado, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: cebolla cabeza roja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: fideos cogorno a granel., unidadMedidad: Bolsa paquete/1.0, Equivalencia: 10.0,  Ciudad: jaen
+09:49:15 Producto: fideos nicolini tallarin, unidadMedidad: Bolsa paquete/1.0, Equivalencia: 10.0,  Ciudad: jaen
+09:49:15 Producto: frijol canario, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: frijol castilla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: frijol verde canario, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: garbanzo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: granadilla (costa), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: haba verde serrana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: huevos rosados, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: leche evaporada (azul) 400 gramos, unidadMedidad: Caja/1.0, Equivalencia: 48.0,  Ciudad: jaen
+09:49:15 Producto: leche fresca, unidadMedidad: Lata/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: lenteja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: limon sutil bolsa, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: mango criollo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: manzana cte/para agua, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: manzana delicia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: manzana israel, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: naranja valencia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: olluco largo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: pallar, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: palitrosa fuerte, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: papa amarilla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: papa canchan, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: papa perricholi, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: papa yungay, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: papaya, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: pina criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: platano isla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: platano seda (selva), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: sandia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: tomate marzano, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: uva red globe, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: vainita americana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: yuca blanca, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: zanahoria, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+09:49:15 Producto: zapallo macre, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+10:58:45 Producto: naranja valencia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+10:58:45 Producto: pina criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+10:58:45 Producto: aceite cil balde x 20 litros, unidadMedidad: Balde/1.0, Equivalencia: 20.0,  Ciudad: moquegua
+10:58:45 Producto: aceite clasico botella x 1 litros, unidadMedidad: Caja/1.0, Equivalencia: 12.0,  Ciudad: moquegua
+10:58:45 Producto: aji panca, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: ajo criollo o napuri, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: camote morado, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: cebolla cabeza roja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: fideos nicolini tallarin, unidadMedidad: Paquete/1.0, Equivalencia: 10.0,  Ciudad: moquegua
+10:58:45 Producto: fresa aroma, unidadMedidad: Jaba/1.0, Equivalencia: 9.0,  Ciudad: moquegua
+10:58:45 Producto: frijol canario, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: frijol castilla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: garbanzo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: granadilla (costa), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: haba verde serrana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: lenteja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: limon sutil cajon, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: mandarina satsuma, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: manzana cte/para agua, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: manzana delicia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: manzana israel, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: melocoton durazno huayco, unidadMedidad: Jaba/1.0, Equivalencia: 10.0,  Ciudad: moquegua
+10:58:45 Producto: naranja valencia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: olluco largo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: pallar, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: palitrosa fuerte, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: papa amarilla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: papa canchan, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: papa huayro, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: papa peruanita, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: papaya, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: pera agua criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: pina hawaiana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: platano bellaco, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: platano isla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: platano palillo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: platano seda (selva), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: tomate marzano, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: uva italia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: uva red globe, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: vainita americana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: yuca blanca, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: zanahoria, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: zapallo macre, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+10:58:45 Producto: chirimoya cumbe, unidadMedidad: Cajon/1.0, Equivalencia: 11.0,  Ciudad: moquegua
+10:58:45 Producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.0, Equivalencia: 1.0,  Ciudad: tumbes
+10:58:45 Producto: papa negra andina, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tumbes
+10:58:45 Producto: haba verde serrana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+10:58:45 Producto: uva red globe, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+10:58:45 Producto: mango edward, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+10:58:45 Producto: aceite cil lata x18 litros, unidadMedidad: Balde/1.0, Equivalencia: 20.0,  Ciudad: ayacucho
+10:58:45 Producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+10:58:45 Producto: azucar rubia nacional (granel), unidadMedidad: Bolsa/1.0, Equivalencia: 50.0,  Ciudad: ayacucho
+10:58:45 Producto: choclo (tipo cusco), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+10:58:45 Producto: fideos nicolini tallarin, unidadMedidad: Bolsa/1.0, Equivalencia: 10.0,  Ciudad: ayacucho
+10:58:45 Producto: granadilla (costa), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+10:58:45 Producto: granadilla (selva), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+10:58:45 Producto: manzana delicia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+10:58:45 Producto: melocoton durazno huayco, unidadMedidad: Cajon chico/1.0, Equivalencia: 10.0,  Ciudad: ayacucho
+10:58:45 Producto: melon coquito, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: ayacucho
+10:58:45 Producto: melon coquito, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+10:58:45 Producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+10:58:45 Producto: naranja valencia, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: ayacucho
+10:58:45 Producto: palitrosa fuerte, unidadMedidad: Cajon grande/1.0, Equivalencia: 22.0,  Ciudad: ayacucho
+10:58:45 Producto: papaya, unidadMedidad: Jaba/1.0, Equivalencia: 10.0,  Ciudad: ayacucho
+10:58:45 Producto: pina criolla, unidadMedidad: Jaba/1.0, Equivalencia: 10.0,  Ciudad: ayacucho
+10:58:45 Producto: platano seda (selva), unidadMedidad: Jaba/1.0, Equivalencia: 13.0,  Ciudad: ayacucho
+10:58:45 Producto: tomate marzano, unidadMedidad: Cajon/1.0, Equivalencia: 22.0,  Ciudad: ayacucho
+10:58:45 Producto: uva red globe, unidadMedidad: Cajon/1.0, Equivalencia: 10.0,  Ciudad: ayacucho
+10:58:45 Producto: zanahoria, unidadMedidad: Saco/1.0, Equivalencia: 120.0,  Ciudad: ayacucho
+10:58:45 Producto: azucar blanca nacional (granel), unidadMedidad: Bolsa/1.0, Equivalencia: 50.0,  Ciudad: ayacucho
+10:58:45 Producto: fresa aroma, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+10:58:45 Producto: manzana israel, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+10:58:45 Producto: melocoton blanquillo, unidadMedidad: Cajon chico/1.0, Equivalencia: 10.0,  Ciudad: ayacucho
+10:58:45 Producto: uva italia, unidadMedidad: Cajon/1.0, Equivalencia: 10.0,  Ciudad: ayacucho
+10:58:45 Producto: manzana cte/para agua, unidadMedidad: Cajon/1.0, Equivalencia: 22.0,  Ciudad: ayacucho
+10:58:45 Producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+10:58:45 Producto: mango criollo, unidadMedidad: Cajon/1.0, Equivalencia: 18.0,  Ciudad: ayacucho
+10:58:46 Producto: ajo criollo o napuri, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+10:58:46 Producto: ajo morado, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+10:58:46 Producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+10:58:46 Producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+10:58:46 Producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+10:58:46 Producto: choclo (tipo cusco), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+10:58:46 Producto: fideos cogorno a granel., unidadMedidad: Bolsa/1.0, Equivalencia: 10.0,  Ciudad: cajamarca
+10:58:46 Producto: fideos nicolini tallarin, unidadMedidad: Bolsa/1.0, Equivalencia: 10.0,  Ciudad: cajamarca
+10:58:46 Producto: frijol canario, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+10:58:46 Producto: frijol castilla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+10:58:46 Producto: granadilla (costa), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+10:58:46 Producto: haba verde serrana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+10:58:46 Producto: leche evaporada (azul) 400 gramos, unidadMedidad: Caja/1.0, Equivalencia: 48.0,  Ciudad: cajamarca
+10:58:46 Producto: lenteja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+10:58:46 Producto: limon sutil cajon, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: cajamarca
+10:58:46 Producto: melocoton durazno huayco, unidadMedidad: Cajon chico/1.0, Equivalencia: 10.0,  Ciudad: cajamarca
+10:58:46 Producto: melon coquito, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: cajamarca
+10:58:46 Producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+10:58:46 Producto: naranja valencia, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: cajamarca
+10:58:46 Producto: palitrosa fuerte, unidadMedidad: Cajon grande/1.0, Equivalencia: 22.0,  Ciudad: cajamarca
+10:58:46 Producto: papa huayro, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+10:58:46 Producto: papa peruanita, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+10:58:46 Producto: papa unica, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+10:58:46 Producto: papa yungay, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+10:58:46 Producto: papaya, unidadMedidad: Jaba/1.0, Equivalencia: 10.0,  Ciudad: cajamarca
+10:58:46 Producto: pera agua criolla, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: cajamarca
+10:58:46 Producto: pina criolla, unidadMedidad: Jaba/1.0, Equivalencia: 10.0,  Ciudad: cajamarca
+10:58:46 Producto: platano seda (selva), unidadMedidad: Jaba/1.0, Equivalencia: 13.0,  Ciudad: cajamarca
+10:58:46 Producto: tomate marzano, unidadMedidad: Cajon/1.0, Equivalencia: 22.0,  Ciudad: cajamarca
+10:58:46 Producto: uva alfonso lavalett, unidadMedidad: Cajon/1.0, Equivalencia: 5.0,  Ciudad: cajamarca
+10:58:46 Producto: uva red globe, unidadMedidad: Cajon/1.0, Equivalencia: 10.0,  Ciudad: cajamarca
+10:58:46 Producto: zanahoria, unidadMedidad: Saco/1.0, Equivalencia: 120.0,  Ciudad: cajamarca
+10:58:46 Producto: melocoton blanquillo, unidadMedidad: Cajon chico/1.0, Equivalencia: 10.0,  Ciudad: cajamarca
+10:58:46 Producto: uva italia, unidadMedidad: Cajon/1.0, Equivalencia: 10.0,  Ciudad: cajamarca
+10:58:46 Producto: manzana cte/para agua, unidadMedidad: Cajon/1.0, Equivalencia: 22.0,  Ciudad: cajamarca
+10:58:46 Producto: mango criollo, unidadMedidad: Cajon/1.0, Equivalencia: 18.0,  Ciudad: cajamarca
+10:58:46 Producto: ajo morado, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: chota
+10:58:46 Producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: chota
+10:58:46 Producto: choclo (tipo cusco), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: chota
+10:58:46 Producto: fideos cogorno a granel., unidadMedidad: Bolsa/1.0, Equivalencia: 10.0,  Ciudad: chota
+10:58:46 Producto: fideos nicolini tallarin, unidadMedidad: Bolsa/1.0, Equivalencia: 10.0,  Ciudad: chota
+10:58:46 Producto: granadilla (selva), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: chota
+10:58:46 Producto: leche fresca, unidadMedidad: Litro/1.0, Equivalencia: 1.0,  Ciudad: chota
+10:58:46 Producto: limon sutil cajon, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: chota
+10:58:46 Producto: melocoton durazno huayco, unidadMedidad: Cajon chico/1.0, Equivalencia: 10.0,  Ciudad: chota
+10:58:46 Producto: melon coquito, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: chota
+10:58:46 Producto: melon coquito, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: chota
+10:58:46 Producto: naranja valencia, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: chota
+10:58:46 Producto: palitrosa fuerte, unidadMedidad: Cajon grande/1.0, Equivalencia: 22.0,  Ciudad: chota
+10:58:46 Producto: papa huayro, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: chota
+10:58:46 Producto: papaya, unidadMedidad: Jaba/1.0, Equivalencia: 10.0,  Ciudad: chota
+10:58:46 Producto: pera agua criolla, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: chota
+10:58:46 Producto: pina criolla, unidadMedidad: Jaba/1.0, Equivalencia: 10.0,  Ciudad: chota
+10:58:46 Producto: platano seda congo, unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: chota
+10:58:46 Producto: platano seda (selva), unidadMedidad: Jaba/1.0, Equivalencia: 13.0,  Ciudad: chota
+10:58:46 Producto: tomate marzano, unidadMedidad: Cajon/1.0, Equivalencia: 22.0,  Ciudad: chota
+10:58:46 Producto: uva alfonso lavalett, unidadMedidad: Cajon/1.0, Equivalencia: 5.0,  Ciudad: chota
+10:58:46 Producto: uva red globe, unidadMedidad: Cajon/1.0, Equivalencia: 10.0,  Ciudad: chota
+10:58:46 Producto: zanahoria, unidadMedidad: Saco/1.0, Equivalencia: 120.0,  Ciudad: chota
+10:58:46 Producto: fresa aroma, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: chota
+10:58:46 Producto: melocoton blanquillo, unidadMedidad: Cajon chico/1.0, Equivalencia: 10.0,  Ciudad: chota
+10:58:46 Producto: uva italia, unidadMedidad: Cajon/1.0, Equivalencia: 10.0,  Ciudad: chota
+10:58:46 Producto: manzana cte/para agua, unidadMedidad: Cajon/1.0, Equivalencia: 22.0,  Ciudad: chota
+10:58:46 Producto: mango criollo, unidadMedidad: Cajon/1.0, Equivalencia: 18.0,  Ciudad: chota
+11:02:10 Producto: naranja tangelo costa, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: pasco
+11:02:10 Producto: melocoton durazno huayco, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: pasco
+11:02:10 Producto: melocoton blanquillo, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: pasco
+11:02:10 Producto: mandarina satsuma, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: pasco
+11:02:10 Producto: aceite clasico botella x 1 litros, unidadMedidad: Litro/1.0, Equivalencia: 12.0,  Ciudad: piura
+11:02:10 Producto: aji escabeche, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: piura
+11:02:10 Producto: aji rocoto, unidadMedidad: Jaba/1.0, Equivalencia: 50.0,  Ciudad: piura
+11:02:10 Producto: aji panca, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: piura
+11:02:10 Producto: ajo criollo o napuri, unidadMedidad: Malla/1.0, Equivalencia: 80.0,  Ciudad: piura
+11:02:10 Producto: arroz corriente, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: piura
+11:02:10 Producto: arroz extra, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: piura
+11:02:10 Producto: arroz superior, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: piura
+11:02:10 Producto: arveja verde americana, unidadMedidad: Saco/1.0, Equivalencia: 80.0,  Ciudad: piura
+11:02:10 Producto: azucar blanca nacional (granel), unidadMedidad: Bolsa/1.0, Equivalencia: 50.0,  Ciudad: piura
+11:02:10 Producto: azucar rubia nacional (granel), unidadMedidad: Bolsa/1.0, Equivalencia: 50.0,  Ciudad: piura
+11:02:10 Producto: camote morado, unidadMedidad: Saco/1.0, Equivalencia: 80.0,  Ciudad: piura
+11:02:10 Producto: carne de oveja (corte unico), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: piura
+11:02:10 Producto: carne fresca de vacuno, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: piura
+11:02:10 Producto: cebolla cabeza roja, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: piura
+11:02:10 Producto: chirimoya cumbe, unidadMedidad: Canasta/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:02:10 Producto: choclo serrano semilla corriente, unidadMedidad: Ciento/1.0, Equivalencia: 30.0,  Ciudad: piura
+11:02:10 Producto: choclo (tipo cusco), unidadMedidad: Ciento/1.0, Equivalencia: 30.0,  Ciudad: piura
+11:02:10 Producto: fideos cogorno a granel., unidadMedidad: Bolsa/1.0, Equivalencia: 10.0,  Ciudad: piura
+11:02:10 Producto: fideos nicolini tallarin, unidadMedidad: Bolsa/1.0, Equivalencia: 10.0,  Ciudad: piura
+11:02:10 Producto: frijol canario, unidadMedidad: Saco chico/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:02:10 Producto: frijol castilla, unidadMedidad: Saco chico/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:02:10 Producto: garbanzo, unidadMedidad: Saco chico/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:02:10 Producto: granadilla (costa), unidadMedidad: Caja mediana/1.0, Equivalencia: 25.0,  Ciudad: piura
+11:02:10 Producto: haba verde serrana, unidadMedidad: Saco/1.0, Equivalencia: 80.0,  Ciudad: piura
+11:02:10 Producto: huevos rosados, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: piura
+11:02:10 Producto: lenteja, unidadMedidad: Saco chico/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:02:10 Producto: limon sutil cajon, unidadMedidad: Caja/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:02:10 Producto: manzana delicia, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:02:10 Producto: naranja tangelo costa, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:02:10 Producto: naranja valencia, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:02:10 Producto: naranja washington naval, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:02:10 Producto: olluco redondo, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: piura
+11:02:10 Producto: pallar, unidadMedidad: Saco chico/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:02:10 Producto: palitrosa fuerte, unidadMedidad: Canasta/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:02:10 Producto: papa amarilla, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: piura
+11:02:10 Producto: papa canchan, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: piura
+11:02:10 Producto: papa huayro, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: piura
+11:02:10 Producto: papa peruanita, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: piura
+11:02:10 Producto: papa unica, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: piura
+11:02:10 Producto: papaya, unidadMedidad: Jaba/1.0, Equivalencia: 15.0,  Ciudad: piura
+11:02:10 Producto: pina criolla, unidadMedidad: Jaba/1.0, Equivalencia: 15.0,  Ciudad: piura
+11:02:10 Producto: pina hawaiana, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: piura
+11:02:10 Producto: platano isla, unidadMedidad: Ciento/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:02:10 Producto: platano seda (selva), unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: piura
+11:02:10 Producto: tomate marzano, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:02:10 Producto: uva red globe, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: piura
+11:02:10 Producto: vainita americana, unidadMedidad: Saco/1.0, Equivalencia: 80.0,  Ciudad: piura
+11:02:10 Producto: yuca blanca, unidadMedidad: Saco/1.0, Equivalencia: 80.0,  Ciudad: piura
+11:02:10 Producto: zanahoria, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: piura
+11:02:10 Producto: manzana israel, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:02:10 Producto: melocoton durazno huayco, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:02:10 Producto: melocoton blanquillo, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:02:10 Producto: uva italia, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: piura
+11:02:10 Producto: mandarina satsuma, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:02:10 Producto: melon coquito, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:02:10 Producto: olluco largo, unidadMedidad: Saco mediano/1.0, Equivalencia: 80.0,  Ciudad: amazonas
+11:02:11 Producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+11:02:11 Producto: uva italia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+11:02:11 Producto: zanahoria, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+11:02:11 Producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+11:02:11 Producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+11:02:11 Producto: mango edward, unidadMedidad: Jaba/1.0, Equivalencia: 15.0,  Ciudad: ayacucho
+11:02:11 Producto: aceite cil balde x 20 litros, unidadMedidad: Balde/1.0, Equivalencia: 20.0,  Ciudad: huancavelica
+11:02:11 Producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: azucar blanca nacional (granel), unidadMedidad: Bolsa/1.0, Equivalencia: 50.0,  Ciudad: huancavelica
+11:02:11 Producto: azucar rubia nacional (granel), unidadMedidad: Bolsa/1.0, Equivalencia: 50.0,  Ciudad: huancavelica
+11:02:11 Producto: camote morado, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: huancavelica
+11:02:11 Producto: cebolla cabeza roja, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: huancavelica
+11:02:11 Producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: choclo (tipo cusco), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: fresa cama rosa, unidadMedidad: Caja/1.0, Equivalencia: 10.0,  Ciudad: huancavelica
+11:02:11 Producto: granadilla (costa), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: granadilla (selva), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: haba verde serrana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: leche evaporada (azul) 400 gramos, unidadMedidad: Litro/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: leche fresca, unidadMedidad: Litro/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: limon sutil cajon, unidadMedidad: Caja/1.0, Equivalencia: 20.0,  Ciudad: huancavelica
+11:02:11 Producto: mandarina rio de oro, unidadMedidad: Caja/1.0, Equivalencia: 15.0,  Ciudad: huancavelica
+11:02:11 Producto: mango edward, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: mango haden /hayde, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: manzana delicia, unidadMedidad: Caja/1.0, Equivalencia: 20.0,  Ciudad: huancavelica
+11:02:11 Producto: manzana israel, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: naranja valencia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: olluco largo, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: huancavelica
+11:02:11 Producto: olluco redondo, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: huancavelica
+11:02:11 Producto: palitrosa fuerte, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: papa amarilla, unidadMedidad: Saco grande/1.0, Equivalencia: 100.0,  Ciudad: huancavelica
+11:02:11 Producto: papa huayro, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: huancavelica
+11:02:11 Producto: papa peruanita, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: huancavelica
+11:02:11 Producto: pera agua criolla, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: huancavelica
+11:02:11 Producto: platano bellaco, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: platano seda (selva), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: tomate marzano, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: uva alfonso lavalett, unidadMedidad: Caja/1.0, Equivalencia: 10.0,  Ciudad: huancavelica
+11:02:11 Producto: uva italia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: uva red globe, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: vainita americana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:02:11 Producto: yuca blanca, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: huancavelica
+11:02:11 Producto: yuca blanca, unidadMedidad: Saco chico/1.0, Equivalencia: 50.0,  Ciudad: huancavelica
+11:02:11 Producto: zanahoria, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+11:05:46 Producto: azucar rubia nacional (granel), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ica
+11:05:46 Producto: azucar rubia nacional (granel), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+11:05:46 Producto: mandarina tangerina, unidadMedidad: Jaba/1.0, Equivalencia: 15.0,  Ciudad: junin
+11:05:46 Producto: uva alfonso lavalett, unidadMedidad: Jaba/1.0, Equivalencia: 10.0,  Ciudad: junin
+11:05:46 Producto: azucar rubia nacional (granel), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: la libertad
+11:05:46 Producto: mandarina tangerina, unidadMedidad: Jaba/1.0, Equivalencia: 15.0,  Ciudad: la libertad
+11:05:46 Producto: uva alfonso lavalett, unidadMedidad: Jaba/1.0, Equivalencia: 10.0,  Ciudad: la libertad
+11:05:46 Producto: granadilla (costa), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lambayeque
+11:05:46 Producto: granadilla (costa), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+11:05:47 Producto: granadilla (costa), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: loreto
+11:05:47 Producto: mango haden /hayde, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+11:05:47 Producto: quinua blanca, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+11:05:47 Producto: quinua negra, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+11:05:47 Producto: quinua roja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+11:05:47 Producto: tarhui o chocho, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+11:05:47 Producto: quinua blanca, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+11:05:47 Producto: quinua negra, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+11:05:47 Producto: quinua roja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+11:05:47 Producto: tarhui o chocho, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+11:05:47 Producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+11:05:47 Producto: uva italia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+11:05:47 Producto: uva red globe, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+11:05:47 Producto: zanahoria, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+11:09:10 Producto: palitrosa fuerte, unidadMedidad: Cajon/1.0, Equivalencia: 10.0,  Ciudad: junin
+11:09:10 Producto: fresa cama rosa, unidadMedidad: Jaba/1.0, Equivalencia: 9.0,  Ciudad: la libertad
+11:09:10 Producto: mango edward, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: pasco
+11:09:10 Producto: manzana cte/para agua, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: pasco
+11:09:10 Producto: mandarina tangerina, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: puno
+11:09:10 Producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tumbes
+11:09:11 Producto: arroz corriente, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: amazonas
+11:09:11 Producto: frijol canario, unidadMedidad: Saco/1.0, Equivalencia: 40.0,  Ciudad: amazonas
+11:09:11 Producto: frijol castilla, unidadMedidad: Saco/1.0, Equivalencia: 40.0,  Ciudad: amazonas
+11:09:11 Producto: haba verde serrana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+11:09:11 Producto: huevos rosados, unidadMedidad: Caja/1.0, Equivalencia: 30.0,  Ciudad: amazonas
+11:09:11 Producto: leche evaporada (azul) 400 gramos, unidadMedidad: Caja/1.0, Equivalencia: 24.0,  Ciudad: amazonas
+11:09:11 Producto: lenteja, unidadMedidad: Saco/1.0, Equivalencia: 40.0,  Ciudad: amazonas
+11:09:11 Producto: limon sutil cajon, unidadMedidad: Caja madera/1.0, Equivalencia: 20.0,  Ciudad: amazonas
+11:09:11 Producto: limon sutil cajon, unidadMedidad: Caja/1.0, Equivalencia: 20.0,  Ciudad: amazonas
+11:09:11 Producto: manzana cte/para agua, unidadMedidad: Bolsa/1.0, Equivalencia: 25.0,  Ciudad: amazonas
+11:09:11 Producto: manzana delicia, unidadMedidad: Caja madera/1.0, Equivalencia: 20.0,  Ciudad: amazonas
+11:09:11 Producto: manzana delicia, unidadMedidad: Caja/1.0, Equivalencia: 20.0,  Ciudad: amazonas
+11:09:11 Producto: olluco redondo, unidadMedidad: Saco/1.0, Equivalencia: 30.0,  Ciudad: amazonas
+11:09:11 Producto: papa yungay, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: amazonas
+11:09:11 Producto: papaya, unidadMedidad: Caja chica/1.0, Equivalencia: 8.0,  Ciudad: amazonas
+11:09:11 Producto: pina hawaiana, unidadMedidad: Caja/1.0, Equivalencia: 10.0,  Ciudad: amazonas
+11:09:11 Producto: pina hawaiana, unidadMedidad: Caja chica/1.0, Equivalencia: 10.0,  Ciudad: amazonas
+11:09:11 Producto: platano bellaco, unidadMedidad: Racimo/1.0, Equivalencia: 6.0,  Ciudad: amazonas
+11:09:11 Producto: platano seda (selva), unidadMedidad: Racimo/1.0, Equivalencia: 8.0,  Ciudad: amazonas
+11:09:11 Producto: tomate marzano, unidadMedidad: Caja madera/1.0, Equivalencia: 28.0,  Ciudad: amazonas
+11:09:11 Producto: uva italia, unidadMedidad: Caja chica/1.0, Equivalencia: 10.0,  Ciudad: amazonas
+11:09:11 Producto: uva red globe, unidadMedidad: Caja chica/1.0, Equivalencia: 10.0,  Ciudad: amazonas
+11:09:11 Producto: yuca blanca, unidadMedidad: Saco/1.0, Equivalencia: 60.0,  Ciudad: amazonas
+11:09:11 Producto: garbanzo, unidadMedidad: Saco/1.0, Equivalencia: 40.0,  Ciudad: amazonas
+11:09:11 Producto: pallar, unidadMedidad: Saco/1.0, Equivalencia: 40.0,  Ciudad: amazonas
+11:09:11 Producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+11:09:11 Producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+11:09:11 Producto: manzana israel, unidadMedidad: Caja/1.0, Equivalencia: 18.0,  Ciudad: cusco
+11:09:11 Producto: manzana israel, unidadMedidad: Caja/1.0, Equivalencia: 18.0,  Ciudad: huancavelica
+11:12:16 Producto: tarhui o chocho, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huanuco
+11:12:16 Producto: mandarina malvacea, unidadMedidad: Jaba/1.0, Equivalencia: 16.0,  Ciudad: la libertad
+11:12:16 Producto: naranja tangelo selva, unidadMedidad: Jaba/1.0, Equivalencia: 16.0,  Ciudad: la libertad
+11:12:16 Producto: uva alfonso lavalett, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: loreto
+11:12:16 Producto: uva alfonso lavalett, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: madre de dios
+11:12:16 Producto: aceite cil lata x18 litros, unidadMedidad: Lata/1.0, Equivalencia: 18.0,  Ciudad: piura
+11:12:16 Producto: aceite clasico botella x 1 litros, unidadMedidad: Caja/1.0, Equivalencia: 12.0,  Ciudad: piura
+11:12:16 Producto: aji rocoto, unidadMedidad: Cajon/1.0, Equivalencia: 18.0,  Ciudad: piura
+11:12:16 Producto: arroz corriente, unidadMedidad: Saco/1.0, Equivalencia: 49.0,  Ciudad: piura
+11:12:16 Producto: azucar rubia nacional (granel), unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: piura
+11:12:16 Producto: granadilla (selva), unidadMedidad: Caja/1.0, Equivalencia: 13.0,  Ciudad: piura
+11:12:16 Producto: leche evaporada (azul) 400 gramos, unidadMedidad: Caja chica/1.0, Equivalencia: 24.0,  Ciudad: piura
+11:12:16 Producto: limon sutil cajon, unidadMedidad: Cajon/1.0, Equivalencia: 23.0,  Ciudad: piura
+11:12:16 Producto: mandarina tangerina, unidadMedidad: Jaba/1.0, Equivalencia: 15.0,  Ciudad: piura
+11:12:16 Producto: manzana delicia, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:12:16 Producto: naranja valencia, unidadMedidad: Ciento/1.0, Equivalencia: 20.0,  Ciudad: piura
+11:12:16 Producto: olluco redondo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: piura
+11:12:16 Producto: papa negra andina, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: piura
+11:12:16 Producto: papa peruanita, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: piura
+11:12:16 Producto: papaya, unidadMedidad: Cajon/1.0, Equivalencia: 12.0,  Ciudad: piura
+11:12:16 Producto: platano isla, unidadMedidad: Cajon/1.0, Equivalencia: 10.0,  Ciudad: piura
+11:12:16 Producto: platano seda (selva), unidadMedidad: Cajon grande/1.0, Equivalencia: 22.0,  Ciudad: piura
+11:12:16 Producto: tomate marzano, unidadMedidad: Cajon chico/1.0, Equivalencia: 27.0,  Ciudad: piura
+11:12:16 Producto: uva alfonso lavalett, unidadMedidad: Cajon/1.0, Equivalencia: 12.0,  Ciudad: piura
+11:12:16 Producto: uva italia, unidadMedidad: Cajon/1.0, Equivalencia: 12.0,  Ciudad: piura
+11:12:16 Producto: zanahoria, unidadMedidad: Saco chico/1.0, Equivalencia: 65.0,  Ciudad: piura
+11:12:16 Producto: tarhui o chocho, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: puno
+11:15:50 Producto: pallar, unidadMedidad: Saco/1.0, Equivalencia: 70.0,  Ciudad: ica
+11:15:50 Producto: zapallo macre, unidadMedidad: Unidad grande/1.0, Equivalencia: 25.0,  Ciudad: junin
+11:15:50 Producto: tarhui o chocho, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: la libertad
+11:15:51 Producto: azucar blanca nacional (granel), unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: arequipa
+11:15:51 Producto: azucar rubia nacional (granel), unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: arequipa
+11:15:51 Producto: cebolla cabeza roja, unidadMedidad: Malla grande/1.0, Equivalencia: 100.0,  Ciudad: arequipa
+11:15:51 Producto: chirimoya cumbe, unidadMedidad: Cajon/1.0, Equivalencia: 11.0,  Ciudad: arequipa
+11:15:51 Producto: frijol canario, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+11:15:51 Producto: frijol verde canario, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+11:15:51 Producto: granadilla (costa), unidadMedidad: Caja/1.0, Equivalencia: 14.0,  Ciudad: arequipa
+11:15:51 Producto: granadilla (selva), unidadMedidad: Cajon/1.0, Equivalencia: 13.0,  Ciudad: arequipa
+11:15:51 Producto: huevos rosados, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: arequipa
+11:15:51 Producto: lenteja, unidadMedidad: Saco/1.0, Equivalencia: 45.0,  Ciudad: arequipa
+11:15:51 Producto: limon sutil bolsa, unidadMedidad: Ciento/1.0, Equivalencia: 4.0,  Ciudad: arequipa
+11:15:51 Producto: mandarina rio de oro, unidadMedidad: Jaba/1.0, Equivalencia: 16.0,  Ciudad: arequipa
+11:15:51 Producto: mandarina tangerina, unidadMedidad: Jaba/1.0, Equivalencia: 16.0,  Ciudad: arequipa
+11:15:51 Producto: manzana delicia, unidadMedidad: Jaba/1.0, Equivalencia: 16.0,  Ciudad: arequipa
+11:15:51 Producto: melocoton blanquillo, unidadMedidad: Jaba/1.0, Equivalencia: 13.0,  Ciudad: arequipa
+11:15:51 Producto: melocoton durazno huayco, unidadMedidad: Jaba/1.0, Equivalencia: 16.0,  Ciudad: arequipa
+11:15:51 Producto: melon coquito, unidadMedidad: Jaba/1.0, Equivalencia: 16.0,  Ciudad: arequipa
+11:15:51 Producto: pallar, unidadMedidad: Saco/1.0, Equivalencia: 45.0,  Ciudad: arequipa
+11:15:51 Producto: papa perricholi, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: arequipa
+11:15:51 Producto: platano bellaco, unidadMedidad: Ciento/1.0, Equivalencia: 35.0,  Ciudad: arequipa
+11:15:51 Producto: platano isla, unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: arequipa
+11:15:51 Producto: platano seda (selva), unidadMedidad: Ciento/1.0, Equivalencia: 20.0,  Ciudad: arequipa
+11:15:51 Producto: tomate marzano, unidadMedidad: Caja/1.0, Equivalencia: 20.0,  Ciudad: arequipa
+11:15:51 Producto: uva red globe, unidadMedidad: Caja madera/1.0, Equivalencia: 9.0,  Ciudad: arequipa
+11:15:51 Producto: mango edward, unidadMedidad: Caja/1.0, Equivalencia: 15.0,  Ciudad: arequipa
+11:15:51 Producto: mango haden /hayde, unidadMedidad: Bandeja/1.0, Equivalencia: 16.0,  Ciudad: arequipa
+11:15:51 Producto: mango haden /hayde, unidadMedidad: Caja chica/1.0, Equivalencia: 12.0,  Ciudad: arequipa
+11:15:51 Producto: naranja valencia, unidadMedidad: Ciento/1.0, Equivalencia: 20.0,  Ciudad: arequipa
+11:15:51 Producto: uva alfonso lavalett, unidadMedidad: Caja madera/1.0, Equivalencia: 9.0,  Ciudad: arequipa
+11:15:51 Producto: uva italia, unidadMedidad: Caja madera/1.0, Equivalencia: 9.0,  Ciudad: arequipa
+11:15:51 Producto: quinua blanca, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+11:15:51 Producto: aceite alsol de 18 litros, unidadMedidad: Lata/1.0, Equivalencia: 18.0,  Ciudad: cajamarca
+11:15:51 Producto: arroz corriente, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: cajamarca
+11:15:51 Producto: arveja verde americana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+11:15:51 Producto: azucar blanca nacional (granel), unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: cajamarca
+11:15:51 Producto: azucar rubia nacional (granel), unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: cajamarca
+11:15:51 Producto: choclo serrano semilla corriente, unidadMedidad: Ciento/1.0, Equivalencia: 35.0,  Ciudad: cajamarca
+11:15:51 Producto: choclo (tipo cusco), unidadMedidad: Ciento/1.0, Equivalencia: 42.0,  Ciudad: cajamarca
+11:15:51 Producto: granadilla (costa), unidadMedidad: Ciento/1.0, Equivalencia: 9.0,  Ciudad: cajamarca
+11:15:51 Producto: granadilla (costa), unidadMedidad: Cajon/1.0, Equivalencia: 10.0,  Ciudad: cajamarca
+11:15:51 Producto: limon sutil bolsa, unidadMedidad: Bolsa/1.0, Equivalencia: 42.0,  Ciudad: cajamarca
+11:15:51 Producto: mandarina malvacea, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: cajamarca
+11:15:51 Producto: mandarina rio de oro, unidadMedidad: Cajon/1.0, Equivalencia: 15.0,  Ciudad: cajamarca
+11:15:51 Producto: mandarina rio de oro, unidadMedidad: Ciento/1.0, Equivalencia: 10.0,  Ciudad: cajamarca
+11:15:51 Producto: mandarina tangerina, unidadMedidad: Ciento/1.0, Equivalencia: 12.0,  Ciudad: cajamarca
+11:15:51 Producto: mango criollo, unidadMedidad: Cajon/1.0, Equivalencia: 14.0,  Ciudad: cajamarca
+11:15:51 Producto: mango edward, unidadMedidad: Cajon/1.0, Equivalencia: 14.0,  Ciudad: cajamarca
+11:15:51 Producto: mango haden /hayde, unidadMedidad: Cajon/1.0, Equivalencia: 14.0,  Ciudad: cajamarca
+11:15:51 Producto: manzana delicia, unidadMedidad: Cajon/1.0, Equivalencia: 22.0,  Ciudad: cajamarca
+11:15:51 Producto: manzana israel, unidadMedidad: Cajon/1.0, Equivalencia: 18.0,  Ciudad: cajamarca
+11:15:51 Producto: melocoton blanquillo, unidadMedidad: Cajon/1.0, Equivalencia: 12.0,  Ciudad: cajamarca
+11:15:51 Producto: melon coquito, unidadMedidad: Cajon/1.0, Equivalencia: 12.0,  Ciudad: cajamarca
+11:15:51 Producto: naranja tangelo selva, unidadMedidad: Ciento/1.0, Equivalencia: 20.0,  Ciudad: cajamarca
+11:15:51 Producto: palitrosa criolla, unidadMedidad: Ciento/1.0, Equivalencia: 33.0,  Ciudad: cajamarca
+11:15:51 Producto: palitrosa fuerte, unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: cajamarca
+11:15:51 Producto: papa huamantanga, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+11:15:51 Producto: papaya, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: cajamarca
+11:15:51 Producto: pina criolla, unidadMedidad: Unidad/1.0, Equivalencia: 2.0,  Ciudad: cajamarca
+11:15:51 Producto: platano isla, unidadMedidad: Ciento/1.0, Equivalencia: 35.0,  Ciudad: cajamarca
+11:15:51 Producto: quinua blanca, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+11:15:51 Producto: tomate marzano, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: cajamarca
+11:15:51 Producto: uva alfonso lavalett, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: cajamarca
+11:15:51 Producto: uva italia, unidadMedidad: Cajon/1.0, Equivalencia: 11.0,  Ciudad: cajamarca
+11:15:51 Producto: uva red globe, unidadMedidad: Cajon/1.0, Equivalencia: 12.0,  Ciudad: cajamarca
+11:15:51 Producto: yuca amarilla, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: cajamarca
+11:15:51 Producto: zanahoria, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+11:15:51 Producto: yuca blanca, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: cajamarca
+11:22:16 Producto: papa yungay, unidadMedidad: Saco grande/1.0, Equivalencia: 120.0,  Ciudad: lambayeque
+11:22:16 Producto: papa yungay, unidadMedidad: Saco grande/1.0, Equivalencia: 120.0,  Ciudad: lima
+11:22:17 Producto: arroz extra, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: tumbes
+11:22:17 Producto: arroz superior, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: tumbes
+11:22:17 Producto: choclo (tipo cusco), unidadMedidad: Ciento/1.0, Equivalencia: 35.0,  Ciudad: tumbes
+11:22:17 Producto: fideos nicolini tallarin, unidadMedidad: Paquete/1.0, Equivalencia: 10.0,  Ciudad: tumbes
+11:22:17 Producto: granadilla (selva), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tumbes
+11:22:17 Producto: limon sutil bolsa, unidadMedidad: Bolsa/1.0, Equivalencia: 50.0,  Ciudad: tumbes
+11:22:17 Producto: mango criollo, unidadMedidad: Caja madera/1.0, Equivalencia: 22.0,  Ciudad: tumbes
+11:22:17 Producto: mango edward, unidadMedidad: Caja madera/1.0, Equivalencia: 16.0,  Ciudad: tumbes
+11:22:17 Producto: manzana cte/para agua, unidadMedidad: Cajon/1.0, Equivalencia: 24.0,  Ciudad: tumbes
+11:22:17 Producto: melocoton blanquillo, unidadMedidad: Caja/1.0, Equivalencia: 20.0,  Ciudad: tumbes
+11:22:17 Producto: melocoton durazno huayco, unidadMedidad: Jaba/1.0, Equivalencia: 22.0,  Ciudad: tumbes
+11:22:17 Producto: naranja valencia, unidadMedidad: Cajon/1.0, Equivalencia: 24.0,  Ciudad: tumbes
+11:22:17 Producto: naranja valencia, unidadMedidad: Jaba/1.0, Equivalencia: 22.0,  Ciudad: tumbes
+11:22:17 Producto: pina criolla, unidadMedidad: Cajon/1.0, Equivalencia: 12.0,  Ciudad: tumbes
+11:22:17 Producto: pina hawaiana, unidadMedidad: Caja/1.0, Equivalencia: 12.0,  Ciudad: tumbes
+11:22:17 Producto: platano bellaco, unidadMedidad: Ciento/1.0, Equivalencia: 35.0,  Ciudad: tumbes
+11:22:17 Producto: platano isla, unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: tumbes
+11:22:17 Producto: platano seda (selva), unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: tumbes
+11:22:17 Producto: tomate marzano, unidadMedidad: Caja madera/1.0, Equivalencia: 25.0,  Ciudad: tumbes
+11:22:17 Producto: uva red globe, unidadMedidad: Caja/1.0, Equivalencia: 20.0,  Ciudad: tumbes
+11:22:17 Producto: yuca amarilla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tumbes
+11:22:17 Producto: papaya, unidadMedidad: Cajon chico/1.0, Equivalencia: 12.0,  Ciudad: tumbes
+11:22:17 Producto: mandarina malvacea, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+11:22:17 Producto: mango haden /hayde, unidadMedidad: Jaba/1.0, Equivalencia: 15.0,  Ciudad: ayacucho
+11:22:17 Producto: naranja washington naval, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+11:22:17 Producto: mango haden /hayde, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: chota
+11:40:03 Producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ica
+11:40:03 Producto: azucar blanca nacional (granel), unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: lima
+11:40:03 Producto: azucar rubia nacional (granel), unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: lima
+11:40:03 Producto: tarhui o chocho, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+11:40:04 Producto: mango haden /hayde, unidadMedidad: Caja madera/1.0, Equivalencia: 16.0,  Ciudad: tacna
+11:40:04 Producto: mandarina malvacea, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+11:44:20 Producto: huevos rosados, unidadMedidad: Bandeja/1.0, Equivalencia: 11.5,  Ciudad: ica
+11:44:20 Producto: manzana delicia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+11:44:20 Producto: papa amarilla, unidadMedidad: Saco normal/1.0, Equivalencia: 100.0,  Ciudad: junin
+11:44:20 Producto: manzana israel, unidadMedidad: Jaba/1.0, Equivalencia: 16.0,  Ciudad: junin
+11:44:21 Producto: mandarina satsuma, unidadMedidad: Jaba/1.0, Equivalencia: 16.0,  Ciudad: amazonas
+11:44:21 Producto: melon coquito, unidadMedidad: Jaba/1.0, Equivalencia: 16.0,  Ciudad: amazonas
+11:44:21 Producto: naranja tangelo costa, unidadMedidad: Jaba grande/1.0, Equivalencia: 16.0,  Ciudad: amazonas
+11:48:02 Producto: haba verde serrana, unidadMedidad: Malla grande/1.0, Equivalencia: 80.0,  Ciudad: junin
+11:48:02 Producto: mango haden /hayde, unidadMedidad: Bandeja/1.0, Equivalencia: 15.0,  Ciudad: madre de dios
+11:48:02 Producto: limon sutil bolsa, unidadMedidad: Bolsa/1.0, Equivalencia: 45.0,  Ciudad: pasco
+11:48:02 Producto: arveja verde americana, unidadMedidad: Malla mediana/1.0, Equivalencia: 30.0,  Ciudad: piura
+11:56:35 Producto: frijol canario, unidadMedidad: Saco mediano/1.0, Equivalencia: 60.0,  Ciudad: ica
+11:56:35 Producto: papa yungay, unidadMedidad: Saco/1.0, Equivalencia: 120.0,  Ciudad: ica
+11:56:35 Producto: pallar, unidadMedidad: Saco normal/1.0, Equivalencia: 50.0,  Ciudad: piura
+11:56:35 Producto: limon sutil cajon, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tumbes
+12:00:27 Producto: tomate marzano, unidadMedidad: Caja chica/1.0, Equivalencia: 20.0,  Ciudad: ucayali
+12:04:08 Producto: platano seda congo, unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: loreto
+12:04:08 Producto: leche evaporada (azul) 400 gramos, unidadMedidad: Caja mediana/1.0, Equivalencia: 24.0,  Ciudad: tacna
+12:04:09 Producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cusco
+12:07:38 Producto: camote amarillo, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: junin
+12:07:38 Producto: platano bellaco, unidadMedidad: Ciento1/1.0, Equivalencia: 35.0,  Ciudad: piura
+12:07:39 Producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+12:12:35 Producto: platano seda congo, unidadMedidad: Unidad grande/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+12:12:35 Producto: aceite alsol de 18 litros, unidadMedidad: Lata/1.0, Equivalencia: 18.0,  Ciudad: andahuaylas
+12:15:59 Producto: mandarina tangerina, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+12:19:42 Producto: camote amarillo, unidadMedidad: Saco grande/1.0, Equivalencia: 100.0,  Ciudad: ica
+12:19:42 Producto: ajo criollo o napuri, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: junin
+12:19:43 Producto: camote amarillo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: puno
+12:19:43 Producto: frijol verde canario, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: puno
+14:26:36 Producto: ajo morado, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huanuco
+14:26:36 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huanuco
+14:26:36 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huanuco
+14:26:36 Producto: aji panca, unidadMedidad: Saco mediano/1.0, Equivalencia: 60.0,  Ciudad: ica
+14:26:36 Producto: arveja verde americana, unidadMedidad: Saco grande/1.0, Equivalencia: 110.0,  Ciudad: ica
+14:26:36 Producto: arveja verde blanca serrana, unidadMedidad: Saco grande/1.0, Equivalencia: 110.0,  Ciudad: ica
+14:26:36 Producto: camote morado, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: ica
+14:26:36 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ica
+14:26:36 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ica
+14:26:36 Producto: choclo (tipo cusco), unidadMedidad: Ciento2/1.0, Equivalencia: 32.0,  Ciudad: ica
+14:26:36 Producto: frijol castilla, unidadMedidad: Saco mediano/1.0, Equivalencia: 60.0,  Ciudad: ica
+14:26:36 Producto: garbanzo, unidadMedidad: Saco/1.0, Equivalencia: 70.0,  Ciudad: ica
+14:26:36 Producto: manzana delicia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ica
+14:26:36 Producto: naranja washington naval, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ica
+14:26:36 Producto: papa amarilla, unidadMedidad: Saco/1.0, Equivalencia: 80.0,  Ciudad: ica
+14:26:36 Producto: papa canchan, unidadMedidad: Saco grande/1.0, Equivalencia: 115.0,  Ciudad: ica
+14:26:36 Producto: yuca amarilla, unidadMedidad: Saco grande/1.0, Equivalencia: 100.0,  Ciudad: ica
+14:26:37 Producto: aji escabeche, unidadMedidad: Malla/1.0, Equivalencia: 120.0,  Ciudad: junin
+14:26:37 Producto: aji panca, unidadMedidad: Saco mediano/1.0, Equivalencia: 60.0,  Ciudad: junin
+14:26:37 Producto: ajo morado, unidadMedidad: Malla/1.0, Equivalencia: 90.0,  Ciudad: junin
+14:26:37 Producto: arveja verde americana, unidadMedidad: Malla grande/1.0, Equivalencia: 80.0,  Ciudad: junin
+14:26:37 Producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+14:26:37 Producto: camote amarillo, unidadMedidad: Bolsa/1.0, Equivalencia: 1.3,  Ciudad: junin
+14:26:37 Producto: camote morado, unidadMedidad: Saco mediano/1.0, Equivalencia: 100.0,  Ciudad: junin
+14:26:37 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+14:26:37 Producto: carne fresca de oveja, unidadMedidad: Unidad/1.0, Equivalencia: 30.0,  Ciudad: junin
+14:26:37 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+14:26:37 Producto: carne fresca de porcino, unidadMedidad: Unidad/1.0, Equivalencia: 60.0,  Ciudad: junin
+14:26:37 Producto: carne fresca de vacuno, unidadMedidad: Unidad grande/1.0, Equivalencia: 150.0,  Ciudad: junin
+14:26:37 Producto: chirimoya cumbe, unidadMedidad: Cajon/1.0, Equivalencia: 11.0,  Ciudad: junin
+14:26:37 Producto: choclo (tipo cusco), unidadMedidad: Ciento1/1.0, Equivalencia: 50.0,  Ciudad: junin
+14:26:37 Producto: choclo (tipo cusco), unidadMedidad: Malla grande/1.0, Equivalencia: 100.0,  Ciudad: junin
+14:26:37 Producto: choclo serrano semilla corriente, unidadMedidad: Ciento1/1.0, Equivalencia: 37.5,  Ciudad: junin
+14:26:37 Producto: fresa aroma, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+14:26:37 Producto: fresa cama rosa, unidadMedidad: Jaba/1.0, Equivalencia: 9.0,  Ciudad: junin
+14:26:37 Producto: frijol canario, unidadMedidad: Saco chico/1.0, Equivalencia: 50.0,  Ciudad: junin
+14:26:37 Producto: frijol castilla, unidadMedidad: Saco chico/1.0, Equivalencia: 50.0,  Ciudad: junin
+14:26:37 Producto: frijol verde canario, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+14:26:37 Producto: frijol verde canario, unidadMedidad: Malla/1.0, Equivalencia: 120.0,  Ciudad: junin
+14:26:37 Producto: garbanzo, unidadMedidad: Saco chico/1.0, Equivalencia: 50.0,  Ciudad: junin
+14:26:37 Producto: granadilla (costa), unidadMedidad: Caja/1.0, Equivalencia: 8.0,  Ciudad: junin
+14:26:37 Producto: granadilla (selva), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+14:26:37 Producto: huevos rosados, unidadMedidad: Ciento/1.0, Equivalencia: 6.5,  Ciudad: junin
+14:26:37 Producto: leche evaporada (azul) 400 gramos, unidadMedidad: Caja chica/1.0, Equivalencia: 24.0,  Ciudad: junin
+14:26:37 Producto: leche evaporada (azul) 400 gramos, unidadMedidad: Lata/1.0, Equivalencia: 1.0,  Ciudad: junin
+14:26:37 Producto: lenteja, unidadMedidad: Saco chico/1.0, Equivalencia: 50.0,  Ciudad: junin
+14:26:37 Producto: limon sutil cajon, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+14:26:37 Producto: mandarina malvacea, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+14:26:37 Producto: mandarina rio de oro, unidadMedidad: Cajon/1.0, Equivalencia: 16.0,  Ciudad: junin
+14:26:37 Producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+14:26:37 Producto: mandarina tangerina, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+14:26:37 Producto: mango criollo, unidadMedidad: Cajon/1.0, Equivalencia: 15.0,  Ciudad: junin
+14:26:37 Producto: mango edward, unidadMedidad: Cajon/1.0, Equivalencia: 15.0,  Ciudad: junin
+14:26:37 Producto: mango edward, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+14:26:37 Producto: mango haden /hayde, unidadMedidad: Cajon/1.0, Equivalencia: 14.0,  Ciudad: junin
+14:26:37 Producto: manzana cte/para agua, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: junin
+14:26:37 Producto: melocoton blanquillo, unidadMedidad: Cajon chico/1.0, Equivalencia: 10.0,  Ciudad: junin
+14:26:37 Producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+14:26:37 Producto: melocoton durazno huayco, unidadMedidad: Cajon chico/1.0, Equivalencia: 10.0,  Ciudad: junin
+14:26:37 Producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+14:26:37 Producto: naranja tangelo selva, unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: junin
+14:26:37 Producto: naranja valencia, unidadMedidad: Ciento/1.0, Equivalencia: 20.0,  Ciudad: junin
+14:26:37 Producto: naranja washington naval, unidadMedidad: Ciento/1.0, Equivalencia: 20.0,  Ciudad: junin
+14:26:37 Producto: naranja washington naval, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+14:26:37 Producto: olluco redondo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: junin
+14:26:37 Producto: olluco redondo, unidadMedidad: Saco mediano/1.0, Equivalencia: 100.0,  Ciudad: junin
+14:26:37 Producto: pallar, unidadMedidad: Saco chico/1.0, Equivalencia: 50.0,  Ciudad: junin
+14:26:37 Producto: papaya, unidadMedidad: Cajon chico/1.0, Equivalencia: 12.0,  Ciudad: junin
+14:26:37 Producto: pera agua criolla, unidadMedidad: Caja/1.0, Equivalencia: 15.0,  Ciudad: junin
+14:26:37 Producto: pina hawaiana, unidadMedidad: Cajon/1.0, Equivalencia: 12.0,  Ciudad: junin
+14:26:37 Producto: platano bellaco, unidadMedidad: Cajon grande/1.0, Equivalencia: 18.0,  Ciudad: junin
+14:26:37 Producto: platano bellaco, unidadMedidad: Ciento/1.0, Equivalencia: 35.0,  Ciudad: junin
+14:26:37 Producto: platano seda congo, unidadMedidad: Ciento/1.0, Equivalencia: 20.0,  Ciudad: junin
+14:26:37 Producto: sandia, unidadMedidad: Unidad grande/1.0, Equivalencia: 6.0,  Ciudad: junin
+14:26:37 Producto: uva alfonso lavalett, unidadMedidad: Caja chica/1.0, Equivalencia: 9.0,  Ciudad: junin
+14:26:37 Producto: vainita americana, unidadMedidad: Saquito/1.0, Equivalencia: 60.0,  Ciudad: junin
+14:26:37 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: la libertad
+14:26:37 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: la libertad
+14:26:37 Producto: mandarina tangerina, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: la libertad
+14:26:37 Producto: papa huayro, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: la libertad
+14:26:37 Producto: platano palillo, unidadMedidad: Ciento/1.0, Equivalencia: 20.0,  Ciudad: la libertad
+14:26:37 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lambayeque
+14:26:37 Producto: olluco redondo, unidadMedidad: Saco/1.0, Equivalencia: 46.0,  Ciudad: lambayeque
+14:26:38 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Caja/1.0, Equivalencia: 10.8,  Ciudad: lima
+14:26:38 Producto: aceite cocinero 12 x 900 mililitros, unidadMedidad: Caja/1.0, Equivalencia: 10.8,  Ciudad: lima
+14:26:38 Producto: azucar rubia cana brava, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: lima
+14:26:38 Producto: azucar rubia dulce olmos, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: lima
+14:26:38 Producto: haba verde criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+14:26:38 Producto: mandarina primosole, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+14:26:38 Producto: melon menta, unidadMedidad: Bandeja/1.0, Equivalencia: 12.0,  Ciudad: lima
+14:26:38 Producto: pera agua criolla, unidadMedidad: Cajon/1.0, Equivalencia: 12.0,  Ciudad: lima
+14:26:38 Producto: uva magenta, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: lima
+14:26:38 Producto: uva thompson, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: lima
+14:26:38 Producto: uva zafiro, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: lima
+14:26:38 Producto: ajo criollo o napuri, unidadMedidad: Malla/1.0, Equivalencia: 75.0,  Ciudad: loreto
+14:26:38 Producto: arveja verde blanca serrana, unidadMedidad: Malla mediana/1.0, Equivalencia: 30.0,  Ciudad: loreto
+14:26:38 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: loreto
+14:26:38 Producto: naranja valencia, unidadMedidad: Ciento/1.0, Equivalencia: 100.0,  Ciudad: loreto
+14:26:38 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: madre de dios
+14:26:38 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: madre de dios
+14:26:39 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+14:26:39 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+14:26:39 Producto: platano seda congo, unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: moquegua
+14:26:39 Producto: zapallo crespo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: moquegua
+14:26:39 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: pasco
+14:26:39 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: pasco
+14:26:39 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: piura
+14:26:39 Producto: carne fresca de porcino, unidadMedidad: Unidad/1.0, Equivalencia: 30.0,  Ciudad: piura
+14:26:39 Producto: carne fresca de vacuno, unidadMedidad: Unidad/1.0, Equivalencia: 1.0,  Ciudad: piura
+14:26:39 Producto: mandarina tangerina, unidadMedidad: Cajon chico/1.0, Equivalencia: 12.0,  Ciudad: piura
+14:26:40 Producto: aji rocoto, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: puno
+14:26:40 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: puno
+14:26:40 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: puno
+14:26:40 Producto: frijol canario, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: puno
+14:26:40 Producto: frijol castilla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: puno
+14:26:40 Producto: garbanzo, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: puno
+14:26:40 Producto: lenteja, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: puno
+14:26:40 Producto: pallar, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: puno
+14:26:40 Producto: platano seda (selva), unidadMedidad: Jaba/1.0, Equivalencia: 5.0,  Ciudad: puno
+14:26:40 Producto: sandia, unidadMedidad: Unidad grande/1.0, Equivalencia: 5.0,  Ciudad: puno
+14:26:40 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: san martin
+14:26:40 Producto: cebolla cabeza roja, unidadMedidad: Saco/1.0, Equivalencia: 110.0,  Ciudad: san martin
+14:26:40 Producto: platano seda congo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: san martin
+14:26:40 Producto: aceite clasico botella x 1 litros, unidadMedidad: Litro/1.0, Equivalencia: 1.0,  Ciudad: tacna
+14:26:40 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+14:26:40 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+14:26:40 Producto: mandarina malvacea, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+14:26:40 Producto: mango criollo, unidadMedidad: Caja/1.0, Equivalencia: 16.0,  Ciudad: tacna
+14:26:40 Producto: melon coquito, unidadMedidad: Bandeja/1.0, Equivalencia: 20.0,  Ciudad: tacna
+14:26:40 Producto: platano seda congo, unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: tacna
+14:26:40 Producto: zapallo crespo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tacna
+14:26:40 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tumbes
+14:26:40 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tumbes
+14:26:40 Producto: choclo pardo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: tumbes
+14:26:41 Producto: aji escabeche, unidadMedidad: Bolsa/1.0, Equivalencia: 10.0,  Ciudad: ucayali
+14:26:41 Producto: aji panca, unidadMedidad: Saco/1.0, Equivalencia: 60.0,  Ciudad: ucayali
+14:26:41 Producto: aji rocoto, unidadMedidad: Bolsa/1.0, Equivalencia: 10.0,  Ciudad: ucayali
+14:26:41 Producto: aji rocoto, unidadMedidad: Cajon/1.0, Equivalencia: 12.0,  Ciudad: ucayali
+14:26:41 Producto: ajo morado, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+14:26:41 Producto: ajo morado, unidadMedidad: Malla/1.0, Equivalencia: 50.0,  Ciudad: ucayali
+14:26:41 Producto: arroz extra, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: ucayali
+14:26:41 Producto: arveja verde americana, unidadMedidad: Bolsa/1.0, Equivalencia: 10.0,  Ciudad: ucayali
+14:26:41 Producto: arveja verde americana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+14:26:41 Producto: camote amarillo, unidadMedidad: Saco chico/1.0, Equivalencia: 50.0,  Ciudad: ucayali
+14:26:41 Producto: camote morado, unidadMedidad: Saco chico/1.0, Equivalencia: 50.0,  Ciudad: ucayali
+14:26:41 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+14:26:41 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ucayali
+14:26:41 Producto: choclo (tipo cusco), unidadMedidad: Saco chico/1.0, Equivalencia: 17.0,  Ciudad: ucayali
+14:26:41 Producto: haba verde serrana, unidadMedidad: Bolsa/1.0, Equivalencia: 10.0,  Ciudad: ucayali
+14:26:41 Producto: limon sutil bolsa, unidadMedidad: Bolsa paquete/1.0, Equivalencia: 42.0,  Ciudad: ucayali
+14:26:41 Producto: mandarina tangerina, unidadMedidad: Caja/1.0, Equivalencia: 20.0,  Ciudad: ucayali
+14:26:41 Producto: mango criollo, unidadMedidad: Caja/1.0, Equivalencia: 20.0,  Ciudad: ucayali
+14:26:41 Producto: manzana cte/para agua, unidadMedidad: Bolsa paquete/1.0, Equivalencia: 20.0,  Ciudad: ucayali
+14:26:41 Producto: olluco redondo, unidadMedidad: Bolsa/1.0, Equivalencia: 10.0,  Ciudad: ucayali
+14:26:41 Producto: palitrosa criolla, unidadMedidad: Caja/1.0, Equivalencia: 10.0,  Ciudad: ucayali
+14:26:41 Producto: papa amarilla, unidadMedidad: Saco chico/1.0, Equivalencia: 50.0,  Ciudad: ucayali
+14:26:41 Producto: papa huayro, unidadMedidad: Saco chico/1.0, Equivalencia: 50.0,  Ciudad: ucayali
+14:26:41 Producto: papa huayro, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: ucayali
+14:26:41 Producto: papa unica, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: ucayali
+14:26:41 Producto: platano isla, unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: ucayali
+14:26:41 Producto: uva alfonso lavalett, unidadMedidad: Jaba/1.0, Equivalencia: 12.0,  Ciudad: ucayali
+14:26:41 Producto: vainita americana, unidadMedidad: Bolsa/1.0, Equivalencia: 10.0,  Ciudad: ucayali
+14:26:41 Producto: ajo morado, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+14:26:41 Producto: ajo morado, unidadMedidad: Malla/1.0, Equivalencia: 90.0,  Ciudad: amazonas
+14:26:41 Producto: arveja verde blanca criolla, unidadMedidad: Malla/1.0, Equivalencia: 120.0,  Ciudad: amazonas
+14:26:41 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+14:26:41 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+14:26:41 Producto: mandarina rio de oro, unidadMedidad: Jaba/1.0, Equivalencia: 16.0,  Ciudad: amazonas
+14:26:41 Producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+14:26:41 Producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+14:26:41 Producto: papa huamantanga, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+14:26:41 Producto: platano bellaco, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: amazonas
+14:26:41 Producto: ajo morado, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ancash
+14:26:41 Producto: arveja verde americana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ancash
+14:26:41 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ancash
+14:26:41 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ancash
+14:26:41 Producto: naranja valencia, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ancash
+14:26:42 Producto: arveja verde americana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+14:26:42 Producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+14:26:42 Producto: camote amarillo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+14:26:42 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+14:26:42 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+14:26:42 Producto: leche evaporada (azul) 400 gramos, unidadMedidad: Cajon chico/1.0, Equivalencia: 24.0,  Ciudad: apurimac
+14:26:42 Producto: manzana israel, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+14:26:42 Producto: olluco largo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+14:26:42 Producto: olluco redondo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+14:26:42 Producto: papa amarilla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+14:26:42 Producto: papa canchan, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+14:26:42 Producto: papa huayro, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+14:26:42 Producto: papa peruanita, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+14:26:42 Producto: papa unica, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+14:26:42 Producto: papa yungay, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+14:26:42 Producto: tomate marzano, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+14:26:42 Producto: yuca amarilla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+14:26:42 Producto: yuca blanca, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac
+14:26:42 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+14:26:42 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+14:26:42 Producto: haba verde criolla, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: andahuaylas
+14:26:42 Producto: mandarina satsuma, unidadMedidad: Caja/1.0, Equivalencia: 15.0,  Ciudad: andahuaylas
+14:26:42 Producto: melon coquito, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: andahuaylas
+14:26:42 Producto: camote amarillo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: arequipa
+14:26:42 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: arequipa
+14:26:42 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: arequipa
+14:26:42 Producto: frijol verde canario, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: arequipa
+14:26:42 Producto: leche evaporada (azul) 400 gramos, unidadMedidad: Caja mediana/1.0, Equivalencia: 24.0,  Ciudad: arequipa
+14:26:42 Producto: mango edward, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: arequipa
+14:26:42 Producto: olluco largo, unidadMedidad: Saco/1.0, Equivalencia: 130.0,  Ciudad: arequipa
+14:26:42 Producto: platano bellaco, unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: arequipa
+14:26:42 Producto: platano bellaco, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: arequipa
+14:26:42 Producto: platano isla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: arequipa
+14:26:42 Producto: zapallo crespo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: arequipa
+14:26:42 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+14:26:42 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+14:26:42 Producto: choclo pardo, unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: ayacucho
+14:26:42 Producto: haba verde criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+14:26:42 Producto: huevos rosados, unidadMedidad: Bandeja/1.0, Equivalencia: 23.0,  Ciudad: ayacucho
+14:26:42 Producto: leche evaporada (azul) 400 gramos, unidadMedidad: Lata/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+14:26:42 Producto: naranja washington naval, unidadMedidad: Ciento/1.0, Equivalencia: 20.0,  Ciudad: ayacucho
+14:26:42 Producto: palitrosa criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+14:26:42 Producto: papa huamantanga, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: ayacucho
+14:26:42 Producto: papa negra andina, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: ayacucho
+14:26:42 Producto: platano palillo, unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: ayacucho
+14:26:42 Producto: quinua negra, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+14:26:42 Producto: quinua roja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+14:26:43 Producto: ajo morado, unidadMedidad: Arroba/1.0, Equivalencia: 11.5,  Ciudad: cajamarca
+14:26:43 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+14:26:43 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+14:26:43 Producto: palitrosa fuerte, unidadMedidad: Ciento1/1.0, Equivalencia: 24.0,  Ciudad: cajamarca
+14:26:43 Producto: uva italia, unidadMedidad: Caja/1.0, Equivalencia: 10.0,  Ciudad: cajamarca
+14:26:43 Producto: uva red globe, unidadMedidad: Cajon chico/1.0, Equivalencia: 10.0,  Ciudad: cajamarca
+14:26:43 Producto: aceite alsol de 18 litros, unidadMedidad: Balde/1.0, Equivalencia: 20.0,  Ciudad: chota
+14:26:43 Producto: arveja verde blanca serrana, unidadMedidad: Saco mediano/1.0, Equivalencia: 50.0,  Ciudad: chota
+14:26:43 Producto: camote amarillo, unidadMedidad: Saco/1.0, Equivalencia: 60.0,  Ciudad: chota
+14:26:43 Producto: camote morado, unidadMedidad: Saco/1.0, Equivalencia: 60.0,  Ciudad: chota
+14:26:43 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: chota
+14:26:43 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: chota
+14:26:43 Producto: cebolla cabeza roja, unidadMedidad: Malla/1.0, Equivalencia: 40.0,  Ciudad: chota
+14:26:43 Producto: leche evaporada (azul) 400 gramos, unidadMedidad: Caja chica/1.0, Equivalencia: 24.0,  Ciudad: chota
+14:26:43 Producto: mandarina malvacea, unidadMedidad: Caja/1.0, Equivalencia: 15.0,  Ciudad: chota
+14:26:43 Producto: mandarina rio de oro, unidadMedidad: Caja/1.0, Equivalencia: 15.0,  Ciudad: chota
+14:26:43 Producto: mandarina satsuma, unidadMedidad: Caja/1.0, Equivalencia: 15.0,  Ciudad: chota
+14:26:43 Producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: chota
+14:26:43 Producto: melocoton durazno huayco, unidadMedidad: Caja/1.0, Equivalencia: 15.0,  Ciudad: chota
+14:26:43 Producto: naranja washington naval, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: chota
+14:26:43 Producto: papa amarilla, unidadMedidad: Saco mediano/1.0, Equivalencia: 50.0,  Ciudad: chota
+14:26:43 Producto: papa canchan, unidadMedidad: Saco mediano/1.0, Equivalencia: 50.0,  Ciudad: chota
+14:26:43 Producto: papa perricholi, unidadMedidad: Saco mediano/1.0, Equivalencia: 50.0,  Ciudad: chota
+14:26:43 Producto: papa peruanita, unidadMedidad: Saco mediano/1.0, Equivalencia: 50.0,  Ciudad: chota
+14:26:43 Producto: papa unica, unidadMedidad: Saco mediano/1.0, Equivalencia: 50.0,  Ciudad: chota
+14:26:43 Producto: papa yungay, unidadMedidad: Saco mediano/1.0, Equivalencia: 50.0,  Ciudad: chota
+14:26:43 Producto: papaya, unidadMedidad: Caja madera/1.0, Equivalencia: 15.0,  Ciudad: chota
+14:26:43 Producto: platano bellaco, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: chota
+14:26:43 Producto: platano isla, unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: chota
+14:26:43 Producto: platano seda congo, unidadMedidad: Ciento/1.0, Equivalencia: 20.0,  Ciudad: chota
+14:26:43 Producto: tomate marzano, unidadMedidad: Caja/1.0, Equivalencia: 20.0,  Ciudad: chota
+14:26:43 Producto: uva alfonso lavalett, unidadMedidad: Caja/1.0, Equivalencia: 12.0,  Ciudad: chota
+14:26:43 Producto: uva italia, unidadMedidad: Caja/1.0, Equivalencia: 12.0,  Ciudad: chota
+14:26:43 Producto: uva red globe, unidadMedidad: Caja/1.0, Equivalencia: 12.0,  Ciudad: chota
+14:26:43 Producto: yuca blanca, unidadMedidad: Saco mediano/1.0, Equivalencia: 50.0,  Ciudad: chota
+14:26:43 Producto: arveja verde americana, unidadMedidad: Malla/1.0, Equivalencia: 100.0,  Ciudad: jaen
+14:26:43 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+14:26:43 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+14:26:43 Producto: choclo pardo, unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: jaen
+14:26:43 Producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: jaen
+14:26:43 Producto: fresa aroma, unidadMedidad: Jaba/1.0, Equivalencia: 9.0,  Ciudad: jaen
+14:26:43 Producto: papa negra andina, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: jaen
+14:26:44 Producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.0, Equivalencia: 1.0,  Ciudad: cusco
+14:26:44 Producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cusco
+14:26:44 Producto: camote amarillo, unidadMedidad: Saco/1.0, Equivalencia: 100.0,  Ciudad: cusco
+14:26:44 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cusco
+14:26:44 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cusco
+14:26:44 Producto: choclo serrano semilla corriente, unidadMedidad: Ciento/1.0, Equivalencia: 25.0,  Ciudad: cusco
+14:26:44 Producto: haba verde criolla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cusco
+14:26:44 Producto: leche evaporada (azul) 400 gramos, unidadMedidad: Caja/1.0, Equivalencia: 48.0,  Ciudad: cusco
+14:26:44 Producto: limon sutil bolsa, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cusco
+14:26:44 Producto: naranja washington naval, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cusco
+14:26:44 Producto: tarhui o chocho, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cusco
+14:26:44 Producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+14:26:44 Producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: huancavelica
+14:26:44 Producto: olluco redondo, unidadMedidad: Saco mediano/1.0, Equivalencia: 50.0,  Ciudad: huancavelica
+14:26:44 Producto: pina criolla, unidadMedidad: Bandeja/1.0, Equivalencia: 15.0,  Ciudad: huancavelica
+15:04:09 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Caja/1.0, Equivalencia: 10.8,  Ciudad: huanuco
+15:04:09 Producto: choclo (tipo cusco), unidadMedidad: Kilogramo/1.0, Equivalencia: 0.25,  Ciudad: huanuco
+15:04:09 Producto: tomate, unidadMedidad: Cajon/1.0, Equivalencia: 23.0,  Ciudad: huanuco
+15:04:09 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Caja/1.0, Equivalencia: 10.8,  Ciudad: ica
+15:04:09 Producto: tomate, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: ica
+15:04:09 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Caja/1.0, Equivalencia: 10.8,  Ciudad: junin
+15:04:09 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/1.0, Equivalencia: 0.9,  Ciudad: junin
+15:04:09 Producto: tomate, unidadMedidad: Cajon/1.0, Equivalencia: 35.0,  Ciudad: junin
+15:04:09 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Caja/1.0, Equivalencia: 10.8,  Ciudad: la libertad
+15:04:09 Producto: tomate, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: la libertad
+15:04:09 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Caja/1.0, Equivalencia: 10.8,  Ciudad: lambayeque
+15:04:09 Producto: camote morado, unidadMedidad: Saco/1.0, Equivalencia: 70.0,  Ciudad: lambayeque
+15:04:09 Producto: tomate, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: lambayeque
+15:04:09 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Paquete/1.0, Equivalencia: 10.8,  Ciudad: loreto
+15:04:09 Producto: tomate, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: loreto
+15:04:10 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Caja/1.0, Equivalencia: 10.8,  Ciudad: madre de dios
+15:04:10 Producto: tomate, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: madre de dios
+15:04:10 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/1.0, Equivalencia: 10.8,  Ciudad: moquegua
+15:04:10 Producto: tomate, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: moquegua
+15:04:10 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Caja/1.0, Equivalencia: 10.8,  Ciudad: pasco
+15:04:10 Producto: tomate, unidadMedidad: Cajon chico/1.0, Equivalencia: 27.0,  Ciudad: pasco
+15:04:10 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Caja chica/1.0, Equivalencia: 10.8,  Ciudad: piura
+15:04:10 Producto: tomate, unidadMedidad: Cajon chico/1.0, Equivalencia: 22.0,  Ciudad: piura
+15:04:10 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Docena/1.0, Equivalencia: 10.8,  Ciudad: san martin
+15:04:10 Producto: tomate, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: san martin
+15:04:10 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/1.0, Equivalencia: 0.9,  Ciudad: tacna
+15:04:10 Producto: tomate, unidadMedidad: Caja madera/1.0, Equivalencia: 25.0,  Ciudad: tacna
+15:04:11 Producto: tomate, unidadMedidad: Caja chica/1.0, Equivalencia: 20.0,  Ciudad: ucayali
+15:04:11 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Caja/1.0, Equivalencia: 10.8,  Ciudad: ancash
+15:04:11 Producto: tomate, unidadMedidad: Caja/1.0, Equivalencia: 28.0,  Ciudad: ancash
+15:04:11 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Caja/1.0, Equivalencia: 10.8,  Ciudad: andahuaylas
+15:04:11 Producto: tomate, unidadMedidad: Caja/1.0, Equivalencia: 20.0,  Ciudad: andahuaylas
+15:04:11 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Caja/1.0, Equivalencia: 10.8,  Ciudad: arequipa
+15:04:11 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Unidad/1.0, Equivalencia: 0.9,  Ciudad: arequipa
+15:04:11 Producto: limon sutil bolsa, unidadMedidad: Bolsa paquete/1.0, Equivalencia: 50.0,  Ciudad: arequipa
+15:04:11 Producto: tomate, unidadMedidad: Cajon/1.0, Equivalencia: 22.0,  Ciudad: arequipa
+15:04:11 Producto: uva alfonso lavalett, unidadMedidad: Caja madera/1.0, Equivalencia: 12.0,  Ciudad: arequipa
+15:04:11 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Caja/1.0, Equivalencia: 10.8,  Ciudad: ayacucho
+15:04:11 Producto: tomate, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ayacucho
+15:04:12 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Caja/1.0, Equivalencia: 10.8,  Ciudad: cajamarca
+15:04:12 Producto: tomate, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: cajamarca
+15:04:12 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Caja/1.0, Equivalencia: 10.8,  Ciudad: chota
+15:04:12 Producto: tomate, unidadMedidad: Caja/1.0, Equivalencia: 20.0,  Ciudad: chota
+15:04:12 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Caja/1.0, Equivalencia: 10.8,  Ciudad: jaen
+15:04:12 Producto: tomate, unidadMedidad: Saco chico/1.0, Equivalencia: 30.0,  Ciudad: jaen
+15:04:12 Producto: aceite clasico botella 900 mililitros, unidadMedidad: Caja/1.0, Equivalencia: 10.8,  Ciudad: huancavelica
+15:04:12 Producto: tomate, unidadMedidad: Cajon/1.0, Equivalencia: 28.0,  Ciudad: huancavelica
+15:07:47 Producto: huevos rosados, unidadMedidad: Jaba/1.0, Equivalencia: 14.0,  Ciudad: lima
+15:07:47 Producto: uva alfonso lavalett, unidadMedidad: Cajon/1.0, Equivalencia: 10.0,  Ciudad: lima
+15:07:47 Producto: uva italia, unidadMedidad: Cajon/1.0, Equivalencia: 10.0,  Ciudad: lima
+15:07:47 Producto: uva red globe, unidadMedidad: Cajon/1.0, Equivalencia: 10.0,  Ciudad: lima
+15:07:47 Producto: uva rosada, unidadMedidad: Cajon/1.0, Equivalencia: 10.0,  Ciudad: lima
+15:07:48 Producto: tomate, unidadMedidad: Cajon/1.0, Equivalencia: 30.0,  Ciudad: amazonas
+15:07:48 Producto: tomate, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: jaen

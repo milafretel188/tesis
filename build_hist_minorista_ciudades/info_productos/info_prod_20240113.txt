@@ -1,0 +1,2340 @@
+2024-01-13 
+ producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: mango edward, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: papa peruanita, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: carne fresca de vacuno, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: pescado jurel fresco, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: aceite cil lata x18 litros, unidadMedidad: Litro/1.00, ciudad: la libertad
+producto: aji escabeche, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: aji rocoto, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: aji panca, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: ajo morado, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: arroz extra, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: arroz superior, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: camote morado, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: choclo pardo, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: frijol verde canario, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: limon sutil bolsa, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: mango edward, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: mango haden /hayde, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: manzana delicia, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: manzana israel, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: melon coquito, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: olluco redondo, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: palitrosa criolla, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: papa canchan, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: papa perricholi, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: papa peruanita, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: papa unica, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: platano isla, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: uva italia, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: uva red globe, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: yuca blanca, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: haba verde criolla, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.00, ciudad: lambayeque
+producto: aji escabeche, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: aji rocoto, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: aji panca, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: ajo morado, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: arroz extra, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: choclo (tipo cusco), unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: frijol verde canario, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: mango criollo, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: mango edward, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: manzana delicia, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: manzana israel, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: melon coquito, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: palitrosa criolla, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: papa unica, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: papa yungay, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: platano isla, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: platano palillo, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: uva italia, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: uva red globe, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: papa peruanita, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: arveja verde americana, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: fideos anita a granel, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: haba verde criolla, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: aji escabeche, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: arroz superior, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: camote morado, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: carne fresca de vacuno, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: mango haden /hayde, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: manzana delicia, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: papa peruanita, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: platano isla, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: manzana israel, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: olluco redondo, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: aji escabeche, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: mango criollo, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: naranja valencia, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: papa perricholi, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: haba verde serrana, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: leche fresca, unidadMedidad: Litro/1.00, ciudad: piura
+producto: pallar, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: aji panca, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: camote morado, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: carne fresca de vacuno, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: mango criollo, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: manzana delicia, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: papa canchan, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: papa perricholi, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: papa peruanita, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: papa unica, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: platano isla, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: sandia, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: aceite cil lata x18 litros, unidadMedidad: Litro/1.00, ciudad: ucayali
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: carne fresca de vacuno, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: leche fresca, unidadMedidad: Litro/1.00, ciudad: ucayali
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: manzana delicia, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: pina criolla, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: platano bellaco, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: uva italia, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: platano seda (selva), unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.00, ciudad: ucayali
+producto: aji escabeche, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: aji rocoto, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: aji panca, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: arroz superior, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: camote morado, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: manzana delicia, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: manzana israel, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: olluco redondo, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: palitrosa criolla, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: papa amarilla, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: papa yungay, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: platano isla, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: arveja verde americana, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: garbanzo, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: limon sutil bolsa, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: vainita americana, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: platano isla, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: sandia, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: manzana israel, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: arroz extra, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: platano isla, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: aji escabeche, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: arveja verde americana, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: papa peruanita, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: papa unica, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: aji panca, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: camote morado, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: mango criollo, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: aji escabeche, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: aji rocoto, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: aji panca, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: arroz extra, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: arroz superior, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: carne fresca de vacuno, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: choclo pardo, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: mango haden /hayde, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: manzana delicia, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: manzana israel, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: olluco redondo, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: papa perricholi, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: papa peruanita, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: papa unica, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: zapallo macre, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: melon coquito, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: papa yungay, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: carne fresca de vacuno, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: olluco largo, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: palitrosa fuerte, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: naranja valencia, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: arroz extra, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: olluco redondo, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: palitrosa criolla, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: aji escabeche, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: aji rocoto, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: aji panca, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: ajo morado, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: camote morado, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: mango edward, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: papa canchan, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: sandia, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: limon sutil bolsa, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: choclo pardo, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: mango haden /hayde, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: platano bellaco, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: arroz extra, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: arroz extra, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: camote morado, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: mango criollo, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: uva red globe, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: mango criollo, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: haba verde criolla, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: papa perricholi, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: papa unica, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: pina criolla, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: manzana israel, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: uva italia, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: aji rocoto, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: arroz extra, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: carne fresca de vacuno, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: mango haden /hayde, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: naranja valencia, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: palitrosa criolla, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: pescado jurel fresco, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: uva italia, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: uva red globe, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: uva italia, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: uva red globe, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: yuca amarilla, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: mango criollo, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: mango criollo, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: aji rocoto, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: mango edward, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: mango haden /hayde, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: manzana delicia, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: manzana israel, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: melon coquito, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: olluco redondo, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: platano bellaco, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: sandia, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: uva red globe, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: choclo (tipo cusco), unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: papa huamantanga, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: arveja verde americana, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: papaya, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: uva red globe, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: palitrosa criolla, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: pina criolla, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: manzana delicia, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: naranja valencia, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: arveja verde americana, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: pallar, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: palitrosa criolla, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: ajo morado, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: uva italia, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: haba verde serrana, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: choclo (tipo cusco), unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: olluco largo, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: ajo morado, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: palitrosa fuerte, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: yuca blanca, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: ajo morado, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: arveja verde americana, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: manzana delicia, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: pina criolla, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: platano isla, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: uva italia, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: platano bellaco, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: melon coquito, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: ajo morado, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: platano isla, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: choclo (tipo cusco), unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: manzana delicia, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: aji escabeche, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: carne fresca de vacuno, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: aji rocoto, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: mango edward, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: papa huamantanga, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: ajo morado, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: fresa cama rosa, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: frijol verde canario, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: limon sutil cajon, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: mango haden /hayde, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: papa unica, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: arroz superior, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: pescado jurel fresco, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: papa yungay, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: papa yungay, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: papaya, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: camote amarillo, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: aceite cil lata x18 litros, unidadMedidad: Litro/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: vainita americana, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: haba verde criolla, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: manzana delicia, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: platano palillo, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: uva red globe, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: papa perricholi, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: aji escabeche, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: platano isla, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: arroz extra, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: papa canchan, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: yuca amarilla, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: arroz corriente, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: olluco largo, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: pina criolla, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: fresa cama rosa, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: mango edward huaca, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: papa amarilla, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: arroz extra, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: camote morado, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: pina criolla, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: palitrosa criolla, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: manzana israel, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: leche fresca, unidadMedidad: Litro/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: manzana cte/para agua, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: fresa cama rosa, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: papa perricholi, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: mango edward, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: yuca amarilla, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: papa perricholi, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: papa unica, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: palitrosa criolla, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: uva red globe, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: mango criollo, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: papa yungay, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: mango haden /hayde, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: mango criollo, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: mango edward, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: mango haden /hayde, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: uva italia, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: papa unica, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: mango edward, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: papa canchan, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: arveja verde americana, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: melon coquito, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: uva red globe, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: arroz superior, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: olluco largo, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: papa amarilla, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: arroz extra, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: arroz extra, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: papa huamantanga, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: papa peruanita, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: platano isla, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: limon sutil bolsa, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: naranja valencia, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: choclo (tipo cusco), unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: manzana delicia, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: papa perricholi, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: haba verde criolla, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: papa perricholi, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: melon coquito, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: olluco redondo, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: melon coquito, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: papa huamantanga, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: uva red globe, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: melon coquito, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: platano bellaco, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: platano palillo, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: arveja verde americana, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: mango criollo, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: aji rocoto, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: papa negra andina, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: arroz superior, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: arroz extra, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: aji escabeche, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: aji rocoto, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: choclo (tipo cusco), unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: fideos cogorno a granel., unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: manzana israel, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: papa yungay, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: uva red globe, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: fresa cama rosa, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: haba verde criolla, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: olluco largo, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: papa negra andina, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: yuca amarilla, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: mango haden /hayde, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: camote amarillo, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: papa huamantanga, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: papa perricholi, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: papa unica, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: papa yungay, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: fideos nicolini tallarin, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: papa perricholi, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: papa perricholi, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: platano isla, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: platano seda (selva), unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: arveja verde americana, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: choclo (tipo cusco), unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.00, ciudad: lambayeque
+producto: fideos anita a granel, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: sandia, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: papa negra andina, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: papa unica, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: papa peruanita, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: mango edward, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: mango haden /hayde, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: melon coquito, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: mango edward, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: uva italia, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: aji escabeche, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: aji rocoto, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: aji panca, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: mango edward, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: mango haden /hayde, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: manzana delicia, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: manzana israel, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: melon coquito, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: pina criolla, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: uva red globe, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: fresa cama rosa, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: mango edward, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: yuca amarilla, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: mango haden /hayde, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: olluco redondo, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: papa yungay, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: limon sutil cajon, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: melon coquito, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: sandia, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: aji escabeche, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: aji panca, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: ajo criollo o napuri, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: uva italia, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: papa amarilla, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: papa huamantanga, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: uva red globe, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: arroz extra, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: platano bellaco, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: melon coquito, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: fresa cama rosa, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: fresa cama rosa, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: yuca amarilla, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: azucar blanca nacional (granel), unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: papa unica, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: aji escabeche, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: aji rocoto, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: pina criolla, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: arroz extra, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: limon sutil bolsa, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: aji rocoto, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: yuca amarilla, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.00, ciudad: cajamarca
+producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: fresa cama rosa, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: papa peruanita, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: fresa cama rosa, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: frijol verde canario, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: olluco redondo, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: choclo pardo, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: manzana israel, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: uva red globe, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: haba verde criolla, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: mango haden /hayde, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: aji panca, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: palitrosa criolla, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: choclo (tipo cusco), unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: pina criolla, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: mango edward, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: fideos nicolini tallarin, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: aji panca, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: frijol castilla, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: aji panca, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: manzana israel, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: sandia, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: frijol verde canario, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: aji escabeche, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: mango criollo, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: sandia, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: haba verde criolla, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: limon sutil bolsa, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: mango haden /hayde, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: olluco redondo, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: papa yungay, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: yuca amarilla, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: papa negra andina, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: uva red globe, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: manzana delicia, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: platano isla, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: manzana israel, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: frijol verde canario, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: papa perricholi, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: aji rocoto, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: olluco largo, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: papa unica, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: papa perricholi, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: camote amarillo, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: choclo (tipo cusco), unidadMedidad: Unidad/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: fideos cogorno a granel., unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: mango criollo, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: arroz extra, unidadMedidad: Bolsita/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: platano bellaco, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: platano palillo, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: aji panca, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: papa unica, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: papa negra andina, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: haba verde serrana, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: papa amarilla, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: vainita americana, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: platano bellaco, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: aji rocoto, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: choclo pardo, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: platano palillo, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: mango edward, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: papa negra andina, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: papa peruanita, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: yuca amarilla, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: mango haden /hayde, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: manzana delicia, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: arroz extra, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: haba verde criolla, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: papa negra andina, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: palitrosa criolla, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: palitrosa fuerte, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: papa amarilla, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: mango edward, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: fresa cama rosa, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: platano bellaco, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: mango edward, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: mango haden /hayde, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: papa negra andina, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: mango edward, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: platano isla, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: olluco redondo, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: aceite cil balde x 20 litros, unidadMedidad: Litro/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: papa perricholi, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: platano bellaco, unidadMedidad: Gajo/1.50, ciudad: san martin
+producto: platano seda (selva), unidadMedidad: Gajo/1.50, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: arveja verde americana, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: manzana cte/para agua, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: papa huamantanga, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: papa negra andina, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: aceite cil balde x 20 litros, unidadMedidad: Litro/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: yuca amarilla, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: papa canchan, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: aceite cil balde x 20 litros, unidadMedidad: Litro/1.00, ciudad: tumbes
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.00, ciudad: tumbes
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: aceite cil balde x 20 litros, unidadMedidad: Litro/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.00, ciudad: cusco
+producto: frijol verde canario, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: tomate marzano, unidadMedidad: Kilogramo/1.00, ciudad: huanuco

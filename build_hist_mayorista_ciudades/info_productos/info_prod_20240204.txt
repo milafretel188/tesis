@@ -1,0 +1,52 @@
+2024-02-04 Productos Nuevos
+producto: manzana cte/para agua, unidadMedidad: Saco/1.0, Equivalencia: 80.0, ciudad: ica
+23:07:21 Producto: platano seda (selva), unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: ica
+23:07:21 Producto: aji escabeche, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: aji rocoto, unidadMedidad: Cajon/1.0, Equivalencia: 18.0,  Ciudad: lima
+23:07:21 Producto: aji amarillo seco, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: aji panca, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: aji paprika, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: ajo criollo o napuri, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: ajo morado, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: arveja verde americana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: camote amarillo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: camote morado, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: cebolla cabeza roja, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: choclo (tipo cusco), unidadMedidad: Ciento/1.0, Equivalencia: 42.0,  Ciudad: lima
+23:07:21 Producto: fideos cogorno a granel., unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: frijol verde canario, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: haba verde serrana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: limon sutil bolsa, unidadMedidad: Bolsa/1.0, Equivalencia: 45.0,  Ciudad: lima
+23:07:21 Producto: limon sutil cajon, unidadMedidad: Cajon/1.0, Equivalencia: 23.0,  Ciudad: lima
+23:07:21 Producto: manzana cte/para agua, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: olluco largo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: papa amarilla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: papa blanca, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: papa canchan, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: papa color, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: papa huamantanga, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: papa huayro, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: papa negra andina, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: papa perricholi, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: papa peruanita, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: papa unica, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: papa yungay, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: tomate, unidadMedidad: Cajon chico/1.0, Equivalencia: 27.0,  Ciudad: lima
+23:07:21 Producto: vainita americana, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: yuca amarilla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: zanahoria, unidadMedidad: Saco chico/1.0, Equivalencia: 65.0,  Ciudad: lima
+23:07:21 Producto: zapallo macre, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: lima
+23:07:21 Producto: camote amarillo, unidadMedidad: Saco/1.0, Equivalencia: 120.0,  Ciudad: loreto
+23:07:21 Producto: olluco largo, unidadMedidad: Malla/1.0, Equivalencia: 120.0,  Ciudad: loreto
+23:07:21 Producto: papa peruanita, unidadMedidad: Saco grande/1.0, Equivalencia: 120.0,  Ciudad: loreto
+23:07:21 Producto: zanahoria, unidadMedidad: Saco/1.0, Equivalencia: 35.0,  Ciudad: loreto
+23:07:21 Producto: uva red globe, unidadMedidad: Jaba/1.0, Equivalencia: 20.0,  Ciudad: puno
+23:07:21 Producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.0, Equivalencia: 1.0,  Ciudad: san martin
+23:07:21 Producto: aceite cil lata x18 litros, unidadMedidad: Litro/1.0, Equivalencia: 1.0,  Ciudad: san martin
+23:07:21 Producto: limon sutil cajon, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: san martin
+23:07:21 Producto: mango criollo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: san martin
+23:07:21 Producto: melon coquito, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: san martin
+23:07:21 Producto: papa negra andina, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: san martin
+23:07:21 Producto: papa unica, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: san martin
+23:07:21 Producto: papa yungay, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: san martin

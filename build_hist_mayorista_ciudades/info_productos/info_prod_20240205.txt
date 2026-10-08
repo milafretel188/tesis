@@ -1,0 +1,8 @@
+2024-02-05 Productos Nuevos
+producto: olluco redondo, unidadMedidad: Saco/1.0, Equivalencia: 130.0, ciudad: madre de dios
+15:16:41 Producto: aji escabeche, unidadMedidad: Saco/1.0, Equivalencia: 60.0,  Ciudad: ucayali
+15:16:41 Producto: zanahoria, unidadMedidad: Saco mediano/1.0, Equivalencia: 70.0,  Ciudad: andahuaylas
+15:20:05 Producto: platano palillo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: san martin
+15:20:05 Producto: mango edward, unidadMedidad: Caja madera/1.0, Equivalencia: 16.0,  Ciudad: tacna
+15:20:05 Producto: mango criollo, unidadMedidad: Caja madera/1.0, Equivalencia: 22.0,  Ciudad: tacna
+15:20:05 Producto: papa peruanita, unidadMedidad: Saco/1.0, Equivalencia: 50.0,  Ciudad: jaen

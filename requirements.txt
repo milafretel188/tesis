@@ -1,0 +1,10 @@
+pandas>=2.2,<3
+numpy
+lxml
+html5lib
+beautifulsoup4
+httpx
+requests
+tqdm
+openpyxl
+unidecode

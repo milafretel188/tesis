@@ -1,0 +1,532 @@
+2024-01-30 
+ producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: aceite alsol balde x 20 litros, unidadMedidad: Litro/1.00, ciudad: apurimac
+producto: aceite cil balde x 20 litros, unidadMedidad: Litro/1.00, ciudad: apurimac
+producto: ajo morado, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: haba verde criolla, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: tomate, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: camote amarillo, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.00, ciudad: andahuaylas
+producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: choclo pardo, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: mango haden /hayde, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: choclo (tipo cusco), unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: limon sutil cajon, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: mango edward, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: ajo morado, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: melon coquito, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: aji rocoto, unidadMedidad: Arroba/1.00, ciudad: piura
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: azucar blanca nacional (granel), unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: fideos cogorno a granel., unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: olluco largo, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: papa perricholi, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: yuca amarilla, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: platano isla, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: platano palillo, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: aceite alsol de 18 litros, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.00, ciudad: san martin
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: fresa cama rosa, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: mango haden /hayde, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: papa peruanita, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: aceite cil lata x18 litros, unidadMedidad: Litro/1.00, ciudad: san martin
+producto: limon sutil cajon, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: aji escabeche, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: ajo morado, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: papa negra andina, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: haba verde serrana, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: ajo morado, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: yuca amarilla, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: haba verde criolla, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: haba verde criolla, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.00, ciudad: lima
+producto: quinua blanca, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: tarhui o chocho, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: quinua blanca, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: quinua negra, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: quinua roja, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: tarhui o chocho, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: naranja huando, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.00, ciudad: arequipa
+producto: camote amarillo, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: quinua negra, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: quinua roja, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: aceite cil balde x 20 litros, unidadMedidad: Litro/1.00, ciudad: moquegua
+producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: olluco largo, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: platano bellaco, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: platano palillo, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: zapallo macre, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: aceite cil balde x 20 litros, unidadMedidad: Litro/1.00, ciudad: pasco
+producto: azucar blanca nacional (granel), unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: choclo (tipo cusco), unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: leche fresca, unidadMedidad: Litro/1.00, ciudad: pasco
+producto: olluco largo, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: palitrosa fuerte, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: platano bellaco, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: platano palillo, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: choclo (tipo cusco), unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: palitrosa fuerte, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: platano bellaco, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: sandia, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: aji rocoto, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: camote morado, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: choclo (tipo cusco), unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: limon sutil cajon, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: manzana delicia, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: olluco redondo, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: platano bellaco, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: uva red globe, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: yuca blanca, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: sandia, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: melocoton durazno huayco, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: limon sutil bolsa, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: papa negra andina, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: platano bellaco, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: yuca amarilla, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: zapallo macre, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: palitrosa criolla, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: papa negra andina, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: platano bellaco, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: manzana israel, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: olluco redondo, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: papa amarilla, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: platano bellaco, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: platano palillo, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: fideos nicolini tallarin, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: limon sutil cajon, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: papa huamantanga, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: papa negra andina, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: platano bellaco, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: platano palillo, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: carne fresca de vacuno, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: aceite cil lata x18 litros, unidadMedidad: Litro/1.00, ciudad: loreto
+producto: aji panca, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: camote morado, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: mango criollo, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: manzana israel, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: melon coquito, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: papa negra andina, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: papa perricholi, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: papa unica, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: uva alfonso lavalett, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: uva red globe, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: choclo pardo, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: aji rocoto, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: mango criollo, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: melon coquito, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: olluco redondo, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: papa negra andina, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: papa unica, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: papa yungay, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: choclo pardo, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: camote amarillo, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: limon sutil bolsa, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: papa negra andina, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: choclo pardo, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: aji rocoto, unidadMedidad: Arroba/1.00, ciudad: puno
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: fresa cama rosa, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: haba verde criolla, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: limon sutil bolsa, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: platano bellaco, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: platano isla, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: melon coquito, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: papa peruanita, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: aceite alsol balde x 20 litros, unidadMedidad: Litro/1.00, ciudad: andahuaylas
+producto: aceite cil balde x 20 litros, unidadMedidad: Litro/1.00, ciudad: andahuaylas
+producto: limon sutil cajon, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: quinua blanca, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: quinua negra, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: quinua roja, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: tarhui o chocho, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: aceite alsol balde x 20 litros, unidadMedidad: Litro/1.00, ciudad: arequipa
+producto: aceite cil balde x 20 litros, unidadMedidad: Litro/1.00, ciudad: arequipa
+producto: papa huamantanga, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: quinua blanca, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: quinua negra, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: quinua roja, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: tarhui o chocho, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: haba verde criolla, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: aceite alsol balde x 20 litros, unidadMedidad: Litro/1.00, ciudad: ayacucho
+producto: aceite cil balde x 20 litros, unidadMedidad: Litro/1.00, ciudad: ayacucho
+producto: quinua blanca, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: quinua negra, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: quinua roja, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: tarhui o chocho, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: olluco redondo, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: aceite cil balde x 20 litros, unidadMedidad: Litro/1.00, ciudad: huancavelica
+producto: platano bellaco, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.00, ciudad: junin
+producto: aceite cil balde x 20 litros, unidadMedidad: Litro/1.00, ciudad: la libertad
+producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.00, ciudad: la libertad
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: aceite cil balde x 20 litros, unidadMedidad: Litro/1.00, ciudad: lambayeque
+producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: papa huamantanga, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: uva italia, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: aceite cil balde x 20 litros, unidadMedidad: Litro/1.00, ciudad: lima
+producto: aceite cil balde x 20 litros, unidadMedidad: Litro/1.00, ciudad: loreto
+producto: ajo morado, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: carne de oveja (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: palitrosa criolla, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: papa huamantanga, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: papa huamantanga, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.00, ciudad: madre de dios
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: ajo morado, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: palitrosa criolla, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: papa huamantanga, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: yuca amarilla, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.00, ciudad: moquegua
+producto: limon sutil bolsa, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: palitrosa criolla, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: papa unica, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: yuca amarilla, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: melon coquito, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: papa negra andina, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: limon sutil cajon, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: zapallo macre, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: arroz extra, unidadMedidad: Bolsita/1.00, ciudad: apurimac
+producto: arroz extra, unidadMedidad: Bolsita/1.00, ciudad: andahuaylas
+producto: arroz extra, unidadMedidad: Bolsita/1.00, ciudad: arequipa
+producto: arroz extra, unidadMedidad: Bolsita/1.00, ciudad: ayacucho
+producto: arroz extra, unidadMedidad: Bolsita/1.00, ciudad: cajamarca
+producto: arroz extra, unidadMedidad: Bolsita/1.00, ciudad: chota
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: yuca amarilla, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: arroz extra, unidadMedidad: Bolsita/1.00, ciudad: jaen
+producto: yuca amarilla, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: platano palillo, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: leche evaporada (azul) 400 gramos, unidadMedidad: Tarro/1.00, ciudad: lima
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: mango haden /hayde, unidadMedidad: Kilogramo/1.00, ciudad: callao
+producto: sandia, unidadMedidad: Kilogramo/1.00, ciudad: callao
+producto: papa perricholi, unidadMedidad: Kilogramo/1.00, ciudad: callao
+producto: mango criollo, unidadMedidad: Kilogramo/1.00, ciudad: callao
+producto: carne de oveja (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: yuca blanca, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: carne de oveja (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: carne de oveja (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: carne de vacuno (bistec), unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: carne de vacuno (sancochado/corte unico), unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: carne de oveja (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: carne de oveja (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: limon sutil bolsa, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: carne de oveja (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: carne de oveja (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: carne de oveja (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: carne de oveja (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: carne de oveja (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: carne de oveja (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: carne de oveja (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: carne de oveja (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: carne de oveja (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: carne de oveja (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: callao
+producto: carne de vacuno (bistec), unidadMedidad: Kilogramo/1.00, ciudad: callao
+producto: carne de vacuno (sancochado/corte unico), unidadMedidad: Kilogramo/1.00, ciudad: callao
+producto: carne de oveja (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: carne de oveja (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: carne de oveja (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: carne de porcino (corte unico), unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/0.90, ciudad: ica
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/0.90, ciudad: pasco
+producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/0.90, ciudad: piura
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/0.90, ciudad: puno
+producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/0.90, ciudad: san martin
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/0.90, ciudad: arequipa
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/0.90, ciudad: ayacucho
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/0.90, ciudad: jaen
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: ajo morado, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/0.90, ciudad: ica
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: ica
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: fresa cama rosa, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: frijol verde canario, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: haba verde criolla, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: lambayeque
+producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/0.90, ciudad: lima
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: carne fresca de vacuno (bistec), unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: carne fresca de vacuno (sancochado), unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: pescado bonito fresco, unidadMedidad: Kilogramo/1.00, ciudad: lima
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: arroz corriente, unidadMedidad: Saco normal/50.00, ciudad: madre de dios
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: zapallo crespo, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/0.90, ciudad: pasco
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: pasco
+producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/0.90, ciudad: piura
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: piura
+producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.00, ciudad: puno
+producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/0.90, ciudad: puno
+producto: camote amarillo, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: frijol verde canario, unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: platano seda (selva), unidadMedidad: Kilogramo/1.00, ciudad: puno
+producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/0.90, ciudad: san martin
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: san martin
+producto: ajo morado, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: mandarina malvacea, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: zapallo crespo, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: aji panca, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: ajo morado, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: arroz extra, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: limon sutil bolsa, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: mandarina tangerina, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: mango criollo, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: olluco largo, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: palitrosa criolla, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: papa perricholi, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: papa unica, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: ucayali
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: papa huamantanga, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: ancash
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: apurimac
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: choclo pardo, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/0.90, ciudad: arequipa
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: zapallo crespo, unidadMedidad: Kilogramo/1.00, ciudad: arequipa
+producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/0.90, ciudad: ayacucho
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: choclo pardo, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: frijol verde canario, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: platano palillo, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: ajo morado, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: choclo (tipo cusco), unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: fresa cama rosa, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: melon coquito, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: papa huayro, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: platano bellaco, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: chota
+producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/0.90, ciudad: jaen
+producto: arveja verde americana, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: fresa aroma, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: papa negra andina, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: arveja verde blanca criolla, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: naranja washington naval, unidadMedidad: Kilogramo/1.00, ciudad: cusco
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: carne fresca de oveja, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica
+producto: aceite clasico botella 900 mililitros, unidadMedidad: Litro/0.90, ciudad: callao
+producto: carne de cerdo (lechon), unidadMedidad: Kilogramo/1.00, ciudad: callao
+producto: carne de pavo (congelado), unidadMedidad: Kilogramo/1.00, ciudad: callao
+producto: carne de pavo (fresco), unidadMedidad: Kilogramo/1.00, ciudad: callao
+producto: carne fresca de porcino, unidadMedidad: Kilogramo/1.00, ciudad: callao
+producto: carne fresca de vacuno (bistec), unidadMedidad: Kilogramo/1.00, ciudad: callao
+producto: carne fresca de vacuno (sancochado), unidadMedidad: Kilogramo/1.00, ciudad: callao
+producto: papa unica, unidadMedidad: Kilogramo/1.00, ciudad: callao
+producto: pescado bonito fresco, unidadMedidad: Kilogramo/1.00, ciudad: callao

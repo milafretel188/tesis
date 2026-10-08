@@ -1,0 +1,27 @@
+2024-03-06 
+ producto: naranja tangelo selva, unidadMedidad: Kilogramo/1.00, ciudad: huanuco
+producto: palitrosa criolla, unidadMedidad: Kilogramo/1.00, ciudad: junin
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: la libertad
+producto: melocoton blanquillo, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: uva italia, unidadMedidad: Kilogramo/1.00, ciudad: moquegua
+producto: uva italia, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: aji escabeche, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: carne de pollo (eviscerado), unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: fideos nicolini tallarin, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: palitrosa criolla, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: ajo morado, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: chirimoya cumbe, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: granadilla (costa), unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: leche fresca, unidadMedidad: Litro/1.00, ciudad: ayacucho
+producto: manzana israel, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: melon coquito, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: naranja tangelo costa, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: olluco largo, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: papaya, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: pina hawaiana, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: uva red globe, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: yuca amarilla, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: haba verde serrana, unidadMedidad: Kilogramo/1.00, ciudad: cajamarca
+producto: choclo serrano semilla corriente, unidadMedidad: Kilogramo/1.00, ciudad: jaen
+producto: mandarina satsuma, unidadMedidad: Kilogramo/1.00, ciudad: huancavelica

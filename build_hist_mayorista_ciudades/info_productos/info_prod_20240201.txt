@@ -1,0 +1,7 @@
+2024-02-01 Productos Nuevos
+producto: lenteja, unidadMedidad: Saco/1.0, Equivalencia: 46.0, ciudad: lima
+00:41:44 Producto: fresa aroma, unidadMedidad: Jaba/1.0, Equivalencia: 9.0,  Ciudad: san martin
+00:41:44 Producto: pina criolla, unidadMedidad: Cajon/1.0, Equivalencia: 12.0,  Ciudad: andahuaylas
+00:41:44 Producto: yuca amarilla, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: chota
+00:44:47 Producto: mandarina malvacea, unidadMedidad: Cajon/1.0, Equivalencia: 20.0,  Ciudad: puno
+00:44:47 Producto: mango criollo, unidadMedidad: Kilogramo/1.0, Equivalencia: 1.0,  Ciudad: apurimac

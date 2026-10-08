@@ -1,0 +1,12 @@
+# Entorno
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Logs de ejecucion
+logs/*
+!logs/.gitkeep
+
+# Historico sin comprimir (>100 MB, limite de GitHub). Se versiona la version .csv.gz
+build_hist_mayorista_ciudades/hist_mayorista_2008_2024.csv

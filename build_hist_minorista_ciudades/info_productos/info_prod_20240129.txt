@@ -1,0 +1,17 @@
+2024-01-29 
+ producto: mandarina rio de oro, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: frijol verde canario, unidadMedidad: Kilogramo/1.00, ciudad: andahuaylas
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: ayacucho
+producto: aceite alsol de 18 litros, unidadMedidad: Litro/1.00, ciudad: chota
+producto: frijol verde canario, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: haba verde serrana, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: papa canchan, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: pera agua criolla, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: papa yungay, unidadMedidad: Kilogramo/1.00, ciudad: loreto
+producto: platano seda congo, unidadMedidad: Kilogramo/1.00, ciudad: tumbes
+producto: olluco largo, unidadMedidad: Kilogramo/1.00, ciudad: amazonas
+producto: aceite cil balde x 20 litros, unidadMedidad: Litro/1.00, ciudad: tacna
+producto: frijol verde canario, unidadMedidad: Kilogramo/1.00, ciudad: madre de dios
+producto: granadilla (selva), unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: arveja verde blanca serrana, unidadMedidad: Kilogramo/1.00, ciudad: tacna
+producto: choclo (tipo cusco), unidadMedidad: Unidad grande/1.00, ciudad: ucayali
