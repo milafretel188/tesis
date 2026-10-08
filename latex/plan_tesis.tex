@@ -1,0 +1,817 @@
+% =====================================================================
+%  PLAN DE TESIS - UNIVERSIDAD NACIONAL DE INGENIERÍA (FIIS)
+%  Estructura: plantilla "UNI-TESIS I - Plantilla Plan de Tesis 2020".
+%  Se omiten, a pedido del autor, el índice tentativo, el cronograma
+%  y el presupuesto. El contenido proviene de latex/tesis.tex.
+%  Compilar con pdfLaTeX: latexmk -pdf plan_tesis.tex
+%
+%  \pendiente{...} marca en gris lo que falta completar.
+% =====================================================================
+\documentclass[11pt,a4paper,oneside]{article}
+
+% ---------------------------------------------------------------------
+%  Idioma y codificación
+% ---------------------------------------------------------------------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla,es-lcroman,es-nodecimaldot]{babel}
+
+% Tipografía: Arial (Helvetica en pdfLaTeX)
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+% Márgenes: superior, inferior y derecho 2.5 cm; izquierdo 3.0 cm
+\usepackage[top=2.5cm,bottom=2.5cm,right=2.5cm,left=3.0cm]{geometry}
+
+% Interlineado 1.5, como la plantilla
+\usepackage{setspace}
+\onehalfspacing
+
+% ---------------------------------------------------------------------
+%  Paquetes generales
+% ---------------------------------------------------------------------
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{enumitem}
+\usepackage[table]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\definecolor{encabezado}{RGB}{217,217,217}
+\definecolor{general}{RGB}{242,242,242}
+\usepackage{caption}
+\captionsetup{labelsep=colon,font=small,labelfont=bf,justification=justified,singlelinecheck=false,skip=6pt}
+\setlength{\emergencystretch}{3em}
+\setlength{\parskip}{6pt}
+
+% ---------------------------------------------------------------------
+%  Títulos: 1. TÍTULO, 1.1. Subtítulo, 1.3.1. Subsubtítulo
+% ---------------------------------------------------------------------
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{3}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large}{\thesection.}{0.6em}{}
+\titleformat{\subsection}{\normalfont\normalsize}{\thesubsection.}{1em}{}
+\titleformat{\subsubsection}{\normalfont\normalsize}{\thesubsubsection.}{1em}{}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries}{}{0pt}{}[.]
+\titlespacing*{\section}{0pt}{18pt}{8pt}
+\titlespacing*{\paragraph}{0pt}{6pt}{0.5em}
+
+\usepackage{tocloft}
+\renewcommand{\cfttoctitlefont}{\hfill\normalfont\large}
+\renewcommand{\cftaftertoctitle}{\hfill\null}
+\renewcommand{\cftsecfont}{\normalfont}
+\renewcommand{\cftsecpagefont}{\normalfont}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsecaftersnum}{.}
+\renewcommand{\cftsubsecaftersnum}{.}
+\renewcommand{\cftsubsubsecaftersnum}{.}
+\setlength{\cftbeforesecskip}{2pt}
+
+\addto\captionsspanish{%
+  \renewcommand{\contentsname}{ÍNDICE}%
+  \renewcommand{\tablename}{Tabla}%
+  \renewcommand{\figurename}{Figura}%
+}
+
+% Número de página abajo a la derecha
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+\usepackage[hidelinks,breaklinks=true]{hyperref}
+\usepackage{xurl}
+\urlstyle{same}
+
+% ---------------------------------------------------------------------
+%  Comandos auxiliares (los mismos de tesis.tex)
+% ---------------------------------------------------------------------
+\newcommand{\notatab}[2]{%
+  \par\vspace{4pt}%
+  \noindent\parbox{\linewidth}{%
+    \setstretch{1.0}\small\raggedright\setlength{\parindent}{0pt}%
+    \textit{Nota.} #1\par
+    #2\par}%
+}
+\newcommand{\pendiente}[1]{%
+  {\color{gray}\itshape\small [Pendiente: #1]}%
+}
+\newenvironment{referenciasapa}
+  {\begingroup
+   \raggedright
+   \setstretch{1.15}
+   \setlength{\parindent}{-1.27cm}
+   \setlength{\leftskip}{1.27cm}
+   \setlength{\parskip}{8pt}}
+  {\par\endgroup}
+\newcommand{\estilotabla}{\setstretch{1.0}\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.15}}
+\newcommand{\seccionsinnumero}[1]{%
+  \section*{#1}%
+  \phantomsection%
+  \addcontentsline{toc}{section}{#1}%
+}
+
+% =====================================================================
+\begin{document}
+% =====================================================================
+
+% ---------------------------------------------------------------------
+%  PORTADA
+% ---------------------------------------------------------------------
+\begin{titlepage}
+  \thispagestyle{empty}
+  \centering
+  \onehalfspacing
+  \vspace*{1cm}
+  {\large UNIVERSIDAD NACIONAL DE INGENIERÍA\par}
+  {\large FACULTAD DE INGENIERÍA INDUSTRIAL Y DE SISTEMAS\par}
+  \vspace{2cm}
+  \includegraphics[width=4cm]{img/logo_uni.png}\par
+  \vspace{1.5cm}
+  {\large PLAN DE TESIS PARA OBTENER EL TÍTULO DE INGENIERO [ESPECIALIDAD]\par}
+  \vspace{1.2cm}
+  {\large ``PLATAFORMA DIGITAL INTEGRAL DE ORIENTACIÓN ALIMENTARIA PERSONALIZADA ENFOCADA EN LA ADOPCIÓN DE HÁBITOS SALUDABLES PARA REDUCIR EL EXCESO DE PESO EN ADULTOS DE LIMA METROPOLITANA, 2026''\par}
+  \vspace{1.8cm}
+  {\large AUTOR\par}
+  {\large MILAGROS VALERIA FRETEL CALDERON\par}
+  \vfill
+  {\large OCTUBRE 2026\par}
+\end{titlepage}
+
+% ---------------------------------------------------------------------
+%  ÍNDICE
+% ---------------------------------------------------------------------
+\begingroup
+\singlespacing
+\tableofcontents
+\endgroup
+\clearpage
+
+% ---------------------------------------------------------------------
+%  RESUMEN Y DESCRIPTORES
+% ---------------------------------------------------------------------
+\seccionsinnumero{RESUMEN}
+
+La investigación que se propone estudiará el exceso de peso en los adultos de Lima Metropolitana. En el Perú, el 62,2\,\% de las personas de 15 años a más tiene sobrepeso u obesidad (INEI, 2025), una condición que eleva el riesgo de diabetes, hipertensión y enfermedad cardiovascular y que le costó al país 4\,022 millones de dólares en 2019 (PMA et al., 2022). Quien intenta comer mejor recibe recomendaciones generales o planes que no consideran su presupuesto ni los precios de los mercados donde compra, y las aplicaciones disponibles suelen abandonarse antes de que los cambios se vuelvan hábitos.
+
+Para solucionar el problema descrito se propone desarrollar una plataforma digital integral de orientación alimentaria personalizada, enfocada en la adopción de hábitos saludables. Desde el teléfono móvil, la plataforma calcula la meta energética de cada usuario, le entrega un plan semanal de preparaciones peruanas que respeta su presupuesto diario, arma la lista de compras con los precios vigentes del Sistema de Abastecimiento y Precios (SISAP) del MIDAGRI y le sugiere el mercado más conveniente. Además, incluye autorregistro de un toque, recordatorios, rachas y una recalibración semanal del plan según lo que el usuario cumple.
+
+La solución que se propone está basada en la aplicación de los conceptos y técnicas de cuatro campos: la nutrición aplicada al control del peso (ecuación de Mifflin-St Jeor y déficit energético moderado), la investigación de operaciones (el problema de la dieta resuelto con programación lineal entera), la extracción web de datos públicos de precios y la ciencia del cambio de conducta (modelo COM-B, técnicas de cambio de conducta y formación de hábitos). El software se construye con Scrum Solo, una adaptación de Scrum para proyectos desarrollados por una sola persona.
+
+Los resultados que se pretenden alcanzar son una plataforma validada con casos de prueba y usuarios piloto, y evidencia de su efecto sobre el índice de masa corporal, la circunferencia de cintura y el porcentaje de grasa corporal de 43 adultos con exceso de peso que la usarán durante doce semanas, en un diseño pre-experimental de pre-test y post-test. Si los resultados son favorables, quedará una herramienta de bajo costo para orientar la alimentación en Lima con precios que el Estado ya publica.
+
+\seccionsinnumero{DESCRIPTORES TEMÁTICOS}
+
+\noindent Salud digital\\
+Orientación alimentaria personalizada\\
+Optimización de dietas con programación lineal\\
+Cambio de conducta y formación de hábitos\\
+Exceso de peso y obesidad
+
+\clearpage
+
+% =====================================================================
+\section{PLANTEAMIENTO DE LA INVESTIGACIÓN}
+% =====================================================================
+
+La investigación que se propone realizar estudiará el exceso de peso de los adultos de 18 a 59 años que viven en Lima Metropolitana. El problema ocurre en una población con amplio acceso al teléfono móvil, pero sin una herramienta que le diga qué comer dentro de su presupuesto, dónde comprar a mejor precio y cómo sostener el cambio hasta convertirlo en hábito.
+
+\subsection{Descripción de la problemática}
+
+El exceso de peso afecta a la mayoría de los adultos peruanos. Según la Encuesta Demográfica y de Salud Familiar (ENDES), en 2024 el 36,5\,\% de las personas de 15 años a más tenía sobrepeso y el 25,7\,\% obesidad, lo que suma un 62,2\,\% con exceso de peso (INEI, 2025). En el grupo de 30 a 59 años, que concentra a la población económicamente activa, la proporción es del 59,5\,\% (INS, 2026). La situación no es pasajera: la obesidad pasó del 18,3\,\% en 2016 al 25,8\,\% en 2021 y desde entonces no ha bajado (INEI, 2022, 2025). La Tabla~\ref{tab:cifras} reúne los indicadores que dimensionan el problema.
+
+\begingroup
+\estilotabla
+\begin{longtable}{|>{\raggedright\arraybackslash}p{6.2cm}
+                  |>{\centering\arraybackslash}p{2.1cm}
+                  |>{\raggedright\arraybackslash}p{2.6cm}
+                  |>{\raggedright\arraybackslash}p{2.6cm}|}
+\caption{Indicadores cuantitativos del problema.}
+\label{tab:cifras}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Indicador} & \textbf{Valor} & \textbf{Ámbito y año} & \textbf{Fuente}\\
+\hline
+\endfirsthead
+\caption[]{Indicadores cuantitativos del problema (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Indicador} & \textbf{Valor} & \textbf{Ámbito y año} & \textbf{Fuente}\\
+\hline
+\endhead
+\multicolumn{4}{|l|}{\cellcolor{general}\textbf{Magnitud del exceso de peso}}\\ \hline
+Adultos con sobrepeso (incluye obesidad) & 43\,\% & Mundo, 2022 & WHO (2025)\\ \hline
+Adultos con obesidad & 16\,\% & Mundo, 2022 & WHO (2025)\\ \hline
+Personas de 15 años a más con sobrepeso & 36,5\,\% & Perú, 2024 & INEI (2025)\\ \hline
+Personas de 15 años a más con obesidad & 25,7\,\% & Perú, 2024 & INEI (2025)\\ \hline
+Personas de 15 años a más con exceso de peso & 62,2\,\% & Perú, 2024 & INEI (2025)\\ \hline
+Adultos de 30 a 59 años con exceso de peso & 59,5\,\% & Perú, 2024 & INS (2026)\\ \hline
+Personas de 15 años a más con obesidad en 2016 & 18,3\,\% & Perú, 2016 & INEI (2022)\\ \hline
+\multicolumn{4}{|l|}{\cellcolor{general}\textbf{Alimentación}}\\ \hline
+Personas de 15 años a más que consumen al menos cinco porciones diarias de frutas y verduras & 8,9\,\% & Perú, 2024 & INEI (2025)\\ \hline
+Personas que no pueden costear una dieta saludable & al menos 11 millones & Perú & FAO et al. (2025)\\ \hline
+\multicolumn{4}{|l|}{\cellcolor{general}\textbf{Herramientas digitales}}\\ \hline
+Abandono medio en los grupos de intervención de estudios con intervenciones dietarias digitales & 38\,\% & Revisión internacional, 2024 & Wang et al. (2024)\\ \hline
+Población de 6 años a más que usa internet & 90,3\,\% & Lima Metropolitana, 2025 & INEI (2026a)\\ \hline
+\multicolumn{4}{|l|}{\cellcolor{general}\textbf{Consecuencias económicas}}\\ \hline
+Costo del sobrepeso y la obesidad & 4\,022 millones de dólares & Perú, 2019 & PMA et al. (2022)\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{FAO = Organización de las Naciones Unidas para la Alimentación y la Agricultura; PMA = Programa Mundial de Alimentos. \pendiente{reemplazar las cifras nacionales por las de la ENDES 2025 (INEI, 2026b) y agregar la de Lima Metropolitana.}}{Elaboración propia.}
+
+Detrás de estas cifras hay un patrón de alimentación alejado de las recomendaciones. Solo el 8,9\,\% de las personas de 15 años a más come al menos cinco porciones diarias de frutas y verduras (INEI, 2025), mientras que los productos ultraprocesados, densos en energía y baratos por caloría, llevan a consumir más energía de la necesaria (Hall et al., 2019). El costo también pesa: al menos 11 millones de peruanos no pueden costear una dieta saludable (FAO et al., 2025), y el precio de los alimentos frescos cambia de un mercado a otro y de una semana a otra según el abastecimiento.
+
+El problema se manifiesta en tres síntomas. Primero, el adulto que decide mejorar su alimentación recibe recomendaciones generales que no le dicen qué comprar, dónde ni cuánto gastar. Segundo, las aplicaciones de mayor difusión, como MyFitnessPal, Yazio, Lifesum, Noom o Fitia, ofrecen autorregistro y, en distinto grado, planes de alimentación, pero no construyen esos planes con los precios de los mercados donde compra el usuario, no le permiten fijar un presupuesto que el plan respete y no consideran su ubicación para sugerir dónde comprar. Tercero, las intervenciones digitales se abandonan: en los estudios con intervenciones dietarias digitales, el abandono medio en los grupos de intervención llega al 38\,\% (Wang et al., 2024). Sin un uso sostenido, la persona no llega a repetir las nuevas conductas el tiempo necesario para que se vuelvan automáticas, lo que en promedio toma 66 días (Lally et al., 2010).
+
+Las consecuencias se dan en tres planos (Figura~\ref{fig:arbol}). En el sanitario, el exceso de peso eleva el riesgo de enfermedades no transmisibles que concentran buena parte de la carga de enfermedad del país. En el económico, el sobrepeso y la obesidad le costaron al Perú 4\,022 millones de dólares en 2019 por atención de salud y pérdida de productividad (PMA et al., 2022). En el individual, los intentos fallidos de cambiar la alimentación generan frustración y ciclos de dieta y abandono.
+
+\begin{figure}[!htbp]
+\centering
+\caption{Árbol de problemas.}
+\label{fig:arbol}
+\begin{tikzpicture}[
+  font=\sffamily\scriptsize,
+  caja/.style={draw=black!70, rounded corners=2pt, text width=31mm, minimum height=12mm, align=center, inner sep=2pt, line width=0.5pt},
+  efecto/.style={caja, fill=black!5},
+  causa/.style={caja, fill=black!5},
+  central/.style={draw=black!80, fill=black!15, rounded corners=3pt, text width=110mm, minimum height=13mm, align=center, font=\sffamily\footnotesize\bfseries, line width=0.7pt},
+  flecha/.style={-{Stealth[length=2mm]}, line width=0.5pt, black!70}
+]
+\node[central] (p) {Exceso de peso en adultos de Lima Metropolitana};
+\node[efecto, above=12mm of p, xshift=-38mm] (e1) {Mayor riesgo de diabetes, hipertensión y enfermedad cardiovascular};
+\node[efecto, above=12mm of p] (e2) {Mayor gasto en salud y pérdida de productividad};
+\node[efecto, above=12mm of p, xshift=38mm] (e3) {Frustración, ciclos de dieta y abandono};
+\node[efecto, above=8mm of e2, text width=60mm] (e0) {Mayor carga de enfermedad y menor calidad de vida};
+\node[causa, below=12mm of p, xshift=-57mm, text width=25mm] (c1) {Hábitos alimentarios inadecuados: pocas frutas y verduras, muchos ultraprocesados};
+\node[causa, below=12mm of p, xshift=-28.5mm, text width=25mm] (c2) {Planes que no consideran el presupuesto ni los precios locales};
+\node[causa, below=12mm of p, text width=25mm] (c3) {Desconocimiento de dónde comprar alimentos saludables a menor costo};
+\node[causa, below=12mm of p, xshift=28.5mm, text width=25mm] (c4) {Herramientas sin mecanismos para sostener el cambio hasta formar el hábito};
+\node[causa, below=12mm of p, xshift=57mm, text width=25mm] (c5) {Aplicaciones diseñadas para otros mercados y alimentos};
+\foreach \c in {c1,c2,c3,c4,c5} \draw[flecha] (\c.north) -- (\c.north |- p.south);
+\foreach \e in {e1,e2,e3} \draw[flecha] (\e.south |- p.north) -- (\e.south);
+\draw[flecha] (e2.north) -- (e0.south);
+\draw[flecha] (e1.north) |- (e0.west);
+\draw[flecha] (e3.north) |- (e0.east);
+\node[font=\sffamily\scriptsize\bfseries, anchor=east] at ([xshift=-2mm]e1.west) {Efectos};
+\node[font=\sffamily\scriptsize\bfseries, anchor=south] at ([yshift=1mm]c1.north west) {Causas};
+\end{tikzpicture}
+\notatab{El problema central se ubica al medio; las causas, en la parte inferior, y los efectos, en la superior.}{Elaboración propia.}
+\end{figure}
+
+\subsection{Formulación del problema}
+
+El problema queda formulado a partir de la siguiente pregunta de investigación:
+
+\begin{quote}
+\itshape ¿De qué manera la plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables reduce el exceso de peso en adultos de Lima Metropolitana, 2026?
+\end{quote}
+
+De ella se derivan tres problemas secundarios, uno por cada indicador del exceso de peso:
+
+\begin{enumerate}[label=PE\arabic*.,leftmargin=1.4cm,itemsep=4pt]
+  \item ¿De qué manera la plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables reduce el índice de masa corporal en adultos con exceso de peso de Lima Metropolitana, 2026?
+  \item ¿De qué manera la plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables reduce la circunferencia de cintura en adultos con exceso de peso de Lima Metropolitana, 2026?
+  \item ¿De qué manera la plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables reduce el porcentaje de grasa corporal en adultos con exceso de peso de Lima Metropolitana, 2026?
+\end{enumerate}
+
+\subsection{Objetivos de la investigación}
+
+La tesis que se propone plantea un objetivo general y tres objetivos específicos:
+
+\subsubsection{Objetivo general}
+
+Determinar de qué manera la plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables reduce el exceso de peso en adultos de Lima Metropolitana, 2026.
+
+\subsubsection{Objetivos específicos}
+
+\begin{enumerate}[label=OE\arabic*.,leftmargin=1.4cm,itemsep=4pt]
+  \item Determinar de qué manera la plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables reduce el índice de masa corporal en adultos con exceso de peso de Lima Metropolitana, 2026.
+  \item Determinar de qué manera la plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables reduce la circunferencia de cintura en adultos con exceso de peso de Lima Metropolitana, 2026.
+  \item Determinar de qué manera la plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables reduce el porcentaje de grasa corporal en adultos con exceso de peso de Lima Metropolitana, 2026.
+\end{enumerate}
+
+\subsection{Justificación y delimitación de la investigación}
+
+\subsubsection{Justificación}
+
+\paragraph{Justificación teórica} La investigación integra tres campos que suelen estudiarse por separado: la nutrición aplicada al control del peso, la ciencia del cambio de conducta y la formación de hábitos (Michie et al., 2011; Lally et al., 2010), y los sistemas de recomendación y de optimización aplicados a la planificación de menús (Trattner y Elsweiler, 2017). Aportará evidencia sobre si una intervención digital que combina el costo de los alimentos, su disponibilidad local y técnicas de cambio de conducta reduce el exceso de peso, medido con el IMC y también con la circunferencia de cintura y el porcentaje de grasa corporal, dos indicadores que la literatura reporta poco (Li et al., 2024; Chew et al., 2022).
+
+\paragraph{Justificación práctica} La plataforma responde a tres barreras concretas del adulto limeño: el costo de los alimentos, el desconocimiento de dónde comprarlos a mejor precio y la dificultad de sostener los cambios. Usa datos públicos que el Estado ya publica, los precios del SISAP, y los convierte en planes de alimentación con una lista de compras. Para los profesionales de la salud puede servir como herramienta de seguimiento complementaria a la consulta.
+
+\paragraph{Justificación social y económica} Los beneficiarios directos son los adultos con exceso de peso de Lima Metropolitana, que suman más de seis de cada diez personas de 15 años a más en el país (INEI, 2025). El sobrepeso y la obesidad le costaron al Perú 4\,022 millones de dólares en 2019 (PMA et al., 2022), y la tendencia de la obesidad no ha retrocedido desde 2021 (INEI, 2022, 2025). Una herramienta gratuita, que funciona desde el teléfono móvil que usa casi toda la población de la capital (INEI, 2026a) y que orienta a comer mejor sin gastar más, contribuye a la prevención en una población que rara vez accede a una consulta nutricional periódica.
+
+\subsubsection{Delimitación}
+
+El trabajo de tesis que se propone realizar se circunscribe a los adultos de 18 a 59 años con exceso de peso (IMC entre 25,0 y 39,9 kg/m\textsuperscript{2}) que residen en Lima Metropolitana, durante 2026. Sus límites son los siguientes:
+
+\begin{itemize}[leftmargin=1.2cm,itemsep=4pt]
+  \item \textbf{Temático.} La plataforma interviene solo sobre la alimentación. La actividad física no forma parte de la intervención: se pide a los participantes que mantengan su actividad habitual y se reconoce como un factor no controlado. La orientación está dirigida a adultos sin enfermedades que requieran una dieta terapéutica.
+  \item \textbf{Medición.} El exceso de peso se mide con el IMC, la circunferencia de cintura y el porcentaje de grasa corporal por bioimpedancia. No se evalúan marcadores clínicos como la glucosa, los lípidos o la presión arterial, y el porcentaje de grasa se interpreta como una estimación, porque depende del equipo y de la hidratación de la persona (Kyle et al., 2004).
+  \item \textbf{Temporal.} La intervención dura doce semanas, plazo suficiente para observar cambios en el peso y la cintura, pero no para evaluar si la reducción se mantiene después. Los planes usan los precios publicados por el SISAP durante el estudio.
+  \item \textbf{Espacial.} La sugerencia de dónde comprar se limita a los mercados con precios publicados por el SISAP; los supermercados y las bodegas no se incluyen. Para Lima Metropolitana, el SISAP publica precios diarios de los mercados mayoristas y un precio minorista promedio para la ciudad, no por mercado ni por distrito, así que la sugerencia tendrá un alcance limitado. Los resultados no se generalizan a otras ciudades.
+\end{itemize}
+
+% =====================================================================
+\section{ANTECEDENTES}
+% =====================================================================
+
+Los antecedentes se obtuvieron con una búsqueda bibliográfica realizada el 5 de octubre de 2026 en Scopus, Web of Science, PubMed, IEEE Xplore, SciELO, LILACS y el repositorio nacional ALICIA, limitada a publicaciones de 2021 a 2026 en inglés o español. Se ejecutaron seis consultas que cubren cinco líneas de investigación. De 10\,607 registros exportados quedaron 5\,841 tras eliminar duplicados; la revisión de títulos, resúmenes y textos completos, con criterios de inclusión y exclusión definidos de antemano, llevó a 33 estudios incluidos, cuyos datos se extrajeron del texto completo. Se resumen a continuación agrupados por línea.
+
+\subsection*{L1. Intervenciones digitales de alimentación para reducir el exceso de peso}
+
+\textbf{Antoun et al. (2022)} revisaron de forma sistemática y metaanalizaron 34 ensayos controlados aleatorizados publicados entre 2011 y 2022, el 65\,\% de ellos de Estados Unidos, con 50 brazos que usaban aplicaciones móviles para bajar de peso. Querían saber si el efecto dependía de lo que acompañaba a la aplicación: rastreadores, consejería humana o contenidos pasivos. Frente a los grupos control, las aplicaciones lograron una pérdida adicional de 1,99 kg a los tres meses (IC95\,\%: $-$2,19 a $-$1,79) y de 2,80 kg a los seis. La combinación de aplicación, rastreador y apoyo conductual alcanzó $-$3,77 kg a los seis meses, mientras que la aplicación sola no se diferenció del control a los tres meses ($-$0,38 kg). Ninguna función concreta de la aplicación se asoció con la pérdida de peso. Los autores advierten una heterogeneidad muy alta y que un tercio de los estudios tenía alto riesgo de sesgo. Una aplicación que solo registra, entonces, no alcanza; necesita componentes que acompañen el cambio de conducta.
+
+\textbf{Chew et al. (2022)} metaanalizaron 16 ensayos controlados con 2\,870 adultos con exceso de peso y sin otras enfermedades, el 75\,\% de ellos de Estados Unidos. Doce de las aplicaciones evaluadas ofrecían más que el registro de comidas, como mensajes adaptados al progreso o dispositivos sincronizados. El objetivo era ver si el efecto se sostenía en el tiempo. La diferencia frente al control fue de $-$2,18 kg a los tres meses, $-$2,15 kg a los seis y $-$1,63 kg entre los nueve y los doce meses, es decir, el efecto se mantuvo pero se atenuó. En cambio, la circunferencia de cintura no mostró un efecto significativo ($-$3,85 cm; IC95\,\%: $-$9,31 a 1,60). Las limitaciones son el número reducido de estudios por análisis y una heterogeneidad que varió entre el 21\,\% y el 91,3\,\%. Sus cifras a tres meses sirven de referencia para la intervención de doce semanas, y advierten que la cintura puede cambiar poco.
+
+\textbf{Li et al. (2024)} metaanalizaron 27 ensayos controlados en adultos con sobrepeso u obesidad sin otras enfermedades, en los que una aplicación móvil era el componente principal de la intervención. Frente a la atención usual, las aplicaciones redujeron el peso en 1,38 kg (25 estudios), el IMC en 0,44 kg/m\textsuperscript{2} (17 estudios), la circunferencia de cintura en 2,13 cm (11 estudios) y la masa grasa en 1,36 kg (9 estudios), pero no el porcentaje de grasa corporal. Es el antecedente más cercano a la variable dependiente de esta tesis, porque reporta a la vez los tres tipos de indicador que aquí se miden y da una referencia de la magnitud esperable. Su principal limitación es que no analiza el efecto según el tiempo de seguimiento ni describe las funciones de las aplicaciones, por lo que no permite saber qué componentes explican el resultado.
+
+\textbf{Lee y Park (2026)} evaluaron, en una revisión sistemática con metaanálisis de 19 ensayos y 3\,556 participantes (71\,\% mujeres), las intervenciones de estilo de vida entregadas solo por medios digitales, sin apoyo humano individual: siete aplicaciones, once sitios web y una combinación de ambos. El efecto sobre los resultados antropométricos fue una diferencia de medias estandarizada de 0,26 (IC95\,\%: 0,14 a 0,38), equivalente a entre 2,62 y 6,55 kg adicionales de pérdida. Frente a la lista de espera el efecto fue de 0,57, y frente a un control activo no fue significativo (0,04). Las intervenciones con mayor retención de participantes mostraron mayor efecto, con una certeza moderada de la evidencia. La mayoría de los ensayos duró doce semanas o menos, lo que limita las conclusiones a largo plazo. Una plataforma sin apoyo humano puede funcionar, siempre que consiga que los usuarios permanezcan.
+
+\textbf{Arumäe et al. (2026)} realizaron un metaanálisis de tres niveles con 23 estudios y 30 ensayos de aplicaciones dirigidas a la conducta alimentaria, como Noom, MyFitnessPal o Lose It!, con 2\,149 participantes en los análisis a seis meses. A ese plazo, las aplicaciones lograron 2,07 kg más de pérdida que la lista de espera y 1,64 kg más que las intervenciones sin aplicación; en los seguimientos más largos, de hasta 18 meses, la pérdida fue de 2,64 kg. Ninguna función moderó el efecto, ni siquiera los menús y recetas prescritos o el conteo de calorías. Las limitaciones son que los estudios van de 2008 a 2022, antes de las técnicas más recientes, y que la corrección del sesgo de publicación es aproximada. Lo que pesa, según estos datos, es cómo se combinan y se sostienen las funciones, no cuántas se ofrecen.
+
+\textbf{Kohl et al. (2023)} compararon en Alemania, mediante un ensayo controlado aleatorizado con 153 adultos (71\,\% mujeres; IMC medio de 30,7), un programa web automatizado de doce semanas centrado en reducir la densidad energética de la dieta frente a un programa web no interactivo. El programa incluía registro de la dieta con retroalimentación visual y avanzaba en tres fases hasta fortalecer los hábitos. A los doce meses, el grupo de intervención perdió 4,18 kg (4,7\,\%) y el control 1,29 kg (1,5\,\%), con diferencias significativas en el peso (2,41 kg; $p$ = 0,004), la cintura (2,75 cm; $p$ = 0,002) y la masa grasa (1,64 kg; $p$ = 0,02). El 42,3\,\% del grupo de intervención perdió al menos el 5\,\% de su peso, frente al 26,7\,\% del control. No hubo cegamiento de los participantes y el abandono fue del 22,9\,\%. Usa la misma duración de doce semanas que esta tesis y mide dos de sus tres indicadores.
+
+\textbf{Lautenbach et al. (2026)} evaluaron en Alemania la aplicación Oviva, certificada como dispositivo médico, con un ensayo aleatorizado descentralizado en 164 adultos con obesidad (IMC medio de 37,8). La aplicación combinaba autorregistro, metas personalizadas, recordatorios, retroalimentación y planes de comidas. A los seis meses, el grupo de intervención perdió el 5,29\,\% de su peso, frente al 1,76\,\% del control, una diferencia de 3,53 puntos (IC95\,\%: $-$5,16 a $-$1,91) con un tamaño del efecto grande ($d$ = 0,80). El 49\,\% de quienes usaron la aplicación superó el umbral del 5\,\% de pérdida, frente al 4,8\,\% del control. La retención en el grupo de intervención fue del 69\,\% y la muestra fue solo alemana. Con técnicas de cambio de conducta bien implementadas, una aplicación autoadministrada llegó a pérdidas clínicamente relevantes.
+
+\textbf{Doody et al. (2026)} realizaron en el Reino Unido el ensayo más grande de esta revisión: 1\,607 adultos con obesidad (93\,\% mujeres; IMC medio de 38) asignados a la aplicación ARTEMIS o a un consejo breve para perder peso. ARTEMIS, sin contacto humano, guiaba un ciclo diario de autorregulación: pesarse, elegir una acción concreta y reflexionar cada semana sobre el avance. A los seis meses, el grupo de la aplicación perdió 3,99 kg y el control 2,16 kg, una diferencia de 1,85 kg (IC95\,\%: $-$2,53 a $-$1,17). El 34,9\,\% perdió al menos el 5\,\% de su peso, frente al 20,4\,\% (OR 2,11), y los síntomas de trastorno alimentario disminuyeron (OR 0,51), señal de que la intervención fue segura. La limitación principal es que solo el 39,3\,\% reportó su peso al final. En el análisis por uso, quienes más usaron la aplicación perdieron más peso.
+
+\textbf{de Jong et al. (2026)} compararon en los Países Bajos, con un ensayo remoto de tres brazos y seis semanas, tres tipos de consejo nutricional entregados por una aplicación: genérico, personalizado y personalizado con cajas de alimentos. El consejo personalizado calculaba calorías y macronutrientes y los recalibraba cada dos semanas con las mediciones que los participantes hacían en casa. De 180 adultos aleatorizados se analizaron 122. El consejo personalizado redujo el peso en 1,0 kg ($p$ = 0,002) y, con cajas de alimentos, en 2,3 kg ($p$ = 0,001), con reducciones del IMC (0,8 kg/m\textsuperscript{2}) y de la cadera (2,9 cm); el consejo genérico no produjo cambios y la cintura no varió. Las limitaciones son la corta duración y que reporta cambios dentro de cada grupo. Personalizar ayudó, y convertir el consejo en comidas concretas ayudó todavía más.
+
+\textbf{Hu et al. (2021)} analizaron en Estados Unidos, en una cohorte retrospectiva, a 1\,740 usuarios con obesidad de la plataforma Foodsmart, elegidos entre 888\,999 registrados. Foodsmart evalúa la dieta con un cuestionario, genera planes de comidas y recetas y permite comprar los alimentos en línea con descuentos. Tras una mediana de 25 meses, los usuarios perdieron 6,2 libras (2,5\,\%); el 39,3\,\% perdió al menos el 5\,\% de su peso y el 22,4\,\% mantuvo esa pérdida. La mejora de la calidad de la dieta se asoció con mantener la pérdida (OR 1,10). Al no tener grupo control y usar pesos autorreportados, el estudio no permite atribuir la pérdida a la plataforma. Aun así, ningún otro antecedente une la planificación de menús con la compra de alimentos, que es lo que hace la propuesta.
+
+\subsection*{L2. Recomendación y planificación de menús}
+
+\textbf{De Santis et al. (2025)} realizaron una revisión de alcance de diez revisiones, con 308 estudios primarios, sobre sistemas de recomendación para prevenir la obesidad. Nueve de las revisiones se centran en la nutrición. Encontraron que predomina la evaluación computacional de los algoritmos, que la evaluación con usuarios reales es rara y que no hay consenso sobre qué técnica genera las recomendaciones más precisas. Ninguna de las revisiones trata el costo de los alimentos ni la ubicación del usuario. La búsqueda llegó hasta 2023 y usó términos estrechos, por lo que pudo omitir trabajos. De ahí salen dos decisiones de esta tesis: evaluar la plataforma con usuarios, además de con métricas del algoritmo, e incorporar el precio y la ubicación, que la literatura de recomendación deja de lado.
+
+\textbf{Donkor et al. (2023)} revisaron 56 estudios empíricos publicados entre 2000 y 2023 sobre modelos matemáticos de optimización de dietas. La programación lineal domina: la usan 54 de ellos. Veinte estudios minimizan el costo de la dieta y otros veinte, la desviación respecto de lo que la población ya come; solo diez incluyen restricciones de aceptabilidad y uno es multiobjetivo. La revisión se limitó a artículos en inglés de acceso abierto y contiene algunas cifras internas inconsistentes. Fundamenta el núcleo del motor de la plataforma: una formulación lineal con restricciones de nutrientes y una función objetivo de costo calculada con precios locales. Pocos modelos se preguntan si la dieta resultante es aceptable para quien debe seguirla.
+
+\textbf{Baungaard et al. (2026)} revisaron 49 estudios de optimización de dietas en adultos, publicados entre 2013 y 2025, para analizar cómo se incorpora la aceptabilidad. La forma más común es minimizar la desviación respecto de la dieta observada (31 modelos); también se usan límites por alimento, por ejemplo entre los percentiles 5 y 95 del consumo habitual, y restricciones por grupo de alimentos. Cuarenta y un modelos son poblacionales y solo siete individuales, y ninguno se evaluó empíricamente con la población a la que estaba destinado. La búsqueda por bola de nieve pudo concentrar los estudios alrededor de ciertos autores. Esos mecanismos sirven para que los planes de la plataforma resulten aceptables, y el vacío queda claro: faltan modelos individuales probados con personas.
+
+\textbf{Garcia et al. (2021)} evaluaron en Filipinas Virtual Dietitian, un sistema web basado en conocimiento que genera planes diarios de comidas según las preferencias, restricciones y metas del usuario, calcula su gasto energético y produce una lista de compras. Participaron 397 usuarios, el 58\,\% con exceso de peso, en una evaluación transversal con métodos mixtos. La usabilidad alcanzó 87,1 puntos en la escala SUS y al 69\,\% el plan le pareció acorde con sus preferencias. Los propios autores dejan como trabajo futuro incorporar los precios y el presupuesto. El estudio no midió el peso ni el uso sostenido. Su puntaje SUS es una referencia útil para la meta de usabilidad de la plataforma.
+
+\textbf{Amiri et al. (2024)} propusieron CFRL, un algoritmo que combina filtrado colaborativo con aprendizaje por refuerzo para generar planes de comidas que equilibren el ajuste nutricional, las preferencias y la aceptación del usuario. Lo entrenaron con más de 180\,000 recetas y 700\,000 interacciones de usuarios del portal Food.com y lo evaluaron fuera de línea. CFRL obtuvo un ajuste nutricional de 0,90, una preferencia de 0,84 y una aceptación de 4,5, frente a 0,42, 0,60 y 4,5 del filtrado colaborativo solo. La evaluación no incluyó participantes reales y algunas tablas presentan posibles inconsistencias. La idea de ajustar el plan con lo que el usuario acepta o rechaza reaparece en la recalibración semanal de la plataforma.
+
+\subsection*{L3. Adopción de hábitos y adherencia en intervenciones digitales}
+
+\textbf{Berry et al. (2023)} analizaron 66 ensayos de nueve países, con 90 intervenciones digitales automatizadas para bajar de peso y 13\,672 participantes, codificando las técnicas de cambio de conducta de cada una con la taxonomía de Michie. Frente al control, las intervenciones lograron 1,37 kg de pérdida adicional (IC95\,\%: $-$1,75 a $-$1,00). Los grupos de técnicas más usados fueron la retroalimentación y el monitoreo (93\,\%), el conocimiento (89\,\%) y las metas y la planificación (83\,\%). Solo la recompensa se asoció con mayor pérdida ($b$ = $-$2,06 kg; $p$ = 0,04), aunque la asociación no resistió los análisis de sensibilidad. Por eso la plataforma describe sus técnicas con la misma taxonomía y agrega recompensas, como rachas y logros, a las metas, el autorregistro y la retroalimentación.
+
+\textbf{Wang et al. (2024)} revisaron 21 estudios publicados entre 2013 y 2023 para entender el abandono en las intervenciones dietarias digitales. Metaanalizaron las tasas de abandono: 35\,\% en los grupos control, 38\,\% en los de intervención y 40\,\% en los estudios observacionales. Con una síntesis temática propusieron el modelo fuerza-recurso, según el cual el abandono resulta de una motivación insuficiente combinada con recursos inadecuados o mal ajustados a la persona, como la carga cognitiva, la usabilidad, el tiempo o el dinero. La heterogeneidad fue muy alta (94\,\% a 99\,\%). De este estudio sale la tasa de pérdida con la que se ajusta el tamaño de la muestra. El modelo también explica por qué la plataforma intenta pedir poco esfuerzo y respetar el presupuesto.
+
+\textbf{Vasiloglou et al. (2026)} mapearon en una revisión de alcance 59 estudios publicados entre 2013 y 2024 sobre las estrategias de compromiso de las aplicaciones de nutrición para adultos. Las más frecuentes fueron las notificaciones o recordatorios (49\,\%), el uso de teoría conductual (41\,\%), la personalización (32\,\%) y el establecimiento de metas (31\,\%); el autorregistro aparecía en el 75\,\% de las aplicaciones. Solo el 31\,\% de los estudios definía qué entendía por compromiso. La diversidad de diseños impidió comparar la eficacia de cada estrategia. La plataforma usa esas cuatro estrategias y, para no repetir el problema de definición, mide la adherencia y la permanencia con indicadores explícitos.
+
+\textbf{Li et al. (2026)} revisaron 20 estudios, once de ellos ensayos aleatorizados, con 2\,948 participantes, sobre intervenciones adaptativas en el momento justo (JITAI) aplicadas a la alimentación. Estas intervenciones ajustan el contenido o el momento del apoyo según datos del usuario recogidos en tiempo real. Doce sistemas usaban reglas de decisión y cinco, aprendizaje automático. Los beneficios fueron consistentes en conductas inmediatas, como el autorregistro, el consumo de frutas y verduras o la reducción de sodio, mientras que los efectos sobre el peso y el IMC fueron inconsistentes. No existe una definición consensuada de JITAI y la revisión no incluyó metaanálisis. La recalibración semanal sigue la misma lógica de reglas, y el hallazgo justifica medir la adopción de hábitos por separado del peso.
+
+\textbf{Payne et al. (2022)} siguieron durante ocho semanas, en un estudio de un solo brazo, a 90 trabajadores de Estados Unidos (97\,\% mujeres; IMC medio de 35,1) que registraban su dieta en la aplicación FatSecret con una meta calórica diaria. Los participantes perdieron 1,5 kg (1,54\,\%). La consistencia ($p$ = 0,009) y la frecuencia ($p$ = 0,013) del autorregistro se asociaron con la pérdida de peso; la completitud de los registros, no. El registro cayó de cerca de seis a dos días por semana a lo largo del estudio. No hubo grupo control y el peso fue autorreportado. Importa más registrar seguido que registrar todo, y por eso la plataforma usa un registro de un toque.
+
+\textbf{Ahmadyar et al. (2025)} realizaron en el Reino Unido un experimento aleatorizado con 200 usuarios de un servicio digital de control del peso (IMC medio de 35,5). Durante dos semanas, cada participante recibió en una aplicación una estrategia breve, como comer verduras antes del resto de la comida, explicada en versión corta o detallada, con o sin intenciones de implementación. La adherencia fue del 74\,\% con la explicación breve y del 69\,\% con la detallada, diferencia no significativa. Las intenciones de implementación aumentaron la adherencia solo en quienes tenían menor habilidad para planificar ($p$ = 0,04). Los participantes ya habían pasado por un programa de manejo del peso y el estudio fue corto. De ahí que las recomendaciones de la plataforma sean breves; la planificación ``si--entonces'', según este resultado, ayudaría más a quienes planifican peor.
+
+\subsection*{L4. Precio de los alimentos y asequibilidad}
+
+\textbf{Germino et al. (2023)} integraron en Estados Unidos los precios de una tienda Kroger de South Bend, obtenidos de la API pública de la cadena, con la base de datos nutricional del Departamento de Agricultura y las guías alimentarias del país. Con 10\,777 productos resolvieron un modelo de programación lineal entera que busca la canasta diaria saludable de menor costo. Siguiendo solo las guías, la dieta costó US\$ 4,05 diarios para mujeres y 4,45 para hombres; al añadir restricciones de aceptabilidad subió a 8,02 y 8,80, cerca del presupuesto del programa de asistencia alimentaria SNAP (US\$ 8,33). Los productos frescos quedaron subrepresentados y se trabajó con una sola tienda. El motor de costos de la plataforma sigue el mismo esquema, con precios del SISAP en lugar de los de una tienda.
+
+\textbf{Masters et al. (2025)} reseñaron la historia y la práctica actual de la medición del acceso a dietas saludables mediante dietas de costo mínimo, con 54 estudios publicados entre 1945 y 2023 y datos de costos de 168 países. Estiman que una dieta saludable de costo mínimo cuesta cerca de 3 a 4 dólares diarios por persona, en paridad de poder adquisitivo de 2017, y que su costo varía alrededor del doble dentro de un mismo país. La búsqueda fue sistemática pero no exhaustiva. Estas métricas se calculan para poblaciones; llevarlas al plan de una persona concreta es el paso que propone esta tesis.
+
+\textbf{Taylor et al. (2023)} calcularon en Canadá el costo de una canasta nutritiva con precios obtenidos por extracción web, mediante programas en Python con Selenium y BeautifulSoup, en 751 tiendas de 11 cadenas de un mismo grupo minorista, durante dos días de noviembre de 2021. La canasta costó en promedio 77,87 dólares canadienses por semana, entre 4\,200 y 6\,000 dólares anuales más que la medida oficial, con correlaciones de 0,49 a 0,78 entre ambas. La extracción resultó factible y permitió asignar precios por tienda georreferenciada. Las limitaciones son que se trabajó con un solo grupo minorista y con sesgo hacia marcas nacionales. Ningún otro estudio incluido considera por completo la ubicación del punto de venta.
+
+\textbf{Yoshioka Vargas et al. (2026)} estimaron el costo mínimo de tres niveles de dieta para 885 hogares urbanos de Cali, Colombia, con programación lineal y precios mayoristas del SIPSA, un sistema oficial análogo al SISAP peruano. La dieta que cubre solo las calorías costó 0,69 dólares por persona al día; la adecuada en nutrientes, 1,64, y la recomendada por las guías, 2,29. No pueden costearlas el 4,27\,\%, el 24,10\,\% y el 36,08\,\% de los hogares, respectivamente, y en el decil más pobre ningún hogar puede costear la dieta adecuada en nutrientes. El estudio supone márgenes minoristas constantes. Si en Cali los precios mayoristas públicos alcanzaron para planificar dietas de costo mínimo, los del SISAP deberían servir para lo mismo en Lima.
+
+\textbf{Mendoza-Velázquez et al. (2026)} analizaron en México los precios de 157 alimentos entre 2012 y 2025 con un modelo de panel de efectos fijos, según su grado de procesamiento. Los alimentos mínimamente procesados pasaron de 28,89 a 45,18 pesos por cada 100 kcal, mientras que los ultraprocesados pasaron de 4,86 a 8,10, y los primeros acumularon 6,04 puntos más de inflación tras la pandemia. El estudio no incorpora el ingreso de los hogares. Si la base de un plan saludable cuesta varias veces más por caloría y además sube más rápido, un plan con precios fijos se desactualiza pronto; la plataforma usa precios del día.
+
+\textbf{Cohen et al. (2023)} probaron en Estados Unidos, en cinco pilotos de una a seis semanas con 37 participantes, menús semanales de bajo costo, ajustados al presupuesto del programa SNAP, con recetas y entrega a domicilio de todos los víveres. La calidad de la dieta mejoró 21,1 puntos en el índice de alimentación saludable (IC95\,\%: 15,9 a 26,3), los hombres perdieron 10,3 libras y las mujeres 5,7, y el costo medio fue de 89,80 dólares semanales. Las muestras fueron pequeñas y las intervenciones cortas. Fue el único que llevó planes de bajo costo a personas reales y midió el peso. Sus planes, eso sí, eran fijos: no acompañaban al usuario en el tiempo ni cambiaban con los precios.
+
+\subsection*{L5. Perú y América Latina}
+
+\textbf{Atalaya Benites y Mamani-Urrutia (2026)} evaluaron con la escala MARS las aplicaciones de nutrición disponibles en el Perú y encontraron una calidad media de 3,4 sobre 5; la mejor puntuada fue Foodvisor, con 3,9. Luego, en un estudio cuasiexperimental sin grupo control, 40 adultos de El Agustino, en Lima, usaron Foodvisor durante diez semanas en su versión gratuita o de pago. La mediana del puntaje de hábitos alimentarios subió de 3,0 a 6,0 con la versión gratuita y de 4,0 a 6,5 con la de pago ($p$ $<$ 0,01). El estudio no tuvo grupo control ni midió el peso. Con todo, indica que en el Perú una aplicación de uso autónomo puede mejorar los hábitos, aunque las disponibles hoy son de calidad apenas moderada.
+
+\textbf{Ponte-Isminio et al. (2025)} desarrollaron en Lima una aplicación web que genera planes de comidas y rutinas de ejercicio. Calcula la tasa metabólica con la ecuación de Mifflin, aplica un déficit del 20\,\% y recomienda comidas con modelos de bosques aleatorios entrenados con datos de la ENDES 2022 y de Kaggle; el modelo de desayunos alcanzó una exactitud del 92,38\,\%. La validación se hizo con una encuesta de satisfacción a 33 pacientes. Aunque su hipótesis era reducir el IMC, no lo midieron. Su arquitectura y su cálculo de requerimientos se parecen a los de la plataforma; lo que le falta, medir el peso, es lo que esta tesis agrega.
+
+\textbf{Cornejo et al. (2021)} desarrollaron NutriCAM, una aplicación que asigna un plan calórico, monitorea el consumo y reconoce platos peruanos por imagen con una red neuronal ResNet-50, usando las tablas de composición del INS. Con 3\,600 imágenes de 36 platos alcanzó una exactitud del 88,8\,\%; el 94,2\,\% de 69 encuestados la recomendaría, y siete de los diez usuarios que la probaron durante tres semanas mantuvieron o mejoraron su IMC. La muestra fue muy pequeña y el peso, autorreportado. La plataforma también trabaja con platos peruanos y con las tablas del INS.
+
+\textbf{Ruelas Yanes et al. (2026)} evaluaron en Hermosillo, México, con un ensayo aleatorizado frente a una lista de espera, el programa DPP-web en 62 adultos (81\,\% mujeres; IMC medio de 33,4). El programa era completamente en línea: 18 sesiones en video, consejería nutricional por mensajería y menús de 1\,200 a 1\,800 kcal. El grupo de intervención perdió 3,65 kg a los tres meses (IC95\,\%: $-$5,41 a $-$1,89) y 5,50 kg a los seis ($-$7,58 a $-$3,41), con reducciones de 5,30 cm de cintura y 2,25 puntos de grasa corporal a los seis meses; el 35\,\% perdió al menos el 5\,\% de su peso. La retención fue del 60\,\% y no se registró la adherencia. Es un ensayo en población hispanohablante que redujo los mismos tres indicadores que mide esta tesis.
+
+\textbf{Veramendi Veramendi (2023)} desarrolló, como tesis de título profesional, una aplicación móvil en Flutter para Lima Metropolitana que calcula el gasto energético total, permite el autorregistro y envía recordatorios. La construyó con Scrum en cuatro sprints de dos semanas. Con un diseño no experimental, transversal y correlacional en 24 adultos, halló una correlación de 0,782 ($p$ $<$ 0,001) entre la aplicación y la dieta saludable y de 0,450 ($p$ = 0,027) con los hábitos alimenticios. No tuvo pretest ni grupo control, y la muestra fue pequeña. Comparte con esta tesis el ámbito y la metodología ágil. Lo que no tuvo, medir el peso y comparar antes y después, es lo que esta investigación incorpora.
+
+\textbf{Mar Porras y Valdivia Huarac (2024)} desarrollaron, también como tesis de título profesional, una aplicación móvil de estilo de vida saludable en Flutter y MySQL con la metodología Mobile-D, y la evaluaron con un diseño pre-experimental en 26 adultos de 20 a 50 años de un asentamiento humano de San Juan de Lurigancho. El puntaje de adherencia a la dieta subió de 6,23 a 13,88 ($t$ = $-$19,53; $p$ $<$ 0,001) y el de resultados de salud autorreportados, de 5,23 a 12,96. El estudio no midió el peso y su cuestionario no reporta confiabilidad. Esta tesis usa el mismo diseño de un solo grupo con pre-test y post-test en adultos de Lima, pero mide el exceso de peso con instrumentos antropométricos.
+
+\subsection*{Brecha identificada}
+
+Los antecedentes muestran que las intervenciones digitales reducen el peso, aunque en magnitudes modestas, y que la cintura y la grasa corporal se reportan poco. Los recomendadores nutricionales rara vez se evalúan con usuarios y no consideran el costo ni la ubicación; los modelos de optimización que usan precios reales generan planes estáticos para poblaciones, no para personas; y en el Perú las soluciones desarrolladas no miden el exceso de peso o se probaron con muestras muy pequeñas. Ninguno de los 33 estudios integra a la vez la orientación alimentaria, la adopción de hábitos, el precio de los alimentos y la ubicación del usuario. Esa integración, evaluada con indicadores antropométricos medidos de forma presencial, es la brecha que aborda esta investigación.
+
+% =====================================================================
+\section{MARCO TEÓRICO}
+% =====================================================================
+
+Primero se resume lo necesario para entender el exceso de peso y luego las técnicas con las que se construye la solución.
+
+\subsection{Exceso de peso y su medición}
+
+La Organización Mundial de la Salud define el sobrepeso y la obesidad como una acumulación anormal o excesiva de grasa que puede ser perjudicial para la salud (WHO, 2025). En adultos, el indicador más usado es el índice de masa corporal (IMC), que divide el peso en kilogramos entre el cuadrado de la talla en metros. Hay sobrepeso cuando el IMC está entre 25,0 y 29,9 kg/m\textsuperscript{2} y obesidad cuando es igual o mayor a 30 (WHO, 2000). Como la talla de un adulto no cambia durante una intervención, la variación del IMC refleja la del peso. Su limitación es que no distingue la grasa del músculo ni dice dónde se acumula la grasa, por lo que se complementa con otros dos indicadores.
+
+La circunferencia de cintura mide la adiposidad abdominal, la grasa asociada con mayor riesgo de diabetes tipo 2 y enfermedad cardiovascular incluso en personas con el mismo IMC. Se mide en el punto medio entre la última costilla y la cresta ilíaca; el riesgo aumenta desde 94 cm en hombres y 80 cm en mujeres, y aumenta sustancialmente desde 102 y 88 cm (WHO, 2011a; MINSA, 2012). El porcentaje de grasa corporal indica qué parte del peso corresponde a masa grasa y permite saber si la pérdida proviene de la grasa o del músculo. Se estima por bioimpedancia, un método rápido y no invasivo que mide la oposición de los tejidos a una corriente eléctrica de baja intensidad, pero que depende del equipo y de la hidratación, por lo que la medición debe estandarizarse (Kyle et al., 2004).
+
+El peso cambia cuando la energía ingerida difiere de la gastada durante un tiempo prolongado. Esta relación no es lineal: al bajar de peso, el gasto energético disminuye, de modo que el plan debe recalcularse a medida que cambia el peso (Hall et al., 2011). La calidad de la dieta también influye en cuánto se come: con dietas de productos ultraprocesados, las personas consumen unas 500 kcal diarias más que con alimentos sin procesar (Hall et al., 2019). No se necesitan cambios extremos para obtener beneficios: una pérdida sostenida de entre el 3\,\% y el 5\,\% del peso mejora la glucosa, los lípidos y la presión arterial, y las guías recomiendan un déficit de 500 a 750 kcal diarias como base del tratamiento dietario (Jensen et al., 2014).
+
+\subsection{Personalización del plan alimentario según precio y ubicación}
+
+\paragraph{Requerimientos de energía y nutrientes} El gasto energético diario se estima en dos pasos. Primero, la tasa metabólica en reposo (TMR) se calcula con la ecuación de Mifflin et al. (1990), a partir del peso ($P$, en kg), la talla ($T$, en cm) y la edad ($E$, en años):
+
+\begin{equation}
+\text{TMR} =
+\begin{cases}
+10P + 6{,}25T - 5E + 5 & \text{hombres}\\
+10P + 6{,}25T - 5E - 161 & \text{mujeres}
+\end{cases}
+\end{equation}
+
+Después, la TMR se multiplica por un nivel de actividad física (NAF) que refleja el gasto de la vida diaria (FAO et al., 2004). La meta energética aplica un déficit moderado sin bajar de un mínimo de ingesta que asegure la cobertura de nutrientes (Jensen et al., 2014), y la energía se reparte entre proteínas, grasas y carbohidratos dentro de los rangos aceptables del Institute of Medicine (2005). Para el contexto peruano, las Guías alimentarias para la población peruana recomiendan priorizar los alimentos naturales y mínimamente procesados y consumir a diario verduras, frutas y menestras (MINSA, 2019), y las Tablas peruanas de composición de alimentos permiten calcular el aporte de los insumos que se venden en los mercados de Lima (INS, 2017).
+
+\paragraph{Recomendación y planificación de menús} Un sistema de recomendación sugiere ítems relevantes a un usuario a partir de sus preferencias y su contexto (Ricci et al., 2022). En alimentación, el recomendador debe equilibrar el gusto y la salud del usuario y respetar restricciones como el presupuesto y la disponibilidad de ingredientes (Trattner y Elsweiler, 2017). La planificación de menús con restricciones nutricionales y de costo se remonta al ``problema de la dieta'' de Stigler (1945): encontrar la combinación de alimentos de menor costo que cubra los requerimientos de nutrientes. En su forma básica es un problema de programación lineal:
+
+\begin{equation}
+\min \sum_{j=1}^{n} c_j x_j \quad \text{sujeto a} \quad L_i \leq \sum_{j=1}^{n} a_{ij} x_j \leq U_i, \;\; i=1,\dots,m; \qquad 0 \leq x_j \leq u_j
+\end{equation}
+
+\noindent donde $x_j$ es la cantidad del alimento $j$, $c_j$ su precio, $a_{ij}$ su contenido del nutriente $i$, $L_i$ y $U_i$ los límites de ese nutriente y $u_j$ un tope de cantidad. Como la formulación original produce dietas baratas pero monótonas, las aplicaciones actuales añaden restricciones de variedad y aceptabilidad o trabajan con preparaciones en lugar de alimentos aislados (Germino et al., 2023). La plataforma sigue este enfoque: elige, mediante programación lineal entera, las preparaciones peruanas de cada comida que cumplen la meta energética, los macronutrientes y el presupuesto del usuario al menor costo.
+
+\paragraph{Precios de los alimentos, extracción web y ubicación} El SISAP del MIDAGRI publica en su portal (\url{http://sistemas.midagri.gob.pe/sisap/portal2/}) el abastecimiento y los precios de los principales alimentos (MIDAGRI, s.~f.). Para Lima Metropolitana ofrece precios promedio diarios en los mercados mayoristas de Santa Anita, Gran Mercado Mayorista de Lima (verduras), Mercado Mayorista N.º 2 de Frutas y el de aves vivas, junto con el volumen que ingresa por procedencia; además, publica precios mayoristas y minoristas por ciudad para 28 ámbitos del país, con un histórico mayorista desde 2008. Estos datos se presentan para la consulta humana, por lo que usarlos en una aplicación requiere extraerlos y estructurarlos. La extracción web es la recolección automatizada de datos de páginas web mediante programas que solicitan las páginas e interpretan su estructura (Mitchell, 2018). En la plataforma forma parte de un proceso de extracción, transformación y carga: los precios se obtienen cada día, se normalizan y se vinculan con los alimentos de las Tablas peruanas. Como un mismo producto tiene precios distintos en cada mercado, la plataforma combina el costo de la lista de compras con la distancia al hogar para sugerir el mercado más conveniente.
+
+\subsection{Adopción de hábitos saludables}
+
+Recibir un plan adecuado no garantiza seguirlo. El modelo COM-B propone que toda conducta resulta de la interacción entre la capacidad, la oportunidad y la motivación de la persona, y sobre él se construye la rueda del cambio de conducta, que vincula cada componente con funciones de intervención (Michie et al., 2011). En la plataforma, el plan concreto y las recetas aumentan la capacidad; el presupuesto y la lista de compras amplían la oportunidad, y las metas, la retroalimentación y los recordatorios actúan sobre la motivación. Para describir con precisión el contenido de la intervención se usa la taxonomía de 93 técnicas de cambio de conducta de Michie et al. (2013); entre ellas, el autorregistro de la alimentación y del peso es la de mayor respaldo en el control del peso (Burke et al., 2011).
+
+Un hábito es una conducta que se activa de forma automática ante una señal del contexto, como resultado de repetirla. Lally et al. (2010) encontraron que la automaticidad crece con las repeticiones hasta estabilizarse, con una mediana de 66 días para alcanzar el 95\,\% de su máximo, y que omitir una repetición aislada no afecta el proceso. La automaticidad se mide con el SRBAI, un índice de cuatro ítems (Gardner et al., 2012). Formular planes del tipo ``si se presenta la situación X, entonces haré Y'' aumenta la probabilidad de actuar conforme a la intención (Gollwitzer, 1999); la plataforma aplica este principio al pedir al usuario que asocie cada comida con un momento de su rutina.
+
+El principal obstáculo de las intervenciones digitales es que una parte importante de los usuarios deja de usarlas al poco tiempo, fenómeno conocido como la ley del abandono (Eysenbach, 2005). El compromiso con una intervención digital combina el grado de uso y la experiencia subjetiva del usuario (Perski et al., 2017). Para sostenerlo, el diseño debe facilitar la acción y enviar los recordatorios en el momento oportuno (Fogg, 2009), puede usar elementos de juego como rachas y logros (Deterding et al., 2011) y puede ajustar el apoyo según el estado de la persona mediante reglas de decisión, como hacen las intervenciones adaptativas en el momento justo (Nahum-Shani et al., 2018). La recalibración semanal del plan y los mensajes de reenganche de la plataforma siguen esta lógica.
+
+\subsection{Desarrollo y calidad del software: Scrum Solo}
+
+Scrum es un marco de trabajo ágil que organiza el desarrollo en sprints de duración fija, con un \textit{Product Backlog} que reúne lo que el producto necesita y un incremento utilizable al final de cada sprint (Schwaber y Sutherland, 2020). Sin embargo, supone un equipo con roles y eventos colectivos que pierden sentido cuando el software lo desarrolla una sola persona. Scrum Solo adapta Scrum al desarrollo individual, como el de un proyecto académico supervisado por un orientador (Pagotto et al., 2016). Conserva los \textit{backlogs}, los sprints cortos y las entregas incrementales, y se organiza en cuatro actividades: requisitos, en la que se define el alcance y el \textit{Product Backlog}; sprint, en la que cada semana se implementa un conjunto de historias y el orientador valida el resultado; implantación, en la que un grupo de validación prueba el software; y gestión, que controla el alcance, el cronograma y los riesgos a lo largo del proyecto. Los requisitos se expresan como historias de usuario (Cohn, 2004).
+
+La calidad del producto se evalúa con el modelo de la norma ISO/IEC 25010, que incluye características como la adecuación funcional, la eficiencia, la usabilidad, la fiabilidad y la seguridad (ISO, 2023). La usabilidad percibida se mide con la escala SUS, un cuestionario de diez ítems con puntuación de 0 a 100 (Brooke, 1996), cuyo valor de 68 se toma como promedio de referencia (Sauro y Lewis, 2016).
+
+% =====================================================================
+\section{HIPÓTESIS DE LA INVESTIGACIÓN}
+% =====================================================================
+
+\subsection{Hipótesis}
+
+\paragraph{Hipótesis general} La plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables reduce significativamente el exceso de peso en adultos de Lima Metropolitana, 2026.
+
+\paragraph{Hipótesis específicas}
+
+\begin{enumerate}[label=HE\arabic*.,leftmargin=1.4cm,itemsep=4pt]
+  \item La plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables reduce significativamente el índice de masa corporal en adultos con exceso de peso de Lima Metropolitana, 2026.
+  \item La plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables reduce significativamente la circunferencia de cintura en adultos con exceso de peso de Lima Metropolitana, 2026.
+  \item La plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables reduce significativamente el porcentaje de grasa corporal en adultos con exceso de peso de Lima Metropolitana, 2026.
+\end{enumerate}
+
+Cada hipótesis específica se contrasta comparando el indicador correspondiente antes y después de la intervención, con la prueba t de Student para muestras relacionadas o la de rangos con signo de Wilcoxon, como se detalla en la sección~\ref{sec:tecnicas}.
+
+\subsection{Definición conceptual de las variables}
+
+\paragraph{Variable independiente (X): plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables} Es el factor que se manipula. Se define como un artefacto de software, accesible desde el teléfono móvil, que genera planes de alimentación ajustados al perfil, al presupuesto y a la ubicación del usuario, y que aplica técnicas de cambio de conducta para que las conductas del plan se mantengan hasta volverse hábitos (Michie et al., 2013; Trattner y Elsweiler, 2017; Lally et al., 2010). Se caracteriza con tres dimensiones que verifican que la intervención se entregó como fue diseñada: X1, personalización del plan alimentario; X2, adopción de hábitos saludables, y X3, calidad del software.
+
+\paragraph{Variable dependiente (Y): exceso de peso} Es el resultado que se busca modificar. Se define como la acumulación anormal o excesiva de grasa que puede ser perjudicial para la salud y que en adultos comprende el sobrepeso (IMC de 25,0 a 29,9 kg/m\textsuperscript{2}) y la obesidad (IMC $\geq$ 30 kg/m\textsuperscript{2}) (WHO, 2000, 2025). Se mide con tres dimensiones, cada una con un indicador: masa corporal (IMC), adiposidad abdominal (circunferencia de cintura) y composición corporal (porcentaje de grasa corporal).
+
+La Tabla~\ref{tab:operacionalizacion} resume las dimensiones, los indicadores y los instrumentos de cada variable.
+
+\begingroup
+\estilotabla
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.3cm}
+                  |>{\raggedright\arraybackslash}p{2.8cm}
+                  |>{\raggedright\arraybackslash}p{5.4cm}
+                  |>{\raggedright\arraybackslash}p{3.2cm}|}
+\caption{Operacionalización de las variables.}
+\label{tab:operacionalizacion}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Variable} & \textbf{Dimensión} & \textbf{Indicador (unidad)} & \textbf{Instrumento}\\
+\hline
+\endfirsthead
+\caption[]{Operacionalización de las variables (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Variable} & \textbf{Dimensión} & \textbf{Indicador (unidad)} & \textbf{Instrumento}\\
+\hline
+\endhead
+\textbf{VI (X).} Plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables & X1. Personalización del plan alimentario &
+X1.1 Planes que cumplen la meta energética $\pm$10\,\% y los rangos de macronutrientes (\%).\newline
+X1.2 Planes que respetan el presupuesto diario del usuario (\%).\newline
+X1.3 Costo diario medio del plan de alimentación (S/). & Registro del sistema\\ \cline{2-4}
+ & X2. Adopción de hábitos saludables &
+X2.1 Comidas planificadas registradas como cumplidas (\%).\newline
+X2.2 Usuarios activos en la semana 12 (\%).\newline
+X2.3 Automaticidad de la conducta alimentaria objetivo (1--7).\newline
+X2.4 Puntaje de hábitos alimentarios (0--100). & Registro del sistema; SRBAI; cuestionario de hábitos alimentarios\\ \cline{2-4}
+ & X3. Calidad del software &
+X3.1 Casos de prueba funcionales aprobados (\%).\newline
+X3.2 Usabilidad percibida (SUS, 0--100). & Plan de pruebas; cuestionario SUS\\ \hline
+\textbf{VD (Y).} Exceso de peso & D1. Masa corporal &
+Y1. Índice de masa corporal (kg/m\textsuperscript{2}). & Ficha antropométrica (balanza y tallímetro)\\ \cline{2-4}
+ & D2. Adiposidad abdominal &
+Y2. Circunferencia de cintura (cm). & Ficha antropométrica (cinta métrica)\\ \cline{2-4}
+ & D3. Composición corporal &
+Y3. Porcentaje de grasa corporal (\%). & Ficha antropométrica (analizador de bioimpedancia)\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{Cada indicador de la VD se mide en el pre-test y el post-test y se contrasta con una hipótesis específica. Los indicadores de la VI describen la intervención efectivamente entregada.}{Elaboración propia.}
+
+\subsection{Objeto del estudio}
+
+La unidad de análisis es el adulto de 18 a 59 años con exceso de peso (IMC entre 25,0 y 39,9 kg/m\textsuperscript{2}) que reside en Lima Metropolitana y usa la plataforma durante doce semanas. En cada participante se observa el cambio de su IMC, su circunferencia de cintura y su porcentaje de grasa corporal entre el inicio y el final de la intervención. El objeto de estudio es el efecto de la plataforma sobre el exceso de peso de ese grupo.
+
+% =====================================================================
+\section{MARCO METODOLÓGICO}
+% =====================================================================
+
+\subsection{Tipo de investigación}
+
+La investigación es aplicada, porque usa conocimientos de la nutrición, la ciencia del cambio de conducta y la ingeniería de software para resolver un problema concreto. Su enfoque es cuantitativo, ya que mide las variables con instrumentos estandarizados y contrasta las hipótesis con pruebas estadísticas, y su nivel es explicativo, porque busca determinar el efecto de la plataforma sobre el exceso de peso (Hernández-Sampieri y Mendoza, 2018). El diseño es pre-experimental, con pre-test y post-test en un solo grupo:
+
+\begin{center}
+\setstretch{1.0}
+\begin{tabular}{cccc}
+G: & O\textsubscript{1} & X & O\textsubscript{2}\\
+\end{tabular}
+\end{center}
+
+\noindent donde G es el grupo de adultos con exceso de peso; O\textsubscript{1}, la medición inicial del IMC, la circunferencia de cintura y el porcentaje de grasa corporal; X, el uso de la plataforma durante doce semanas, y O\textsubscript{2}, la medición final con los mismos instrumentos. Doce semanas es el plazo en que suelen reportarse los primeros resultados de las intervenciones digitales para bajar de peso (Antoun et al., 2022) y supera la mediana de 66 días que toma una conducta en volverse automática (Lally et al., 2010). La ausencia de un grupo control limita la atribución causal, porque los cambios podrían deberse en parte a otros factores, como eventos externos o el efecto de la primera medición. \pendiente{confirmar con el asesor la duración de doce semanas y evaluar si el reclutamiento permite un grupo control en lista de espera.}
+
+\subsection{Método de investigación}
+
+La investigación se llevará a cabo en cinco etapas:
+
+\begin{enumerate}[leftmargin=1.2cm,itemsep=4pt]
+  \item \textbf{Análisis y diseño.} Revisión de los antecedentes, definición de los requisitos funcionales y no funcionales de la plataforma, del \textit{Product Backlog} con veinte historias de usuario y de la arquitectura, y análisis de los datos de precios del SISAP.
+  \item \textbf{Desarrollo de la plataforma con Scrum Solo.} Once sprints de una semana, cada uno validado por el asesor como orientador: registro y cribado; perfil y cálculo de la meta energética; extracción programada de precios del SISAP y su vínculo con las Tablas peruanas de composición; catálogo de preparaciones con su costo; motor de optimización del plan semanal; lista de compras por mercado y sustituciones; planificación ``si--entonces'' y autorregistro; recordatorios, rachas y logros; recalibración semanal y alertas; y exportación de datos e instalación como aplicación web progresiva. Al cierre, la plataforma se verifica con un plan de casos de prueba y con perfiles sintéticos, y se implanta durante una semana con un grupo de validación formado por un nutricionista colaborador y cinco usuarios piloto.
+  \item \textbf{Validación de los instrumentos.} Juicio de expertos de los cuestionarios, prueba piloto y estimación del error técnico de medida del evaluador.
+  \item \textbf{Intervención y medición.} Inscripción, cribado y pre-test; uso de la plataforma durante doce semanas, con registro automático de los datos de uso; y post-test con los mismos equipos, horario y evaluador.
+  \item \textbf{Análisis y conclusiones.} Contraste de las hipótesis específicas, que responden a los tres objetivos específicos, y del conjunto de ellas, que responde al objetivo general.
+\end{enumerate}
+
+\subsection{Población y muestra}
+
+La población está conformada por los adultos de 18 a 59 años con exceso de peso residentes en Lima Metropolitana en 2026. \pendiente{estimar su tamaño con las proyecciones de población del INEI y la prevalencia de exceso de peso de la ENDES 2025 para Lima Metropolitana.} Por su tamaño, se considera infinita para el cálculo de la muestra.
+
+La muestra se calculó para una prueba t de Student para muestras relacionadas, con un tamaño del efecto medio ($d_z$ = 0,5) según los criterios de Cohen (1988), un nivel de significancia de 0,05 bilateral y una potencia de 0,80, procedimiento equivalente al del programa G*Power (Faul et al., 2007). El resultado es de 34 participantes; con una pérdida esperada del 20\,\%, coherente con el abandono reportado en las intervenciones dietarias digitales (Wang et al., 2024), se reclutarán 43. El muestreo es no probabilístico por conveniencia: se convoca a voluntarios por redes sociales y en la comunidad universitaria y se incorporan quienes cumplen los criterios de la Tabla~\ref{tab:criterios_muestra} y firman el consentimiento informado.
+
+\begingroup
+\estilotabla
+\begin{longtable}{|>{\raggedright\arraybackslash}p{6.85cm}|>{\raggedright\arraybackslash}p{6.85cm}|}
+\caption{Criterios de selección de los participantes.}
+\label{tab:criterios_muestra}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Criterios de inclusión} & \textbf{Criterios de exclusión}\\
+\hline
+\endfirsthead
+\hline
+\rowcolor{encabezado}
+\textbf{Criterios de inclusión} & \textbf{Criterios de exclusión}\\
+\hline
+\endhead
+\begin{itemize}[leftmargin=0.4cm,itemsep=1pt,topsep=1pt]
+  \item Edad de 18 a 59 años.
+  \item IMC entre 25,0 y 39,9 kg/m\textsuperscript{2}, medido en la evaluación inicial.
+  \item Residencia en Lima Metropolitana.
+  \item Teléfono inteligente con acceso a internet.
+  \item Disposición para usar la plataforma durante doce semanas y asistir a las dos mediciones presenciales.
+  \item Consentimiento informado firmado.
+\end{itemize}
+&
+\begin{itemize}[leftmargin=0.4cm,itemsep=1pt,topsep=1pt]
+  \item Embarazo o lactancia.
+  \item Enfermedad que requiera dieta terapéutica o tratamiento farmacológico o quirúrgico para bajar de peso.
+  \item Marcapasos u otro dispositivo electrónico implantado, que contraindica la bioimpedancia (Kyle et al., 2004).
+  \item Riesgo de trastorno de la conducta alimentaria según el cuestionario SCOFF, con dos o más respuestas positivas (Morgan et al., 1999).
+  \item Participación simultánea en otro programa de pérdida de peso.
+\end{itemize}
+\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{Las personas excluidas por el SCOFF o por una condición clínica reciben la recomendación de consultar con un profesional de la salud.}{Elaboración propia.}
+
+Las fuentes de datos son de dos tipos. Las \textbf{primarias} se generan en el estudio: las mediciones antropométricas, los cuestionarios y los registros de uso de la plataforma. Las \textbf{secundarias} provienen de fuentes publicadas: los precios del SISAP, que alimentan los planes; las Tablas peruanas de composición de alimentos (INS, 2017), que dan el aporte nutricional de cada insumo; y las estadísticas del INEI y del INS que describen el problema.
+
+\subsection{Técnicas e instrumentos para recolección y análisis de datos}
+\label{sec:tecnicas}
+
+Se emplean tres técnicas de recolección: la medición antropométrica presencial en el pre-test y el post-test, para los indicadores de la variable dependiente; la encuesta, para los hábitos alimentarios, la automaticidad y la usabilidad; y el análisis de los registros que la plataforma almacena de forma automática, para los indicadores de la variable independiente. La Tabla~\ref{tab:instrumentos} presenta los instrumentos.
+
+\begingroup
+\estilotabla
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.3cm}
+                  |>{\raggedright\arraybackslash}p{5.7cm}
+                  |>{\raggedright\arraybackslash}p{2.0cm}
+                  |>{\raggedright\arraybackslash}p{2.7cm}|}
+\caption{Instrumentos de recolección de datos.}
+\label{tab:instrumentos}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Instrumento} & \textbf{Descripción} & \textbf{Momento} & \textbf{Indicadores}\\
+\hline
+\endfirsthead
+\caption[]{Instrumentos de recolección de datos (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Instrumento} & \textbf{Descripción} & \textbf{Momento} & \textbf{Indicadores}\\
+\hline
+\endhead
+Ficha antropométrica & Peso, talla, circunferencia de cintura y porcentaje de grasa corporal, medidos con un protocolo estandarizado (WHO, 2011a; Kyle et al., 2004). & Pre-test y post-test & VD: Y1, Y2 e Y3\\ \hline
+Cuestionario de hábitos alimentarios & Elaboración propia a partir de las Guías alimentarias para la población peruana (MINSA, 2019); 16 ítems con escala de frecuencia de 1 a 5. & Pre-test y post-test & VI: X2.4\\ \hline
+SRBAI & Cuatro ítems con escala de 1 a 7 aplicados a la conducta alimentaria objetivo (Gardner et al., 2012). & Pre-test y post-test & VI: X2.3\\ \hline
+Registro del sistema & Datos de uso almacenados por la plataforma. & Continuo & VI: X1.1 a X2.2\\ \hline
+Plan de pruebas & Casos de prueba funcionales ejecutados antes de la intervención. & Antes de la intervención & VI: X3.1\\ \hline
+Cuestionario SUS & Diez ítems con escala de 1 a 5 (Brooke, 1996). & Post-test & VI: X3.2\\ \hline
+SCOFF & Cuestionario de cribado de trastornos de la conducta alimentaria (Morgan et al., 1999). & Inscripción & Criterio de exclusión\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{\pendiente{definir con el asesor la conducta objetivo del SRBAI y precisar la marca y el modelo de los equipos de medición.}}{Elaboración propia.}
+
+\paragraph{Validez y confiabilidad} Las mediciones antropométricas se hacen con equipos calibrados y un protocolo estandarizado: la cintura se mide dos veces y se promedia, y el porcentaje de grasa se toma con el mismo analizador en las mismas condiciones de ayuno, hidratación y horario (WHO, 2011a; Kyle et al., 2004). El cuestionario de hábitos y la versión en español del SRBAI se someten a juicio de cinco expertos, se conservan los ítems con un coeficiente V de Aiken igual o mayor a 0,80 (Aiken, 1985; Escurra, 1988), y su consistencia interna se estima con el alfa de Cronbach en una prueba piloto con 15 a 20 personas, con un valor aceptable desde 0,70 (Cronbach, 1951).
+
+\paragraph{Análisis de datos} Primero se describe cada indicador en el pre-test y el post-test con la media, la desviación estándar, la mediana y el rango intercuartílico, y con frecuencias para las categorías del IMC y del riesgo según la cintura. Luego, para cada hipótesis específica, se calcula la diferencia entre el post-test y el pre-test del indicador y se evalúa su normalidad con la prueba de Shapiro-Wilk, adecuada para muestras menores de 50 (Shapiro y Wilk, 1965). Si las diferencias son normales se aplica la t de Student para muestras relacionadas; si no, la prueba de Wilcoxon. El nivel de significancia es de 0,05, con contraste unilateral porque las hipótesis anticipan una reducción, y se reporta el tamaño del efecto (Cohen, 1988). Como análisis complementario se calcula el porcentaje de participantes que redujo al menos el 3\,\% y el 5\,\% de su peso, umbrales de beneficio clínico (Jensen et al., 2014), y la correlación de Spearman entre la adherencia y la reducción del IMC. Los cálculos se realizan en Python (pandas y SciPy) y se verifican en Jamovi o IBM SPSS.
+
+% =====================================================================
+\section{BIBLIOGRAFÍA}
+% =====================================================================
+
+\begin{referenciasapa}
+Ahmadyar, K., Szypula, J., Bogosian, A., y Tapper, K. (2025). Effects of information length and implementation intentions on adherence to weight management strategies: Experimental study. \textit{JMIR mHealth and uHealth, 13}, e65260. \url{https://doi.org/10.2196/65260}
+
+Aiken, L. R. (1985). Three coefficients for analyzing the reliability and validity of ratings. \textit{Educational and Psychological Measurement, 45}(1), 131--142. \url{https://doi.org/10.1177/0013164485451012}
+
+Amiri, M., Sarani Rad, F., y Li, J. (2024). Delighting palates with AI: Reinforcement learning's triumph in crafting personalized meal plans with high user acceptance. \textit{Nutrients, 16}(3), 346. \url{https://doi.org/10.3390/nu16030346}
+
+Antoun, J., Itani, H., Alarab, N., y Elsehmawy, A. (2022). The effectiveness of combining nonmobile interventions with the use of smartphone apps with various features for weight loss: Systematic review and meta-analysis. \textit{JMIR mHealth and uHealth, 10}(4), e35479. \url{https://doi.org/10.2196/35479}
+
+Arumäe, K., Ilves, N., Lotman, E.-M., Viskus, T., Esko, T., Palta, P., Tillmann, T., y Vainik, U. (2026). Meta-analysis of smartphone applications targeting eating behaviour for weight loss. \textit{Scientific Reports, 16}, 25645. \url{https://doi.org/10.1038/s41598-026-56407-7}
+
+Atalaya Benites, P. E., y Mamani-Urrutia, V. (2026). Calidad y efectividad de aplicaciones móviles de nutrición en la promoción de hábitos alimentarios saludables: un estudio en Perú. \textit{Nutrición Clínica y Dietética Hospitalaria, 46}(1), 375–384. \url{https://doi.org/10.12873/461vmamani}
+
+Baungaard, C., Aceves-Martins, M., Horgan, G., Little, D., Hillier, J., y de Roos, B. (2026). Application of acceptability in dietary optimisation models: A systematic review. \textit{Public Health Nutrition, 29}, e147, 1–21. \url{https://doi.org/10.1017/S1368980026102717}
+
+Berry, M. P., Chwyl, C., Metzler, A. L., Sun, J. H., Dart, H., y Forman, E. M. (2023). Associations between behaviour change technique clusters and weight loss outcomes of automated digital interventions: A systematic review and meta-regression. \textit{Health Psychology Review, 17}(4), 521–549. \url{https://doi.org/10.1080/17437199.2022.2125038}
+
+Brooke, J. (1996). SUS: A ``quick and dirty'' usability scale. En P. W. Jordan, B. Thomas, B. A. Weerdmeester y I. L. McClelland (Eds.), \textit{Usability evaluation in industry} (pp. 189--194). Taylor \& Francis.
+
+Burke, L. E., Wang, J., y Sevick, M. A. (2011). Self-monitoring in weight loss: A systematic review of the literature. \textit{Journal of the American Dietetic Association, 111}(1), 92--102. \url{https://doi.org/10.1016/j.jada.2010.10.008}
+
+Chew, H. S. J., Koh, W. L., Ng, J. S. H. Y., y Tan, K. K. (2022). Sustainability of weight loss through smartphone apps: Systematic review and meta-analysis on anthropometric, metabolic, and dietary outcomes. \textit{Journal of Medical Internet Research, 24}(9), e40141. \url{https://doi.org/10.2196/40141}
+
+Cohen, D. A., Estrada, E., Montes, M., Voorhees, A., Inzhakova, G., Rios, C., Hsieh, T., Tayag, J., Castillo, A., y Hashmi, S. (2023). Food prescription pilots: Feasibility, acceptability and affordability of improving diet through menu planning and grocery delivery. \textit{Journal of Human Nutrition and Dietetics, 36}(4), 1556–1563. \url{https://doi.org/10.1111/jhn.13142}
+
+Cohen, J. (1988). \textit{Statistical power analysis for the behavioral sciences} (2.\textsuperscript{a} ed.). Lawrence Erlbaum Associates.
+
+Cohn, M. (2004). \textit{User stories applied: For agile software development}. Addison-Wesley.
+
+Cornejo, L., Urbano, R., y Ugarte, W. (2021). Mobile application for controlling a healthy diet in Peru using image recognition. En \textit{Proceedings of the 30th Conference of Open Innovations Association FRUCT} (pp. 32–41). IEEE. \url{https://doi.org/10.23919/FRUCT53335.2021.9599959}
+
+Cronbach, L. J. (1951). Coefficient alpha and the internal structure of tests. \textit{Psychometrika, 16}(3), 297--334. \url{https://doi.org/10.1007/BF02310555}
+
+de Jong, J. C. B. C., Hoevenaars, F. P. M., Peters, L. G. P., Berendsen, C. M. M., Pasman, W. J., Caspers, M. P. M., Dulos, R., y Wopereis, S. (2026). A real-life digital intervention for personalized nutrition in adults with overweight or obesity: Remote randomized controlled trial. \textit{Journal of Medical Internet Research, 28}, e73367. \url{https://doi.org/10.2196/73367}
+
+De Santis, K. K., Stiens, L., Christianson, L., y Forberger, S. (2025). Recommender systems for obesity prevention: Scoping review of reviews. \textit{SAGE Open Medicine, 13}, 1–12. \url{https://doi.org/10.1177/20503121251348374}
+
+Deterding, S., Dixon, D., Khaled, R., y Nacke, L. (2011). From game design elements to gamefulness: Defining ``gamification''. En \textit{Proceedings of the 15th International Academic MindTrek Conference} (pp. 9--15). ACM. \url{https://doi.org/10.1145/2181037.2181040}
+
+Donkor, L., Essien, E., y Afrifah, N. S. (2023). A systematic review of linear programming techniques as applied to diet optimisation and opportunities for improvement. \textit{Journal of Optimization, 2023}, 1271115. \url{https://doi.org/10.1155/2023/1271115}
+
+Doody, P., Wren, G. M., Mounsey, S., Haasova, S., Stewart, C., Haffner, S. J. P., Jebb, S. A., y Aveyard, P. (2026). The effectiveness and safety of a mobile application-based self-regulation intervention to support weight loss among adults living with obesity: A large-scale pragmatic randomised controlled trial. \textit{BMC Medicine, 24}, 6. \url{https://doi.org/10.1186/s12916-025-04519-8}
+
+Escurra, L. M. (1988). Cuantificación de la validez de contenido por criterio de jueces. \textit{Revista de Psicología, 6}(1--2), 103--111.
+
+Eysenbach, G. (2005). The law of attrition. \textit{Journal of Medical Internet Research, 7}(1), e11. \url{https://doi.org/10.2196/jmir.7.1.e11}
+
+Faul, F., Erdfelder, E., Lang, A.-G., y Buchner, A. (2007). G*Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences. \textit{Behavior Research Methods, 39}(2), 175--191. \url{https://doi.org/10.3758/BF03193146}
+
+Fogg, B. J. (2009). A behavior model for persuasive design. En \textit{Proceedings of the 4th International Conference on Persuasive Technology} (artículo 40). ACM. \url{https://doi.org/10.1145/1541948.1541999}
+
+Food and Agriculture Organization of the United Nations, International Fund for Agricultural Development, Organización Panamericana de la Salud, World Food Programme y United Nations Children's Fund. (2025). \textit{América Latina y el Caribe -- Panorama regional de la seguridad alimentaria y la nutrición 2024}. FAO. \pendiente{verificar el título exacto, el DOI y la cifra de personas que no pueden costear una dieta saludable en el Perú.}
+
+Food and Agriculture Organization of the United Nations, World Health Organization y United Nations University. (2004). \textit{Human energy requirements: Report of a Joint FAO/WHO/UNU Expert Consultation} (FAO Food and Nutrition Technical Report Series N.º 1). FAO.
+
+Garcia, M. B., Mangaba, J. B., y Tanchoco, C. C. (2021). Acceptability, usability, and quality of a personalized daily meal plan recommender system: The case of Virtual Dietitian. En \textit{2021 IEEE 13th International Conference on Humanoid, Nanotechnology, Information Technology, Communication and Control, Environment, and Management (HNICEM)}. IEEE. \url{https://doi.org/10.1109/HNICEM54116.2021.9732056}
+
+Gardner, B., Abraham, C., Lally, P., y de Bruijn, G.-J. (2012). Towards parsimony in habit measurement: Testing the convergent and predictive validity of an automaticity subscale of the Self-Report Habit Index. \textit{International Journal of Behavioral Nutrition and Physical Activity, 9}, 102. \url{https://doi.org/10.1186/1479-5868-9-102}
+
+Germino, J., Szymanski, A., Eicher-Miller, H. A., Metoyer, R., y Chawla, N. V. (2023). A community focused approach toward making healthy and affordable daily diet recommendations. \textit{Frontiers in Big Data, 6}, 1086212. \url{https://doi.org/10.3389/fdata.2023.1086212}
+
+Gollwitzer, P. M. (1999). Implementation intentions: Strong effects of simple plans. \textit{American Psychologist, 54}(7), 493--503. \url{https://doi.org/10.1037/0003-066X.54.7.493}
+
+Hall, K. D., Ayuketah, A., Brychta, R., Cai, H., Cassimatis, T., Chen, K. Y., Chung, S. T., Costa, E., Courville, A., Darcey, V., Fletcher, L. A., Forde, C. G., Gharib, A. M., Guo, J., Howard, R., Joseph, P. V., McGehee, S., Ouwerkerk, R., Raisinger, K., \ldots{} Zhou, M. (2019). Ultra-processed diets cause excess calorie intake and weight gain: An inpatient randomized controlled trial of ad libitum food intake. \textit{Cell Metabolism, 30}(1), 67--77. \url{https://doi.org/10.1016/j.cmet.2019.05.008}
+
+Hall, K. D., Sacks, G., Chandramohan, D., Chow, C. C., Wang, Y. C., Gortmaker, S. L., y Swinburn, B. A. (2011). Quantification of the effect of energy imbalance on bodyweight. \textit{The Lancet, 378}(9793), 826--837. \url{https://doi.org/10.1016/S0140-6736(11)60812-X}
+
+Hernández-Sampieri, R., y Mendoza, C. P. (2018). \textit{Metodología de la investigación: Las rutas cuantitativa, cualitativa y mixta}. McGraw-Hill.
+
+Hu, E. A., Pasupuleti, M., Nguyen, V., Langheier, J., y Shurney, D. (2021). Sustaining weight loss among adults with obesity using a digital meal planning and food purchasing platform for 12, 24, and 36 months: A longitudinal study. \textit{Nutrition Journal, 20}, 8. \url{https://doi.org/10.1186/s12937-021-00666-9}
+
+Institute of Medicine. (2005). \textit{Dietary reference intakes for energy, carbohydrate, fiber, fat, fatty acids, cholesterol, protein, and amino acids}. The National Academies Press. \url{https://doi.org/10.17226/10490}
+
+Instituto Nacional de Estadística e Informática. (2022). \textit{Perú: Enfermedades no transmisibles y transmisibles, 2021}. INEI.
+
+Instituto Nacional de Estadística e Informática. (2025). \textit{Perú: Enfermedades no transmisibles y transmisibles, 2024}. INEI.
+
+Instituto Nacional de Estadística e Informática. (2026a). \textit{Estadísticas de las tecnologías de información y comunicación en los hogares: Octubre-noviembre-diciembre 2025} [Informe técnico]. \url{https://www.inei.gob.pe/media/MenuRecursivo/boletines/boletin-tic-oct_dic2025.pdf}
+
+Instituto Nacional de Estadística e Informática. (2026b). \textit{Perú: Enfermedades no transmisibles y transmisibles, 2025}. INEI.
+
+Instituto Nacional de Salud. (2017). \textit{Tablas peruanas de composición de alimentos}. Centro Nacional de Alimentación y Nutrición.
+
+Instituto Nacional de Salud. (2026). \textit{Vigilancia de la situación del sobrepeso, obesidad y sus determinantes en el marco del Observatorio de Nutrición y Estudio del Sobrepeso y Obesidad, 2025} [Informe técnico]. \url{https://observateperu.ins.gob.pe/} \pendiente{verificar el título exacto del informe.}
+
+International Organization for Standardization. (2023). \textit{Systems and software engineering --- Systems and software Quality Requirements and Evaluation (SQuaRE) --- Product quality model} (ISO/IEC 25010:2023).
+
+Jensen, M. D., Ryan, D. H., Apovian, C. M., Ard, J. D., Comuzzie, A. G., Donato, K. A., Hu, F. B., Hubbard, V. S., Jakicic, J. M., Kushner, R. F., Loria, C. M., Millen, B. E., Nonas, C. A., Pi-Sunyer, F. X., Stevens, J., Stevens, V. J., Wadden, T. A., Wolfe, B. M., y Yanovski, S. Z. (2014). 2013 AHA/ACC/TOS guideline for the management of overweight and obesity in adults. \textit{Circulation, 129}(25, Supl. 2), S102--S138. \url{https://doi.org/10.1161/01.cir.0000437739.71477.ee}
+
+Kohl, J., Brame, J., Centner, C., Wurst, R., Fuchs, R., Sehlbrede, M., Tinsel, I., Maiwald, P., Fichtner, U. A., Armbruster, C., Farin-Glattacker, E., Gollhofer, A., y König, D. (2023). Effects of a web-based lifestyle intervention on weight loss and cardiometabolic risk factors in adults with overweight and obesity: Randomized controlled clinical trial. \textit{Journal of Medical Internet Research, 25}, e43426. \url{https://doi.org/10.2196/43426}
+
+Kyle, U. G., Bosaeus, I., De Lorenzo, A. D., Deurenberg, P., Elia, M., Gómez, J. M., Heitmann, B. L., Kent-Smith, L., Melchior, J.-C., Pirlich, M., Scharfetter, H., Schols, A. M. W. J., y Pichard, C. (2004). Bioelectrical impedance analysis---part II: Utilization in clinical practice. \textit{Clinical Nutrition, 23}(6), 1430--1453. \url{https://doi.org/10.1016/j.clnu.2004.09.012}
+
+Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., y Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. \textit{European Journal of Social Psychology, 40}(6), 998--1009. \url{https://doi.org/10.1002/ejsp.674}
+
+Lautenbach, A., Blüher, M., Mijuskovic, A., Jones, L., y Schirmann, F. (2026). Efficacy of a digital health application for weight management in people with obesity: 6-months results from a randomized controlled trial. \textit{International Journal of Obesity, 50}, 466–473. \url{https://doi.org/10.1038/s41366-025-01967-3}
+
+Lee, S.-A., y Park, J.-H. (2026). Effects of stand-alone digital lifestyle interventions on weight-related outcomes in adults with overweight or obesity: Systematic review and meta-analysis of randomized controlled trials. \textit{Journal of Medical Internet Research, 28}, e81070. \url{https://doi.org/10.2196/81070}
+
+Li, C. Y., Jiao, Z. Z., Zhang, L. Q., Li, H., Wang, M. Y., Guo, W. H., Wang, Y. X., y Wang, Y. (2026). Application of just-in-time adaptive interventions in dietary health management: Systematic review. \textit{Journal of Medical Internet Research, 28}, e92139. \url{https://doi.org/10.2196/92139}
+
+Li, S.-J., Zhou, Y., Ma, H.-M., Wang, A.-Q., Tang, X.-Y., Pei, R.-Y., y Piao, M.-H. (2024). Effects of mobile applications on weight-related, behavior and metabolic outcomes for adults with overweight and obesity: A systematic review and meta-analysis. En G. Strudwick et al. (Eds.), \textit{Innovation in applied nursing informatics} (Studies in Health Technology and Informatics, Vol. 315, pp. 386–391). IOS Press. \url{https://doi.org/10.3233/SHTI240175}
+
+Mar Porras, A. W., y Valdivia Huarac, J. G. (2024). \textit{Aplicación móvil inteligente para la gestión de estilo de vida saludable en un asentamiento humano} [Tesis de título profesional, Universidad César Vallejo]. Repositorio de la Universidad César Vallejo. \url{https://alicia.concytec.gob.pe/vufind/Record/UCVV_22b547dc58450b07cca743a4f2945832}
+
+Masters, W. A., Wallingford, J. K., Gilbert, R. D., Martinez, E. M., Bai, Y., Sokourenko, K., y Herforth, A. W. (2025). Are healthy foods affordable? The past, present, and future of measuring food access using least-cost diets. \textit{Annual Review of Resource Economics, 17}, 65–84. \url{https://doi.org/10.1146/annurev-resource-121523-015144}
+
+Mendoza-Velázquez, A., Lara-Arevalo, J., Mendoza-Martínez, L., y Drewnowski, A. (2026). Rising food prices and widening nutrition gaps in Mexico: The cost of nutrient-dense and ultra-processed foods before, during, and after COVID-19. \textit{PLOS ONE, 21}(8), e0355198. \url{https://doi.org/10.1371/journal.pone.0355198}
+
+Michie, S., Richardson, M., Johnston, M., Abraham, C., Francis, J., Hardeman, W., Eccles, M. P., Cane, J., y Wood, C. E. (2013). The behavior change technique taxonomy (v1) of 93 hierarchically clustered techniques: Building an international consensus for the reporting of behavior change interventions. \textit{Annals of Behavioral Medicine, 46}(1), 81--95. \url{https://doi.org/10.1007/s12160-013-9486-6}
+
+Michie, S., van Stralen, M. M., y West, R. (2011). The behaviour change wheel: A new method for characterising and designing behaviour change interventions. \textit{Implementation Science, 6}, 42. \url{https://doi.org/10.1186/1748-5908-6-42}
+
+Mifflin, M. D., St Jeor, S. T., Hill, L. A., Scott, B. J., Daugherty, S. A., y Koh, Y. O. (1990). A new predictive equation for resting energy expenditure in healthy individuals. \textit{The American Journal of Clinical Nutrition, 51}(2), 241--247. \url{https://doi.org/10.1093/ajcn/51.2.241}
+
+Ministerio de Desarrollo Agrario y Riego. (s.~f.). \textit{Sistema de Abastecimiento y Precios (SISAP)}. \pendiente{agregar la URL del portal y la fecha de consulta.}
+
+Ministerio de Salud. (2012). \textit{Guía técnica para la valoración nutricional antropométrica de la persona adulta}. Instituto Nacional de Salud.
+
+Ministerio de Salud. (2019). \textit{Guías alimentarias para la población peruana}. Instituto Nacional de Salud.
+
+Mitchell, R. (2018). \textit{Web scraping with Python: Collecting more data from the modern web} (2.\textsuperscript{a} ed.). O'Reilly Media.
+
+Morgan, J. F., Reid, F., y Lacey, J. H. (1999). The SCOFF questionnaire: Assessment of a new screening tool for eating disorders. \textit{BMJ, 319}(7223), 1467--1468. \url{https://doi.org/10.1136/bmj.319.7223.1467}
+
+Nahum-Shani, I., Smith, S. N., Spring, B. J., Collins, L. M., Witkiewitz, K., Tewari, A., y Murphy, S. A. (2018). Just-in-time adaptive interventions (JITAIs) in mobile health: Key components and design principles for ongoing health behavior support. \textit{Annals of Behavioral Medicine, 52}(6), 446--462. \url{https://doi.org/10.1007/s12160-016-9830-8}
+
+Pagotto, T., Fabri, J. A., Lerario, A., y Gonçalves, J. A. (2016). Scrum solo: Software process for individual development. En \textit{2016 11th Iberian Conference on Information Systems and Technologies (CISTI)} (pp. 1--6). IEEE. \url{https://doi.org/10.1109/CISTI.2016.7521555} \pendiente{verificar el DOI en IEEE Xplore.}
+
+Payne, J. E., Turk, M. T., Kalarchian, M. A., y Pellegrini, C. A. (2022). Adherence to mobile-app-based dietary self-monitoring—Impact on weight loss in adults. \textit{Obesity Science y Practice, 8}(3), 279–288. \url{https://doi.org/10.1002/osp4.566}
+
+Perski, O., Blandford, A., West, R., y Michie, S. (2017). Conceptualising engagement with digital behaviour change interventions: A systematic review using principles from critical interpretive synthesis. \textit{Translational Behavioral Medicine, 7}(2), 254--267. \url{https://doi.org/10.1007/s13142-016-0453-1}
+
+Ponte-Isminio, J. K., Huerta-Macedo, G. J., Castañeda, P., Wong-Durand, S., Mauricio, D., y Oñate-Andino, A. (2025). Web application based on artificial intelligence for the control of healthy habits in people with unbalanced diet in Lima. \textit{International Journal of Online and Biomedical Engineering (iJOE), 21}(12), 121–141. \url{https://doi.org/10.3991/ijoe.v21i12.55599}
+
+Programa Mundial de Alimentos, Comisión Económica para América Latina y el Caribe y Ministerio de Salud. (2022). \textit{El costo de la doble carga de la malnutrición: Impacto social y económico en el Perú}. PMA.
+
+Ricci, F., Rokach, L., y Shapira, B. (Eds.). (2022). \textit{Recommender systems handbook} (3.\textsuperscript{a} ed.). Springer. \url{https://doi.org/10.1007/978-1-0716-2197-4}
+
+Ruelas Yanes, A. L., Martínez-Contreras, T. de J., Candia-Plata, M. del C., Esparza-Romero, J., Mata-Pineda, A. L., Ornelas-Vargas, A., Díaz-Zavala, R. G., y Haby, M. M. (2026). Efficacy of an online weight loss program for Mexican adults: Findings from a randomized controlled trial. \textit{Obesity Science y Practice, 12}(3), e70165. \url{https://doi.org/10.1002/osp4.70165}
+
+Sauro, J., y Lewis, J. R. (2016). \textit{Quantifying the user experience: Practical statistics for user research} (2.\textsuperscript{a} ed.). Morgan Kaufmann.
+
+Schwaber, K., y Sutherland, J. (2020). \textit{La Guía de Scrum: La guía definitiva de Scrum: Las reglas del juego}. \url{https://scrumguides.org/}
+
+Shapiro, S. S., y Wilk, M. B. (1965). An analysis of variance test for normality (complete samples). \textit{Biometrika, 52}(3--4), 591--611. \url{https://doi.org/10.1093/biomet/52.3-4.591}
+
+Stigler, G. J. (1945). The cost of subsistence. \textit{Journal of Farm Economics, 27}(2), 303--314. \url{https://doi.org/10.2307/1231810}
+
+Taylor, N. G. A., Luongo, G., Jago, E., y Mah, C. L. (2023). Observational study of population level disparities in food costs in 2021 in Canada: A digital national nutritious food basket (dNNFB). \textit{Preventive Medicine Reports, 32}, 102162. \url{https://doi.org/10.1016/j.pmedr.2023.102162}
+
+Trattner, C., y Elsweiler, D. (2017). \textit{Food recommender systems: Important contributions, challenges and future research directions} [Preprint]. arXiv. \url{https://doi.org/10.48550/arXiv.1711.02760}
+
+Vasiloglou, M. F., van der Heijden, Z., Scuccimarra, E. A., Conde Freniche, A., Lucassen, D. A., de Vlieger, N., Ronga, F., Brouwer-Brolsma, E., y Bucher, T. (2026). Key features of engagement strategies in nutrition apps for adults: Scoping review. \textit{JMIR mHealth and uHealth, 14}, e82276. \url{https://doi.org/10.2196/82276}
+
+Veramendi Veramendi, K. (2023). \textit{Implementación de una aplicación móvil basado en marco SCRUM para optimizar la dieta saludable de las personas de Lima Metropolitana, 2022} [Tesis de título profesional, Universidad Tecnológica del Perú]. Repositorio Institucional UTP. \url{https://alicia.concytec.gob.pe/vufind/Record/UTPD_211d9121e7582b30e40b14646a019aae}
+
+Wang, J., Mahe, J., Huo, Y., Huang, W., Liu, X., Zhao, Y., Huang, J., Shi, F., Li, Z., Jiang, D., Li, Y., Perceval, G., Zhao, L., y Zhang, L. (2024). Framework development for reducing attrition in digital dietary interventions: Systematic review and thematic synthesis. \textit{Journal of Medical Internet Research, 26}, e58735. \url{https://doi.org/10.2196/58735}
+
+World Health Organization. (2000). \textit{Obesity: Preventing and managing the global epidemic. Report of a WHO consultation} (WHO Technical Report Series N.º 894). WHO.
+
+World Health Organization. (2011a). \textit{Waist circumference and waist-hip ratio: Report of a WHO expert consultation, Geneva, 8--11 December 2008}. WHO.
+
+World Health Organization. (2025). \textit{Obesidad y sobrepeso} [Nota descriptiva]. \url{https://www.who.int/es/news-room/fact-sheets/detail/obesity-and-overweight}
+
+Yoshioka Vargas, A. M., Zea León, M. del P., Girón Cruz, L. E., González Gómez, D. E., Barona Montoya, S. A., Rankin-Cortázar, S., y González Rodríguez, C. E. (2026). Cost and affordability of three levels of diet quality for urban households in Colombia. \textit{Public Health Nutrition, 29}, e70, 1–13. \url{https://doi.org/10.1017/S1368980025000564}
+\end{referenciasapa}
+
+\end{document}
