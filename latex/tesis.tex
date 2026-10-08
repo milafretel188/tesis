@@ -1693,7 +1693,7 @@ El sprint~0 corresponde a la actividad de requisitos de Scrum Solo y deja listo 
   \item Redactar el documento de alcance y revisar el \textit{Product Backlog}: completar los criterios de aceptación de las 20 historias y confirmar las prioridades con el orientador.
   \item Decidir el conjunto de tecnologías y la arquitectura, y registrar cada decisión con su justificación (Anexo~3, sección~2).
   \item Definir con los datos reales del SISAP cómo se elige el mercado más conveniente (RF10), dado que el precio minorista de Lima se publica como un promedio de la ciudad.
-  \item Preparar el repositorio: estructura del backend y del frontend, entorno reproducible con contenedores, integración continua con las pruebas automatizadas y tablero del proyecto.
+  \item Preparar el repositorio: estructura del backend y del frontend, entorno reproducible sin contenedores (entornos virtuales y dependencias con versiones fijadas), integración continua con las pruebas automatizadas y tablero del proyecto.
   \item Exponer el extractor como un módulo con una interfaz clara para la plataforma, que entregue los precios normalizados con su fecha y mercado y que informe las fallas en lugar de solo registrarlas.
   \item Escribir las pruebas de los cálculos base con el caso de control: mujer de 35 años, 80 kg, 160 cm y vida sedentaria, cuya TMR es de 1\,464 kcal, su GET de alrededor de 2\,050 kcal y su meta de alrededor de 1\,550 kcal.
 \end{enumerate}
@@ -2349,7 +2349,7 @@ RF06 & Extraer de forma programada los precios publicados por el SISAP.\\ \hline
 RF07 & Normalizar los precios y vincularlos con los alimentos de las Tablas peruanas de composición.\\ \hline
 RF08 & Generar un plan semanal de alimentación que cumpla la meta energética, los rangos de macronutrientes, el presupuesto y las preferencias del usuario.\\ \hline
 RF09 & Mostrar cada preparación con sus ingredientes, porciones, aporte nutricional y costo.\\ \hline
-RF10 & Generar la lista de compras agrupada por el mercado más conveniente según la ubicación del usuario.\\ \hline
+RF10 & Generar la lista de compras e indicar si conviene comprarla en el mercado de la zona o en un mercado mayorista, según el costo estimado y la distancia desde el distrito del usuario.\\ \hline
 RF11 & Sustituir una preparación o un ingrediente por alternativas equivalentes en energía y costo.\\ \hline
 RF12 & Planificar con el usuario el momento de su rutina asociado a cada comida (planificación ``si--entonces'').\\ \hline
 RF13 & Registrar con un toque el cumplimiento de cada comida y registrar el peso semanal.\\ \hline
@@ -2416,7 +2416,7 @@ HU06 & Como administrador, quiero vincular los productos del SISAP con los alime
 HU07 & Como administrador, quiero ver el estado de la última extracción, para detectar fallas a tiempo. & Media & 2 & 2\\ \hline
 HU08 & Como usuario, quiero ver la receta, las porciones y el costo de cada plato, para prepararlo. & Alta & 5 & 2\\ \hline
 HU09 & Como usuario, quiero recibir un plan semanal de comidas peruanas dentro de mi presupuesto, para comer sano sin gastar más. & Alta & 13 & 3\\ \hline
-HU10 & Como usuario, quiero una lista de compras agrupada por el mercado más conveniente para mi distrito, para ahorrar tiempo y dinero. & Alta & 8 & 3\\ \hline
+HU10 & Como usuario, quiero saber si me conviene comprar en el mercado de mi zona o en un mercado mayorista, con la lista de compras agrupada por lugar, para ahorrar tiempo y dinero. & Alta & 8 & 3\\ \hline
 HU11 & Como usuario, quiero cambiar un plato que no me gusta por otro equivalente, para no abandonar el plan. & Media & 5 & 4\\ \hline
 HU12 & Como usuario, quiero asociar cada comida a un momento de mi rutina, para que comer según el plan se vuelva costumbre. & Alta & 3 & 4\\ \hline
 HU13 & Como usuario, quiero registrar con un toque lo que comí y mi peso semanal, para llevar mi seguimiento sin esfuerzo. & Alta & 5 & 4\\ \hline
@@ -2454,32 +2454,32 @@ La plataforma sigue el patrón cliente-servidor (Figura~\ref{fig:arquitectura}).
 \begingroup
 \estilotabla
 \begin{longtable}{|>{\raggedright\arraybackslash}p{3.0cm}|>{\raggedright\arraybackslash}p{3.8cm}|>{\raggedright\arraybackslash}p{6.9cm}|}
-\caption{Tecnologías propuestas por capa.}
+\caption{Tecnologías de la plataforma por capa.}
 \label{tab:tecnologias}\\
 \hline
 \rowcolor{encabezado}
 \textbf{Capa} & \textbf{Tecnología} & \textbf{Justificación}\\
 \hline
 \endfirsthead
-\caption[]{Tecnologías propuestas por capa (continuación).}\\
+\caption[]{Tecnologías de la plataforma por capa (continuación).}\\
 \hline
 \rowcolor{encabezado}
 \textbf{Capa} & \textbf{Tecnología} & \textbf{Justificación}\\
 \hline
 \endhead
-Cliente & [p. ej., React o Next.js como aplicación web progresiva] & Una sola base de código para Android e iOS, instalable y sin pasar por tiendas de aplicaciones.\\ \hline
-Servidor (API) & [p. ej., Python con FastAPI] & Mismo lenguaje que el extractor y el optimizador; documentación automática de la API.\\ \hline
-Extracción de precios & [tu extractor del SISAP, p. ej., Requests, BeautifulSoup o Playwright] & Ya desarrollado; se integra como tarea programada.\\ \hline
-Optimización & [p. ej., PuLP con el solver CBC u OR-Tools] & Modelado de problemas de programación lineal entera con solvers libres.\\ \hline
-Base de datos & [p. ej., PostgreSQL con PostGIS] & Datos relacionales y consultas de distancia entre distritos y mercados.\\ \hline
-Tareas programadas & [p. ej., APScheduler, cron o Celery] & Ejecución periódica de la extracción y de la recalibración semanal.\\ \hline
-Notificaciones & [p. ej., Web Push o correo electrónico] & Recordatorios y mensajes de reenganche.\\ \hline
-Despliegue & [p. ej., servicio en la nube con contenedores Docker] & Entorno reproducible y de bajo costo durante la intervención.\\ \hline
-Gestión del proyecto & [p. ej., GitHub Projects o Trello] & Tablero del \textit{Product Backlog} y del \textit{Sprint Backlog}.\\ \hline
+Cliente & React, Vite y TypeScript, como aplicación web progresiva & Una sola base de código para Android e iOS, instalable y sin pasar por tiendas de aplicaciones.\\ \hline
+Servidor (API) & Python 3.12 con FastAPI & Mismo lenguaje que el extractor y el optimizador; documentación automática de la API.\\ \hline
+Extracción de precios & Extractor propio del SISAP (httpx, requests, BeautifulSoup y pandas), instalado como paquete & Ya desarrollado; el backend lo usa mediante una interfaz que entrega los precios normalizados.\\ \hline
+Optimización & PuLP con el solver CBC & Modelado de problemas de programación lineal entera con solvers libres.\\ \hline
+Base de datos & SQLAlchemy y Alembic; SQLite en desarrollo y PostgreSQL en el despliegue & Datos relacionales; el mismo código funciona con ambos motores. Con cuatro mercados candidatos, las distancias se calculan sin extensiones geográficas.\\ \hline
+Tareas programadas & APScheduler, dentro del servidor & Ejecución periódica de la extracción y de la recalibración semanal.\\ \hline
+Notificaciones & Web Push & Recordatorios y mensajes de reenganche en la aplicación instalada.\\ \hline
+Despliegue & Servicio en la nube que ejecute Python y sirva archivos estáticos, sin contenedores & Entorno de bajo costo durante la intervención; el servicio se elige en el sprint~5.\\ \hline
+Gestión del proyecto & GitHub: repositorio, issues por historia, milestones por sprint e integración continua con GitHub Actions & Tablero del \textit{Product Backlog} y del \textit{Sprint Backlog}, y trazabilidad entre historias y código.\\ \hline
 \end{longtable}
 \endgroup
 \vspace{-6pt}
-\notatab{\pendiente{reemplazar las opciones entre corchetes por las tecnologías que usas o vas a usar.}}{Elaboración propia.}
+\notatab{Decisiones registradas en el sprint~0. El entorno no usa contenedores: se reproduce con entornos virtuales de Python y dependencias con versiones fijadas.}{Elaboración propia.}
 
 \subsubsection*{2.3 Modelo de datos}
 
@@ -2553,16 +2553,16 @@ Criterios & El código está en el repositorio, las pruebas automatizadas pasan,
 \textbf{Sprint} & \textbf{Fechas} & \textbf{Objetivo del sprint} & \textbf{Historias} & \textbf{Incremento}\\
 \hline
 \endhead
-0 & [fechas] & Definir el alcance, los requisitos, el backlog, la arquitectura y el entorno. & -- & Documento de alcance, backlog con criterios de aceptación, repositorio configurado y módulo de precios con interfaz.\\ \hline
-1 & [fechas] & Registro, cribado, meta energética y precios diarios. & HU01--HU05 & Registro, consentimiento, cribado, perfil, cálculo de requerimientos y extracción programada.\\ \hline
-2 & [fechas] & Catálogo con costo y precios vinculados; instalación en el teléfono. & HU06--HU08, HU20 & Diccionario de equivalencias, panel de estado, catálogo con costo y aplicación instalable.\\ \hline
-3 & [fechas] & Plan semanal dentro del presupuesto y dónde comprar. & HU09--HU10 & Motor de optimización y lista de compras por mercado.\\ \hline
-4 & [fechas] & Sostener el plan día a día. & HU11--HU15 & Sustituciones, planificación ``si--entonces'', autorregistro, recordatorios, rachas y logros.\\ \hline
-5 & [fechas] & Adaptación del plan y preparación para la intervención. & HU16--HU19 & Recalibración, sustitución por precio, alertas, exportación de datos y pruebas integrales.\\ \hline
+0 & 08/10--14/10/2026 & Definir el alcance, los requisitos, el backlog, la arquitectura y el entorno. & -- & Documento de alcance, backlog con criterios de aceptación, repositorio configurado y módulo de precios con interfaz.\\ \hline
+1 & 15/10--21/10/2026 & Registro, cribado, meta energética y precios diarios. & HU01--HU05 & Registro, consentimiento, cribado, perfil, cálculo de requerimientos y extracción programada.\\ \hline
+2 & 22/10--28/10/2026 & Catálogo con costo y precios vinculados; instalación en el teléfono. & HU06--HU08, HU20 & Diccionario de equivalencias, panel de estado, catálogo con costo y aplicación instalable.\\ \hline
+3 & 29/10--04/11/2026 & Plan semanal dentro del presupuesto y dónde comprar. & HU09--HU10 & Motor de optimización y lista de compras por mercado.\\ \hline
+4 & 05/11--11/11/2026 & Sostener el plan día a día. & HU11--HU15 & Sustituciones, planificación ``si--entonces'', autorregistro, recordatorios, rachas y logros.\\ \hline
+5 & 12/11--18/11/2026 & Adaptación del plan y preparación para la intervención. & HU16--HU19 & Recalibración, sustitución por precio, alertas, exportación de datos y pruebas integrales.\\ \hline
 \end{longtable}
 \endgroup
 \vspace{-6pt}
-\notatab{Sprints de una semana, validados por el orientador, según el plan del Capítulo~IV (Tabla~\ref{tab:plan_sprints}). Después del sprint 5 se ejecuta la actividad de implantación con el grupo de validación. \pendiente{completar las fechas y, al cierre de cada sprint, registrar las historias terminadas y las observaciones del orientador.}}{Elaboración propia.}
+\notatab{Sprints de una semana, validados por el orientador, según el plan del Capítulo~IV (Tabla~\ref{tab:plan_sprints}). Después del sprint 5 se ejecuta la actividad de implantación con el grupo de validación. Fechas planificadas; la implantación se prevé del 19 al 25 de noviembre de 2026. \pendiente{al cierre de cada sprint, registrar las historias terminadas y las observaciones del orientador.}}{Elaboración propia.}
 
 % ---------------------------------------------------------------------
 \subsection*{4. Implementación de los componentes centrales}
@@ -2593,7 +2593,7 @@ El módulo implementa un proceso ETL que se ejecuta de forma programada:
   El extractor se ejecuta una vez al día y tarda entre cinco y ocho minutos. Cada corrida consulta los últimos diez días de los mercados mayoristas de Lima y los últimos 28 días del registro por ciudad; como las ventanas se superponen, un dato que el portal publica con retraso se recoge en la corrida siguiente. Para manejar los errores, cada solicitud tiene un tiempo de espera de 30 segundos y hasta tres reintentos; si una ciudad falla después de los reintentos, se omite y se registra, sin reutilizar la respuesta de otra ciudad. Cuando el portal no tiene datos para un ámbito y una fecha, responde sin tabla, lo que ocurre de forma habitual en algunas regiones y no se trata como una falla. Cada fuente se procesa por separado, de modo que el error de una no detiene a las demás, y todo queda en un registro diario. En la plataforma, el extractor se usará como un módulo independiente que entrega los precios ya normalizados al proceso de carga; si la extracción falla, la plataforma sigue con los últimos precios válidos y avisa al administrador (RNF03).
   \item \textbf{Transformación:} se normalizan las unidades a soles por kilogramo, se unifican los nombres de productos y mercados, se descartan valores atípicos y se vincula cada producto del SISAP con un alimento de las Tablas peruanas mediante un diccionario de equivalencias revisado manualmente. El costo por porción considera la parte comestible del alimento cuando corresponde.
   \item \textbf{Carga:} los precios se guardan con su fecha, lo que permite usar el precio vigente y conservar el historial.
-  \item \textbf{Imputación:} si un producto no tiene precio en un mercado, se usa la mediana de los demás mercados de la misma fecha o, en su defecto, el último precio válido del mismo mercado.
+  \item \textbf{Imputación:} si un producto no tiene precio en un mercado, se usa la mediana de los demás mercados de la misma fecha o, en su defecto, el último precio válido del mismo mercado. Si un insumo no tiene precio minorista en Lima, se estima a partir de su precio mayorista multiplicado por la razón mediana entre ambos precios en su mercado durante los últimos 28 días; en la extracción del 8 de octubre de 2026, esa razón fue de 2,1 en 56 productos comparables.
 \end{enumerate}
 
 \begingroup
@@ -2641,13 +2641,13 @@ El plan semanal se obtiene resolviendo un modelo de programación lineal entera.
 
 Si el modelo no tiene solución porque el presupuesto es insuficiente, la plataforma relaja la restricción de variedad y, si aún no hay solución, informa al usuario el presupuesto mínimo con el que puede cumplir su plan, en lugar de ofrecer un plan nutricionalmente inadecuado.
 
-Para la lista de compras se agregan los ingredientes de la semana ($Q_i$) y se evalúa cada mercado $k$ del conjunto de mercados candidatos $K_u$ cercanos al distrito del usuario:
+Para la lista de compras se agregan los ingredientes de la semana ($Q_i$) y se evalúa cada mercado $k$ del conjunto de candidatos $K_u$. Como el SISAP publica el precio minorista de Lima como un promedio de la ciudad, los candidatos son el mercado de la zona del usuario, con precios minoristas y distancia cero, y los tres mercados mayoristas de alimentos (Santa Anita, el Gran Mercado Mayorista de Lima y el Mercado Mayorista N.º~2 de Frutas):
 
 \begin{equation}
 S_k = \sum_{i} Q_i\, p_{ik} + \mu\, \text{dist}(u,k), \qquad k^{*} = \arg\min_{k \in K_u} S_k
 \end{equation}
 
-\noindent donde $p_{ik}$ es el precio del ingrediente en el mercado $k$, dist$(u,k)$ la distancia entre el distrito del usuario y el mercado, y $\mu$ un factor que convierte la distancia en costo. La lista se presenta agrupada por categorías y con el costo estimado en el mercado sugerido.
+\noindent donde $p_{ik}$ es el precio mayorista del ingrediente si el mercado $k$ lo vende y el precio minorista si no (ese ingrediente se compra en la zona), dist$(u,k)$ la distancia entre el centroide del distrito del usuario y el mercado, y $\mu$ un factor que convierte la distancia en costo. Como el precio mayorista corresponde a ventas por volumen, el ahorro calculado es un máximo estimado; por eso se sugiere un mercado mayorista solo si su ahorro frente a la zona supera un umbral $U$. La lista se presenta agrupada por lugar de compra, con el costo estimado de cada grupo. \pendiente{fijar $\mu$ y $U$ con valores de referencia del transporte público de Lima.}
 
 \subsubsection*{4.4 Componentes para la adopción de hábitos}
 
@@ -2753,7 +2753,7 @@ CP02 & HU04 & Mujer de 35 años, 80 kg, 160 cm, sedentaria. & TMR = 1\,464 kcal;
 CP03 & HU05 & El portal del SISAP no responde. & Se conservan los últimos precios válidos y se notifica al administrador. & [ ]\\ \hline
 CP04 & HU09 & Perfil con presupuesto de S/ [x] diarios. & El plan cumple la energía $\pm$10\,\%, los macronutrientes y el presupuesto. & [ ]\\ \hline
 CP05 & HU09 & Presupuesto inferior al mínimo factible. & Se informa el presupuesto mínimo y no se genera un plan inadecuado. & [ ]\\ \hline
-CP06 & HU10 & Usuario de un distrito con tres mercados candidatos. & Se sugiere el mercado con menor $S_k$ y la lista agrupada por categorías. & [ ]\\ \hline
+CP06 & HU10 & Usuario cuya lista incluye verduras, frutas y abarrotes; se comparan la zona y los tres mercados mayoristas. & Se sugiere el lugar con menor $S_k$ solo si el ahorro supera $U$; la lista se agrupa por lugar de compra. & [ ]\\ \hline
 CP07 & HU16 & Adherencia menor de 0,50 durante dos semanas. & El plan de la semana siguiente se simplifica. & [ ]\\ \hline
 CP08 & HU17 & Un ingrediente sube 20\,\% sobre el precio del plan. & Se propone un sustituto del mismo grupo con menor costo. & [ ]\\ \hline
 CP09 & HU18 & Pérdida de 1,3 kg por semana durante dos semanas. & Se emite la alerta y se ajusta la meta energética. & [ ]\\ \hline

@@ -244,7 +244,7 @@ class MayoristaScraper:
                 lista_departamentos = []
                 lista_provincias    = []
 
-                with open(os.path.join(DIR_SISAP, 'Departamentos.json'), 'r') as f:
+                with open(os.path.join(DIR_SISAP, 'Departamentos.json'), 'r', encoding='utf-8') as f:
                     departamentos = json.load(f)
                 #for k in list(departamentos.keys()):
                 #    departamentos[self.clearStr(k)]=departamentos.pop(k)

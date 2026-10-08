@@ -89,9 +89,14 @@ class MinoristaCiudadesScraper:
         '''
         
         df_=df_k.copy()
-        
-        try: 
-            lima_l=df_[(df_['Producto']=='Leche evaporada (azul) 400 g') & (df_['Ciudad']=='Lima')]
+        # El SISAP cambio el nombre del producto; se aceptan ambos
+        nombres_leche = ['Leche evaporada (azul) 400 g', 'Leche reconstituida (azul) 395 gr']
+
+        try:
+            lima_l=df_[(df_['Producto'].isin(nombres_leche)) & (df_['Ciudad']=='Lima')]
+            if lima_l.shape[0]==0:
+                return df_
+            nombre=lima_l['Producto'].iloc[0]
 
             if lima_l.shape[0]>1:
                 f=lima_l.iloc[0,4:].tolist()
@@ -115,18 +120,14 @@ class MinoristaCiudadesScraper:
                     else:
                         leche_h.append('n.d.')
 
-                df_.loc[lima_l.index.tolist()[0]]=["Leche evaporada (azul) 400 g", "Lata/{}".format('1.00'),"Lima",lima_l['Ubigeo'].unique().tolist()[0]]+leche_h
+                df_.loc[lima_l.index.tolist()[0]]=[nombre, "Lata/{}".format('1.00'),"Lima",lima_l['Ubigeo'].unique().tolist()[0]]+leche_h
                 df_=df_.drop(labels=[lima_l.index.tolist()[1]], axis=0)
-            
-        except Exception as es:
-            logger.debug(f'Error tipo {e} en OnePL df_lima')
-            
-            return df_
-        try:    
-            df_.loc[lima_l.index.tolist()[0]]=["Leche evaporada (azul) 400 g", "Lata/{}".format('1.00'),"Lima",lima_l['Ubigeo'].unique().tolist()[0]]+lima_l.iloc[0,4:].tolist()
-        
+            else:
+                # Una sola fila: solo se uniformiza la unidad a Lata
+                df_.loc[lima_l.index.tolist()[0]]=[nombre, "Lata/{}".format('1.00'),"Lima",lima_l['Ubigeo'].unique().tolist()[0]]+lima_l.iloc[0,4:].tolist()
+
         except Exception as e:
-            logger.debug(f'error tipo {e} y cambio de unidad no exitoso')
+            logger.debug(f'Error tipo {e} en OnePL (leche en Lima); cambio de unidad no exitoso')
         
         #aux_date    = pd.to_datetime(df.columns.difference(["Producto", "Unidad medida","Ciudad","Ubigeo"]), format='%d/%m/%Y').sort_values() 
         #column_order = ["Producto", "Unidad medida","Ciudad","Ubigeo"] + list(aux_date)
@@ -140,7 +141,7 @@ class MinoristaCiudadesScraper:
         
         logger.info('Extrayendo precios de minoristas por ciudad...')
         
-        with open(os.path.join(DIR_SISAP, 'ciudades.json'), 'r') as f:
+        with open(os.path.join(DIR_SISAP, 'ciudades.json'), 'r', encoding='utf-8') as f:
             ciudades = json.load(f)
         
         for region in tqdm(CIUDADES):

@@ -59,3 +59,7 @@ SISAP/logs/*
 !SISAP/logs/.gitkeep
 # Histórico sin comprimir (>100 MB, límite de GitHub). Se versiona la versión .csv.gz
 SISAP/build_hist_mayorista_ciudades/hist_mayorista_2008_2024.csv
+
+# --- App ---
+*.db
+*.sqlite3

@@ -83,7 +83,7 @@ class MayoristaCiudadesScraper:
         
         logger.info('Extrayendo precios de mayoristas por ciudad...')
         
-        with open(os.path.join(DIR_SISAP, 'ciudades.json'), 'r') as f:
+        with open(os.path.join(DIR_SISAP, 'ciudades.json'), 'r', encoding='utf-8') as f:
             ciudades = json.load(f)
         
         for region in tqdm(CIUDADES): #CIUDADES viene de helpers.py

@@ -1,9 +1,36 @@
-# app/
+# app/ — MVP de la plataforma
 
-Aquí irá el MVP de la plataforma digital de orientación alimentaria (backend y frontend), según
-[`docs/contexto/MVP_ESPECIFICACION.md`](../docs/contexto/MVP_ESPECIFICACION.md) y el Anexo 3 de
-[`latex/tesis.tex`](../latex/tesis.tex).
+Implementación del MVP descrito en [`docs/contexto/MVP_ESPECIFICACION.md`](../docs/contexto/MVP_ESPECIFICACION.md)
+y en el Capítulo IV y el Anexo 3 de [`latex/tesis.tex`](../latex/tesis.tex). Se desarrolla con Scrum Solo
+en 6 sprints de una semana; el avance está en [`docs/proyecto/SPRINTS.md`](../docs/proyecto/SPRINTS.md).
 
-Todavía no hay código: el stack y el plan de sprints (Scrum Solo) están pendientes de aprobación.
-El backend consumirá los precios del módulo [`SISAP/`](../SISAP/) mediante una interfaz propia, sin
-mezclar su código con el de esta carpeta.
+```
+backend/    API en Python 3.12 + FastAPI (cálculos, planes, precios, hábitos)
+frontend/   Aplicación web progresiva en React + Vite + TypeScript
+```
+
+Decisiones de diseño: [`docs/decisiones/`](../docs/decisiones/). No se usan contenedores (ADR-002).
+
+## Backend
+
+```bash
+cd app/backend
+python -m venv .venv
+.venv/Scripts/python -m pip install -r requirements-dev.txt   # en Mac/Linux: .venv/bin/python
+.venv/Scripts/python -m pytest
+.venv/Scripts/python -m uvicorn app.main:app --reload
+```
+
+La API queda en http://localhost:8000 y su documentación en http://localhost:8000/docs. Por defecto usa
+SQLite (`dev.db`); para PostgreSQL, copiar `.env.example` a `.env` y cambiar `DATABASE_URL`.
+El módulo `SISAP/` se instala en modo editable con las dependencias.
+
+## Frontend
+
+```bash
+cd app/frontend
+npm ci
+npm run dev
+```
+
+Abre http://localhost:5173; las llamadas a `/api` se redirigen al backend.

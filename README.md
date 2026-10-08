@@ -15,7 +15,7 @@ pre-experimental de pre-test y post-test.
 ```
 SISAP/   Extractor de precios y abastecimiento del portal SISAP (Python). Módulo independiente:
          el backend lo consume como dependencia. Ver SISAP/README.md.
-app/     MVP de la plataforma (backend + frontend). En preparación.
+app/     MVP de la plataforma: backend (FastAPI) y frontend (PWA). Ver app/README.md.
 latex/   La tesis en un solo archivo (tesis.tex) y su vista previa en PDF.
 docs/
   contexto/      CONTEXTO.md (decisiones y su porqué), PENDIENTES.md, MVP_ESPECIFICACION.md

@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sisap"
+version = "0.2.0"
+description = "Extractor de precios y abastecimiento del portal SISAP (MIDAGRI)"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.2,<3",
+    "numpy",
+    "lxml",
+    "html5lib",
+    "beautifulsoup4",
+    "httpx",
+    "requests",
+    "tqdm",
+    "openpyxl",
+    "unidecode",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["sisap"]
+
+[tool.setuptools.package-data]
+sisap = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["red: pruebas que consultan el portal del SISAP (requieren internet)"]
+addopts = "-m 'not red'"

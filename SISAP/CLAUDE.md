@@ -70,18 +70,26 @@ dentro de `mayorista_scraper.py`. `sisap/ciudades.json` mapea ubigeo → ciudad;
   nunca funcionaban.
 - `tqdm.notebook` → `tqdm.auto` (el primero falla fuera de Jupyter).
 - El logger antes dependía de un paquete interno externo; ahora es `sisap/logger.py`.
+- (Sprint 0) Los JSON se abren con `encoding='utf-8'`; antes, en Windows, salía «HuÃ¡nuco» en la columna Ciudad.
+- (Sprint 0) `OnePL` acepta el nombre actual «Leche reconstituida (azul) 395 gr» además del antiguo, sale sin
+  tocar nada si no hay leche en Lima y ya no sobrescribe la fila combinada.
+- (Sprint 0) `PescadosScraper` lanza `RuntimeError` en lugar de `SystemExit`, que abortaba todo `main.py`.
+
+## Interfaz para otros sistemas (`sisap/api.py`)
+
+`obtener_precios(desde, hasta, fuentes, estricto)` devuelve un DataFrame largo con las columnas
+`fecha, fuente, tipo, mercado, ciudad, ubigeo, producto, unidad, precio`, sin escribir CSV. Lanza
+`ErrorExtraccion` cuando una fuente no devuelve datos (con `estricto=False`, solo si fallan todas; las
+fallidas quedan en `df.attrs['errores']`). El paquete se instala con `pip install -e SISAP` (pyproject.toml).
+Pruebas: `pytest` desde `SISAP/` (sin red); `pytest -m red` consulta el portal real.
+Los precios mayoristas de Lima no traen unidad; por comparación con el minorista corresponden a S/ por kg
+(ver `docs/decisiones/ADR-003-mercado-sugerido.md` en la raíz).
 
 ## Bugs pendientes
 
-1. **`OnePL` (leche evaporada en Lima, `minorista_ciudades_scraper.py:83`):** el segundo `try`
-   (línea 125) sobrescribe la fila ya unida con los valores originales; el `except` de la línea 121 usa
-   `e`, que no existe (la variable es `es`). En la última corrida el log mostró "cambio de unidad no
-   exitoso".
 2. **Provincias sin mapear en abastecimiento (`mayorista_scraper.py:277-282`):** si aparece una
    procedencia que no está en `Departamentos.json`, las listas quedan más cortas, `insert` falla y se
    exporta un CSV a medio procesar. Solución: agregar la provincia al JSON y/o fallar explícitamente.
-3. **`PescadosScraper` lanza `SystemExit` (`pesquero_scraper.py:173`)**, que el `except Exception` de
-   `main.py` no captura: aborta todo el proceso.
 4. **Mayorista ciudades:** si un solo producto no tiene fila "Equiv. (kg./lt)" (`línea 142`), se
    descarta la ciudad entera.
 5. **Copias en `build_hist_*/` (`mayorista_scraper_copia.py`, `copiaMinC.py`)** siguen con el bug de

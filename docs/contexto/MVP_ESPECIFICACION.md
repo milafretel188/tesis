@@ -30,7 +30,7 @@ Que un adulto con exceso de peso de Lima Metropolitana, desde su celular:
 | RF07 | Normalización de precios y vínculo con las Tablas peruanas de composición (INS 2017) |
 | RF08 | Plan semanal que cumple meta, macros, presupuesto y preferencias |
 | RF09 | Detalle de cada preparación: ingredientes, porciones, nutrientes, costo |
-| RF10 | Lista de compras por el mercado más conveniente según la ubicación |
+| RF10 | Lista de compras e indicación de si conviene comprar en el mercado de la zona o en un mayorista, según costo y distancia (ADR-003) |
 | RF11 | Sustitución de preparación o ingrediente por equivalentes en energía y costo |
 | RF12 | Planificación «si–entonces»: momento de la rutina para cada comida |
 | RF13 | Autorregistro de un toque de comidas y peso semanal |
@@ -67,11 +67,13 @@ Reglas de recalibración (validar umbrales con el nutricionista):
 
 Técnicas de cambio de conducta (taxonomía de Michie et al., 2013) mapeadas a funciones: metas graduales (1.1, 1.5), si–entonces (1.4), autorregistro (2.3, 2.4), resumen semanal (2.2, 1.6), recordatorios (7.1), repetición en mismo contexto (8.3), sustituciones (8.2, 1.2), rachas/logros (10.3), recetas (4.1), lista por mercado (12.1), contenidos (5.1).
 
-## 5. Arquitectura propuesta (confirmar con el autor)
+## 5. Arquitectura (decidida en el sprint 0)
 
 Cliente-servidor. Cliente: aplicación web progresiva (móvil primero). Servidor: API con módulos **perfil-cribado-requerimientos**, **precios** (consume `SISAP/` como tarea programada ETL), **planes** (catálogo + optimización + lista de compras), **adopción de hábitos** (registro, recordatorios, recalibración) y **administración**. Base de datos relacional.
 
-Stack sugerido en la tesis (no decidido): React/Next.js PWA · Python FastAPI · PuLP (CBC) u OR-Tools · PostgreSQL (+PostGIS para distancias) · APScheduler/cron · Web Push · Docker. Preferir Python en el backend porque `SISAP/` ya está en Python (verificar).
+Stack aprobado (ADR-001, ADR-002 en `docs/decisiones/`): React + Vite + TypeScript PWA · Python 3.12 FastAPI · PuLP (CBC) · SQLAlchemy + Alembic con SQLite en desarrollo y PostgreSQL en el despliegue (sin PostGIS) · APScheduler · Web Push · GitHub Actions. **Sin Docker.** El backend consume `SISAP/` con `sisap.api.obtener_precios`.
+
+Mercado sugerido (ADR-003): los precios del plan son los minoristas promedio de Lima; para la lista de compras se compara el mercado de la zona (minorista, distancia 0) con Santa Anita, el Gran Mercado Mayorista y el Mercado N.° 2 (mayoristas), y se sugiere un mayorista solo si el ahorro supera un umbral U.
 
 Entidades: Usuario, Perfil, Alimento (TPCA), ProductoSISAP, Precio, Mercado, Preparación, Ingrediente, PlanAlimentario, ComidaPlanificada, Registro, Logro, Notificación.
 

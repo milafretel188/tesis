@@ -172,7 +172,7 @@ class PescadosScraper:
             
         except Exception as e:
             logger.error(f'Error al descargar o procesar el archivo: {str(e)}')
-            raise SystemExit("Error al descargar el archivo desde Google Drive")
+            raise RuntimeError("Error al descargar el archivo desde Google Drive") from e
 
     def procesar_datos(self):
         """Procesa los datos extraidos.

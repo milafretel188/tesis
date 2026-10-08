@@ -1,0 +1,12 @@
+# Backend de la plataforma (Python 3.12). Instalar desde app/backend:
+#   python -m venv .venv
+#   .venv/Scripts/python -m pip install -r requirements-dev.txt
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+sqlalchemy>=2.0,<3
+alembic>=1.13,<2
+pydantic-settings>=2.4,<3
+pulp>=2.8,<3
+apscheduler>=3.10,<4
+# Modulo de precios del repositorio (ruta relativa a app/backend)
+-e ../../SISAP

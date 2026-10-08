@@ -1,0 +1,28 @@
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  color: #1f2a22;
+  background-color: #ffffff;
+  --verde: #2f6b3a;
+}
+
+body {
+  margin: 0;
+}
+
+.contenedor {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+h1 {
+  color: var(--verde);
+  font-size: 1.6rem;
+  margin: 0 0 8px;
+}
+
+.estado {
+  font-size: 0.9rem;
+  color: #5b6b5f;
+}
