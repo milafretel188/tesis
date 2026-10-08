@@ -6,7 +6,7 @@ Generado a partir de las marcas `\pendiente{}` de `latex/tesis.tex` (46 marcas).
 
 - Datos de portada pendientes: asesores y ORCID (autor, facultad y especialidad ya registrados).
 - Descargar el informe ENDES 2025 del INEI y actualizar cifras nacionales y de Lima Metropolitana.
-- Describir el SISAP y el extractor (URL, mercados, productos, frecuencia, histórico): sale del código en `SISAP/`.
+- Confirmar en el portal del SISAP la unidad de los precios mayoristas de Lima (el CSV extraído no la indica). La cobertura, la frecuencia y el histórico ya están descritos en el Cap. I y el Cap. II.
 - Confirmar con el asesor: duración de 12 semanas, comité de ética, conducta objetivo del SRBAI.
 - Equipos de medición (marca, modelo, calibración) y nutricionista colaborador.
 - Probar las apps comerciales para completar la tabla benchmark (celdas [v]).
@@ -21,8 +21,7 @@ Generado a partir de las marcas `\pendiente{}` de `latex/tesis.tex` (46 marcas).
 | Generalidades | L340 | el INEI ya publicó el informe \textit{Perú: Enfermedades no transmisibles y transmisibles, 2025} (ENDES 2025). Descárgalo de la página del INEI y reemplaza las cifras de 2024 por las de 2025, incluida la de Lima Metropolitana (cuadros por ámbito geográfico). |
 | Situación actual | L393 | completar el dato de Lima Metropolitana y actualizar las cifras nacionales con la ENDES 2025 (INEI, 2026b); verificar en el anexo estadístico del Panorama regional de la FAO (2025) la cifra exacta y el porcentaje de peruanos que no pueden costear una dieta saludable. |
 | Limitaciones de las soluciones existentes | L444 | instalar cada aplicación en su versión vigente, probar sus funciones con una cuenta gratuita y una de pago (si es posible) y completar cada celda con Sí, No o Parcial; registrar la fecha de la verificación. |
-| Limitantes espaciales | L569 | confirmar con tu código de extracción qué mercados y distritos cubre el SISAP y con qué frecuencia se actualizan los precios. |
-| Precios de los alimentos, extracción web y ubicación | L1162 | describir con precisión, a partir de tu código y del portal: URL, mercados incluidos, productos, unidad de medida, frecuencia de actualización y periodo histórico disponible. |
+| Precios de los alimentos, extracción web y ubicación | L1162 | confirmar en el portal la unidad de los precios mayoristas de Lima, que el archivo extraído no indica. |
 | Ingeniería de software: la metodología Scrum Solo | L1240 | verificar los nombres de las actividades, participantes y artefactos con el artículo original de Pagotto et al. (2016). |
 | Diseño de investigación | L1342 | confirmar con el asesor la duración de doce semanas según el calendario de la tesis; si el plazo y el reclutamiento lo permiten, evaluar un diseño cuasiexperimental con grupo control no equivalente (por ejemplo, un grupo en lista de espera), que fortalecería la validez interna. |
 | Población | L1401 | estimar su tamaño con la población de 18 a 59 años de Lima Metropolitana (proyecciones del INEI) y la prevalencia de exceso de peso de la ENDES 2025 para ese ámbito. |
