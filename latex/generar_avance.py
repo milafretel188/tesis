@@ -62,10 +62,7 @@ def reemplazar(viejo, nuevo):
     lineas = t.replace(viejo, nuevo).split("\n")
 
 
-# Portada: logo real y sin los datos que faltan (ORCID y asesores)
-reemplazar("  % Reemplazar por el logo oficial:\n  % \\includegraphics[width=4.5cm]{logo_uni.png}\\par\n"
-           "  \\fbox{\\parbox[c][4.5cm][c]{4.5cm}{\\centering Logo UNI}}\\par",
-           "  \\includegraphics[width=4.5cm]{img/logo_uni.png}\\par")
+# Portada: sin los datos que faltan (ORCID y asesores)
 autor = indice("  Milagros Valeria Fretel Calderon\\par")
 comentar_bloque(autor + 1, indice("  \\vfill", autor) - 1)
 # Dedicatoria y agradecimientos (vacíos), resumen y abstract (se redactan al final)
