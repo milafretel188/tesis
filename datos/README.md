@@ -32,9 +32,11 @@ Alrededor de ella hay otras dos bases, que no son el dataset del estudio pero co
 ```
 datos/
 ├── README.md                   este documento
+├── bd_milagros_fretel.zip      la base de datos completa con participantes SIMULADOS, para compartir
 ├── estudio/                    CAPA 1: la base de datos del estudio
 │   ├── diccionario.md          variables, unidades, instrumento e indicador de cada columna
 │   ├── plantillas/             CSV vacíos con el formato de captura de cada instrumento
+│   ├── simulado/               43 participantes simulados: fuentes, matriz y resultados
 │   └── privado/                datos reales (NO se versiona; ver .gitignore)
 ├── insumos/                    CAPA 2
 │   └── precios_sisap.csv.gz    13 930 precios reales del SISAP guardados por la plataforma
@@ -42,6 +44,8 @@ datos/
 │   ├── esquema_postgresql.sql  estructura de la base (22 tablas)
 │   └── diccionario.md          tablas, columnas, columnas cifradas y diagrama entidad-relación
 └── analisis/                   del dato al resultado (como el código de entrenamiento en ML)
+    ├── simular_datos.py        genera participantes simulados con el formato de las plantillas
+    ├── empaquetar_bd.py        simula, analiza y arma bd_milagros_fretel.zip (con libro Excel)
     ├── construir_matriz.py     fuentes → matriz_estudio.csv y su versión anonimizada
     ├── analizar.py             descriptivos, Shapiro-Wilk, t o Wilcoxon, tamaño del efecto, Spearman
     ├── validacion.py           V de Aiken (expertos) y alfa de Cronbach (piloto)
@@ -61,6 +65,22 @@ copia en cada clon y no permite borrar un dato de forma segura. Por eso:
   ocupación ni lugar de compra, junto con este diccionario y los scripts que reproducen los resultados.
   Si la facultad exige depositarla, se adjunta a la tesis o se publica en un repositorio de datos, pero no
   en el de código.
+
+## Datos simulados y `bd_milagros_fretel.zip`
+
+Mientras no haya trabajo de campo, `estudio/simulado/` contiene **43 participantes inventados por
+computadora** (8 abandonos), generados con `simular_datos.py` a partir de supuestos declarados en el propio
+script. No son de nadie, así que se pueden compartir; tampoco son resultados y no se citan en la tesis.
+Sirven para mostrarle al asesor cómo es la base de datos y para comprobar que el análisis corre completo.
+
+`bd_milagros_fretel.zip` reúne todo lo que se entrega: un `LEEME.md` con la advertencia de que los datos son
+simulados, la matriz del estudio (completa y anonimizada), las fuentes de cada instrumento, los resultados,
+un libro de Excel con una hoja por tabla, los precios del SISAP, el esquema de la plataforma y los scripts.
+Se regenera, siempre igual para la misma semilla, con:
+
+```bash
+.venv/Scripts/python empaquetar_bd.py
+```
 
 ## Uso
 
@@ -85,7 +105,7 @@ Para actualizar las capas 2 y 3 desde la base de la plataforma (en `app/backend`
 
 | Momento | Entregable |
 |---|---|
-| Ahora (proyecto) | Esta estructura: diccionario, plantillas, esquema de la plataforma, corte de precios del SISAP y scripts de análisis probados |
+| Ahora (proyecto) | `bd_milagros_fretel.zip`: esta estructura con participantes simulados, el corte de precios del SISAP y los scripts de análisis probados |
 | Tras la validación de instrumentos | `v_aiken.csv` y `alfa_cronbach.csv` |
 | Tras el post-test (semana 13) | `matriz_estudio_anonimizada.csv` y los resultados de `analizar.py` (Capítulo V) |
 | Antes de la intervención | Las Tablas y el catálogo en `insumos/` y la verificación de 100 perfiles (Anexo 3, 5.3) |

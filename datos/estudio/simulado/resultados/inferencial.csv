@@ -1,0 +1,4 @@
+﻿hipotesis,indicador,n,media_dif,de_dif,mediana_dif,shapiro_w,shapiro_p,normal,prueba,estadistico,p_unilateral,efecto,tamano_efecto,decision
+H1,Índice de masa corporal (kg/m²),35,-0.7594171428571428,0.7178686642480251,-0.8256,0.9595088396455483,0.22102528530655968,True,t de Student para muestras relacionadas,-6.258487979138415,1.9922752244450278e-07,d_z,-1.0578775487472212,Se acepta la hipótesis
+H2,Circunferencia de cintura (cm),35,-1.717142857142857,2.120582828220708,-1.5,0.9800657502519304,0.7613084629982851,True,t de Student para muestras relacionadas,-4.790548148671255,1.602388989631105e-05,d_z,-0.809750430066266,Se acepta la hipótesis
+H3,Porcentaje de grasa corporal (%),35,-0.9657142857142856,1.2109653070133415,-1.0,0.9789173679633532,0.7236100957398703,True,t de Student para muestras relacionadas,-4.717924393767813,1.987717400265108e-05,d_z,-0.7974747749760647,Se acepta la hipótesis

@@ -10,7 +10,9 @@ import pytest
 
 import analizar as an
 import construir_matriz as cm
+import empaquetar_bd as eb
 import puntajes as pt
+import simular_datos as sim
 import validacion as va
 
 DIR = Path(__file__).resolve().parents[1]
@@ -172,3 +174,31 @@ def test_alfa_cronbach():
     datos = pd.DataFrame({1: [2, 3, 3, 4, 5], 2: [3, 3, 4, 4, 5], 3: [2, 2, 3, 5, 4]})
     k, var_items, var_total = 3, datos.var(ddof=1).sum(), datos.sum(axis=1).var(ddof=1)
     assert va.alfa_cronbach(datos) == pytest.approx(k / (k - 1) * (1 - var_items / var_total))
+
+
+# --- Datos simulados y zip de la base de datos -------------------------------------------------------------------
+def test_simulacion_respeta_plantillas_y_criterios():
+    datos = sim.simular(2026)
+    for nombre, df in datos.items():
+        plantilla = pd.read_csv(DIR.parent / "estudio" / "plantillas" / f"{nombre}.csv", encoding="utf-8-sig")
+        assert list(df.columns) == list(plantilla.columns), nombre
+    generales, ficha = datos["ficha_datos_generales"], datos["ficha_antropometrica"]
+    assert len(generales) == sim.N_INSCRITOS and generales["edad"].between(18, 59).all()
+    pre = ficha[ficha["momento"] == "pre"]
+    imc = pre["peso_kg"] / (pre["talla_cm"] / 100) ** 2
+    assert imc.between(25, 40).all()  # criterio de inclusión
+    assert (ficha["momento"] == "post").sum() == sim.N_INSCRITOS - sim.N_ABANDONOS
+    sin_tercera = ficha["cintura_3_cm"].isna()
+    assert ((ficha["cintura_1_cm"] - ficha["cintura_2_cm"]).abs()[sin_tercera] <= 1.0).all()
+    assert sim.simular(2026)["cuestionarios"].equals(datos["cuestionarios"])  # reproducible
+
+
+def test_empaquetar_zip(tmp_path):
+    import zipfile
+    ruta = eb.empaquetar(2026, tmp_path / "bd.zip", tmp_path / "simulado")
+    with zipfile.ZipFile(ruta) as z:
+        nombres = z.namelist()
+        leeme = z.read(f"{eb.NOMBRE}/LEEME.md").decode("utf-8")
+    assert f"{eb.NOMBRE}/1_estudio/matriz_estudio_anonimizada.csv" in nombres
+    assert f"{eb.NOMBRE}/{eb.NOMBRE}.xlsx" in nombres
+    assert "SIMULADOS" in leeme

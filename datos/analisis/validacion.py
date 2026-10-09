@@ -59,8 +59,9 @@ def tabla_alfa(piloto: pd.DataFrame) -> pd.DataFrame:
 def main() -> None:
     p = argparse.ArgumentParser(description="V de Aiken y alfa de Cronbach")
     p.add_argument("--fuentes", type=Path, default=DIR_PRIVADO)
+    p.add_argument("--salida", type=Path, help="carpeta de resultados (por omisión, <fuentes>/resultados)")
     args = p.parse_args()
-    salida = args.fuentes / "resultados"
+    salida = args.salida or args.fuentes / "resultados"
     salida.mkdir(parents=True, exist_ok=True)
     for archivo, funcion, nombre in [("validacion_expertos.csv", tabla_aiken, "v_aiken"),
                                      ("cuestionarios_piloto.csv", tabla_alfa, "alfa_cronbach")]:

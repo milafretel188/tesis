@@ -1,0 +1,44 @@
+﻿codigo,fecha,edad,sexo,distrito,ocupacion,presupuesto_diario,lugar_compra,nivel_actividad
+P0001,2026-11-30,34,F,San Juan de Lurigancho,Estudiante universitario(a),15,Supermercado,sedentario
+P0002,2026-12-03,26,M,Independencia,Ama(o) de casa,12,Mercado mayorista,sedentario
+P0003,2026-12-03,32,F,Ate,Empleado(a),20,Supermercado,sedentario
+P0004,2026-12-02,35,M,Carabayllo,Estudiante universitario(a),18,Mercado mayorista,ligero
+P0005,2026-12-04,26,F,Miraflores,Empleado(a),10,Supermercado,sedentario
+P0006,2026-11-30,39,M,Chorrillos,Independiente,10,Supermercado,ligero
+P0007,2026-12-01,38,F,Magdalena del Mar,Empleado(a),10,Mercado del barrio,ligero
+P0008,2026-11-30,45,F,Barranco,Estudiante universitario(a),15,Supermercado,sedentario
+P0009,2026-11-30,48,M,Santiago de Surco,Docente,12,Mercado del barrio,sedentario
+P0010,2026-12-01,20,F,Villa El Salvador,Independiente,20,Mercado del barrio,ligero
+P0011,2026-12-03,44,F,San Juan de Miraflores,Desempleado(a),18,Mercado del barrio,sedentario
+P0012,2026-12-04,37,M,San Juan de Miraflores,Empleado(a),18,Mercado del barrio,sedentario
+P0013,2026-12-04,29,M,Santa Rosa,Ama(o) de casa,10,Bodega,ligero
+P0014,2026-12-03,52,F,Los Olivos,Empleado(a),18,Mercado del barrio,ligero
+P0015,2026-12-03,32,F,San Juan de Lurigancho,Empleado(a),15,Supermercado,sedentario
+P0016,2026-12-03,27,F,Los Olivos,Docente,10,Mercado del barrio,sedentario
+P0017,2026-12-02,53,F,Magdalena del Mar,Independiente,18,Mercado del barrio,sedentario
+P0018,2026-12-04,43,F,Lurín,Empleado(a),15,Supermercado,sedentario
+P0019,2026-11-30,34,M,San Martín de Porres,Independiente,10,Bodega,sedentario
+P0020,2026-12-04,50,F,Comas,Ama(o) de casa,10,Mercado del barrio,sedentario
+P0021,2026-11-30,31,M,Villa El Salvador,Independiente,12,Supermercado,sedentario
+P0022,2026-12-04,43,F,San Martín de Porres,Empleado(a),20,Mercado del barrio,sedentario
+P0023,2026-12-01,44,M,San Juan de Lurigancho,Empleado(a),12,Mercado del barrio,sedentario
+P0024,2026-12-04,44,F,San Juan de Lurigancho,Estudiante universitario(a),15,Mercado del barrio,vigoroso
+P0025,2026-12-01,50,F,Lince,Estudiante universitario(a),12,Mercado del barrio,vigoroso
+P0026,2026-12-02,36,M,Santiago de Surco,Desempleado(a),15,Supermercado,sedentario
+P0027,2026-11-30,36,M,Villa El Salvador,Estudiante universitario(a),20,Supermercado,sedentario
+P0028,2026-12-01,48,F,Punta Negra,Estudiante universitario(a),10,Mercado del barrio,ligero
+P0029,2026-12-02,22,M,Punta Negra,Empleado(a),12,Mercado del barrio,sedentario
+P0030,2026-11-30,26,F,Pucusana,Estudiante universitario(a),25,Mercado del barrio,sedentario
+P0031,2026-11-30,27,F,Comas,Empleado(a),18,Mercado del barrio,ligero
+P0032,2026-12-04,38,F,Puente Piedra,Empleado(a),18,Supermercado,sedentario
+P0033,2026-12-04,41,M,Ate,Desempleado(a),15,Mercado del barrio,sedentario
+P0034,2026-12-04,30,M,San Martín de Porres,Docente,12,Mercado del barrio,sedentario
+P0035,2026-12-03,36,F,San Luis,Empleado(a),12,Mercado del barrio,ligero
+P0036,2026-12-01,32,F,San Juan de Lurigancho,Empleado(a),18,Mercado mayorista,sedentario
+P0037,2026-12-04,20,F,Carabayllo,Estudiante universitario(a),18,Mercado mayorista,activo
+P0038,2026-12-02,43,M,San Juan de Miraflores,Independiente,18,Supermercado,sedentario
+P0039,2026-12-04,31,F,San Juan de Lurigancho,Ama(o) de casa,20,Mercado del barrio,ligero
+P0040,2026-12-01,43,M,San Juan de Miraflores,Independiente,15,Mercado del barrio,sedentario
+P0041,2026-12-03,41,F,Los Olivos,Ama(o) de casa,15,Mercado mayorista,sedentario
+P0042,2026-12-02,36,F,San Martín de Porres,Independiente,18,Mercado mayorista,sedentario
+P0043,2026-11-30,34,F,San Juan de Lurigancho,Docente,12,Supermercado,sedentario
