@@ -187,12 +187,12 @@
   \addcontentsline{toc}{chapter}{#1}%
 }
 
-% Nota al pie de tablas y figuras.  Uso: \notatab{Nota.}{Fuente.}
+% Nota al pie de tablas y figuras.  Uso: \notatab{Nota.}{Fuente.}  (sin nota: \notatab{}{Fuente.})
 \newcommand{\notatab}[2]{%
   \par\vspace{4pt}%
   \noindent\parbox{\linewidth}{%
     \setstretch{1.0}\small\raggedright\setlength{\parindent}{0pt}%
-    \textit{Nota.} #1\par
+    \if\relax\detokenize{#1}\relax\else\textit{Nota.} #1\par\fi
     #2\par}%
 }
 

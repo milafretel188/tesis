@@ -1,10 +1,7 @@
 % =====================================================================
-%  AVANCE DE TESIS — hasta el Capítulo IV, antes de la implementación
-%  Copia de tesis.tex. Se comentó (no se borró) lo que corresponde a la
-%  implementación del código y a los resultados: buscar «OMITIDO EN EL AVANCE».
-%  Se conservan el diseño (requisitos, casos de uso, arquitectura,
-%  componentes, despliegue, modelo de datos, secuencias) y las pantallas
-%  del Anexo 5 como prototipo de la interfaz.
+%  AVANCE DE TESIS — Capítulos I a IV
+%  Se comentan (sin borrarse) los resultados de la implementación y del
+%  trabajo de campo y lo que aún está por completar.
 %  Compilar: latexmk -pdf tesis_avance.tex
 % =====================================================================
 % =====================================================================
@@ -196,12 +193,12 @@
   \addcontentsline{toc}{chapter}{#1}%
 }
 
-% Nota al pie de tablas y figuras.  Uso: \notatab{Nota.}{Fuente.}
+% Nota al pie de tablas y figuras.  Uso: \notatab{Nota.}{Fuente.}  (sin nota: \notatab{}{Fuente.})
 \newcommand{\notatab}[2]{%
   \par\vspace{4pt}%
   \noindent\parbox{\linewidth}{%
     \setstretch{1.0}\small\raggedright\setlength{\parindent}{0pt}%
-    \textit{Nota.} #1\par
+    \if\relax\detokenize{#1}\relax\else\textit{Nota.} #1\par\fi
     #2\par}%
 }
 
@@ -247,9 +244,7 @@
   \vspace{0.3cm}
   {\large\bfseries Facultad de Ingeniería Industrial y de Sistemas\par}
   \vspace{0.6cm}
-  % Reemplazar por el logo oficial:
-  % \includegraphics[width=4.5cm]{logo_uni.png}\par
-  \fbox{\parbox[c][4.5cm][c]{4.5cm}{\centering Logo UNI}}\par
+  \includegraphics[width=4.5cm]{img/logo_uni.png}\par
   \vspace{0.6cm}
   TESIS\par
   \vspace{0.3cm}
@@ -260,15 +255,15 @@
   \vspace{0.6cm}
   Elaborado por\par
   Milagros Valeria Fretel Calderon\par
-  ORCID: [0000-0000-0000-0000]\par
-  \vspace{0.4cm}
-  Asesor\par
-  MSc. [Nombres y Apellidos Completos]\par
-  ORCID: [0000-0000-0000-0000]\par
-  \vspace{0.4cm}
-  Asesor externo\par
-  MSc. [Nombres y Apellidos Completos]\par
-  ORCID: [0000-0000-0000-0000]\par
+%   ORCID: [0000-0000-0000-0000]\par
+%   \vspace{0.4cm}
+%   Asesor\par
+%   MSc. [Nombres y Apellidos Completos]\par
+%   ORCID: [0000-0000-0000-0000]\par
+%   \vspace{0.4cm}
+%   Asesor externo\par
+%   MSc. [Nombres y Apellidos Completos]\par
+%   ORCID: [0000-0000-0000-0000]\par
   \vfill
   LIMA -- PERÚ\par
   2026\par
@@ -296,41 +291,41 @@ Fretel Calderon, M. V. (2026). \textit{Plataforma digital integral de orientaci�
 % ---------------------------------------------------------------------
 %  DEDICATORIA (opcional) - negrita y cursiva, alineación derecha
 % ---------------------------------------------------------------------
-\clearpage
-\phantomsection
-\addcontentsline{toc}{chapter}{Dedicatoria}
-\vspace*{0.25\textheight}
-\begin{flushright}
-  \textbf{\textit{Dedicatoria}}\par
-  \itshape
+% \clearpage
+% \phantomsection
+% \addcontentsline{toc}{chapter}{Dedicatoria}
+% \vspace*{0.25\textheight}
+% \begin{flushright}
+%   \textbf{\textit{Dedicatoria}}\par
+%   \itshape
   % Texto de la dedicatoria
-\end{flushright}
-
+% \end{flushright}
+% 
 % ---------------------------------------------------------------------
 %  AGRADECIMIENTOS (opcional) - negrita, alineado a la izquierda
 % ---------------------------------------------------------------------
-\clearpage
-\phantomsection
-\addcontentsline{toc}{chapter}{Agradecimientos}
-\vspace*{0.25\textheight}
-\noindent\textbf{Agradecimientos}\par
+% \clearpage
+% \phantomsection
+% \addcontentsline{toc}{chapter}{Agradecimientos}
+% \vspace*{0.25\textheight}
+% \noindent\textbf{Agradecimientos}\par
 % Texto de los agradecimientos (justificado)
-
+% 
 % ---------------------------------------------------------------------
 %  RESUMEN
 % ---------------------------------------------------------------------
-\capitulosinnumero{Resumen}
-\noindent \pendiente{el resumen se redacta al final, con los resultados del pre-test y post-test. Máximo un párrafo: objetivo, método (diseño, muestra, instrumentos), resultados principales con sus valores y conclusión.}
-
-\noindent Palabras clave --- Exceso de peso, Obesidad, Salud digital, Orientación alimentaria, Hábitos alimentarios, Planificación de menús, Precios de alimentos.
-
+% \capitulosinnumero{Resumen}
+% \noindent \pendiente{el resumen se redacta al final, con los resultados del pre-test y post-test. Máximo un párrafo: objetivo, método (diseño, muestra, instrumentos), resultados principales con sus valores y conclusión.}
+% 
+% \noindent Palabras clave --- Exceso de peso, Obesidad, Salud digital, Orientación alimentaria, Hábitos alimentarios, Planificación de menús, Precios de alimentos.
+% 
 % ---------------------------------------------------------------------
 %  ABSTRACT
 % ---------------------------------------------------------------------
-\capitulosinnumero{Abstract}
-\noindent \pendiente{traducción del resumen al inglés.}
-
-\noindent Keywords --- Excess weight, Obesity, Digital health, Dietary guidance, Eating habits, Meal planning, Food prices.
+% \capitulosinnumero{Abstract}
+% \noindent \pendiente{traducción del resumen al inglés.}
+% 
+% \noindent Keywords --- Excess weight, Obesity, Digital health, Dietary guidance, Eating habits, Meal planning, Food prices.
 
 % ---------------------------------------------------------------------
 %  TABLA DE CONTENIDO Y LISTAS
@@ -428,7 +423,7 @@ Cuando la persona busca un plan concreto, encuentra dietas genéricas en interne
 
 \subsubsection*{Limitaciones de las soluciones existentes}
 
-Existen aplicaciones de amplia difusión para el control del peso, como MyFitnessPal, Yazio, Lifesum, Noom o Fitia, esta última desarrollada en el Perú. Todas ofrecen autorregistro de alimentos y, en distinto grado, planes de alimentación. Sin embargo, presentan limitaciones para el adulto limeño con exceso de peso, que se resumen en la Tabla~\ref{tab:benchmark}:
+Existen aplicaciones de amplia difusión para el control del peso, como MyFitnessPal, Yazio, Lifesum, Noom o Fitia, esta última desarrollada en el Perú. Todas ofrecen autorregistro de alimentos y, en distinto grado, planes de alimentación. Sin embargo, presentan limitaciones para el adulto limeño con exceso de peso:
 
 \begin{itemize}[leftmargin=1.2cm,itemsep=4pt]
   \item No construyen los planes a partir de los precios reales de los mercados donde compra el usuario ni permiten fijar un presupuesto diario que el plan respete.
@@ -436,42 +431,42 @@ Existen aplicaciones de amplia difusión para el control del peso, como MyFitnes
   \item Sus mecanismos para sostener el cambio se limitan, en general, a recordatorios y a la visualización del progreso, sin ajustar el plan cuando la persona no lo cumple ni seguir la formación del hábito.
 \end{itemize}
 
-\begingroup
-\estilotabla
-\begin{longtable}{|>{\raggedright\arraybackslash}p{4.6cm}
-                  |>{\centering\arraybackslash}p{1.45cm}
-                  |>{\centering\arraybackslash}p{1.25cm}
-                  |>{\centering\arraybackslash}p{1.25cm}
-                  |>{\centering\arraybackslash}p{1.25cm}
-                  |>{\centering\arraybackslash}p{1.25cm}
-                  |>{\centering\arraybackslash}p{1.5cm}|}
-\caption{Comparación preliminar de soluciones existentes frente a la propuesta.}
-\label{tab:benchmark}\\
-\hline
-\rowcolor{encabezado}
-\footnotesize\textbf{Característica} & \footnotesize\textbf{MyFitness\-Pal} & \footnotesize\textbf{Yazio} & \footnotesize\textbf{Noom} & \footnotesize\textbf{Fitia} & \footnotesize\textbf{Lifesum} & \footnotesize\textbf{Propuesta}\\
-\hline
-\endfirsthead
-\hline
-\rowcolor{encabezado}
-\footnotesize\textbf{Característica} & \footnotesize\textbf{MyFitness\-Pal} & \footnotesize\textbf{Yazio} & \footnotesize\textbf{Noom} & \footnotesize\textbf{Fitia} & \footnotesize\textbf{Lifesum} & \footnotesize\textbf{Propuesta}\\
-\hline
-\endhead
-Autorregistro de alimentos & Sí & Sí & Sí & Sí & Sí & Sí\\ \hline
-Base de alimentos y preparaciones peruanas & [v] & [v] & [v] & [v] & [v] & Sí\\ \hline
-Plan de alimentación generado automáticamente & [v] & [v] & [v] & Sí & [v] & Sí\\ \hline
-Plan ajustado a un presupuesto diario & [v] & [v] & [v] & [v] & [v] & Sí\\ \hline
-Precios reales de mercados de Lima (SISAP) & No & No & No & No & No & Sí\\ \hline
-Sugerencia de dónde comprar según la ubicación & No & No & No & No & No & Sí\\ \hline
-Técnicas de cambio de conducta explícitas & [v] & [v] & Sí & [v] & [v] & Sí\\ \hline
-Recalibración del plan según su cumplimiento & [v] & [v] & [v] & [v] & [v] & Sí\\ \hline
-Seguimiento de la formación del hábito & [v] & [v] & [v] & [v] & [v] & Sí\\ \hline
-Cribado de riesgos y derivación profesional & [v] & [v] & [v] & [v] & [v] & Sí\\ \hline
-Acceso gratuito a las funciones principales & [v] & [v] & [v] & [v] & [v] & Sí\\ \hline
-\end{longtable}
-\endgroup
-\vspace{-6pt}
-\notatab{[v] = por verificar. Comparación preliminar elaborada a partir de la información pública de cada aplicación. \pendiente{instalar cada aplicación en su versión vigente, probar sus funciones con una cuenta gratuita y una de pago (si es posible) y completar cada celda con Sí, No o Parcial; registrar la fecha de la verificación.}}{Elaboración propia.}
+% \begingroup
+% \estilotabla
+% \begin{longtable}{|>{\raggedright\arraybackslash}p{4.6cm}
+%                   |>{\centering\arraybackslash}p{1.45cm}
+%                   |>{\centering\arraybackslash}p{1.25cm}
+%                   |>{\centering\arraybackslash}p{1.25cm}
+%                   |>{\centering\arraybackslash}p{1.25cm}
+%                   |>{\centering\arraybackslash}p{1.25cm}
+%                   |>{\centering\arraybackslash}p{1.5cm}|}
+% \caption{Comparación preliminar de soluciones existentes frente a la propuesta.}
+% \label{tab:benchmark}\\
+% \hline
+% \rowcolor{encabezado}
+% \footnotesize\textbf{Característica} & \footnotesize\textbf{MyFitness\-Pal} & \footnotesize\textbf{Yazio} & \footnotesize\textbf{Noom} & \footnotesize\textbf{Fitia} & \footnotesize\textbf{Lifesum} & \footnotesize\textbf{Propuesta}\\
+% \hline
+% \endfirsthead
+% \hline
+% \rowcolor{encabezado}
+% \footnotesize\textbf{Característica} & \footnotesize\textbf{MyFitness\-Pal} & \footnotesize\textbf{Yazio} & \footnotesize\textbf{Noom} & \footnotesize\textbf{Fitia} & \footnotesize\textbf{Lifesum} & \footnotesize\textbf{Propuesta}\\
+% \hline
+% \endhead
+% Autorregistro de alimentos & Sí & Sí & Sí & Sí & Sí & Sí\\ \hline
+% Base de alimentos y preparaciones peruanas & [v] & [v] & [v] & [v] & [v] & Sí\\ \hline
+% Plan de alimentación generado automáticamente & [v] & [v] & [v] & Sí & [v] & Sí\\ \hline
+% Plan ajustado a un presupuesto diario & [v] & [v] & [v] & [v] & [v] & Sí\\ \hline
+% Precios reales de mercados de Lima (SISAP) & No & No & No & No & No & Sí\\ \hline
+% Sugerencia de dónde comprar según la ubicación & No & No & No & No & No & Sí\\ \hline
+% Técnicas de cambio de conducta explícitas & [v] & [v] & Sí & [v] & [v] & Sí\\ \hline
+% Recalibración del plan según su cumplimiento & [v] & [v] & [v] & [v] & [v] & Sí\\ \hline
+% Seguimiento de la formación del hábito & [v] & [v] & [v] & [v] & [v] & Sí\\ \hline
+% Cribado de riesgos y derivación profesional & [v] & [v] & [v] & [v] & [v] & Sí\\ \hline
+% Acceso gratuito a las funciones principales & [v] & [v] & [v] & [v] & [v] & Sí\\ \hline
+% \end{longtable}
+% \endgroup
+% \vspace{-6pt}
+% \notatab{[v] = por verificar. Comparación preliminar elaborada a partir de la información pública de cada aplicación. \pendiente{instalar cada aplicación en su versión vigente, probar sus funciones con una cuenta gratuita y una de pago (si es posible) y completar cada celda con Sí, No o Parcial; registrar la fecha de la verificación.}}{Elaboración propia.}
 
 \begin{figure}[!htbp]
 \centering
@@ -1153,7 +1148,7 @@ El exceso de peso aumenta el riesgo de diabetes tipo 2, hipertensión, enfermeda
 
 La salud móvil (mHealth) es la práctica de la medicina y la salud pública apoyada en dispositivos móviles, como teléfonos celulares y otros dispositivos inalámbricos (WHO, 2011b). Las aplicaciones de salud permiten el autorregistro, la retroalimentación y los recordatorios, y su efecto sobre el peso, aunque modesto, es consistente: un metaanálisis de 34 ensayos aleatorizados encontró una pérdida adicional de 1,99 kg a los tres meses y de 2,80 kg a los seis meses frente a los grupos control (Antoun et al., 2022).
 
-En esta investigación, una plataforma digital de orientación alimentaria es un artefacto de software, accesible desde el teléfono móvil, que traduce las recomendaciones nutricionales en un plan concreto para cada usuario: qué comer, en qué cantidades, dónde comprar y cuánto gastar. Es \textit{integral} porque reúne en una misma herramienta la personalización del plan, los precios de los alimentos, la ubicación del usuario y los componentes para sostener el cambio, que en las soluciones existentes aparecen por separado o no aparecen (Tabla~\ref{tab:benchmark}). Es \textit{personalizada} porque el plan se calcula con los datos de cada persona, y está \textit{enfocada en la adopción de hábitos} porque su diseño busca que las conductas alimentarias se mantengan hasta volverse automáticas. Las secciones siguientes desarrollan la base teórica de cada uno de estos componentes.
+En esta investigación, una plataforma digital de orientación alimentaria es un artefacto de software, accesible desde el teléfono móvil, que traduce las recomendaciones nutricionales en un plan concreto para cada usuario: qué comer, en qué cantidades, dónde comprar y cuánto gastar. Es \textit{integral} porque reúne en una misma herramienta la personalización del plan, los precios de los alimentos, la ubicación del usuario y los componentes para sostener el cambio, que en las soluciones existentes aparecen por separado o no aparecen. Es \textit{personalizada} porque el plan se calcula con los datos de cada persona, y está \textit{enfocada en la adopción de hábitos} porque su diseño busca que las conductas alimentarias se mantengan hasta volverse automáticas. Las secciones siguientes desarrollan la base teórica de cada uno de estos componentes.
 
 \subsubsection{Personalización del plan: requerimientos de energía y nutrientes}
 
@@ -1189,7 +1184,9 @@ La planificación de menús con restricciones nutricionales y de costo tiene una
 
 \subsubsection{Precios de los alimentos, extracción web y ubicación}
 
-El Sistema de Abastecimiento y Precios (SISAP) del MIDAGRI publica en su portal (\url{http://sistemas.midagri.gob.pe/sisap/portal2/}) el abastecimiento y los precios de los principales alimentos (Ministerio de Desarrollo Agrario y Riego [MIDAGRI], s.~f.). Para Lima Metropolitana ofrece el precio promedio diario de cada producto en cuatro mercados mayoristas: Santa Anita, el Gran Mercado Mayorista de Lima (verduras), el Mercado Mayorista N.º 2 de Frutas y el de aves vivas, junto con el volumen que ingresa a cada uno según su procedencia. Publica además precios mayoristas y minoristas por ciudad para 28 ámbitos del país; en este registro, Lima aparece con un solo precio minorista promedio, sin desagregar por mercado ni por distrito. En la extracción del 7 de octubre de 2026 se obtuvieron 45 productos en Santa Anita, 59 en el Gran Mercado Mayorista, 90 en el de frutas y 84 en el registro minorista por ciudad, donde cada precio indica su unidad (kilogramo, litro o lata). \pendiente{confirmar en el portal la unidad de los precios mayoristas de Lima, que el archivo extraído no indica.} El histórico mayorista por ciudad está disponible desde 2008. Estos datos son públicos, pero se presentan en tablas pensadas para la consulta humana, por lo que usarlos en una aplicación requiere extraerlos y estructurarlos.
+El Sistema de Abastecimiento y Precios (SISAP) del MIDAGRI publica en su portal (\url{http://sistemas.midagri.gob.pe/sisap/portal2/}) el abastecimiento y los precios de los principales alimentos (Ministerio de Desarrollo Agrario y Riego [MIDAGRI], s.~f.). Para Lima Metropolitana ofrece el precio promedio diario de cada producto en cuatro mercados mayoristas: Santa Anita, el Gran Mercado Mayorista de Lima (verduras), el Mercado Mayorista N.º 2 de Frutas y el de aves vivas, junto con el volumen que ingresa a cada uno según su procedencia. Publica además precios mayoristas y minoristas por ciudad para 28 ámbitos del país; en este registro, Lima aparece con un solo precio minorista promedio, sin desagregar por mercado ni por distrito. En la extracción del 7 de octubre de 2026 se obtuvieron 45 productos en Santa Anita, 59 en el Gran Mercado Mayorista, 90 en el de frutas y 84 en el registro minorista por ciudad, donde cada precio indica su unidad (kilogramo, litro o lata). %
+% \pendiente{confirmar en el portal la unidad de los precios mayoristas de Lima, que el archivo extraído no indica.}
+ El histórico mayorista por ciudad está disponible desde 2008. Estos datos son públicos, pero se presentan en tablas pensadas para la consulta humana, por lo que usarlos en una aplicación requiere extraerlos y estructurarlos.
 
 La extracción web (\textit{web scraping}) es la recolección automatizada de datos de páginas web mediante programas que solicitan las páginas, interpretan su estructura y extraen la información de interés (Mitchell, 2018). En la plataforma, la extracción forma parte de un proceso de extracción, transformación y carga (ETL): los precios se obtienen periódicamente, se normalizan (unidades, nombres de productos y mercados) y se vinculan con los alimentos de las Tablas peruanas de composición. Las buenas prácticas incluyen limitar la frecuencia de las solicitudes, respetar las condiciones de uso del sitio y registrar la fecha de cada dato.
 
@@ -1267,7 +1264,9 @@ Varias estrategias de diseño buscan sostener ese compromiso:
   \item \textbf{Gestión:} actividad transversal en la que se controlan el alcance, el cronograma y los riesgos del proyecto a lo largo de todo el proceso.
 \end{itemize}
 
-\noindent Sus participantes son el \textit{Product Owner}, que define y prioriza la funcionalidad; el desarrollador, que ejecuta todas las tareas técnicas; el orientador, que valida cada sprint; y el grupo de validación, formado por usuarios que prueban el producto. Sus artefactos son el documento de alcance, el \textit{Product Backlog}, el \textit{Sprint Backlog}, el incremento de cada sprint y el software final. \pendiente{verificar los nombres de las actividades, participantes y artefactos con el artículo original de Pagotto et al. (2016).} Los requisitos se expresan como historias de usuario, descripciones breves de una funcionalidad desde la perspectiva de quien la usa (Cohn, 2004).
+\noindent Sus participantes son el \textit{Product Owner}, que define y prioriza la funcionalidad; el desarrollador, que ejecuta todas las tareas técnicas; el orientador, que valida cada sprint; y el grupo de validación, formado por usuarios que prueban el producto. Sus artefactos son el documento de alcance, el \textit{Product Backlog}, el \textit{Sprint Backlog}, el incremento de cada sprint y el software final. %
+% \pendiente{verificar los nombres de las actividades, participantes y artefactos con el artículo original de Pagotto et al. (2016).}
+ Los requisitos se expresan como historias de usuario, descripciones breves de una funcionalidad desde la perspectiva de quien la usa (Cohn, 2004).
 
 \begin{figure}[!htbp]
 \centering
@@ -1559,7 +1558,9 @@ Semana 13 & Post-test (O\textsubscript{2}): medición antropométrica presencial
 V = \frac{S}{n\,(c-1)}
 \end{equation}
 
-\noindent donde $S$ es la suma de las diferencias entre la valoración de cada experto y el valor mínimo de la escala, $n$ el número de expertos y $c$ el número de valores de la escala. Se conservan los ítems con $V \geq$ 0,80 (Escurra, 1988). Los instrumentos validados se aplican en una prueba piloto a entre 15 y 20 personas con características similares a las de la muestra, que no participan en el estudio, y su consistencia interna se estima con el coeficiente alfa de Cronbach (Cronbach, 1951); se considera aceptable un valor igual o superior a 0,70. El SRBAI cuenta con evidencia de validez convergente y predictiva (Gardner et al., 2012). \pendiente{reportar los valores de V de Aiken, alfa de Cronbach y error técnico de medida obtenidos.}
+\noindent donde $S$ es la suma de las diferencias entre la valoración de cada experto y el valor mínimo de la escala, $n$ el número de expertos y $c$ el número de valores de la escala. Se conservan los ítems con $V \geq$ 0,80 (Escurra, 1988). Los instrumentos validados se aplican en una prueba piloto a entre 15 y 20 personas con características similares a las de la muestra, que no participan en el estudio, y su consistencia interna se estima con el coeficiente alfa de Cronbach (Cronbach, 1951); se considera aceptable un valor igual o superior a 0,70. El SRBAI cuenta con evidencia de validez convergente y predictiva (Gardner et al., 2012). %
+% \pendiente{reportar los valores de V de Aiken, alfa de Cronbach y error técnico de medida obtenidos.}
+
 
 \section{Método de análisis de datos}
 
@@ -1592,7 +1593,9 @@ Microsoft Excel & Cálculo del coeficiente V de Aiken y tabulación de la valida
 Formularios en línea & Aplicación de los cuestionarios y del cuestionario SUS.\\ \hline
 Base de datos de la plataforma & Extracción de los registros de uso para los indicadores de la VI.\\ \hline
 \end{tabular}
-\notatab{\pendiente{ajustar según las herramientas que finalmente se utilicen.}}{Elaboración propia.}
+\notatab{%
+% \pendiente{ajustar según las herramientas que finalmente se utilicen.}
+}{Elaboración propia.}
 \end{table}
 
 \section{Limitaciones del estudio}
@@ -1614,7 +1617,7 @@ Base de datos de la plataforma & Extracción de los registros de uso para los in
   \item \textbf{Protección de datos personales.} Los datos de salud son datos sensibles según la Ley N.º~29733, de Protección de Datos Personales (Congreso de la República del Perú, 2011). Se recogen solo los datos necesarios, se almacenan cifrados, se analizan con códigos en lugar de nombres y se eliminan al concluir el estudio, salvo los datos anonimizados necesarios para el análisis.
   \item \textbf{No maleficencia.} La plataforma aplica un déficit energético moderado y un límite inferior de ingesta, no promueve dietas restrictivas, realiza un cribado inicial (SCOFF) y recomienda consultar a un profesional cuando detecta un riesgo o una pérdida de peso excesivamente rápida. Se informa a los participantes que la plataforma no reemplaza la atención médica ni nutricional.
   \item \textbf{Privacidad en las mediciones.} Las mediciones antropométricas se realizan en un ambiente privado, por un evaluador del mismo sexo cuando el participante lo solicite.
-  \item \textbf{Revisión ética.} \pendiente{consultar con el asesor si el protocolo debe someterse a un comité de ética en investigación de la universidad, dado que el estudio involucra a personas y datos de salud.}
+%   \item \textbf{Revisión ética.} \pendiente{consultar con el asesor si el protocolo debe someterse a un comité de ética en investigación de la universidad, dado que el estudio involucra a personas y datos de salud.}
   \item \textbf{Uso de datos públicos.} Los precios se obtienen del SISAP, una fuente pública, con una frecuencia de consulta limitada que no afecta el funcionamiento del portal, y se cita la fuente en la plataforma.
   \item \textbf{Integridad académica.} Todas las fuentes se citan según las normas APA (7.a edición).
 \end{itemize}
@@ -1666,7 +1669,9 @@ Cierre de la semana & Retrospectiva escrita: qué funcionó, qué no y qué se c
 \end{longtable}
 \endgroup
 \vspace{-6pt}
-\notatab{Ciclo definido para este proyecto a partir de las actividades de Scrum Solo (Pagotto et al., 2016). \pendiente{verificar la terminología con el artículo original de Pagotto et al. (2016).}}{Elaboración propia.}
+\notatab{Ciclo definido para este proyecto a partir de las actividades de Scrum Solo (Pagotto et al., 2016). %
+% \pendiente{verificar la terminología con el artículo original de Pagotto et al. (2016).}
+}{Elaboración propia.}
 
 \subsection{Artefactos y herramientas}
 
@@ -1934,7 +1939,9 @@ La plataforma se despliega como un solo servicio web de Python, sin contenedores
 \draw[con] (srv.north) -- node[et, right]{Web Push (VAPID)} (push.south);
 \draw[con, dashed] (push.west) -| node[et, pos=0.25, above]{notificación} (tel.north);
 \end{tikzpicture}
-\notatab{\pendiente{indicar el proveedor, la región y el plan del servicio en la nube cuando se elijan (docs/proyecto/DESPLIEGUE.md).}}{Elaboración propia.}
+\notatab{%
+% \pendiente{indicar el proveedor, la región y el plan del servicio en la nube cuando se elijan (docs/proyecto/DESPLIEGUE.md).}
+}{Elaboración propia.}
 \end{figure}
 
 \section{Verificación antes de la intervención}
@@ -2708,7 +2715,9 @@ Base de datos & SQLAlchemy y Alembic; SQLite en desarrollo y PostgreSQL en el de
 Tareas programadas & APScheduler, dentro del servidor & Ejecución periódica de la extracción diaria, de los recordatorios y de la recalibración semanal.\\ \hline
 Notificaciones & Web Push con claves VAPID (pywebpush) y el \textit{service worker} de la aplicación & Recordatorios y mensajes de reenganche sin servicios de mensajería pagados. En iPhone requieren la aplicación instalada (iOS 16.4 o posterior); por eso los mensajes también se muestran dentro de la aplicación.\\ \hline
 Seguridad & argon2 (contraseñas), JWT (sesiones) y Fernet de la biblioteca cryptography (cifrado de los datos de salud) & Bibliotecas estándar y auditadas para cumplir RNF04.\\ \hline
-Despliegue & Un solo servicio web de Python que entrega la aplicación compilada y la API, con PostgreSQL administrado y HTTPS, sin contenedores & Un solo proceso ejecuta también las tareas programadas; el servidor no arranca en producción sin las claves de sesión y de cifrado. \pendiente{elegir el proveedor y su región.}\\ \hline
+Despliegue & Un solo servicio web de Python que entrega la aplicación compilada y la API, con PostgreSQL administrado y HTTPS, sin contenedores & Un solo proceso ejecuta también las tareas programadas; el servidor no arranca en producción sin las claves de sesión y de cifrado. %
+% \pendiente{elegir el proveedor y su región.}
+\\ \hline
 Gestión del proyecto & GitHub: repositorio, issues por historia, milestones por sprint e integración continua con GitHub Actions & Tablero del \textit{Product Backlog} y del \textit{Sprint Backlog}, y trazabilidad entre historias y código.\\ \hline
 \end{longtable}
 \endgroup
@@ -2822,7 +2831,9 @@ Criterios & El código está en el repositorio, las pruebas automatizadas pasan,
 \end{longtable}
 \endgroup
 \vspace{-6pt}
-\notatab{\pendiente{verificar la terminología con el artículo original de Pagotto et al. (2016).}}{Elaboración propia, basada en Pagotto et al. (2016).}
+\notatab{%
+% \pendiente{verificar la terminología con el artículo original de Pagotto et al. (2016).}
+}{Elaboración propia, basada en Pagotto et al. (2016).}
 
 \subsubsection*{3.3 Registro de los sprints}
 
@@ -2851,7 +2862,9 @@ Criterios & El código está en el repositorio, las pruebas automatizadas pasan,
 \end{longtable}
 \endgroup
 \vspace{-6pt}
-\notatab{Sprints de una semana, validados por el orientador, según el plan del Capítulo~IV (Tabla~\ref{tab:plan_sprints}). Después del sprint 5 se ejecuta la actividad de implantación con el grupo de validación. Fechas planificadas; la implantación se prevé del 19 al 25 de noviembre de 2026. \pendiente{al cierre de cada sprint, registrar las historias terminadas y las observaciones del orientador.}}{Elaboración propia.}
+\notatab{Sprints de una semana, validados por el orientador, según el plan del Capítulo~IV (Tabla~\ref{tab:plan_sprints}). Después del sprint 5 se ejecuta la actividad de implantación con el grupo de validación. Fechas planificadas; la implantación se prevé del 19 al 25 de noviembre de 2026. %
+% \pendiente{al cierre de cada sprint, registrar las historias terminadas y las observaciones del orientador.}
+}{Elaboración propia.}
 
 % ---------------------------------------------------------------------
 \subsection*{4. Implementación de los componentes centrales}
@@ -2870,7 +2883,9 @@ E = \max\left(\text{GET} - 500,\; E_{\min}\right), \qquad E_{\min} =
 \end{cases}
 \end{equation}
 
-Los rangos de macronutrientes se fijan dentro de los intervalos aceptables de distribución del Institute of Medicine (2005): proteínas entre el 15\,\% y el 25\,\% de la energía, grasas entre el 20\,\% y el 30\,\% y carbohidratos entre el 45\,\% y el 60\,\%. La meta se recalcula cada dos semanas con el peso registrado, porque el gasto energético disminuye a medida que se reduce el peso (Hall et al., 2011). \pendiente{validar estos parámetros con el nutricionista colaborador.}
+Los rangos de macronutrientes se fijan dentro de los intervalos aceptables de distribución del Institute of Medicine (2005): proteínas entre el 15\,\% y el 25\,\% de la energía, grasas entre el 20\,\% y el 30\,\% y carbohidratos entre el 45\,\% y el 60\,\%. La meta se recalcula cada dos semanas con el peso registrado, porque el gasto energético disminuye a medida que se reduce el peso (Hall et al., 2011). %
+% \pendiente{validar estos parámetros con el nutricionista colaborador.}
+
 
 \subsubsection*{4.2 Módulo de precios basado en el SISAP}
 
@@ -2975,7 +2990,9 @@ Para la lista de compras se agregan los ingredientes de la semana ($Q_i$) y se e
 S_k = \sum_{i} Q_i\, p_{ik} + \mu\, \text{dist}(u,k), \qquad k^{*} = \arg\min_{k \in K_u} S_k
 \end{equation}
 
-\noindent donde $p_{ik}$ es el precio mayorista del ingrediente si el mercado $k$ lo vende y el precio minorista si no (ese ingrediente se compra en la zona), dist$(u,k)$ la distancia entre el centroide del distrito del usuario y el mercado, y $\mu$ un factor que convierte la distancia en costo; los valores provisionales son $\mu$~=~S/~0,30 por kilómetro y $U$~=~S/~10 semanales. Las coordenadas de los distritos y de los mercados se obtuvieron de OpenStreetMap; las de Santa Anita y el Mercado N.º~2 corresponden al centro de su distrito. Como el precio mayorista corresponde a ventas por volumen, el ahorro calculado es un máximo estimado; por eso se sugiere un mercado mayorista solo si su ahorro frente a la zona supera un umbral $U$. La lista se presenta agrupada por lugar de compra, con el costo estimado de cada grupo. \pendiente{fijar $\mu$ y $U$ con valores de referencia del transporte público de Lima.}
+\noindent donde $p_{ik}$ es el precio mayorista del ingrediente si el mercado $k$ lo vende y el precio minorista si no (ese ingrediente se compra en la zona), dist$(u,k)$ la distancia entre el centroide del distrito del usuario y el mercado, y $\mu$ un factor que convierte la distancia en costo; los valores provisionales son $\mu$~=~S/~0,30 por kilómetro y $U$~=~S/~10 semanales. Las coordenadas de los distritos y de los mercados se obtuvieron de OpenStreetMap; las de Santa Anita y el Mercado N.º~2 corresponden al centro de su distrito. Como el precio mayorista corresponde a ventas por volumen, el ahorro calculado es un máximo estimado; por eso se sugiere un mercado mayorista solo si su ahorro frente a la zona supera un umbral $U$. La lista se presenta agrupada por lugar de compra, con el costo estimado de cada grupo. %
+% \pendiente{fijar $\mu$ y $U$ con valores de referencia del transporte público de Lima.}
+
 
 La Figura~\ref{fig:seq_plan} muestra cómo se genera el plan de cada semana, con la recalibración y las alzas de precio.
 
@@ -3049,7 +3066,9 @@ Sustituciones & Alternativas equivalentes ante un plato rechazado o un alimento 
 Rachas, logros y niveles & Días consecutivos de registro (con un comodín semanal) e insignias por hitos. & 10.3 Recompensa no específica\\ \hline
 Recetas paso a paso & Instrucciones para preparar los platos del plan. & 4.1 Instrucción sobre cómo realizar la conducta\\ \hline
 Lista de compras por mercado & Facilita adquirir los alimentos del plan. & 12.1 Reestructuración del entorno físico\\ \hline
-Contenidos breves & Información sobre los beneficios de los cambios para la salud. \pendiente{no implementado: requiere los textos del nutricionista.} & 5.1 Información sobre consecuencias para la salud\\ \hline
+Contenidos breves & Información sobre los beneficios de los cambios para la salud. %
+% \pendiente{no implementado: requiere los textos del nutricionista.}
+ & 5.1 Información sobre consecuencias para la salud\\ \hline
 \end{longtable}
 \endgroup
 \vspace{-6pt}
@@ -3082,7 +3101,9 @@ Tres días sin registros & Se envía un mensaje de reenganche con una acción pe
 Precio de un ingrediente $>$ 15\,\% sobre el del plan & Se propone un sustituto del mismo grupo de alimentos con menor costo.\\ \hline
 Pérdida de peso $>$ 1 kg por semana durante dos semanas & Se aumenta la meta energética y se recomienda consultar a un profesional.\\ \hline
 \end{tabular}
-\notatab{\pendiente{validar los umbrales con el nutricionista colaborador.}}{Elaboración propia.}
+\notatab{%
+% \pendiente{validar los umbrales con el nutricionista colaborador.}
+}{Elaboración propia.}
 \end{table}
 
 En la plataforma, las funciones de la Tabla~\ref{tab:bct} siguen estas reglas:
@@ -3098,7 +3119,7 @@ En la plataforma, las funciones de la Tabla~\ref{tab:bct} siguen estas reglas:
   \item \textbf{Alertas (RF17).} Con cada peso semanal se calcula la pérdida por semana en los dos últimos intervalos. Si ambas superan 1~kg, se emite una alerta, la meta energética sube 250~kcal sin superar el gasto energético total y se recomienda consultar a un profesional de la salud.
 \end{itemize}
 
-\pendiente{validar con el nutricionista y el orientador los hitos de los logros, las metas graduales, el aumento de 250~kcal tras una alerta y los textos de los mensajes.}
+% \pendiente{validar con el nutricionista y el orientador los hitos de los logros, las metas graduales, el aumento de 250~kcal tras una alerta y los textos de los mensajes.}
 
 Los indicadores de la variable independiente se calculan así: X1.1 = (planes que cumplen la energía $\pm$10\,\% y los rangos de macronutrientes / planes generados) $\times$ 100; X1.2 = (planes con costo diario $\leq B$ / planes generados) $\times$ 100; X1.3 = promedio del costo diario de los planes; X2.1 = (comidas registradas como cumplidas / comidas planificadas) $\times$ 100; X2.2 = (participantes con al menos un registro en la semana 12 / participantes que iniciaron) $\times$ 100; X2.3 = promedio del SRBAI (Anexo~4); y X2.4 = puntaje del cuestionario de hábitos alimentarios (Anexo~4).
 
@@ -3177,7 +3198,9 @@ Las Figuras~\ref{fig:seq_recordatorio} y~\ref{fig:seq_alerta} muestran la secuen
 
 \subsubsection*{4.5 Seguridad y privacidad}
 
-Los datos de salud se tratan como datos sensibles (Congreso de la República del Perú, 2011): se solicita el consentimiento dentro de la plataforma, se recogen solo los datos necesarios, las contraseñas se almacenan con la función de \textit{hash} argon2 y la comunicación se cifra con HTTPS. El peso, las respuestas del cribado, las alergias y los mensajes de alerta se guardan cifrados en la base de datos con una clave que se mantiene fuera de ella; el resto de la información queda protegida por el cifrado del disco del servicio de base de datos y por el control de acceso por rol. Cada participante tiene un código (por ejemplo, P0001) que ve en la plataforma y que se anota en la ficha antropométrica. Solo el rol investigador puede exportar los datos de uso, en un archivo CSV con una fila por participante y semana que contiene el código y los datos para calcular los indicadores X1.1 a X2.2, sin correo, peso, edad, distrito ni otros datos personales. \pendiente{si el servidor queda fuera del Perú, mencionar el flujo transfronterizo de datos en el consentimiento informado.}
+Los datos de salud se tratan como datos sensibles (Congreso de la República del Perú, 2011): se solicita el consentimiento dentro de la plataforma, se recogen solo los datos necesarios, las contraseñas se almacenan con la función de \textit{hash} argon2 y la comunicación se cifra con HTTPS. El peso, las respuestas del cribado, las alergias y los mensajes de alerta se guardan cifrados en la base de datos con una clave que se mantiene fuera de ella; el resto de la información queda protegida por el cifrado del disco del servicio de base de datos y por el control de acceso por rol. Cada participante tiene un código (por ejemplo, P0001) que ve en la plataforma y que se anota en la ficha antropométrica. Solo el rol investigador puede exportar los datos de uso, en un archivo CSV con una fila por participante y semana que contiene el código y los datos para calcular los indicadores X1.1 a X2.2, sin correo, peso, edad, distrito ni otros datos personales. %
+% \pendiente{si el servidor queda fuera del Perú, mencionar el flujo transfronterizo de datos en el consentimiento informado.}
+
 
 % ---------------------------------------------------------------------
 \subsection*{5. Pruebas y validación}
@@ -3294,14 +3317,16 @@ Código del participante; edad (años); sexo; distrito de residencia; ocupación
 \textbf{Medida} & \textbf{Procedimiento} & \textbf{Equipo} & \textbf{Registro}\\
 \hline
 \endhead
-Peso (kg) & De pie, en el centro de la plataforma, con el peso distribuido en ambos pies. Precisión de 0,1 kg. & Monitor de composición corporal Omron HBF-514C & [ ]\\ \hline
-Talla (cm) & De pie, talones juntos, espalda contra el tallímetro y cabeza en el plano de Frankfort. Precisión de 0,1 cm. Solo en el pre-test. & Tallímetro de madera móvil (especificaciones del CENAN) & [ ]\\ \hline
-Circunferencia de cintura (cm), medición 1 y 2 & En el punto medio entre el borde inferior de la última costilla y la cresta ilíaca, al final de una espiración normal, con la cinta horizontal y sin comprimir la piel (WHO, 2011a). Si las dos mediciones difieren en más de 1 cm, se toma una tercera. & Cinta antropométrica metálica Cescorf & [ ] / [ ]\\ \hline
-Grasa corporal (\%) & Según el protocolo del fabricante, con los datos de talla, edad y sexo (Kyle et al., 2004). & Omron HBF-514C (bioimpedancia mano-pie) & [ ]\\ \hline
+Peso (kg) & De pie, en el centro de la plataforma, con el peso distribuido en ambos pies. Precisión de 0,1 kg. & Monitor de composición corporal Omron HBF-514C & \rule{1.5cm}{0.4pt}\\ \hline
+Talla (cm) & De pie, talones juntos, espalda contra el tallímetro y cabeza en el plano de Frankfort. Precisión de 0,1 cm. Solo en el pre-test. & Tallímetro de madera móvil (especificaciones del CENAN) & \rule{1.5cm}{0.4pt}\\ \hline
+Circunferencia de cintura (cm), medición 1 y 2 & En el punto medio entre el borde inferior de la última costilla y la cresta ilíaca, al final de una espiración normal, con la cinta horizontal y sin comprimir la piel (WHO, 2011a). Si las dos mediciones difieren en más de 1 cm, se toma una tercera. & Cinta antropométrica metálica Cescorf & \rule{1.5cm}{0.4pt} / \rule{1.5cm}{0.4pt}\\ \hline
+Grasa corporal (\%) & Según el protocolo del fabricante, con los datos de talla, edad y sexo (Kyle et al., 2004). & Omron HBF-514C (bioimpedancia mano-pie) & \rule{1.5cm}{0.4pt}\\ \hline
 \end{longtable}
 \endgroup
 \vspace{-6pt}
-\notatab{Y1 = peso (kg) / talla (m)\textsuperscript{2}; Y2 = promedio de las mediciones de cintura; Y3 = porcentaje de grasa que reporta el analizador. \pendiente{registrar la fecha de calibración o de verificación de cada equipo antes del pre-test.}}{Elaboración propia, basada en WHO (2011a) y Kyle et al. (2004).}
+\notatab{Y1 = peso (kg) / talla (m)\textsuperscript{2}; Y2 = promedio de las mediciones de cintura; Y3 = porcentaje de grasa que reporta el analizador. %
+% \pendiente{registrar la fecha de calibración o de verificación de cada equipo antes del pre-test.}
+}{Elaboración propia, basada en WHO (2011a) y Kyle et al. (2004).}
 
 \subsubsection*{4.3 Cuestionario de hábitos alimentarios (indicador X2.4; versión preliminar para validación)}
 
@@ -3393,13 +3418,19 @@ Cada experto registra sus datos (nombre, profesión, grado académico, años de 
   \item \textbf{Claridad:} el ítem se entiende sin dificultad.
 \end{itemize}
 
-\noindent Se incluye un espacio para observaciones por ítem y una opinión general de aplicabilidad (aplicable, aplicable tras corregir, no aplicable). \pendiente{diseñar la ficha en el formato que exija la facultad.}
+\noindent Se incluye un espacio para observaciones por ítem y una opinión general de aplicabilidad (aplicable, aplicable tras corregir, no aplicable). %
+% \pendiente{diseñar la ficha en el formato que exija la facultad.}
+
 
 \subsubsection*{4.7 Consentimiento informado}
 
-Contenido mínimo: título y objetivo del estudio; investigador responsable y contacto; procedimientos, incluidas las dos mediciones antropométricas presenciales, y duración; riesgos y molestias posibles; beneficios; carácter voluntario y gratuito; derecho a retirarse; confidencialidad y tratamiento de datos conforme a la Ley N.º~29733; aclaración de que la plataforma no reemplaza la atención médica ni nutricional; firma del participante y del investigador. \pendiente{redactar el documento completo.}
+Contenido mínimo: título y objetivo del estudio; investigador responsable y contacto; procedimientos, incluidas las dos mediciones antropométricas presenciales, y duración; riesgos y molestias posibles; beneficios; carácter voluntario y gratuito; derecho a retirarse; confidencialidad y tratamiento de datos conforme a la Ley N.º~29733; aclaración de que la plataforma no reemplaza la atención médica ni nutricional; firma del participante y del investigador. %
+% \pendiente{redactar el documento completo.}
 
-\noindent El cuestionario de cribado SCOFF (Morgan et al., 1999) se aplica en su versión publicada. \pendiente{adjuntar la versión en español empleada.}
+
+\noindent El cuestionario de cribado SCOFF (Morgan et al., 1999) se aplica en su versión publicada. %
+% \pendiente{adjuntar la versión en español empleada.}
+
 
 % =====================================================================
 \clearpage
@@ -3407,7 +3438,9 @@ Contenido mínimo: título y objetivo del estudio; investigador responsable y co
 \phantomsection
 \addcontentsline{toc}{section}{Anexo 5: Pantallas del software}
 
-Las figuras siguientes muestran las pantallas de la plataforma en un teléfono. Se tomaron en el entorno de desarrollo, con una pantalla de 390 $\times$ 844 puntos, y con datos sintéticos de demostración: las preparaciones llamadas «DEMO», sus nutrientes y sus precios no corresponden al catálogo validado ni a participantes. Solo los precios del panel de administración (Figura~\ref{fig:pantalla_admin}) son reales. \pendiente{reemplazar las capturas por otras con el catálogo validado antes de la sustentación.}
+Las figuras siguientes muestran las pantallas de la plataforma en un teléfono. Se tomaron en el entorno de desarrollo, con una pantalla de 390 $\times$ 844 puntos, y con datos sintéticos de demostración: las preparaciones llamadas «DEMO», sus nutrientes y sus precios no corresponden al catálogo validado ni a participantes. Solo los precios del panel de administración (Figura~\ref{fig:pantalla_admin}) son reales. %
+% \pendiente{reemplazar las capturas por otras con el catálogo validado antes de la sustentación.}
+
 
 \begin{figure}[H]
 \centering
