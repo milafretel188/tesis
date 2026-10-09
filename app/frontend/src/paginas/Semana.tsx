@@ -38,7 +38,7 @@ export function ResumenSemanal() {
               {r.alzas.map((a) => (
                 <li key={a.alimento_id}>
                   <span>
-                    {a.alimento}: +{Math.round(a.alza * 100)}{' '}% ({soles(a.precio_ahora)} el kilo)
+                    {a.alimento}: +{Math.round(a.alza * 100)}{'\u00a0'}% ({soles(a.precio_ahora)} el kilo)
                     {a.sustitutos.length > 0 && <><br /><small>Alternativa: {a.sustitutos.map((s) => s.alimento).join(' o ')}</small></>}
                   </span>
                 </li>

@@ -46,7 +46,7 @@ export function Progreso() {
                 <div className="barra" role="img" aria-label={`${pct} %`}>
                   <div style={{ width: `${pct}%` }} className={pct >= 80 ? 'alta' : pct >= 50 ? 'media' : 'baja'} />
                 </div>
-                <span className="detalle">{s.cumplidas} de {s.planificadas} comidas · {pct}{' '}%</span>
+                <span className="detalle">{s.cumplidas} de {s.planificadas} comidas · {pct}{'\u00a0'}%</span>
               </li>
             )
           })}

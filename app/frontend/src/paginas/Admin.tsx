@@ -113,7 +113,7 @@ function Vinculo({ producto, puedeEditar, alGuardar }: { producto: ProductoSinVi
   )
 }
 
-const porcentaje = (v: number | null) => (v === null ? '—' : `${v.toFixed(1).replace('.', ',')} %`)
+const porcentaje = (v: number | null) => (v === null ? '—' : `${v.toFixed(1).replace('.', ',')}\u00a0%`)
 
 function DatosEstudio() {
   const [ind, setInd] = useState<Indicadores | null>(null)
