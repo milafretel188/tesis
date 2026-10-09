@@ -2,7 +2,8 @@
 // la racha (HU15) y el mensaje de reenganche (HU14).
 import { useCallback, useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { api, COMIDAS, decimal, ErrorApi, fechaCorta, fechaLarga, type DiaHoy, type EstadoPeso, type Hoy as DatosHoy } from '../api'
+import { api, COMIDAS, decimal, ErrorApi, fechaCorta, fechaLarga, type Alerta, type DiaHoy, type EstadoPeso, type Hoy as DatosHoy } from '../api'
+import { AlertasSalud, ResumenSemanal } from './Semana'
 
 type Respuesta = { racha: number; logros_nuevos: string[] }
 
@@ -15,6 +16,7 @@ export function Hoy() {
   const [error, setError] = useState('')
   const [ocupado, setOcupado] = useState('')
   const [logros, setLogros] = useState<string[]>([])
+  const [alertaNueva, setAlertaNueva] = useState<Alerta | null>(null)
 
   const cargar = useCallback(() => {
     api<DatosHoy>('/habitos/hoy').then(setDatos).catch((e) => setError(e.message))
@@ -44,6 +46,7 @@ export function Hoy() {
   const [hoy, ayer] = [datos.dias.find((d) => d.etiqueta === 'Hoy'), datos.dias.find((d) => d.etiqueta === 'Ayer')]
   return (
     <>
+      <AlertasSalud nueva={alertaNueva} />
       {logros.length > 0 && (
         <section className="tarjeta logro-nuevo" role="status">
           <p><strong>¡Nuevo logro!</strong> {logros.join(' · ')}</p>
@@ -69,7 +72,7 @@ export function Hoy() {
         <p className="nota primera-mayuscula">{fechaLarga(datos.fecha)}</p>
         {error && <p className="error" role="alert">{error}</p>}
         {!hoy && (
-          <p>No tiene un plan para hoy. <Link to="/plan">Genere su plan semanal</Link> para empezar.</p>
+          <p>No tiene un plan para hoy. <Link to="/plan">Genere su plan de esta semana</Link>.</p>
         )}
         {hoy && !datos.rutina_definida && (
           <p className="sugerencia">
@@ -78,6 +81,7 @@ export function Hoy() {
         )}
         {hoy && <ListaComidas dia={hoy} ocupado={ocupado} marcar={marcar} />}
       </section>
+      <ResumenSemanal />
       {ayer && ayer.cumplidas < ayer.planificadas && (
         <section className="tarjeta">
           <details>
@@ -86,7 +90,7 @@ export function Hoy() {
           </details>
         </section>
       )}
-      <PesoSemanal estado={datos.peso} alGuardar={(l) => { if (l.length) setLogros(l); cargar() }} />
+      <PesoSemanal estado={datos.peso} alGuardar={(l, alerta) => { if (l.length) setLogros(l); setAlertaNueva(alerta); cargar() }} />
     </>
   )
 }
@@ -127,7 +131,7 @@ function ListaComidas({ dia, ocupado, marcar }: {
   )
 }
 
-function PesoSemanal({ estado, alGuardar }: { estado: EstadoPeso; alGuardar: (logros: string[]) => void }) {
+function PesoSemanal({ estado, alGuardar }: { estado: EstadoPeso; alGuardar: (logros: string[], alerta: Alerta | null) => void }) {
   const [peso, setPeso] = useState('')
   const [confirmar, setConfirmar] = useState('')
   const [error, setError] = useState('')
@@ -135,12 +139,12 @@ function PesoSemanal({ estado, alGuardar }: { estado: EstadoPeso; alGuardar: (lo
   async function guardar(confirmado: boolean) {
     setError('')
     try {
-      const r = await api<{ logros_nuevos: string[] }>('/habitos/peso', {
+      const r = await api<{ logros_nuevos: string[]; alerta: Alerta | null }>('/habitos/peso', {
         metodo: 'POST', cuerpo: { peso_kg: Number(peso.replace(',', '.')), confirmar: confirmado },
       })
       setPeso('')
       setConfirmar('')
-      alGuardar(r.logros_nuevos)
+      alGuardar(r.logros_nuevos, r.alerta)
     } catch (e) {
       if (e instanceof ErrorApi && e.estado === 409) setConfirmar(e.message)
       else setError((e as Error).message)

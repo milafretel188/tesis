@@ -8,6 +8,7 @@ from ..models import Consentimiento, Usuario
 from ..referencia import CONSENTIMIENTO_TEXTO, CONSENTIMIENTO_VERSION
 from ..schemas import ConsentimientoSalida, Credenciales, Registro, Token, UsuarioSalida
 from ..seguridad import crear_token, hash_clave, usuario_actual, verificar_clave
+from ..servicios.investigacion import codigo
 
 router = APIRouter(prefix="/api", tags=["HU01 registro y sesión"])
 
@@ -45,4 +46,4 @@ def login(datos: Credenciales, db: Session = Depends(get_db)):
 
 @router.get("/auth/yo", response_model=UsuarioSalida)
 def yo(usuario: Usuario = Depends(usuario_actual)):
-    return UsuarioSalida(id=usuario.id, email=usuario.email, rol=usuario.rol)
+    return UsuarioSalida(id=usuario.id, codigo=codigo(usuario.id), email=usuario.email, rol=usuario.rol)

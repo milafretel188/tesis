@@ -1,14 +1,16 @@
-"""HU04: meta calórica (RF05). Solo se calcula si el cribado es apto (RF03)."""
+"""HU04: meta calórica (RF05). Solo se calcula si el cribado es apto (RF03). La meta vigente se recalcula cada
+2 semanas y tras una alerta por pérdida rápida (servicios/metas.py)."""
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 
-from ..calculos.requerimientos import DEFICIT_KCAL, ENERGIA_MINIMA, NAF, Requerimientos, calcular_requerimientos
+from ..calculos.requerimientos import DEFICIT_KCAL, ENERGIA_MINIMA, NAF, Requerimientos
 from ..db import get_db
 from ..models import Perfil, Usuario
 from ..schemas import Rango, RequerimientosSalida
 from ..seguridad import usuario_actual
+from ..servicios.metas import MetaVigente, meta_vigente
+from ..tiempo import hoy as hoy_lima
 from .cribado import MENSAJE_DERIVACION, ultimo_cribado
-from .perfil import peso_actual
 
 router = APIRouter(prefix="/api", tags=["HU04 meta calórica"])
 
@@ -18,7 +20,7 @@ def _kcal(valor: float) -> str:
     return f"{round(valor):,}".replace(",", " ")
 
 
-def perfil_habilitado(db: Session, usuario: Usuario) -> tuple[Perfil, Requerimientos]:
+def perfil_y_meta(db: Session, usuario: Usuario) -> tuple[Perfil, MetaVigente]:
     """Perfil y requerimientos de un usuario con cribado apto; si no cumple, responde 403 o 404 (RF03)."""
     cribado = ultimo_cribado(db, usuario.id)
     if cribado is None:
@@ -28,13 +30,18 @@ def perfil_habilitado(db: Session, usuario: Usuario) -> tuple[Perfil, Requerimie
     perfil = db.get(Perfil, usuario.id)
     if perfil is None:
         raise HTTPException(status.HTTP_404_NOT_FOUND, "Aún no ha completado su perfil")
-    peso = peso_actual(db, usuario.id).peso_kg
-    return perfil, calcular_requerimientos(perfil.sexo, peso, perfil.talla_cm, perfil.edad, perfil.nivel_actividad)
+    return perfil, meta_vigente(db, perfil, hoy_lima())
+
+
+def perfil_habilitado(db: Session, usuario: Usuario) -> tuple[Perfil, Requerimientos]:
+    perfil, meta = perfil_y_meta(db, usuario)
+    return perfil, meta.requerimientos
 
 
 @router.get("/requerimientos", response_model=RequerimientosSalida)
 def requerimientos(usuario: Usuario = Depends(usuario_actual), db: Session = Depends(get_db)):
-    perfil, r = perfil_habilitado(db, usuario)
+    perfil, vigente = perfil_y_meta(db, usuario)
+    r, ajuste = vigente.requerimientos, vigente.registro.ajuste_kcal
     naf = NAF[perfil.nivel_actividad]
     aplica_minimo = r.get - DEFICIT_KCAL < ENERGIA_MINIMA[perfil.sexo]
     factor = f"{naf:.2f}".replace(".", ",")
@@ -45,6 +52,9 @@ def requerimientos(usuario: Usuario = Depends(usuario_actual), db: Session = Dep
         + (f"Su meta es el mínimo de ingesta recomendado ({_kcal(r.meta)} kcal), para no comer de menos."
            if aplica_minimo else
            f"Su meta resta {_kcal(DEFICIT_KCAL)} kcal a ese gasto para bajar de peso de forma moderada.")
+        + (f" Se aumentó en {_kcal(ajuste)} kcal porque bajó de peso más rápido de lo recomendado." if ajuste else "")
+        + f" Se calculó con su peso de {vigente.registro.peso_kg:.1f} kg".replace(".", ",")
+        + f" y se actualizará el {vigente.proximo_recalculo:%d/%m} con su último peso registrado."
     )
     return RequerimientosSalida(
         tmr_kcal=round(r.tmr), get_kcal=round(r.get), meta_kcal=round(r.meta), naf=naf,

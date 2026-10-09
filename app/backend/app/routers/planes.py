@@ -1,4 +1,5 @@
-"""HU09: plan semanal dentro del presupuesto. HU10: lista de compras y mercado sugerido. HU11: cambiar un plato."""
+"""HU09: plan semanal dentro del presupuesto. HU10: lista de compras y mercado sugerido. HU11: cambiar un plato.
+HU16: cada plan nuevo aplica la recalibración de la semana anterior."""
 from datetime import timedelta
 
 from fastapi import APIRouter, Depends, HTTPException, status
@@ -10,10 +11,13 @@ from ..db import get_db
 from ..models import ComidaPlanificada, PlanAlimentario, Preparacion, Usuario
 from ..schemas import CambioPlato
 from ..seguridad import usuario_actual
-from ..servicios.compras import lista_de_compras
-from ..servicios.planes import crear_plan, plan_vigente
+from ..servicios.compras import cantidades_semana, lista_de_compras
+from ..servicios.alzas import alzas
+from ..servicios.planes import plan_vigente
+from ..servicios.recalibracion import siguiente_plan
+from ..tiempo import hoy as hoy_lima
 from ..servicios.sustituciones import CambioNoPermitido, alternativas, cambiar
-from .requerimientos import perfil_habilitado
+from .requerimientos import perfil_habilitado, perfil_y_meta
 
 router = APIRouter(prefix="/api/planes", tags=["HU09–HU10 plan y compras"])
 
@@ -38,19 +42,22 @@ def detalle_plan(db: Session, plan: PlanAlimentario) -> dict:
                          "energia_kcal": round(c.energia_kcal), "costo": round(c.costo, 2)} for c in comidas],
         })
     return {"id": plan.id, "inicio": plan.inicio, "meta_kcal": round(plan.meta_kcal),
+            "simplificado": plan.simplificado, "terminado": plan.inicio + timedelta(days=7) <= hoy_lima(),
             "presupuesto_diario": plan.presupuesto_diario, "costo_semanal": round(plan.costo_semanal, 2),
             "variedad_relajada": plan.variedad_relajada, "segundos": round(plan.segundos, 2), "dias": dias}
 
 
 @router.post("", status_code=status.HTTP_201_CREATED)
 def generar(usuario: Usuario = Depends(usuario_actual), db: Session = Depends(get_db)):
-    perfil, req = perfil_habilitado(db, usuario)
-    plan, resultado = crear_plan(db, usuario.id, perfil, req.meta)
-    if plan is None:
-        raise HTTPException(422,
-                            {"mensaje": resultado.mensaje, "presupuesto_minimo": resultado.presupuesto_minimo})
-    salida = detalle_plan(db, plan)
-    salida["mensaje"] = resultado.mensaje or None
+    perfil, _ = perfil_y_meta(db, usuario)
+    semana = siguiente_plan(db, perfil, hoy_lima())
+    recalibracion = semana.recalibracion.mensaje if semana.recalibracion else None
+    if semana.plan is None:
+        raise HTTPException(422, {"mensaje": semana.resultado.mensaje, "recalibracion": recalibracion,
+                                  "presupuesto_minimo": semana.resultado.presupuesto_minimo})
+    salida = detalle_plan(db, semana.plan)
+    salida["mensaje"] = semana.resultado.mensaje or None
+    salida["recalibracion"] = recalibracion
     return salida
 
 
@@ -68,7 +75,10 @@ def compras(usuario: Usuario = Depends(usuario_actual), db: Session = Depends(ge
     plan = plan_vigente(db, usuario.id)
     if plan is None:
         raise HTTPException(status.HTTP_404_NOT_FOUND, "Aún no tiene un plan")
-    return lista_de_compras(db, plan, perfil)
+    salida = lista_de_compras(db, plan, perfil)
+    # HU17: alimentos que subieron más de 15 % desde que se armó el plan, con sustitutos más baratos
+    salida["alzas"] = alzas(db, cantidades_semana(db, plan).keys(), plan.inicio, hoy_lima())
+    return salida
 
 
 def _comida_del_plan(db: Session, usuario: Usuario, comida_id: int):

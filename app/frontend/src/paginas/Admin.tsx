@@ -1,6 +1,7 @@
 // HU07: estado de la extracción de precios. HU06: vincular productos del SISAP con las Tablas.
+// HU19: indicadores y exportación anonimizada (solo investigador).
 import { useCallback, useEffect, useState, type FormEvent } from 'react'
-import { api, soles, type Alimento, type EstadoPrecios, type ProductoSinVinculo, type Usuario } from '../api'
+import { api, descargar, soles, type Alimento, type EstadoPrecios, type Indicadores, type ProductoSinVinculo, type Usuario } from '../api'
 
 const fechaHora = (iso: string) =>
   new Date(iso).toLocaleString('es-PE', { dateStyle: 'short', timeStyle: 'short', timeZone: 'America/Lima' })
@@ -23,6 +24,7 @@ export function Admin({ usuario }: { usuario: Usuario }) {
 
   return (
     <>
+      {usuario.rol === 'investigador' && <DatosEstudio />}
       <section className="tarjeta">
         <h2>Precios del SISAP</h2>
         {estado?.alerta && <p className="aviso-texto" role="alert">{estado.alerta}</p>}
@@ -108,5 +110,56 @@ function Vinculo({ producto, puedeEditar, alGuardar }: { producto: ProductoSinVi
         </form>
       )}
     </li>
+  )
+}
+
+const porcentaje = (v: number | null) => (v === null ? '—' : `${v.toFixed(1).replace('.', ',')} %`)
+
+function DatosEstudio() {
+  const [ind, setInd] = useState<Indicadores | null>(null)
+  const [error, setError] = useState('')
+  useEffect(() => {
+    api<Indicadores>('/investigacion/indicadores').then(setInd).catch((e) => setError(e.message))
+  }, [])
+
+  async function exportar() {
+    setError('')
+    try {
+      await descargar('/investigacion/exportacion.csv', `datos_estudio_${new Date().toISOString().slice(0, 10)}.csv`)
+    } catch (e) {
+      setError((e as Error).message)
+    }
+  }
+
+  return (
+    <section className="tarjeta">
+      <h2>Datos del estudio</h2>
+      {error && <p className="error" role="alert">{error}</p>}
+      {ind && (
+        <>
+          <p className="nota">
+            {ind.participantes} participantes con plan de {ind.usuarios_registrados} registrados · {ind.planes_generados} planes · hasta la semana {ind.semana_maxima}
+          </p>
+          <dl className="cifras">
+            <div><dt>X1.1 Planes que cumplen energía y macronutrientes</dt><dd>{porcentaje(ind.x1_1)}</dd></div>
+            <div><dt>X1.2 Planes dentro del presupuesto</dt><dd>{porcentaje(ind.x1_2)}</dd></div>
+            <div><dt>X1.3 Costo diario promedio</dt><dd>{ind.x1_3 === null ? '—' : soles(ind.x1_3)}</dd></div>
+            <div><dt>X2.1 Comidas cumplidas</dt><dd>{porcentaje(ind.x2_1)}</dd></div>
+            <div><dt>X2.2 Activos en la semana 12</dt><dd>{ind.x2_2 === null ? 'Aún nadie llega' : porcentaje(ind.x2_2)}</dd></div>
+          </dl>
+          {ind.alertas.length > 0 && (
+            <>
+              <h3>Alertas por pérdida rápida</h3>
+              <p className="nota">Participantes que recibieron la recomendación de consultar a un profesional.</p>
+              <ul className="macros">
+                {ind.alertas.map((a) => <li key={`${a.codigo}-${a.fecha}`}><span>{a.codigo}</span><span>{a.fecha}</span></li>)}
+              </ul>
+            </>
+          )}
+        </>
+      )}
+      <button onClick={exportar}>Descargar datos anonimizados (CSV)</button>
+      <p className="nota">Una fila por participante y semana, con su código; sin correo ni datos personales.</p>
+    </section>
   )
 }

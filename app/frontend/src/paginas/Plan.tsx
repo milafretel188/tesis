@@ -1,7 +1,8 @@
 // HU09: plan semanal dentro del presupuesto. HU10: lista de compras y mercado sugerido. HU11: cambiar un plato.
+// HU16: al generar el plan de una semana nueva se muestra la recalibración. HU17: alzas de precio en las compras.
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { api, COMIDAS, ErrorApi, soles } from '../api'
+import { api, COMIDAS, ErrorApi, soles, type Alza } from '../api'
 
 type ComidaPlan = { id: number; tipo_comida: string; preparacion_id: number; preparacion: string; tamano: number; energia_kcal: number; costo: number }
 type DiaPlan = { dia: number; fecha: string; nombre: string; energia_kcal: number; costo: number; comidas: ComidaPlan[] }
@@ -11,9 +12,12 @@ type DatosPlan = {
   presupuesto_diario: number
   costo_semanal: number
   variedad_relajada: boolean
+  simplificado: boolean
+  terminado: boolean
   dias: DiaPlan[]
   mensaje?: string | null
   otros_dias_con_el_plato?: string[]
+  recalibracion?: string | null
 }
 type Alternativa = { preparacion_id: number; preparacion: string; tamano: number; energia_kcal: number; costo: number; costo_dia: number }
 const TAMANOS: Record<string, string> = { '0.75': '¾ porción', '1': '1 porción', '1.25': '1¼ porciones', '1.5': '1½ porciones' }
@@ -24,6 +28,7 @@ export function Plan() {
   const [generando, setGenerando] = useState(false)
   const [dia, setDia] = useState(0)
   const [aviso, setAviso] = useState('')
+  const [recalibracion, setRecalibracion] = useState('')
   const [cambiando, setCambiando] = useState<number | null>(null)
   const [alternativas, setAlternativas] = useState<Alternativa[] | null>(null)
 
@@ -41,9 +46,12 @@ export function Plan() {
       const nuevo = await api<DatosPlan>('/planes', { metodo: 'POST' })
       setPlan(nuevo)
       setDia(0)
+      setRecalibracion(nuevo.recalibracion ?? '')
       if (nuevo.mensaje) setAviso(nuevo.mensaje)
     } catch (err) {
       setAviso((err as Error).message)
+      const detalle = err instanceof ErrorApi ? (err.detalle as { recalibracion?: string } | undefined) : undefined
+      if (detalle?.recalibracion) setRecalibracion(detalle.recalibracion)
     } finally {
       setGenerando(false)
     }
@@ -83,10 +91,18 @@ export function Plan() {
   return (
     <section className="tarjeta">
       <h2>Mi plan semanal</h2>
+      {recalibracion && <p className="sugerencia" role="status"><strong>Su semana anterior.</strong> {recalibracion}</p>}
       {aviso && <p className="aviso-texto" role="status">{aviso}</p>}
+      {plan?.terminado && (
+        <div className="sugerencia">
+          <p>Su semana terminó. Genere el plan de esta semana: se ajustará según lo que pudo cumplir.</p>
+          <button onClick={generar} disabled={generando}>{generando ? 'Armando su plan…' : 'Generar el plan de esta semana'}</button>
+        </div>
+      )}
       {!plan && <p>Genere un plan de comidas peruanas para los próximos 7 días, ajustado a su meta y a su presupuesto.</p>}
       {plan && actual && (
         <>
+          {plan.simplificado && <p className="nota">Plan simplificado: menos platos distintos y recetas más sencillas.</p>}
           <p className="nota">
             Meta: {plan.meta_kcal} kcal al día · Presupuesto: {soles(plan.presupuesto_diario)} al día · Semana: {soles(plan.costo_semanal)}
           </p>
@@ -145,7 +161,7 @@ export function Plan() {
           <Link to="/compras" className="boton">Ver lista de compras</Link>
         </>
       )}
-      <button className={plan ? 'secundario' : ''} onClick={generar} disabled={generando}>
+      <button className={plan ? 'secundario' : ''} onClick={generar} disabled={generando} hidden={plan?.terminado}>
         {generando ? 'Armando su plan…' : plan ? 'Generar un plan nuevo' : 'Generar mi plan'}
       </button>
     </section>
@@ -160,6 +176,7 @@ type Compras = {
   mercados_evaluados: { mercado: string; distancia_km: number; costo_total: number; ahorro: number }[]
   grupos: Grupo[]
   sin_precio: string[]
+  alzas: Alza[]
 }
 
 const kg = (n: number) => (n < 1 ? `${Math.round(n * 1000)} g` : `${n.toFixed(2).replace('.', ',')} kg`)
@@ -195,6 +212,21 @@ export function ListaCompras() {
           </ul>
         </div>
       ))}
+      {c.alzas.length > 0 && (
+        <div className="sugerencia">
+          <h3>Subieron de precio esta semana</h3>
+          <ul className="macros">
+            {c.alzas.map((a) => (
+              <li key={a.alimento_id}>
+                <span>
+                  <strong>{a.alimento}</strong>: {soles(a.precio_antes)} → {soles(a.precio_ahora)} el kilo (+{Math.round(a.alza * 100)} %)
+                  {a.sustitutos.length > 0 && <><br /><small>Puede reemplazarlo por {a.sustitutos.map((s) => `${s.alimento} (${soles(s.precio_kg)})`).join(' o ')}.</small></>}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
       {c.sin_precio.length > 0 && <p className="aviso-texto">Sin precio vigente: {c.sin_precio.join(', ')}.</p>}
       {c.mercados_evaluados.length > 0 && (
         <details>

@@ -29,15 +29,18 @@ Comandos de administración (`app/cli.py`):
 .venv/Scripts/python -m app.cli actualizar-precios                       # extracción del SISAP ahora
 .venv/Scripts/python -m app.cli importar-alimentos datos/alimentos.csv   # ver docs/proyecto/FORMATOS_DATOS.md
 .venv/Scripts/python -m app.cli generar-claves-push                     # claves VAPID de los recordatorios, en .env
+.venv/Scripts/python -m app.cli generar-clave-cifrado                   # clave de cifrado de los datos de salud
 ```
 
 Tareas programadas (APScheduler, dentro del servidor): con `PROGRAMAR_EXTRACCION=true` corre la
 extracción diaria del SISAP y con `PROGRAMAR_RECORDATORIOS=true` se revisan cada minuto los
-recordatorios y los mensajes de reenganche (HU14). Las notificaciones solo llegan con HTTPS (o en
+recordatorios y los mensajes de reenganche (HU14); con `PROGRAMAR_PLANES=true` se genera de madrugada
+el plan de quien terminó su semana, con su recalibración (HU16). Las notificaciones solo llegan con HTTPS (o en
 `localhost`) y desde la aplicación compilada, que registra el *service worker*:
 `npm run build && npm run preview`.
 
-`scripts/geocodificar.py` regenera las coordenadas de distritos y mercados (OpenStreetMap) y
+`scripts/verificar_planes.py` genera planes para 100 perfiles sintéticos y calcula X1.1–X1.3 y el tiempo
+de generación (Anexo 3, sección 5.3). `scripts/geocodificar.py` regenera las coordenadas de distritos y mercados (OpenStreetMap) y
 `scripts/demo_sintetica.py cargar|borrar` carga un catálogo de demostración sintético solo para revisar
 las pantallas en desarrollo.
 
@@ -54,3 +57,8 @@ npm run dev
 ```
 
 Abre http://localhost:5173; las llamadas a `/api` se redirigen al backend.
+
+## Despliegue
+
+Un solo servicio de Python entrega la aplicación compilada y la API, con PostgreSQL. Pasos, variables y
+requisitos del proveedor: [`docs/proyecto/DESPLIEGUE.md`](../docs/proyecto/DESPLIEGUE.md).

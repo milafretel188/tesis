@@ -90,7 +90,8 @@ def importar_preparaciones(db: Session, ruta_preparaciones, ruta_ingredientes) -
             raise ValueError(f"línea {linea}: tipo_comida debe ser uno de {TIPOS_COMIDA}")
         datos = dict(tipo_comida=f["tipo_comida"], porciones=int(_num(f.get("porciones") or "1", linea, "porciones")),
                      pasos=f.get("pasos", "").replace(" | ", "\n"),
-                     revisada=f.get("revisada", "").lower() in VERDADERO)
+                     revisada=f.get("revisada", "").lower() in VERDADERO,
+                     tiempo_min=int(_num(f["tiempo_min"], linea, "tiempo_min")) if f.get("tiempo_min") else None)
         p = db.scalar(select(Preparacion).where(Preparacion.nombre == f["nombre"]))
         if p is None:
             db.add(Preparacion(nombre=f["nombre"], **datos))

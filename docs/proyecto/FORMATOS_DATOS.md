@@ -49,6 +49,7 @@ También se pueden vincular uno por uno desde la pantalla de Administración.
 | `porciones` | no | Porciones que rinde la receta (por defecto 1) |
 | `pasos` | no | Pasos separados por ` \| ` (barra vertical con espacios) |
 | `revisada` | no | `sí` cuando el nutricionista la aprobó |
+| `tiempo_min` | no | Minutos de preparación. El plan simplificado (HU16) prefiere las recetas de hasta 30 minutos cuando hay al menos 3 por tipo de comida |
 
 ## ingredientes.csv
 

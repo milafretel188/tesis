@@ -39,15 +39,17 @@ def candidatos(db: Session, perfil: Perfil, precios: Precios) -> tuple[list[Cand
             continue
         lista.append(Candidato(id=p.id, nombre=p.nombre, tipo=p.tipo_comida, energia=r.energia_kcal,
                                proteinas=r.proteinas_g, grasas=r.grasas_g, carbohidratos=r.carbohidratos_g,
-                               costo=r.costo_porcion, fruta_verdura=r.porciones_fruta_verdura))
+                               costo=r.costo_porcion, fruta_verdura=r.porciones_fruta_verdura,
+                               tiempo_min=p.tiempo_min))
     return lista, sin_precio
 
 
-def crear_plan(db: Session, usuario_id: int, perfil: Perfil, meta_kcal: float,
-               inicio: date | None = None) -> tuple[PlanAlimentario | None, ResultadoPlan]:
+def crear_plan(db: Session, usuario_id: int, perfil: Perfil, meta_kcal: float, inicio: date | None = None,
+               simplificado: bool = False,
+               preferir_rapidas: bool = False) -> tuple[PlanAlimentario | None, ResultadoPlan]:
     precios = Precios(db)
     lista, _ = candidatos(db, perfil, precios)
-    resultado = generar_plan(lista, meta_kcal, perfil.presupuesto_diario)
+    resultado = generar_plan(lista, meta_kcal, perfil.presupuesto_diario, simplificado, preferir_rapidas)
     if not resultado.factible:
         return None, resultado
     db.execute(update(PlanAlimentario).where(PlanAlimentario.usuario_id == usuario_id,
@@ -55,12 +57,15 @@ def crear_plan(db: Session, usuario_id: int, perfil: Perfil, meta_kcal: float,
     plan = PlanAlimentario(usuario_id=usuario_id, inicio=inicio or hoy_lima(), meta_kcal=meta_kcal,
                            presupuesto_diario=perfil.presupuesto_diario,
                            costo_semanal=sum(c.costo for c in resultado.comidas),
-                           variedad_relajada=resultado.variedad_relajada, segundos=resultado.segundos)
+                           variedad_relajada=resultado.variedad_relajada, simplificado=resultado.simplificado,
+                           segundos=resultado.segundos)
     db.add(plan)
     db.flush()
     for c in resultado.comidas:
         db.add(ComidaPlanificada(plan_id=plan.id, dia=c.dia, tipo_comida=c.tipo, preparacion_id=c.candidato.id,
-                                 tamano=c.tamano, energia_kcal=c.energia, costo=c.costo))
+                                 tamano=c.tamano, energia_kcal=c.energia, costo=c.costo,
+                                 proteinas_g=c.gramos("proteinas"), grasas_g=c.gramos("grasas"),
+                                 carbohidratos_g=c.gramos("carbohidratos")))
     db.commit()
     return plan, resultado
 

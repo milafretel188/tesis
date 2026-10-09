@@ -10,6 +10,7 @@ from ..models import Perfil, RegistroPeso, Usuario
 from ..referencia import DISTRITOS
 from ..schemas import PerfilEntrada, PerfilSalida, PesoSalida
 from ..seguridad import usuario_actual
+from ..servicios.metas import actualizar_por_perfil
 from ..tiempo import hoy as hoy_lima
 
 router = APIRouter(prefix="/api", tags=["HU03 perfil"])
@@ -68,6 +69,7 @@ def guardar(datos: PerfilEntrada, usuario: Usuario = Depends(usuario_actual), db
         else:
             db.add(RegistroPeso(usuario_id=usuario.id, fecha=hoy, peso_kg=datos.peso_kg))
     db.commit()
+    actualizar_por_perfil(db, perfil, hoy)
     return _salida(perfil, datos.peso_kg)
 
 

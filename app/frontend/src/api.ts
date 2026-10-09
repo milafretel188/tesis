@@ -88,7 +88,7 @@ export type Requerimientos = {
 }
 
 // Sprint 2
-export type Usuario = { id: number; email: string; rol: 'usuario' | 'investigador' | 'admin' }
+export type Usuario = { id: number; codigo: string; email: string; rol: 'usuario' | 'investigador' | 'admin' }
 export type PreparacionResumen = {
   id: number
   nombre: string
@@ -171,3 +171,53 @@ export type Progreso = {
 export const fechaLarga = (f: string) =>
   new Date(`${f}T12:00:00`).toLocaleDateString('es-PE', { weekday: 'long', day: 'numeric', month: 'long' })
 export const fechaCorta = (f: string) => `${f.slice(8, 10)}/${f.slice(5, 7)}`
+
+// Sprint 5: recalibración, alzas, alertas y datos del estudio
+export type Alza = {
+  alimento_id: number
+  alimento: string
+  precio_antes: number
+  precio_ahora: number
+  alza: number
+  sustitutos: { alimento_id: number; alimento: string; precio_kg: number }[]
+}
+export type Recalibracion = {
+  id: number
+  semana: number
+  desde: string
+  hasta: string
+  adherencia: number | null
+  regla: 'avanzar' | 'preguntar' | 'simplificar' | 'sin_datos'
+  simplificado: boolean
+  mensaje: string
+  alzas: Alza[]
+  dificultad: string | null
+  consejo: string | null
+}
+export type ResumenSemana = { meta_gradual: string; recalibracion: Recalibracion | null; dificultades: Record<string, string> }
+export type Alerta = { id: number; fecha: string; mensaje: string; meta_kcal_antes: number; meta_kcal_despues: number; leida: boolean }
+export type Indicadores = {
+  participantes: number
+  usuarios_registrados: number
+  planes_generados: number
+  x1_1: number | null
+  x1_2: number | null
+  x1_3: number | null
+  x2_1: number | null
+  x2_2: number | null
+  semana_maxima: number
+  alertas: { codigo: string; fecha: string }[]
+}
+
+// Descarga un archivo de la API con la sesión del usuario
+export async function descargar(ruta: string, nombre: string) {
+  const token = leerToken()
+  const respuesta = await fetch(`/api${ruta}`, { headers: token ? { Authorization: `Bearer ${token}` } : {} })
+  if (!respuesta.ok) throw new ErrorApi(respuesta.status, mensajeDeError(await respuesta.json().catch(() => null)))
+  const url = URL.createObjectURL(await respuesta.blob())
+  const enlace = document.createElement('a')
+  enlace.href = url
+  enlace.download = nombre
+  enlace.click()
+  URL.revokeObjectURL(url)
+}

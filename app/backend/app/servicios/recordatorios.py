@@ -96,7 +96,10 @@ def enviar(db: Session, mensajes: list[Mensaje], momento: datetime, enviar_push=
         datos = json.dumps({"titulo": msj.titulo, "cuerpo": msj.cuerpo, "url": msj.url, "etiqueta": msj.clave},
                            ensure_ascii=False)
         llegaron = 0
-        for s in list(db.scalars(select(SuscripcionPush).where(SuscripcionPush.usuario_id == msj.usuario_id))):
+        suscripciones = list(db.scalars(select(SuscripcionPush).where(SuscripcionPush.usuario_id == msj.usuario_id)))
+        if enviar_push is _webpush and not push_configurado():
+            suscripciones = []  # sin claves VAPID el mensaje solo queda en la aplicación
+        for s in suscripciones:
             try:
                 enviar_push(s, datos)
                 llegaron += 1
@@ -106,6 +109,8 @@ def enviar(db: Session, mensajes: list[Mensaje], momento: datetime, enviar_push=
                     db.delete(s)
                 else:
                     logger.warning("No se pudo enviar el recordatorio %s: %s", msj.clave, e)
+            except Exception:  # una suscripción dañada no detiene los demás envíos
+                logger.exception("Error al enviar el recordatorio %s", msj.clave)
         if registrar:
             db.add(Notificacion(usuario_id=msj.usuario_id, fecha=momento.date(), clave=msj.clave,
                                 titulo=msj.titulo, cuerpo=msj.cuerpo, dispositivos=llegaron))

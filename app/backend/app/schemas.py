@@ -28,6 +28,7 @@ class Token(BaseModel):
 
 class UsuarioSalida(BaseModel):
     id: int
+    codigo: str  # código de participante del estudio (HU19)
     email: str
     rol: str
 
@@ -219,3 +220,8 @@ class SuscripcionEntrada(BaseModel):
     endpoint: str = Field(max_length=500, pattern=r"^https://")
     p256dh: str = Field(max_length=200)
     auth: str = Field(max_length=100)
+
+
+# --- Sprint 5: recalibración (HU16) -------------------------------------------------------------
+class DificultadEntrada(BaseModel):
+    dificultad: Literal["tiempo", "costo", "gusto", "horario", "otro"]

@@ -175,3 +175,6 @@ fieldset.momento select, fieldset.momento input:not([type="checkbox"]) { width: 
 .logros li { border: 1px solid var(--borde); border-radius: 8px; padding: 8px; opacity: 0.6; }
 .logros li.obtenido { opacity: 1; border-color: var(--verde); background: var(--verde-claro); }
 .si-entonces { font-style: italic; }
+.alerta-salud { border-color: var(--rojo); }
+.alerta-salud h3 { color: var(--rojo); margin: 0; }
+button[hidden] { display: none; }

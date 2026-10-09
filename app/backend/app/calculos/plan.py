@@ -13,6 +13,9 @@ Minimizar Σ (s·c_r − λ·g_r)·x  sujeto a, cada día:
   (f) variedad: cada preparación, como máximo 2 veces por semana;
   (g) sin alérgenos ni preparaciones rechazadas (se excluyen antes, al armar los candidatos).
 Si no hay solución, se relaja la variedad; si sigue sin haberla, se calcula el presupuesto mínimo.
+
+Plan simplificado (HU16, adherencia < 0,50 dos semanas): como máximo 3 preparaciones distintas por tipo de
+comida en la semana, que pueden repetirse, y recetas de hasta 30 minutos cuando el catálogo las tiene.
 """
 import math
 import time
@@ -27,8 +30,11 @@ TOLERANCIA_ENERGIA = 0.10
 MIN_FRUTA_VERDURA = 5.0
 MAX_REPETICIONES = 2
 LAMBDA_PREFERENCIA = 0.5  # soles que equivale un punto de valoración
-LIMITE_SEGUNDOS = 3       # por resolución; RNF02 exige el plan en menos de 10 s
+LIMITE_SEGUNDOS = 2.5     # por resolución; RNF02 exige el plan en menos de 10 s (hasta 3 resoluciones)
+LIMITE_SEGUNDOS_MINIMO = 2  # estimar el presupuesto mínimo (tercera resolución, solo si no hubo plan)
 BRECHA_OPTIMALIDAD = 0.01  # se acepta un plan a menos del 1 % del costo óptimo
+MAX_DISTINTAS_SIMPLIFICADO = 3  # preparaciones distintas por tipo de comida en el plan simplificado
+MINUTOS_RECETA_RAPIDA = 30
 MACROS = {  # (fracción mínima, fracción máxima, kcal por gramo)
     "proteinas": (0.15, 0.25, 4.0),
     "grasas": (0.20, 0.30, 9.0),
@@ -52,6 +58,7 @@ class Candidato:
     costo: float
     fruta_verdura: float
     valoracion: float = 0.0
+    tiempo_min: int | None = None
 
 
 @dataclass
@@ -69,6 +76,9 @@ class Comida:
     def costo(self) -> float:
         return self.candidato.costo * self.tamano
 
+    def gramos(self, nutriente: str) -> float:
+        return getattr(self.candidato, nutriente) * self.tamano
+
 
 @dataclass
 class ResultadoPlan:
@@ -78,13 +88,15 @@ class ResultadoPlan:
     presupuesto_minimo: float | None = None  # si no alcanza el presupuesto
     mensaje: str = ""
     segundos: float = 0.0
+    simplificado: bool = False
 
     def dia(self, d: int) -> list[Comida]:
         return [c for c in self.comidas if c.dia == d]
 
 
 def _resolver(candidatos: list[Candidato], meta: float, presupuesto: float | None,
-              max_repeticiones: int, minimizar_presupuesto=False):
+              max_repeticiones: int, minimizar_presupuesto=False, max_distintas: int | None = None,
+              limite: float = LIMITE_SEGUNDOS):
     por_tipo = {t: [c for c in candidatos if c.tipo == t] for t in TIPOS}
     if any(not v for v in por_tipo.values()):
         return None, None
@@ -119,16 +131,42 @@ def _resolver(candidatos: list[Candidato], meta: float, presupuesto: float | Non
         prob += suma(d, lambda c: c.fruta_verdura) >= MIN_FRUTA_VERDURA
     for c in candidatos:
         prob += pulp.lpSum(v for (_, _, r, _), v in x.items() if r == c.id) <= max_repeticiones
+    if max_distintas is not None:  # plan simplificado: pocas preparaciones distintas por tipo de comida
+        usa = {c.id: pulp.LpVariable(f"usa_{c.id}", cat="Binary") for c in candidatos}
+        for (_, _, r, _), v in x.items():
+            prob += v <= usa[r]
+        for t in TIPOS:
+            prob += pulp.lpSum(usa[c.id] for c in por_tipo[t]) <= max_distintas
 
-    prob.solve(pulp.PULP_CBC_CMD(msg=False, timeLimit=LIMITE_SEGUNDOS, gapRel=BRECHA_OPTIMALIDAD))
+    prob.solve(pulp.PULP_CBC_CMD(msg=False, timeLimit=limite, gapRel=BRECHA_OPTIMALIDAD))
     if pulp.LpStatus[prob.status] != "Optimal":
         return None, None
     comidas = [Comida(d, t, cand[r], s) for (d, t, r, s), v in x.items() if v.value() and v.value() > 0.5]
     return sorted(comidas, key=lambda c: (c.dia, TIPOS.index(c.tipo))), (tope.value() if tope else None)
 
 
-def generar_plan(candidatos: list[Candidato], meta: float, presupuesto: float) -> ResultadoPlan:
+def solo_rapidas(candidatos: list[Candidato]) -> list[Candidato]:
+    """Las recetas rápidas, si hay al menos 3 por tipo de comida; si no, todo el catálogo."""
+    rapidas = [c for c in candidatos if c.tiempo_min is not None and c.tiempo_min <= MINUTOS_RECETA_RAPIDA]
+    suficientes = all(sum(c.tipo == t for c in rapidas) >= MAX_DISTINTAS_SIMPLIFICADO for t in TIPOS)
+    return rapidas if suficientes else candidatos
+
+
+def generar_plan(candidatos: list[Candidato], meta: float, presupuesto: float, simplificado: bool = False,
+                 preferir_rapidas: bool = False) -> ResultadoPlan:
     inicio = time.perf_counter()
+    if simplificado or preferir_rapidas:
+        rapidas = solo_rapidas(candidatos)
+        if simplificado:
+            comidas, _ = _resolver(rapidas, meta, presupuesto, DIAS, max_distintas=MAX_DISTINTAS_SIMPLIFICADO)
+            if comidas is not None:
+                return ResultadoPlan(True, comidas, simplificado=True, segundos=time.perf_counter() - inicio,
+                                     mensaje="Esta semana su plan tiene menos platos distintos y recetas más sencillas.")
+        elif rapidas is not candidatos:
+            comidas, _ = _resolver(rapidas, meta, presupuesto, MAX_REPETICIONES)
+            if comidas is not None:
+                return ResultadoPlan(True, comidas, segundos=time.perf_counter() - inicio,
+                                     mensaje="Su plan prioriza recetas rápidas.")
     comidas, _ = _resolver(candidatos, meta, presupuesto, MAX_REPETICIONES)
     resultado = ResultadoPlan(factible=comidas is not None, comidas=comidas or [])
     if comidas is None:
@@ -137,8 +175,13 @@ def generar_plan(candidatos: list[Candidato], meta: float, presupuesto: float) -
             resultado = ResultadoPlan(True, comidas, variedad_relajada=True,
                                       mensaje="Para respetar su presupuesto, algunas preparaciones se repiten más veces.")
     if not resultado.factible:
-        _, minimo = _resolver(candidatos, meta, None, DIAS, minimizar_presupuesto=True)
-        if minimo is not None:
+        comidas, minimo = _resolver(candidatos, meta, None, DIAS, minimizar_presupuesto=True,
+                                    limite=LIMITE_SEGUNDOS_MINIMO)
+        if minimo is not None and minimo <= presupuesto + 1e-6:
+            # La búsqueda anterior se quedó sin tiempo, pero esta encontró un plan dentro del presupuesto
+            resultado = ResultadoPlan(True, comidas, variedad_relajada=True,
+                                      mensaje="Para respetar su presupuesto, algunas preparaciones se repiten más veces.")
+        elif minimo is not None:
             resultado.presupuesto_minimo = math.ceil(minimo * 2) / 2  # redondeado a S/ 0,50
             resultado.mensaje = (f"Con {soles(presupuesto)} diarios no es posible cumplir su meta y los requisitos "
                                  f"nutricionales. El presupuesto mínimo es de {soles(resultado.presupuesto_minimo)} diarios.")

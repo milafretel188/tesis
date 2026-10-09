@@ -10,7 +10,7 @@ sprint se completa su sección y la Tabla «Registro de los sprints» del Anexo 
 | 2 | 22/10–28/10/2026 | HU06–HU08, HU20 | 14 | Código hecho; **faltan los datos reales** (Tablas del INS y catálogo) |
 | 3 | 29/10–04/11/2026 | HU09, HU10 | 21 | Código hecho; **depende del catálogo real**; μ y U provisionales |
 | 4 | 05/11–11/11/2026 | HU11–HU15 | 23 | Código hecho (adelantado al 08/10); falta probar las notificaciones en teléfonos reales y la revisión del orientador |
-| 5 | 12/11–18/11/2026 | HU16–HU19 | 19 | Pendiente |
+| 5 | 12/11–18/11/2026 | HU16–HU19 | 19 | Código hecho (adelantado al 08/10); falta elegir el proveedor y desplegar, y la revisión del orientador |
 | Implantación | 19/11–25/11/2026 | — | — | Pendiente |
 
 ## Sprint 0 — Requisitos y preparación del entorno
@@ -91,6 +91,37 @@ puede estar en UTC.
   el despliegue con HTTPS del sprint 5).
 - Validar con el nutricionista y el orientador los textos de los mensajes, los hitos de los logros y los
   valores provisionales de ADR-004.
+
+## Sprint 5 — Adaptación del plan y preparación para la intervención (HU16–HU19)
+
+Reglas y valores provisionales: `docs/decisiones/ADR-005-adaptacion-y-datos.md`. Despliegue:
+`docs/proyecto/DESPLIEGUE.md`.
+
+| HU | Qué quedó | Verificación |
+|---|---|---|
+| HU16 | Meta energética guardada con fecha y recalculada cada 14 días; recalibración de la última semana completa con la tabla de reglas (meta gradual, pregunta por la dificultad, plan simplificado); resumen «qué cambió y por qué» en «Hoy» y en «Mi plan»; tarea de madrugada que genera el plan de quien terminó su semana | CP07 y 7 pruebas más (datos sintéticos); recorrido en el navegador |
+| HU17 | Alzas de más de 15 % frente al inicio del plan, con hasta 2 sustitutos del mismo grupo más baratos, en la recalibración y en la lista de compras | CP08 (datos sintéticos); recalibración con alza en el navegador |
+| HU18 | Alerta por pérdida de más de 1 kg por semana dos semanas seguidas: +250 kcal a la meta, recomendación de consulta, aviso en «Hoy» y por Web Push | CP09 y 3 casos sin alerta; recorrido en el navegador |
+| HU19 | Código de participante (P0001) visible en «Mis datos»; indicadores X1.1–X2.2 y alertas en el panel del investigador; CSV anonimizado por participante y semana, solo para el rol investigador | CP14 y 1 prueba más; descarga verificada |
+
+Además:
+- **RNF04:** peso, respuestas del cribado, alergias y mensajes de alerta cifrados en la base (Fernet), con
+  migración que cifra los datos existentes (CP15).
+- **Despliegue:** el backend entrega la aplicación compilada; en producción no arranca sin claves ni con
+  SQLite. Falta elegir el proveedor.
+- **Pruebas integrales:** recorrido por la API de tres semanas de un participante (registro, plan, registros,
+  pesos, recalibración, alerta y exportación).
+- **Verificación de planes:** `scripts/verificar_planes.py` (100 perfiles sintéticos; Anexo 3, 5.3).
+
+**Pendientes del sprint 5:**
+- Elegir el proveedor de despliegue, desplegar y probar las notificaciones en teléfonos reales.
+- Cargar el catálogo real (con `tiempo_min`) y ejecutar la verificación de los 100 perfiles.
+- Validar los valores provisionales de ADR-005 con el nutricionista y el orientador.
+- Con el catálogo sintético, las metas de más de unas 2 900 kcal (hombres con actividad vigorosa) no se
+  alcanzan con porciones de hasta 1½ y los presupuestos de S/ 8–12 suelen quedar cortos. Revisarlo con el
+  catálogo real: quizás hagan falta porciones mayores o un segundo refrigerio.
+- Tiempo de generación: hasta 3 resoluciones (2,5 s, 2,5 s y 2 s); con 100 perfiles sintéticos el máximo fue
+  7,7 s (RNF02 < 10 s). Medirlo de nuevo en el servidor de despliegue.
 
 ## Retrospectiva de los sprints 0–3 (borrador para revisar con el orientador)
 

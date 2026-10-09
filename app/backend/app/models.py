@@ -5,6 +5,7 @@ from datetime import date, datetime
 from sqlalchemy import JSON, Date, DateTime, Float, ForeignKey, Integer, String, Text, UniqueConstraint, func
 from sqlalchemy.orm import Mapped, mapped_column
 
+from .cifrado import Cifrado
 from .db import Base
 
 ROLES = ("usuario", "investigador", "admin")
@@ -37,7 +38,7 @@ class Cribado(Base):
     id: Mapped[int] = mapped_column(primary_key=True)
     usuario_id: Mapped[int] = mapped_column(ForeignKey("usuarios.id"), index=True)
     scoff_puntaje: Mapped[int] = mapped_column(Integer)
-    respuestas: Mapped[dict] = mapped_column(JSON)
+    respuestas: Mapped[dict] = mapped_column(Cifrado("json"))  # RNF04
     apto: Mapped[bool]
     realizado_en: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
 
@@ -54,7 +55,7 @@ class Perfil(Base):
     distrito: Mapped[str] = mapped_column(String(60))
     presupuesto_diario: Mapped[float] = mapped_column(Float)
     preferencias: Mapped[list] = mapped_column(JSON, default=list)
-    alergias: Mapped[list] = mapped_column(JSON, default=list)
+    alergias: Mapped[list] = mapped_column(Cifrado("json"), default=list)  # RNF04
     actualizado_en: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), server_default=func.now(), onupdate=func.now())
 
@@ -67,7 +68,7 @@ class RegistroPeso(Base):
     id: Mapped[int] = mapped_column(primary_key=True)
     usuario_id: Mapped[int] = mapped_column(ForeignKey("usuarios.id"), index=True)
     fecha: Mapped[date] = mapped_column(Date)
-    peso_kg: Mapped[float] = mapped_column(Float)
+    peso_kg: Mapped[float] = mapped_column(Cifrado("real"))  # RNF04
 
 
 class Precio(Base):
@@ -147,6 +148,8 @@ class Preparacion(Base):
     pasos: Mapped[str] = mapped_column(Text, default="")
     revisada: Mapped[bool] = mapped_column(default=False)
     activa: Mapped[bool] = mapped_column(default=True)
+    # Minutos de preparación; el plan simplificado (HU16) prefiere las recetas rápidas
+    tiempo_min: Mapped[int | None] = mapped_column(Integer, nullable=True)
 
 
 class Ingrediente(Base):
@@ -173,6 +176,7 @@ class PlanAlimentario(Base):
     costo_semanal: Mapped[float] = mapped_column(Float)
     variedad_relajada: Mapped[bool] = mapped_column(default=False)
     vigente: Mapped[bool] = mapped_column(default=True)
+    simplificado: Mapped[bool] = mapped_column(default=False)  # HU16
     segundos: Mapped[float] = mapped_column(Float, default=0)
     generado_en: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
 
@@ -189,6 +193,10 @@ class ComidaPlanificada(Base):
     tamano: Mapped[float] = mapped_column(Float)  # fracción de la porción estándar
     energia_kcal: Mapped[float] = mapped_column(Float)
     costo: Mapped[float] = mapped_column(Float)
+    # Macronutrientes de la comida (g), para verificar el plan (indicador X1.1)
+    proteinas_g: Mapped[float | None] = mapped_column(Float, nullable=True)
+    grasas_g: Mapped[float | None] = mapped_column(Float, nullable=True)
+    carbohidratos_g: Mapped[float | None] = mapped_column(Float, nullable=True)
 
 
 # --- Sprint 4: adopción de hábitos (HU11–HU15) ---------------------------------------------------------
@@ -267,3 +275,59 @@ class Logro(Base):
     usuario_id: Mapped[int] = mapped_column(ForeignKey("usuarios.id"), index=True)
     codigo: Mapped[str] = mapped_column(String(30))
     obtenido_en: Mapped[date] = mapped_column(Date)
+
+
+# --- Sprint 5: recalibración, alertas y meta energética (HU16–HU18) --------------------------------------
+
+class MetaEnergetica(Base):
+    """Meta energética vigente desde una fecha. Se recalcula cada 2 semanas con el último peso (HU16), al
+    cambiar el perfil o tras una alerta por pérdida rápida (HU18)."""
+    __tablename__ = "metas_energeticas"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    usuario_id: Mapped[int] = mapped_column(ForeignKey("usuarios.id"), index=True)
+    fecha: Mapped[date] = mapped_column(Date)
+    peso_kg: Mapped[float] = mapped_column(Cifrado("real"))  # peso con que se calculó (RNF04)
+    tmr_kcal: Mapped[float] = mapped_column(Float)
+    get_kcal: Mapped[float] = mapped_column(Float)
+    meta_kcal: Mapped[float] = mapped_column(Float)
+    ajuste_kcal: Mapped[float] = mapped_column(Float, default=0)  # aumento acumulado por alertas
+    motivo: Mapped[str] = mapped_column(String(20))  # inicial | recalculo | perfil | alerta
+    creado_en: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
+class Recalibracion(Base):
+    """Evaluación de una semana completa con la tabla de reglas del Anexo 3 (HU16) y alzas de precio (HU17)."""
+    __tablename__ = "recalibraciones"
+    __table_args__ = (UniqueConstraint("usuario_id", "semana"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    usuario_id: Mapped[int] = mapped_column(ForeignKey("usuarios.id"), index=True)
+    semana: Mapped[int] = mapped_column(Integer)
+    desde: Mapped[date] = mapped_column(Date)
+    hasta: Mapped[date] = mapped_column(Date)
+    adherencia: Mapped[float | None] = mapped_column(Float, nullable=True)
+    regla: Mapped[str] = mapped_column(String(20))  # avanzar | preguntar | simplificar | sin_datos
+    simplificado: Mapped[bool] = mapped_column(default=False)
+    nivel_meta: Mapped[int] = mapped_column(Integer, default=0)  # meta semanal gradual
+    mensaje: Mapped[str] = mapped_column(Text)
+    meta_kcal_antes: Mapped[float | None] = mapped_column(Float, nullable=True)
+    meta_kcal_despues: Mapped[float | None] = mapped_column(Float, nullable=True)
+    alzas: Mapped[list] = mapped_column(JSON, default=list)
+    dificultad: Mapped[str | None] = mapped_column(String(20), nullable=True)
+    creado_en: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
+class Alerta(Base):
+    """Alerta de seguridad por pérdida de peso rápida (HU18)."""
+    __tablename__ = "alertas"
+    __table_args__ = (UniqueConstraint("usuario_id", "fecha", "tipo"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    usuario_id: Mapped[int] = mapped_column(ForeignKey("usuarios.id"), index=True)
+    fecha: Mapped[date] = mapped_column(Date)
+    tipo: Mapped[str] = mapped_column(String(30))
+    mensaje: Mapped[str] = mapped_column(Cifrado("json"))  # incluye cambios de peso (RNF04)
+    meta_kcal_antes: Mapped[float] = mapped_column(Float)
+    meta_kcal_despues: Mapped[float] = mapped_column(Float)
+    leida: Mapped[bool] = mapped_column(default=False)

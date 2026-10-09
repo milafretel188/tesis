@@ -6,6 +6,7 @@
     .venv/Scripts/python -m app.cli importar-equivalencias datos/equivalencias.csv
     .venv/Scripts/python -m app.cli importar-preparaciones datos/preparaciones.csv datos/ingredientes.csv
     .venv/Scripts/python -m app.cli generar-claves-push
+    .venv/Scripts/python -m app.cli generar-clave-cifrado
 
 La contraseña se pide por teclado y no queda en el historial de la terminal.
 Formatos de los CSV: docs/proyecto/FORMATOS_DATOS.md.
@@ -58,6 +59,14 @@ def generar_claves_push() -> None:
     print(f"Claves VAPID guardadas en {env}. Defina también VAPID_CONTACTO y PROGRAMAR_RECORDATORIOS=true.")
 
 
+def generar_clave_cifrado() -> None:
+    """Muestra una clave nueva para CLAVE_CIFRADO (RNF04). Se copia en las variables del servicio de despliegue
+    y se guarda en un lugar seguro: sin ella, los datos de salud cifrados no se pueden leer."""
+    from cryptography.fernet import Fernet
+    print(Fernet.generate_key().decode())
+    print("Guárdela como CLAVE_CIFRADO en el servicio de despliegue y en un respaldo seguro (no en el repositorio).")
+
+
 def main() -> None:
     p = argparse.ArgumentParser(description="Administración de la plataforma")
     sub = p.add_subparsers(dest="comando", required=True)
@@ -71,6 +80,7 @@ def main() -> None:
     c.add_argument("preparaciones_csv")
     c.add_argument("ingredientes_csv")
     sub.add_parser("generar-claves-push", help="Crea las claves VAPID de los recordatorios y las guarda en .env")
+    sub.add_parser("generar-clave-cifrado", help="Muestra una clave nueva para cifrar los datos de salud")
     args = p.parse_args()
 
     if args.comando == "crear-usuario":
@@ -78,6 +88,9 @@ def main() -> None:
         return
     if args.comando == "generar-claves-push":
         generar_claves_push()
+        return
+    if args.comando == "generar-clave-cifrado":
+        generar_clave_cifrado()
         return
     with SessionLocal() as db:
         if args.comando == "actualizar-precios":

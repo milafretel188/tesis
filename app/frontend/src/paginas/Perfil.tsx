@@ -58,6 +58,7 @@ export function Perfil() {
   return (
     <form className="tarjeta" onSubmit={enviar}>
       <h2>Mis datos</h2>
+      <CodigoParticipante />
       <div className="fila">
         <label>Edad<input type="number" min={18} max={59} required value={p.edad || ''} onChange={num('edad')} /></label>
         <label>Sexo
@@ -97,4 +98,14 @@ export function Perfil() {
       {aviso && <button type="button" className="secundario" onClick={() => navegar('/meta')}>Continuar de todos modos</button>}
     </form>
   )
+}
+
+// HU19: código con el que el equipo identifica sus datos sin su nombre ni su correo
+function CodigoParticipante() {
+  const [codigo, setCodigo] = useState('')
+  useEffect(() => {
+    api<{ codigo: string }>('/auth/yo').then((u) => setCodigo(u.codigo)).catch(() => {})
+  }, [])
+  if (!codigo) return null
+  return <p className="nota">Su código de participante es <strong>{codigo}</strong>. Muéstrelo en sus mediciones.</p>
 }

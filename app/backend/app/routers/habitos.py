@@ -1,14 +1,19 @@
-"""HU12 rutina «si-entonces», HU13 registro de un toque y peso semanal, HU15 progreso, rachas y logros."""
+"""HU12 rutina «si-entonces», HU13 registro de un toque y peso semanal, HU15 progreso, rachas y logros,
+HU16 resumen de la semana y HU18 alertas por pérdida rápida."""
 from datetime import date, timedelta
 
 from fastapi import APIRouter, Depends, HTTPException, Response, status
+from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from ..db import get_db
-from ..models import Usuario
-from ..schemas import MomentoEntrada, PesoSemanalEntrada, RegistroComidaEntrada
+from ..models import Alerta, Perfil, Recalibracion, Usuario
+from ..schemas import DificultadEntrada, MomentoEntrada, PesoSemanalEntrada, RegistroComidaEntrada
 from ..seguridad import usuario_actual
 from ..servicios import habitos as h
+from ..servicios import recalibracion as rc
+from ..servicios.alertas import revisar_perdida
+from ..servicios.recordatorios import Mensaje, enviar, push_configurado
 from .. import tiempo
 
 router = APIRouter(prefix="/api/habitos", tags=["HU12–HU15 hábitos"])
@@ -97,9 +102,69 @@ def peso(datos: PesoSemanalEntrada, usuario: Usuario = Depends(usuario_actual), 
         raise HTTPException(status.HTTP_409_CONFLICT, {"mensaje": r.mensaje, "requiere_confirmacion": True})
     if not r.registrado:
         raise HTTPException(422, r.mensaje)
-    return {"peso": h.estado_peso(db, usuario.id, dia), "logros_nuevos": _logros_nuevos(db, usuario.id, dia)}
+    alerta = None
+    perfil = db.get(Perfil, usuario.id)
+    if perfil is not None:
+        alerta = revisar_perdida(db, perfil, dia)
+        if alerta is not None and push_configurado():
+            enviar(db, [Mensaje(usuario.id, "alerta", "Cuide su ritmo de pérdida de peso",
+                                "Ajustamos su meta. Abra la aplicación para ver la recomendación.")], tiempo.ahora())
+    return {"peso": h.estado_peso(db, usuario.id, dia), "logros_nuevos": _logros_nuevos(db, usuario.id, dia),
+            "alerta": _alerta(alerta) if alerta else None}
 
 
 @router.get("/progreso")
 def progreso(usuario: Usuario = Depends(usuario_actual), db: Session = Depends(get_db)):
     return h.progreso(db, usuario.id, tiempo.ahora().date())
+
+
+# --- HU16: resumen de la semana y dificultades ---------------------------------------------------------
+def _recalibracion(r: Recalibracion) -> dict:
+    return {"id": r.id, "semana": r.semana, "desde": r.desde, "hasta": r.hasta, "adherencia": r.adherencia,
+            "regla": r.regla, "simplificado": r.simplificado, "mensaje": r.mensaje, "alzas": r.alzas,
+            "meta_kcal_antes": r.meta_kcal_antes, "meta_kcal_despues": r.meta_kcal_despues,
+            "dificultad": r.dificultad,
+            "consejo": rc.DIFICULTADES[r.dificultad][1] if r.dificultad else None}
+
+
+@router.get("/semana")
+def semana(usuario: Usuario = Depends(usuario_actual), db: Session = Depends(get_db)):
+    """Meta gradual vigente y la última recalibración (qué cambió y por qué)."""
+    ultima = rc.ultima(db, usuario.id)
+    return {"meta_gradual": rc.meta_gradual(db, usuario.id),
+            "recalibracion": _recalibracion(ultima) if ultima else None,
+            "dificultades": {k: v[0] for k, v in rc.DIFICULTADES.items()}}
+
+
+@router.put("/recalibraciones/{recalibracion_id}/dificultad")
+def dificultad(recalibracion_id: int, datos: DificultadEntrada, usuario: Usuario = Depends(usuario_actual),
+               db: Session = Depends(get_db)):
+    r = db.get(Recalibracion, recalibracion_id)
+    if r is None or r.usuario_id != usuario.id:
+        raise HTTPException(status.HTTP_404_NOT_FOUND, "No se encontró ese resumen semanal")
+    r.dificultad = datos.dificultad
+    db.commit()
+    return _recalibracion(r)
+
+
+# --- HU18: alertas ------------------------------------------------------------------------------------
+def _alerta(a: Alerta) -> dict:
+    return {"id": a.id, "fecha": a.fecha, "mensaje": a.mensaje, "meta_kcal_antes": round(a.meta_kcal_antes),
+            "meta_kcal_despues": round(a.meta_kcal_despues), "leida": a.leida}
+
+
+@router.get("/alertas")
+def alertas(usuario: Usuario = Depends(usuario_actual), db: Session = Depends(get_db)):
+    """Alertas sin leer, de la más reciente a la más antigua."""
+    return [_alerta(a) for a in db.scalars(select(Alerta).where(Alerta.usuario_id == usuario.id, ~Alerta.leida)
+                                           .order_by(Alerta.fecha.desc()))]
+
+
+@router.post("/alertas/{alerta_id}/leida", status_code=status.HTTP_204_NO_CONTENT)
+def marcar_leida(alerta_id: int, usuario: Usuario = Depends(usuario_actual), db: Session = Depends(get_db)):
+    a = db.get(Alerta, alerta_id)
+    if a is None or a.usuario_id != usuario.id:
+        raise HTTPException(status.HTTP_404_NOT_FOUND, "No se encontró esa alerta")
+    a.leida = True
+    db.commit()
+    return Response(status_code=status.HTTP_204_NO_CONTENT)

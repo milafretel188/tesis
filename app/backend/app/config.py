@@ -4,6 +4,7 @@ from pathlib import Path
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 DIR_BACKEND = Path(__file__).resolve().parents[1]
+CLAVE_DESARROLLO = "solo-para-desarrollo-cambiar-en-despliegue"
 
 
 class Settings(BaseSettings):
@@ -17,7 +18,7 @@ class Settings(BaseSettings):
     cors_origenes: list[str] = ["http://localhost:5173"]
 
     # Firma de los tokens de sesión. En el despliegue se define con una clave larga y aleatoria.
-    clave_secreta: str = "solo-para-desarrollo-cambiar-en-despliegue"
+    clave_secreta: str = CLAVE_DESARROLLO
     horas_sesion: int = 24 * 7
 
     # Extracción diaria del SISAP con APScheduler (HU05). Desactivada en desarrollo y pruebas.
@@ -37,6 +38,30 @@ class Settings(BaseSettings):
     vapid_clave_privada: str = ""
     vapid_contacto: str = "mailto:admin@example.com"
     hora_reenganche: str = "10:00"  # hora de Lima del mensaje tras tres días sin registros
+
+    # Plan de cada semana con recalibración (HU16), generado de madrugada para quien terminó su semana
+    programar_planes: bool = False
+    hora_planes: int = 5
+
+    # Cifrado de los datos de salud en la base (RNF04): «python -m app.cli generar-clave-cifrado»
+    clave_cifrado: str = ""
+
+    # Aplicación compilada (npm run build) que el mismo servidor entrega en el despliegue
+    dir_frontend: Path = DIR_BACKEND.parent / "frontend" / "dist"
+
+    def revisar_despliegue(self) -> None:
+        """En producción no se arranca con valores de desarrollo."""
+        if self.entorno != "produccion":
+            return
+        faltan = []
+        if self.clave_secreta == CLAVE_DESARROLLO or len(self.clave_secreta) < 32:
+            faltan.append("CLAVE_SECRETA (al menos 32 caracteres aleatorios)")
+        if not self.clave_cifrado:
+            faltan.append("CLAVE_CIFRADO")
+        if self.database_url.startswith("sqlite"):
+            faltan.append("DATABASE_URL de PostgreSQL")
+        if faltan:
+            raise RuntimeError("Configuración de producción incompleta: " + ", ".join(faltan))
 
 
 settings = Settings()

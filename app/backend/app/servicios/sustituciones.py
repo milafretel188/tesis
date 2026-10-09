@@ -28,6 +28,9 @@ class Alternativa:
     energia_kcal: float
     costo: float
     costo_dia: float
+    proteinas_g: float = 0.0
+    grasas_g: float = 0.0
+    carbohidratos_g: float = 0.0
 
 
 class CambioNoPermitido(ValueError):
@@ -57,7 +60,8 @@ def alternativas(db: Session, perfil: Perfil, plan: PlanAlimentario, comida: Com
                     and (1 - TOLERANCIA_ENERGIA) * plan.meta_kcal <= energia_resto + energia
                     <= (1 + TOLERANCIA_ENERGIA) * plan.meta_kcal
                     and costo_resto + costo <= plan.presupuesto_diario + 1e-9):
-                validos.append(Alternativa(cand.id, cand.nombre, s, energia, costo, costo_resto + costo))
+                validos.append(Alternativa(cand.id, cand.nombre, s, energia, costo, costo_resto + costo,
+                                           cand.proteinas * s, cand.grasas * s, cand.carbohidratos * s))
         if validos:
             propuestas.append(min(validos, key=lambda a: abs(a.energia_kcal - comida.energia_kcal)))
     propuestas.sort(key=lambda a: (abs(a.energia_kcal - comida.energia_kcal), a.costo))
@@ -76,5 +80,7 @@ def cambiar(db: Session, perfil: Perfil, plan: PlanAlimentario, comida: ComidaPl
     plan.costo_semanal += elegida.costo - comida.costo
     comida.preparacion_id, comida.tamano = elegida.preparacion_id, elegida.tamano
     comida.energia_kcal, comida.costo = elegida.energia_kcal, elegida.costo
+    comida.proteinas_g, comida.grasas_g = elegida.proteinas_g, elegida.grasas_g
+    comida.carbohidratos_g = elegida.carbohidratos_g
     db.commit()
     return elegida

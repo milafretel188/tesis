@@ -8,7 +8,12 @@ from sqlalchemy.pool import StaticPool
 from app import models  # noqa: F401  (registra las tablas)
 from app.db import Base, get_db
 from app.main import app
+from app.config import settings
 from app.referencia import CONSENTIMIENTO_VERSION
+
+# Las pruebas no dependen del .env local: sin claves de Web Push ni tareas programadas
+settings.vapid_clave_publica = settings.vapid_clave_privada = ""
+settings.programar_extraccion = settings.programar_recordatorios = settings.programar_planes = False
 
 
 @pytest.fixture
