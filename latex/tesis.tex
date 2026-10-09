@@ -2472,8 +2472,8 @@ Servidor (API) & Python 3.12 con FastAPI & Mismo lenguaje que el extractor y el 
 Extracción de precios & Extractor propio del SISAP (httpx, requests, BeautifulSoup y pandas), instalado como paquete & Ya desarrollado; el backend lo usa mediante una interfaz que entrega los precios normalizados.\\ \hline
 Optimización & PuLP con el solver CBC & Modelado de problemas de programación lineal entera con solvers libres.\\ \hline
 Base de datos & SQLAlchemy y Alembic; SQLite en desarrollo y PostgreSQL en el despliegue & Datos relacionales; el mismo código funciona con ambos motores. Con cuatro mercados candidatos, las distancias se calculan sin extensiones geográficas.\\ \hline
-Tareas programadas & APScheduler, dentro del servidor & Ejecución periódica de la extracción y de la recalibración semanal.\\ \hline
-Notificaciones & Web Push & Recordatorios y mensajes de reenganche en la aplicación instalada.\\ \hline
+Tareas programadas & APScheduler, dentro del servidor & Ejecución periódica de la extracción diaria, de los recordatorios y de la recalibración semanal.\\ \hline
+Notificaciones & Web Push con claves VAPID (pywebpush) y el \textit{service worker} de la aplicación & Recordatorios y mensajes de reenganche sin servicios de mensajería pagados. En iPhone requieren la aplicación instalada (iOS 16.4 o posterior); por eso los mensajes también se muestran dentro de la aplicación.\\ \hline
 Despliegue & Servicio en la nube que ejecute Python y sirva archivos estáticos, sin contenedores & Entorno de bajo costo durante la intervención; el servicio se elige en el sprint~5.\\ \hline
 Gestión del proyecto & GitHub: repositorio, issues por historia, milestones por sprint e integración continua con GitHub Actions & Tablero del \textit{Product Backlog} y del \textit{Sprint Backlog}, y trazabilidad entre historias y código.\\ \hline
 \end{longtable}
@@ -2483,7 +2483,7 @@ Gestión del proyecto & GitHub: repositorio, issues por historia, milestones por
 
 \subsubsection*{2.3 Modelo de datos}
 
-Las entidades principales son: \textit{Usuario} (datos de acceso y consentimiento), \textit{Perfil} (datos antropométricos, presupuesto, distrito, preferencias), \textit{Alimento} (composición según las Tablas peruanas), \textit{ProductoSISAP} y \textit{Precio} (producto, mercado, fecha y valor), \textit{Mercado} (nombre, distrito y coordenadas), \textit{Preparación} e \textit{Ingrediente} (receta con cantidades), \textit{PlanAlimentario} y \textit{ComidaPlanificada}, \textit{Registro} (cumplimiento de comidas y peso), \textit{Logro} y \textit{Notificación}. \pendiente{incluir el diagrama entidad-relación.}
+Las entidades principales son: \textit{Usuario}, \textit{Consentimiento} y \textit{Cribado}; \textit{Perfil} (datos antropométricos, presupuesto, distrito, preferencias y alergias) y \textit{RegistroPeso}; \textit{Precio} (producto del SISAP, mercado, fecha y valor) y \textit{CorridaExtraccion} (bitácora de cada extracción); \textit{Alimento} (composición según las Tablas peruanas) y \textit{Equivalencia} (vínculo entre un producto del SISAP y un alimento); \textit{Preparación} e \textit{Ingrediente} (receta con cantidades); \textit{PlanAlimentario} y \textit{ComidaPlanificada}; y, para la adopción de hábitos, \textit{MomentoComida} (planificación ``si--entonces''), \textit{RegistroComida}, \textit{PlatoRechazado}, \textit{Logro}, \textit{SuscripcionPush} y \textit{Notificación}. Las coordenadas de los distritos y de los mercados se guardan en un archivo de referencia. \pendiente{incluir el diagrama entidad-relación.}
 
 % ---------------------------------------------------------------------
 \subsection*{3. Metodología de desarrollo de software: Scrum Solo}
@@ -2715,6 +2715,18 @@ Pérdida de peso $>$ 1 kg por semana durante dos semanas & Se aumenta la meta en
 \notatab{\pendiente{validar los umbrales con el nutricionista colaborador.}}{Elaboración propia.}
 \end{table}
 
+En la plataforma, las funciones de la Tabla~\ref{tab:bct} siguen estas reglas:
+
+\begin{itemize}
+  \item \textbf{Sustituciones (RF11).} Ante un plato rechazado se proponen hasta tres preparaciones del mismo tipo de comida, sin alérgenos ni platos rechazados antes, que en alguno de los tamaños de porción tengan una energía dentro de $\pm$10\,\% de la comida que reemplazan, mantengan la energía del día entre $0{,}9E$ y $1{,}1E$ y su costo dentro del presupuesto. El plato rechazado no vuelve a proponerse en ese plan ni en los siguientes.
+  \item \textbf{Planificación ``si--entonces'' (RF12).} Cada tipo de comida se asocia a un momento de la rutina, elegido de una lista o escrito por el usuario, y a una hora aproximada, que es la del recordatorio.
+  \item \textbf{Autorregistro (RF13).} Una comida se marca como cumplida con un toque, por fecha y tipo de comida, de modo que regenerar el plan no borra lo registrado. Se admiten las comidas del día y del anterior, y un registro se puede deshacer el mismo día en que se hizo. El peso se registra una vez por semana; si cambia más de 5~kg por semana respecto del registro anterior, se pide una confirmación.
+  \item \textbf{Recordatorios (RF14).} Se envían por Web Push hasta 30 minutos después de la hora elegida, solo si esa comida aún no se registró y una vez al día. El mensaje de reenganche se envía a una hora fija (10:00) como máximo una vez cada tres días, y propone preparar y registrar la siguiente comida del día. Ambos mensajes se muestran también dentro de la aplicación.
+  \item \textbf{Rachas, logros y niveles (RF15).} La racha cuenta los días seguidos con al menos un registro; en cada semana calendario, un día sin registro no la corta, aunque tampoco suma. Los logros se otorgan por el primer registro, por asociar las cuatro comidas a momentos de la rutina, por rachas de 3, 7, 14 y 30 días, por una semana completa con $A_s \geq$ 0,80 y por registrar el peso en cuatro semanas distintas, y se conservan aunque la racha se corte. Los niveles se alcanzan a los 7, 21, 42 y 66 días con registro; el último corresponde a la mediana de días hasta la automaticidad observada por Lally et al. (2010).
+\end{itemize}
+
+\pendiente{validar con el nutricionista y el orientador los hitos de los logros y los textos de los mensajes.}
+
 Los indicadores de la variable independiente se calculan así: X1.1 = (planes que cumplen la energía $\pm$10\,\% y los rangos de macronutrientes / planes generados) $\times$ 100; X1.2 = (planes con costo diario $\leq B$ / planes generados) $\times$ 100; X1.3 = promedio del costo diario de los planes; X2.1 = (comidas registradas como cumplidas / comidas planificadas) $\times$ 100; X2.2 = (participantes con al menos un registro en la semana 12 / participantes que iniciaron) $\times$ 100; X2.3 = promedio del SRBAI (Anexo~4); y X2.4 = puntaje del cuestionario de hábitos alimentarios (Anexo~4).
 
 \subsubsection*{4.5 Seguridad y privacidad}
@@ -2757,6 +2769,10 @@ CP06 & HU10 & Usuario cuya lista incluye verduras, frutas y abarrotes; se compar
 CP07 & HU16 & Adherencia menor de 0,50 durante dos semanas. & El plan de la semana siguiente se simplifica. & [ ]\\ \hline
 CP08 & HU17 & Un ingrediente sube 20\,\% sobre el precio del plan. & Se propone un sustituto del mismo grupo con menor costo. & [ ]\\ \hline
 CP09 & HU18 & Pérdida de 1,3 kg por semana durante dos semanas. & Se emite la alerta y se ajusta la meta energética. & [ ]\\ \hline
+CP10 & HU11 & El usuario rechaza un plato de su plan. & Se proponen hasta tres alternativas que mantienen la energía del día y el presupuesto; el plato rechazado no vuelve a proponerse. & Aprobado (datos sintéticos)\\ \hline
+CP11 & HU13 & Peso 6,2~kg menor que el de la semana anterior. & Se pide confirmación antes de guardarlo. & Aprobado\\ \hline
+CP12 & HU15 & Registros todos los días de la semana salvo uno. & La racha continúa; el día sin registro no suma. & Aprobado\\ \hline
+CP13 & HU14 & Tres días seguidos sin registros. & Se envía un mensaje de reenganche con una acción concreta, como máximo uno cada tres días. & Aprobado (envío simulado)\\ \hline
 \end{longtable}
 \endgroup
 \vspace{-6pt}

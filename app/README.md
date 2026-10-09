@@ -28,7 +28,14 @@ Comandos de administración (`app/cli.py`):
 .venv/Scripts/python -m app.cli crear-usuario correo@ejemplo.com admin   # pide la contraseña
 .venv/Scripts/python -m app.cli actualizar-precios                       # extracción del SISAP ahora
 .venv/Scripts/python -m app.cli importar-alimentos datos/alimentos.csv   # ver docs/proyecto/FORMATOS_DATOS.md
+.venv/Scripts/python -m app.cli generar-claves-push                     # claves VAPID de los recordatorios, en .env
 ```
+
+Tareas programadas (APScheduler, dentro del servidor): con `PROGRAMAR_EXTRACCION=true` corre la
+extracción diaria del SISAP y con `PROGRAMAR_RECORDATORIOS=true` se revisan cada minuto los
+recordatorios y los mensajes de reenganche (HU14). Las notificaciones solo llegan con HTTPS (o en
+`localhost`) y desde la aplicación compilada, que registra el *service worker*:
+`npm run build && npm run preview`.
 
 `scripts/geocodificar.py` regenera las coordenadas de distritos y mercados (OpenStreetMap) y
 `scripts/demo_sintetica.py cargar|borrar` carga un catálogo de demostración sintético solo para revisar

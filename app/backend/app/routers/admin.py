@@ -13,6 +13,7 @@ from ..seguridad import requiere_rol
 from ..servicios.costos import UBIGEO_LIMA
 from ..servicios.precios import ultima_fecha_con_precios
 from ..tareas import extraccion_diaria
+from ..tiempo import hoy as hoy_lima
 
 router = APIRouter(prefix="/api/admin", tags=["Administración (HU05–HU07)"])
 
@@ -42,7 +43,7 @@ def bitacora(db: Session = Depends(get_db), _: Usuario = Depends(admin_o_investi
 def estado_precios(db: Session = Depends(get_db), _: Usuario = Depends(admin_o_investigador)):
     """HU07: última fecha con precios, días sin datos nuevos y bitácora."""
     ultima = ultima_fecha_con_precios(db)
-    dias = (date.today() - ultima).days if ultima else None
+    dias = (hoy_lima() - ultima).days if ultima else None
     alerta = None
     if ultima is None:
         alerta = "Todavía no hay precios cargados."

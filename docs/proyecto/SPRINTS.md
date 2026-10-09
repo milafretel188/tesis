@@ -9,7 +9,7 @@ sprint se completa su sección y la Tabla «Registro de los sprints» del Anexo 
 | 1 | 15/10–21/10/2026 | HU01–HU05 | 22 | Hecho (adelantado al 08/10); falta la revisión del orientador |
 | 2 | 22/10–28/10/2026 | HU06–HU08, HU20 | 14 | Código hecho; **faltan los datos reales** (Tablas del INS y catálogo) |
 | 3 | 29/10–04/11/2026 | HU09, HU10 | 21 | Código hecho; **depende del catálogo real**; μ y U provisionales |
-| 4 | 05/11–11/11/2026 | HU11–HU15 | 23 | Pendiente |
+| 4 | 05/11–11/11/2026 | HU11–HU15 | 23 | Código hecho (adelantado al 08/10); falta probar las notificaciones en teléfonos reales y la revisión del orientador |
 | 5 | 12/11–18/11/2026 | HU16–HU19 | 19 | Pendiente |
 | Implantación | 19/11–25/11/2026 | — | — | Pendiente |
 
@@ -70,6 +70,27 @@ esperan su vínculo con las Tablas.
 
 **Pendientes del sprint 3:** validar μ = S/ 0,30 por km y U = S/ 10 semanales; ubicar con precisión Santa
 Anita y el Mercado N.° 2 (OpenStreetMap solo dio el centro del distrito); verificar con el catálogo real.
+
+## Sprint 4 — Sostener el plan día a día (HU11–HU15)
+
+Reglas y valores provisionales: `docs/decisiones/ADR-004-reglas-habitos.md`.
+
+| HU | Qué quedó | Verificación |
+|---|---|---|
+| HU11 | Botón «Cambiar» en cada comida del plan: hasta 3 alternativas con energía ±10 %, el día dentro de 0,9E–1,1E y del presupuesto; el plato rechazado no vuelve a proponerse (tampoco en planes nuevos) y se avisa si aparece otro día | CP10 y 3 pruebas más (datos sintéticos); recorrido en el navegador |
+| HU12 | Pantalla «Mi rutina»: momento de cada comida (lista o texto propio), hora y recordatorio | 1 prueba; recorrido en el navegador |
+| HU13 | Pantalla «Hoy» (nueva página de inicio): comidas del día ordenadas por la hora de la rutina, «Hecho» con un toque, deshacer el mismo día, comidas de ayer; peso semanal con confirmación de cambios de más de 5 kg por semana | CP11 y 3 pruebas más; recorrido en el navegador |
+| HU14 | Web Push con claves VAPID (`python -m app.cli generar-claves-push`), suscripción por dispositivo, recordatorios cada minuto con APScheduler (`PROGRAMAR_RECORDATORIOS=true`), mensaje de reenganche, notificación de prueba; aviso en la pantalla «Hoy» | CP13 y 2 pruebas más con envío simulado; firma y cifrado verificados contra un receptor local; *service worker* compilado con el manejador de notificaciones |
+| HU15 | Pantalla «Progreso»: racha con comodín semanal, nivel, comidas cumplidas por semana (A_s), gráfico del peso y 8 logros | CP12 (8 casos de racha) y 2 pruebas más |
+
+Además: fecha y hora de Lima en todo el backend (`app/tiempo.py`), porque el servidor de despliegue
+puede estar en UTC.
+
+**Pendientes del sprint 4:**
+- Probar la recepción de notificaciones en Android y en un iPhone con la aplicación instalada (requiere
+  el despliegue con HTTPS del sprint 5).
+- Validar con el nutricionista y el orientador los textos de los mensajes, los hitos de los logros y los
+  valores provisionales de ADR-004.
 
 ## Retrospectiva de los sprints 0–3 (borrador para revisar con el orientador)
 

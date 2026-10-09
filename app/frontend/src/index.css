@@ -141,3 +141,37 @@ a.boton {
 }
 .sugerencia { background: var(--verde-claro); border-radius: 8px; padding: 12px; margin: 0; }
 details summary { cursor: pointer; color: var(--verde); font-weight: 600; }
+
+/* Sprint 4: hábitos */
+.acciones { display: flex; gap: 8px; flex-wrap: wrap; }
+.centrada { text-align: center; }
+.primera-mayuscula::first-letter { text-transform: uppercase; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.crece { flex: 1; }
+.racha { background: var(--verde-claro); color: var(--verde); border-radius: 999px; padding: 4px 12px; text-decoration: none; font-size: 0.9rem; white-space: nowrap; }
+.racha strong { font-size: 1.1rem; }
+.registro li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; }
+.registro li > div { display: flex; flex-direction: column; min-width: 0; }
+.registro a.titulo { color: inherit; text-decoration: none; }
+.registro li.cumplida a.titulo { color: var(--gris); }
+.marca-hecho { min-width: 72px; min-height: 48px; flex-shrink: 0; border-radius: 999px; }
+.marca-hecho.hecho { background: var(--verde-claro); color: var(--verde); font-size: 1.4rem; display: inline-flex; align-items: center; justify-content: center; }
+.logro-nuevo { border-color: var(--verde); background: var(--verde-claro); }
+.logro-nuevo p { margin: 0; }
+.alternativas { background: #f8faf7; border-radius: 8px; padding: 8px 12px; margin-bottom: 8px; display: flex; flex-direction: column; gap: 6px; }
+.lista .fila-lista > a { flex: 1; min-width: 0; }
+fieldset.momento { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+fieldset.momento select, fieldset.momento input:not([type="checkbox"]) { width: 100%; max-width: 100%; }
+.casilla.alineada { align-self: end; padding-bottom: 10px; }
+.nivel { font-size: 1.4rem !important; }
+.barras { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.barra { background: var(--verde-claro); border-radius: 6px; height: 14px; overflow: hidden; }
+.barra div { height: 100%; }
+.barra .alta { background: var(--verde); }
+.barra .media { background: #c99a2e; }
+.barra .baja { background: #c76b5f; }
+.grafico { width: 100%; height: auto; color: #1f2a22; }
+.logros { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.logros li { border: 1px solid var(--borde); border-radius: 8px; padding: 8px; opacity: 0.6; }
+.logros li.obtenido { opacity: 1; border-color: var(--verde); background: var(--verde-claro); }
+.si-entonces { font-style: italic; }

@@ -30,5 +30,13 @@ class Settings(BaseSettings):
     costo_traslado_km: float = 0.30
     umbral_ahorro_semanal: float = 10.0
 
+    # Recordatorios Web Push (HU14). Las claves VAPID se generan con «python -m app.cli generar-claves-push»
+    # y van solo en el .env. Sin claves, los recordatorios se ven únicamente dentro de la aplicación.
+    programar_recordatorios: bool = False
+    vapid_clave_publica: str = ""
+    vapid_clave_privada: str = ""
+    vapid_contacto: str = "mailto:admin@example.com"
+    hora_reenganche: str = "10:00"  # hora de Lima del mensaje tras tres días sin registros
+
 
 settings = Settings()

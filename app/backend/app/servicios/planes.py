@@ -1,20 +1,24 @@
 """HU09: arma los candidatos desde el catálogo, genera el plan semanal y lo guarda."""
-from datetime import date
+from datetime import date, timedelta
 
 from sqlalchemy import select, update
 from sqlalchemy.orm import Session
 
 from ..calculos.plan import Candidato, ResultadoPlan, generar_plan
-from ..models import Alimento, ComidaPlanificada, Ingrediente, Perfil, PlanAlimentario, Preparacion
+from ..models import (Alimento, ComidaPlanificada, Ingrediente, Perfil, PlanAlimentario, PlatoRechazado,
+                      Preparacion)
+from ..tiempo import hoy as hoy_lima
 from .costos import Precios, normalizar, resumir
 
 
 def _excluidas(db: Session, perfil: Perfil) -> set[int]:
-    """Preparaciones con algún alimento que coincide con una alergia o un rechazo del perfil (restricción g)."""
+    """Preparaciones con algún alimento que coincide con una alergia o un rechazo del perfil (restricción g)
+    y las que el usuario cambió antes en su plan (HU11)."""
+    excluidas = set(db.scalars(select(PlatoRechazado.preparacion_id)
+                               .where(PlatoRechazado.usuario_id == perfil.usuario_id)))
     terminos = [normalizar(t) for t in (perfil.alergias or []) + (perfil.preferencias or []) if t.strip()]
     if not terminos:
-        return set()
-    excluidas = set()
+        return excluidas
     for prep_id, nombre in db.execute(select(Ingrediente.preparacion_id, Alimento.nombre)
                                       .join(Alimento, Ingrediente.alimento_id == Alimento.id)):
         if any(t in normalizar(nombre) for t in terminos):
@@ -48,7 +52,7 @@ def crear_plan(db: Session, usuario_id: int, perfil: Perfil, meta_kcal: float,
         return None, resultado
     db.execute(update(PlanAlimentario).where(PlanAlimentario.usuario_id == usuario_id,
                                              PlanAlimentario.vigente).values(vigente=False))
-    plan = PlanAlimentario(usuario_id=usuario_id, inicio=inicio or date.today(), meta_kcal=meta_kcal,
+    plan = PlanAlimentario(usuario_id=usuario_id, inicio=inicio or hoy_lima(), meta_kcal=meta_kcal,
                            presupuesto_diario=perfil.presupuesto_diario,
                            costo_semanal=sum(c.costo for c in resultado.comidas),
                            variedad_relajada=resultado.variedad_relajada, segundos=resultado.segundos)
@@ -64,4 +68,12 @@ def crear_plan(db: Session, usuario_id: int, perfil: Perfil, meta_kcal: float,
 def plan_vigente(db: Session, usuario_id: int) -> PlanAlimentario | None:
     return db.scalar(select(PlanAlimentario).where(PlanAlimentario.usuario_id == usuario_id,
                                                    PlanAlimentario.vigente)
+                     .order_by(PlanAlimentario.generado_en.desc(), PlanAlimentario.id.desc()))
+
+
+def plan_de_fecha(db: Session, usuario_id: int, fecha: date) -> PlanAlimentario | None:
+    """El plan que rige en una fecha: el generado más recientemente entre los que la cubren."""
+    return db.scalar(select(PlanAlimentario).where(PlanAlimentario.usuario_id == usuario_id,
+                                                   PlanAlimentario.inicio <= fecha,
+                                                   PlanAlimentario.inicio > fecha - timedelta(days=7))
                      .order_by(PlanAlimentario.generado_en.desc(), PlanAlimentario.id.desc()))

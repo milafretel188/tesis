@@ -21,9 +21,11 @@ export function guardarToken(token: string | null) {
 
 export class ErrorApi extends Error {
   estado: number
-  constructor(estado: number, mensaje: string) {
+  detalle: unknown
+  constructor(estado: number, mensaje: string, detalle?: unknown) {
     super(mensaje)
     this.estado = estado
+    this.detalle = detalle
   }
 }
 
@@ -56,7 +58,7 @@ export async function api<T>(ruta: string, opciones: { metodo?: string; cuerpo?:
   const cuerpo = await respuesta.json().catch(() => null)
   if (!respuesta.ok) {
     if (respuesta.status === 401 && token) guardarToken(null)
-    throw new ErrorApi(respuesta.status, mensajeDeError(cuerpo))
+    throw new ErrorApi(respuesta.status, mensajeDeError(cuerpo), (cuerpo as { detail?: unknown })?.detail)
   }
   return cuerpo as T
 }
@@ -119,3 +121,53 @@ export type Alimento = { codigo: string; nombre: string; grupo: string; energia_
 
 export const soles = (n: number) => `S/ ${n.toFixed(2).replace('.', ',')}`
 export const decimal = (n: number, d = 1) => n.toFixed(d).replace('.', ',')
+
+// Sprint 4: hábitos
+export const COMIDAS: Record<string, string> = { desayuno: 'Desayuno', almuerzo: 'Almuerzo', cena: 'Cena', refrigerio: 'Refrigerio' }
+export type ComidaHoy = {
+  tipo_comida: string
+  preparacion_id: number
+  preparacion: string
+  tamano: number
+  energia_kcal: number
+  hora: string
+  momento: string | null
+  frase: string | null
+  cumplida: boolean
+  puede_deshacer: boolean
+}
+export type DiaHoy = { fecha: string; etiqueta: string; comidas: ComidaHoy[]; cumplidas: number; planificadas: number }
+export type EstadoPeso = { ultimo_kg: number | null; fecha: string | null; toca_registrar: boolean; proximo: string }
+export type Hoy = {
+  fecha: string
+  dias: DiaHoy[]
+  rutina_definida: boolean
+  reenganche: string | null
+  racha: number
+  registro_hoy: boolean
+  peso: EstadoPeso
+}
+export type Momento = { tipo_comida: string; momento: string | null; hora: string; recordatorio: boolean; definido: boolean }
+export type Semana = {
+  semana: number
+  desde: string
+  hasta: string
+  completa: boolean
+  planificadas: number
+  cumplidas: number
+  adherencia: number | null
+}
+export type Progreso = {
+  pesos: { fecha: string; peso_kg: number }[]
+  semanas: Semana[]
+  racha: number
+  registro_hoy: boolean
+  dias_con_registro: number
+  nivel: { nombre: string; numero: number; siguiente: string | null; faltan_dias: number }
+  logros: { codigo: string; nombre: string; descripcion: string; obtenido_en: string | null }[]
+}
+
+// Fechas «AAAA-MM-DD» de la API, sin conversión de zona horaria
+export const fechaLarga = (f: string) =>
+  new Date(`${f}T12:00:00`).toLocaleDateString('es-PE', { weekday: 'long', day: 'numeric', month: 'long' })
+export const fechaCorta = (f: string) => `${f.slice(8, 10)}/${f.slice(5, 7)}`

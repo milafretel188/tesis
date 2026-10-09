@@ -9,6 +9,8 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.png', 'apple-touch-icon.png'],
+      // Recordatorios Web Push (HU14)
+      workbox: { importScripts: ['push-sw.js'] },
       manifest: {
         id: '/',
         scope: '/',

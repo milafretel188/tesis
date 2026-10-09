@@ -10,6 +10,7 @@ from ..models import Perfil, RegistroPeso, Usuario
 from ..referencia import DISTRITOS
 from ..schemas import PerfilEntrada, PerfilSalida, PesoSalida
 from ..seguridad import usuario_actual
+from ..tiempo import hoy as hoy_lima
 
 router = APIRouter(prefix="/api", tags=["HU03 perfil"])
 
@@ -59,7 +60,7 @@ def guardar(datos: PerfilEntrada, usuario: Usuario = Depends(usuario_actual), db
             setattr(perfil, campo, valor)
 
     # Historial de peso: un registro por día; si cambia el mismo día, se corrige
-    hoy = date.today()
+    hoy = hoy_lima()
     ultimo = peso_actual(db, usuario.id)
     if ultimo is None or ultimo.peso_kg != datos.peso_kg:
         if ultimo is not None and ultimo.fecha == hoy:

@@ -5,6 +5,7 @@ from pathlib import Path
 import pytest
 from sqlalchemy import select
 
+from app.tiempo import hoy as hoy_lima
 from app.models import Alimento, CorridaExtraccion, Equivalencia, Ingrediente, Precio, Preparacion, Usuario
 from app.servicios import importacion
 from app.servicios.costos import Precios, resumir
@@ -66,7 +67,7 @@ def test_estado_precios_alerta_por_falta_de_datos(cliente, db):
     db.commit()
     r = cliente.get("/api/admin/estado-precios", headers=cab).json()
     assert "Todavía no hay precios" in r["alerta"]
-    ds.precios(db, fecha=date.today() - timedelta(days=5))
+    ds.precios(db, fecha=hoy_lima() - timedelta(days=5))
     db.add(CorridaExtraccion(inicio=ds_dt(), estado="error", errores="portal caído"))
     db.commit()
     r = cliente.get("/api/admin/estado-precios", headers=cab).json()
@@ -77,7 +78,7 @@ def test_estado_precios_alerta_por_falta_de_datos(cliente, db):
 def test_estado_precios_al_dia_sin_alerta(cliente, db):
     cab = registrar(cliente)
     db.scalar(select(Usuario)).rol = "admin"
-    ds.precios(db, fecha=date.today())
+    ds.precios(db, fecha=hoy_lima())
     db.commit()
     assert cliente.get("/api/admin/estado-precios", headers=cab).json()["alerta"] is None
 
@@ -112,7 +113,7 @@ def test_sin_precio_el_costo_queda_pendiente(db):
 def test_api_preparaciones(cliente, db):
     cab = registrar(cliente)
     a = ds.alimentos(db)
-    ds.precios(db, fecha=date.today())
+    ds.precios(db, fecha=hoy_lima())
     ds.equivalencias(db, a)
     p = ds.preparacion(db, a)
     ds.preparacion(db, a, nombre="Desayuno sintético", tipo="desayuno", porciones=1,

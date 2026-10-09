@@ -4,6 +4,7 @@ from datetime import date
 import pytest
 from sqlalchemy import select
 
+from app.tiempo import hoy as hoy_lima
 from app.calculos import plan as modelo
 from app.calculos.plan import MACROS, generar_plan
 from app.config import settings
@@ -106,15 +107,15 @@ def test_distancias():
 def _plan_con_compras(db, distrito):
     """Plan de una comida (Plato sintético × 7 días) y precios mayoristas en el Gran Mercado Mayorista."""
     a = ds.alimentos(db)
-    ds.precios(db, fecha=date.today())
+    ds.precios(db, fecha=hoy_lima())
     ds.equivalencias(db, a)
     prep = ds.preparacion(db, a)  # 200 g cereal, 160 g verdura, 240 g proteína, 20 g aceite; 2 porciones
     for prod, precio in [("Cereal X", 2.0), ("Verdura X", 1.2), ("Proteina X", 6.0)]:
-        db.add(Precio(fecha=date.today(), fuente="mayorista_lima", tipo="mayorista",
+        db.add(Precio(fecha=hoy_lima(), fuente="mayorista_lima", tipo="mayorista",
                       mercado="Gran Mercado Mayorista de Lima", ciudad="Lima", ubigeo="150000",
                       producto=prod, unidad=None, precio=precio))
     db.add(Usuario(id=1, email="u@example.com", hash_clave="x"))
-    plan = PlanAlimentario(usuario_id=1, inicio=date.today(), meta_kcal=1550, presupuesto_diario=15, costo_semanal=0)
+    plan = PlanAlimentario(usuario_id=1, inicio=hoy_lima(), meta_kcal=1550, presupuesto_diario=15, costo_semanal=0)
     db.add(plan)
     db.flush()
     for d in range(7):

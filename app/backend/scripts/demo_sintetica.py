@@ -14,7 +14,7 @@ RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ))
 from app.db import SessionLocal  # noqa: E402
 from app.models import (Alimento, ComidaPlanificada, Equivalencia, Ingrediente, PlanAlimentario,  # noqa: E402
-                        Precio, Preparacion)
+                        PlatoRechazado, Precio, Preparacion, RegistroComida)
 from tests.catalogo_sintetico import catalogo  # noqa: E402
 
 PREFIJO = "DEMO "
@@ -54,6 +54,8 @@ def cargar(db):
 def borrar(db):
     preps = list(db.scalars(select(Preparacion.id).where(Preparacion.nombre.like(f"{PREFIJO}%"))))
     planes = list(db.scalars(select(ComidaPlanificada.plan_id).where(ComidaPlanificada.preparacion_id.in_(preps))))
+    db.execute(delete(RegistroComida).where(RegistroComida.preparacion_id.in_(preps)))
+    db.execute(delete(PlatoRechazado).where(PlatoRechazado.preparacion_id.in_(preps)))
     db.execute(delete(ComidaPlanificada).where(ComidaPlanificada.plan_id.in_(planes)))
     db.execute(delete(PlanAlimentario).where(PlanAlimentario.id.in_(planes)))
     db.execute(delete(Ingrediente).where(Ingrediente.preparacion_id.in_(preps)))

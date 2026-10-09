@@ -1,4 +1,4 @@
-"""HU09: plan semanal dentro del presupuesto. HU10: lista de compras y mercado sugerido."""
+"""HU09: plan semanal dentro del presupuesto. HU10: lista de compras y mercado sugerido. HU11: cambiar un plato."""
 from datetime import timedelta
 
 from fastapi import APIRouter, Depends, HTTPException, status
@@ -8,9 +8,11 @@ from sqlalchemy.orm import Session
 from ..calculos.plan import TIPOS
 from ..db import get_db
 from ..models import ComidaPlanificada, PlanAlimentario, Preparacion, Usuario
+from ..schemas import CambioPlato
 from ..seguridad import usuario_actual
 from ..servicios.compras import lista_de_compras
 from ..servicios.planes import crear_plan, plan_vigente
+from ..servicios.sustituciones import CambioNoPermitido, alternativas, cambiar
 from .requerimientos import perfil_habilitado
 
 router = APIRouter(prefix="/api/planes", tags=["HU09–HU10 plan y compras"])
@@ -31,7 +33,7 @@ def detalle_plan(db: Session, plan: PlanAlimentario) -> dict:
             "dia": d, "fecha": fecha, "nombre": DIAS_SEMANA[fecha.weekday()],
             "energia_kcal": round(sum(c.energia_kcal for c in comidas)),
             "costo": round(sum(c.costo for c in comidas), 2),
-            "comidas": [{"tipo_comida": c.tipo_comida, "preparacion_id": c.preparacion_id,
+            "comidas": [{"id": c.id, "tipo_comida": c.tipo_comida, "preparacion_id": c.preparacion_id,
                          "preparacion": nombres[c.id], "tamano": c.tamano,
                          "energia_kcal": round(c.energia_kcal), "costo": round(c.costo, 2)} for c in comidas],
         })
@@ -67,3 +69,39 @@ def compras(usuario: Usuario = Depends(usuario_actual), db: Session = Depends(ge
     if plan is None:
         raise HTTPException(status.HTTP_404_NOT_FOUND, "Aún no tiene un plan")
     return lista_de_compras(db, plan, perfil)
+
+
+def _comida_del_plan(db: Session, usuario: Usuario, comida_id: int):
+    perfil, _ = perfil_habilitado(db, usuario)
+    plan = plan_vigente(db, usuario.id)
+    comida = db.get(ComidaPlanificada, comida_id)
+    if plan is None or comida is None or comida.plan_id != plan.id:
+        raise HTTPException(status.HTTP_404_NOT_FOUND, "Esa comida no está en su plan vigente")
+    return perfil, plan, comida
+
+
+def _alternativa(a) -> dict:
+    return {"preparacion_id": a.preparacion_id, "preparacion": a.nombre, "tamano": a.tamano,
+            "energia_kcal": round(a.energia_kcal), "costo": round(a.costo, 2), "costo_dia": round(a.costo_dia, 2)}
+
+
+@router.get("/actual/comidas/{comida_id}/alternativas")
+def ver_alternativas(comida_id: int, usuario: Usuario = Depends(usuario_actual), db: Session = Depends(get_db)):
+    perfil, plan, comida = _comida_del_plan(db, usuario, comida_id)
+    return [_alternativa(a) for a in alternativas(db, perfil, plan, comida)]
+
+
+@router.put("/actual/comidas/{comida_id}")
+def cambiar_plato(comida_id: int, datos: CambioPlato, usuario: Usuario = Depends(usuario_actual),
+                  db: Session = Depends(get_db)):
+    perfil, plan, comida = _comida_del_plan(db, usuario, comida_id)
+    rechazada = comida.preparacion_id
+    try:
+        cambiar(db, perfil, plan, comida, datos.preparacion_id)
+    except CambioNoPermitido as e:
+        raise HTTPException(422, str(e)) from e
+    salida = detalle_plan(db, plan)
+    # El plato rechazado no se vuelve a proponer, pero puede seguir en otros días de este plan
+    salida["otros_dias_con_el_plato"] = [d["nombre"] for d in salida["dias"]
+                                        if any(c["preparacion_id"] == rechazada for c in d["comidas"])]
+    return salida

@@ -1,9 +1,9 @@
-// HU09: plan semanal dentro del presupuesto. HU10: lista de compras y mercado sugerido.
+// HU09: plan semanal dentro del presupuesto. HU10: lista de compras y mercado sugerido. HU11: cambiar un plato.
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { api, ErrorApi, soles } from '../api'
+import { api, COMIDAS, ErrorApi, soles } from '../api'
 
-type ComidaPlan = { tipo_comida: string; preparacion_id: number; preparacion: string; tamano: number; energia_kcal: number; costo: number }
+type ComidaPlan = { id: number; tipo_comida: string; preparacion_id: number; preparacion: string; tamano: number; energia_kcal: number; costo: number }
 type DiaPlan = { dia: number; fecha: string; nombre: string; energia_kcal: number; costo: number; comidas: ComidaPlan[] }
 type DatosPlan = {
   id: number
@@ -13,9 +13,9 @@ type DatosPlan = {
   variedad_relajada: boolean
   dias: DiaPlan[]
   mensaje?: string | null
+  otros_dias_con_el_plato?: string[]
 }
-
-const COMIDAS: Record<string, string> = { desayuno: 'Desayuno', almuerzo: 'Almuerzo', cena: 'Cena', refrigerio: 'Refrigerio' }
+type Alternativa = { preparacion_id: number; preparacion: string; tamano: number; energia_kcal: number; costo: number; costo_dia: number }
 const TAMANOS: Record<string, string> = { '0.75': '¾ porción', '1': '1 porción', '1.25': '1¼ porciones', '1.5': '1½ porciones' }
 
 export function Plan() {
@@ -24,6 +24,8 @@ export function Plan() {
   const [generando, setGenerando] = useState(false)
   const [dia, setDia] = useState(0)
   const [aviso, setAviso] = useState('')
+  const [cambiando, setCambiando] = useState<number | null>(null)
+  const [alternativas, setAlternativas] = useState<Alternativa[] | null>(null)
 
   useEffect(() => {
     api<DatosPlan>('/planes/actual')
@@ -47,6 +49,34 @@ export function Plan() {
     }
   }
 
+  async function verAlternativas(comida: ComidaPlan) {
+    if (cambiando === comida.id) {
+      setCambiando(null)
+      return
+    }
+    setCambiando(comida.id)
+    setAlternativas(null)
+    try {
+      setAlternativas(await api<Alternativa[]>(`/planes/actual/comidas/${comida.id}/alternativas`))
+    } catch (err) {
+      setAviso((err as Error).message)
+      setCambiando(null)
+    }
+  }
+
+  async function elegir(comida: ComidaPlan, alt: Alternativa) {
+    try {
+      const nuevo = await api<DatosPlan>(`/planes/actual/comidas/${comida.id}`, { metodo: 'PUT', cuerpo: { preparacion_id: alt.preparacion_id } })
+      setPlan(nuevo)
+      setCambiando(null)
+      const otros = nuevo.otros_dias_con_el_plato ?? []
+      setAviso(`Listo: ${alt.preparacion}. No volveremos a proponerle «${comida.preparacion}».` +
+        (otros.length ? ` Todavía aparece el ${otros.join(' y el ')}; puede cambiarlo allí.` : ''))
+    } catch (err) {
+      setAviso((err as Error).message)
+    }
+  }
+
   if (cargando) return <p className="nota">Cargando…</p>
 
   const actual = plan?.dias[dia]
@@ -63,7 +93,7 @@ export function Plan() {
           <div className="dias" role="tablist">
             {plan.dias.map((d) => (
               <button key={d.dia} role="tab" aria-selected={d.dia === dia} className={d.dia === dia ? '' : 'secundario'}
-                onClick={() => setDia(d.dia)}>
+                onClick={() => { setDia(d.dia); setCambiando(null) }}>
                 {d.nombre.slice(0, 3)}<br /><small>{d.fecha.slice(8, 10)}</small>
               </button>
             ))}
@@ -71,11 +101,40 @@ export function Plan() {
           <ul className="lista">
             {actual.comidas.map((c) => (
               <li key={c.tipo_comida}>
-                <Link to={`/recetas/${c.preparacion_id}`}>
-                  <span className="detalle">{COMIDAS[c.tipo_comida]} · {TAMANOS[String(c.tamano)] ?? `${c.tamano} porciones`}</span>
-                  <span className="titulo">{c.preparacion}</span>
-                  <span className="detalle">{c.energia_kcal} kcal · {soles(c.costo)}</span>
-                </Link>
+                <div className="fila-lista">
+                  <Link to={`/recetas/${c.preparacion_id}`}>
+                    <span className="detalle">{COMIDAS[c.tipo_comida]} · {TAMANOS[String(c.tamano)] ?? `${c.tamano} porciones`}</span>
+                    <span className="titulo">{c.preparacion}</span>
+                    <span className="detalle">{c.energia_kcal} kcal · {soles(c.costo)}</span>
+                  </Link>
+                  <button className="secundario chico" aria-expanded={cambiando === c.id} onClick={() => verAlternativas(c)}>
+                    {cambiando === c.id ? 'Cerrar' : 'Cambiar'}
+                  </button>
+                </div>
+                {cambiando === c.id && (
+                  <div className="alternativas">
+                    {alternativas === null && <p className="nota">Buscando platos equivalentes…</p>}
+                    {alternativas?.length === 0 && (
+                      <p className="nota">No hay otro plato que mantenga su energía y su presupuesto de este día.</p>
+                    )}
+                    {alternativas && alternativas.length > 0 && (
+                      <>
+                        <p className="nota">Platos con energía parecida que mantienen el día dentro de su presupuesto:</p>
+                        <ul className="lista compacta">
+                          {alternativas.map((a) => (
+                            <li key={a.preparacion_id} className="fila-lista">
+                              <span>
+                                <span className="titulo">{a.preparacion}</span>
+                                <span className="detalle">{TAMANOS[String(a.tamano)] ?? `${a.tamano} porciones`} · {a.energia_kcal} kcal · {soles(a.costo)}</span>
+                              </span>
+                              <button className="chico" onClick={() => elegir(c, a)}>Elegir</button>
+                            </li>
+                          ))}
+                        </ul>
+                      </>
+                    )}
+                  </div>
+                )}
               </li>
             ))}
           </ul>

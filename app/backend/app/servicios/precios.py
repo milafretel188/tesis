@@ -13,6 +13,7 @@ from sqlalchemy.orm import Session
 from sisap.api import ErrorExtraccion, obtener_precios
 
 from ..models import CorridaExtraccion, Precio
+from ..tiempo import hoy as hoy_lima
 
 logger = logging.getLogger(__name__)
 
@@ -54,7 +55,7 @@ def guardar_precios(db: Session, df: pd.DataFrame) -> tuple[int, int]:
 def actualizar_precios(db: Session, desde: date | None = None, hasta: date | None = None,
                        obtener=obtener_precios) -> CorridaExtraccion:
     """Ejecuta una corrida completa y la registra. `obtener` se reemplaza en las pruebas."""
-    hasta = hasta or date.today()
+    hasta = hasta or hoy_lima()
     desde = desde or hasta - timedelta(days=DIAS_VENTANA)
     corrida = CorridaExtraccion(inicio=_ahora(), estado="en curso")
     db.add(corrida)

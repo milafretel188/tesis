@@ -183,3 +183,39 @@ class PreparacionDetalle(PreparacionResumen):
     pasos: list[str]
     ingredientes: list[IngredienteSalida]
     sin_precio: list[str]
+
+
+# --- Sprint 4: hábitos (HU11–HU15) -------------------------------------------------------------
+class CambioPlato(BaseModel):
+    preparacion_id: int
+
+
+class MomentoEntrada(BaseModel):
+    tipo_comida: Literal["desayuno", "almuerzo", "cena", "refrigerio"]
+    momento: str = Field(min_length=3, max_length=120)
+    hora: str = Field(pattern=r"^([01]\d|2[0-3]):[0-5]\d$")
+    recordatorio: bool = True
+
+    @field_validator("momento")
+    @classmethod
+    def sin_espacios_sobrantes(cls, v: str) -> str:
+        v = " ".join(v.split())
+        if len(v) < 3:
+            raise ValueError("Describa el momento con al menos 3 letras")
+        return v
+
+
+class RegistroComidaEntrada(BaseModel):
+    fecha: date
+    tipo_comida: Literal["desayuno", "almuerzo", "cena", "refrigerio"]
+
+
+class PesoSemanalEntrada(BaseModel):
+    peso_kg: float = Field(ge=35, le=250)
+    confirmar: bool = False
+
+
+class SuscripcionEntrada(BaseModel):
+    endpoint: str = Field(max_length=500, pattern=r"^https://")
+    p256dh: str = Field(max_length=200)
+    auth: str = Field(max_length=100)

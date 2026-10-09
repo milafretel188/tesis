@@ -16,6 +16,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from ..models import Alimento, Equivalencia, Ingrediente, Precio, Preparacion
+from ..tiempo import hoy as hoy_lima
 
 UBIGEO_LIMA = "150000"
 DIAS_VIGENCIA = 14
@@ -42,7 +43,7 @@ class Precios:
 
     def __init__(self, db: Session, hoy: date | None = None):
         self.db = db
-        self.hoy = hoy or date.today()
+        self.hoy = hoy or hoy_lima()
         self._precios: dict[int, PrecioAlimento | None] = {}
         self._razones: dict[str, float | None] = {}
 

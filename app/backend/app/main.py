@@ -10,13 +10,14 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from . import __version__
 from .config import settings
-from .routers import admin, auth, cribado, perfil, planes, preparaciones, requerimientos
+from .routers import (admin, auth, cribado, habitos, perfil, planes, preparaciones, recordatorios,
+                      requerimientos)
 
 
 @asynccontextmanager
 async def ciclo_de_vida(app: FastAPI):
     programador = None
-    if settings.programar_extraccion:
+    if settings.programar_extraccion or settings.programar_recordatorios:
         from .tareas import crear_programador
         programador = crear_programador()
         programador.start()
@@ -39,7 +40,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-for modulo in (auth, cribado, perfil, requerimientos, preparaciones, planes, admin):
+for modulo in (auth, cribado, perfil, requerimientos, preparaciones, planes, habitos, recordatorios, admin):
     app.include_router(modulo.router)
 
 

@@ -189,3 +189,81 @@ class ComidaPlanificada(Base):
     tamano: Mapped[float] = mapped_column(Float)  # fracción de la porción estándar
     energia_kcal: Mapped[float] = mapped_column(Float)
     costo: Mapped[float] = mapped_column(Float)
+
+
+# --- Sprint 4: adopción de hábitos (HU11–HU15) ---------------------------------------------------------
+
+class PlatoRechazado(Base):
+    """Preparación que el usuario cambió en su plan; no vuelve a proponerse (HU11)."""
+    __tablename__ = "platos_rechazados"
+    __table_args__ = (UniqueConstraint("usuario_id", "preparacion_id"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    usuario_id: Mapped[int] = mapped_column(ForeignKey("usuarios.id"), index=True)
+    preparacion_id: Mapped[int] = mapped_column(ForeignKey("preparaciones.id"))
+    rechazado_en: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
+class MomentoComida(Base):
+    """Plan «si [momento], entonces [comida]» de cada tipo de comida (HU12) y su recordatorio (HU14)."""
+    __tablename__ = "momentos_comida"
+    __table_args__ = (UniqueConstraint("usuario_id", "tipo_comida"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    usuario_id: Mapped[int] = mapped_column(ForeignKey("usuarios.id"), index=True)
+    tipo_comida: Mapped[str] = mapped_column(String(15))
+    momento: Mapped[str] = mapped_column(String(120))
+    hora: Mapped[str] = mapped_column(String(5))  # HH:MM, hora de Lima
+    recordatorio: Mapped[bool] = mapped_column(default=True)
+
+
+class RegistroComida(Base):
+    """Comida marcada como cumplida (HU13). Se registra por fecha y tipo de comida, no por plan, para que
+    regenerar el plan no borre lo ya registrado."""
+    __tablename__ = "registros_comida"
+    __table_args__ = (UniqueConstraint("usuario_id", "fecha", "tipo_comida"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    usuario_id: Mapped[int] = mapped_column(ForeignKey("usuarios.id"), index=True)
+    fecha: Mapped[date] = mapped_column(Date, index=True)
+    tipo_comida: Mapped[str] = mapped_column(String(15))
+    preparacion_id: Mapped[int | None] = mapped_column(ForeignKey("preparaciones.id"), nullable=True)
+    registrado_en: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+
+
+class SuscripcionPush(Base):
+    """Suscripción Web Push de un dispositivo (HU14)."""
+    __tablename__ = "suscripciones_push"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    usuario_id: Mapped[int] = mapped_column(ForeignKey("usuarios.id"), index=True)
+    endpoint: Mapped[str] = mapped_column(String(500), unique=True)
+    p256dh: Mapped[str] = mapped_column(String(200))
+    auth: Mapped[str] = mapped_column(String(100))
+    creado_en: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
+class Notificacion(Base):
+    """Bitácora de recordatorios y mensajes de reenganche enviados; evita duplicados (HU14)."""
+    __tablename__ = "notificaciones"
+    __table_args__ = (UniqueConstraint("usuario_id", "fecha", "clave"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    usuario_id: Mapped[int] = mapped_column(ForeignKey("usuarios.id"), index=True)
+    fecha: Mapped[date] = mapped_column(Date)
+    clave: Mapped[str] = mapped_column(String(30))  # tipo de comida o «reenganche»
+    titulo: Mapped[str] = mapped_column(String(120))
+    cuerpo: Mapped[str] = mapped_column(Text)
+    dispositivos: Mapped[int] = mapped_column(Integer, default=0)  # suscripciones a las que llegó
+    enviado_en: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
+class Logro(Base):
+    """Logro obtenido al alcanzar un hito (HU15). Se conserva aunque la racha se corte después."""
+    __tablename__ = "logros"
+    __table_args__ = (UniqueConstraint("usuario_id", "codigo"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    usuario_id: Mapped[int] = mapped_column(ForeignKey("usuarios.id"), index=True)
+    codigo: Mapped[str] = mapped_column(String(30))
+    obtenido_en: Mapped[date] = mapped_column(Date)
