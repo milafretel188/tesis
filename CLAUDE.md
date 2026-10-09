@@ -14,6 +14,7 @@ Lee primero `docs/contexto/CONTEXTO.md` (decisiones y su porqué), luego `docs/c
 SISAP/        Módulo de extracción de precios del SISAP (código previo del autor). Es una dependencia del backend: no romper su interfaz.
 app/          MVP de la plataforma (backend + frontend). Se crea en esta etapa.
 latex/        Tesis en LaTeX (tesis.tex, un solo archivo) y vista previa en PDF.
+datos/        Base de datos de la tesis (ver datos/README.md): estudio (estructura, plantillas, diccionario; los datos reales van en datos/estudio/privado/, ignorado), insumos (precios SISAP), plataforma (esquema) y analisis/ (scripts del Cap. V)
 docs/
   contexto/     CONTEXTO.md, PENDIENTES.md, MVP_ESPECIFICACION.md
   antecedentes/ Guía y registro de búsqueda, cribado (5 841 registros) y extracciones JSON de los 33 estudios incluidos

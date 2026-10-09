@@ -63,3 +63,7 @@ SISAP/build_hist_mayorista_ciudades/hist_mayorista_2008_2024.csv
 # --- App ---
 *.db
 *.sqlite3
+
+# --- Datos del estudio: datos reales de participantes, NUNCA al repositorio (Ley N.º 29733) ---
+datos/estudio/privado/
+datos/analisis/.venv/

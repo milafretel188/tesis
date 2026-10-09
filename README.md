@@ -17,6 +17,8 @@ SISAP/   Extractor de precios y abastecimiento del portal SISAP (Python). Módul
          el backend lo consume como dependencia. Ver SISAP/README.md.
 app/     MVP de la plataforma: backend (FastAPI) y frontend (PWA). Ver app/README.md.
 latex/   La tesis en un solo archivo (tesis.tex) y su vista previa en PDF.
+datos/   La base de datos de la tesis: estructura del estudio (sin datos de participantes), precios del
+         SISAP, esquema de la plataforma y scripts de análisis. Ver datos/README.md.
 docs/
   contexto/      CONTEXTO.md (decisiones y su porqué), PENDIENTES.md, MVP_ESPECIFICACION.md
   antecedentes/  Guía y registro de la búsqueda, cribado y extracciones JSON de los 33 estudios incluidos
@@ -47,7 +49,8 @@ latexmk -pdf tesis.tex
   traza a una historia de usuario (HU01–HU20) del Anexo 3 de la tesis.
 - Software y tesis se mantienen sincronizados: si cambian el stack, la arquitectura, los requisitos o los
   parámetros, se actualizan también el Capítulo IV y el Anexo 3 de `latex/tesis.tex`.
-- Los datos de salud de los participantes son sensibles (Ley N.º 29733) y no se suben al repositorio.
+- Los datos de salud de los participantes son sensibles (Ley N.º 29733) y no se suben al repositorio;
+  van en `datos/estudio/privado/`, que git ignora.
   Las pruebas usan datos sintéticos.
 
 Las reglas detalladas para trabajar con Claude Code están en [`CLAUDE.md`](CLAUDE.md).
