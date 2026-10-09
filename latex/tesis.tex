@@ -57,6 +57,27 @@
 \usepackage{pgfplots}
 \pgfplotsset{compat=1.18, every tick label/.append style={font=\sffamily\scriptsize}, /pgf/number format/assume math mode=true, /pgf/number format/use comma}
 \usetikzlibrary{positioning,arrows.meta,shapes.geometric,calc,fit,backgrounds}
+\usepackage{subcaption}
+% Actor de UML para el diagrama de casos de uso: nombre del punto de conexión, posición, etiqueta
+\newcommand{\actoruml}[3]{%
+  \begin{scope}[shift={#2}]
+    \draw[line width=0.6pt] (0,0.62) circle (0.13);
+    \draw[line width=0.6pt] (0,0.49) -- (0,0.18) (-0.22,0.38) -- (0.22,0.38) (0,0.18) -- (-0.16,-0.1) (0,0.18) -- (0.16,-0.1);
+    \node[below, align=center, font=\sffamily\scriptsize] at (0,-0.12) {#3};
+    \coordinate (#1) at (0,0.3);
+  \end{scope}}
+% Estilos comunes de los diagramas de secuencia
+\tikzset{
+  seqpart/.style={draw=black!70, fill=black!7, text width=19mm, align=center, minimum height=9mm, inner sep=2pt, font=\sffamily\scriptsize},
+  seqmsg/.style={-{Stealth[length=1.6mm]}, line width=0.45pt},
+  seqret/.style={-{Stealth[length=1.6mm]}, dashed, line width=0.4pt},
+  seqlbl/.style={above, font=\sffamily\tiny, inner sep=1.5pt},
+  seqfrag/.style={draw=black!60, line width=0.4pt},
+  seqtag/.style={draw=black!60, fill=white, font=\sffamily\tiny\bfseries, anchor=north west, inner sep=1.5pt},
+  seqguard/.style={font=\sffamily\tiny, anchor=north west, inner sep=1.5pt}
+}
+% Artefacto de UML dentro de un nodo del diagrama de despliegue
+\newcommand{\artefacto}[2]{\fcolorbox{black!60}{black!6}{\parbox{#1}{\raggedright\sffamily\tiny #2}}}
 \definecolor{encabezado}{RGB}{217,217,217}
 \definecolor{general}{RGB}{242,242,242}
 \usepackage{caption}
@@ -1554,7 +1575,7 @@ El análisis principal incluye a los participantes que completaron el pre-test y
 \rowcolor{encabezado}
 \textbf{Herramienta} & \textbf{Uso}\\
 \hline
-Python (pandas, SciPy) & Limpieza de datos, cálculo de indicadores, pruebas de Shapiro-Wilk, t de Student y Wilcoxon, correlación y tamaños del efecto.\\ \hline
+Python (pandas, SciPy) & Construcción de la base de datos del estudio, cálculo de los puntajes e indicadores, pruebas de Shapiro-Wilk, t de Student y Wilcoxon, correlación, tamaños del efecto, V de Aiken y alfa de Cronbach, con programas probados que se conservan en el repositorio del proyecto.\\ \hline
 Jamovi o IBM SPSS & Verificación de los resultados estadísticos.\\ \hline
 Microsoft Excel & Cálculo del coeficiente V de Aiken y tabulación de la validación por expertos.\\ \hline
 Formularios en línea & Aplicación de los cuestionarios y del cuestionario SUS.\\ \hline
@@ -1641,7 +1662,7 @@ Cierre de la semana & Retrospectiva escrita: qué funcionó, qué no y qué se c
 \begin{itemize}[leftmargin=1.2cm,itemsep=4pt]
   \item \textbf{Documento de alcance:} objetivo del producto, módulos, usuarios y límites de la plataforma; se elabora en el sprint~0.
   \item \textbf{\textit{Product Backlog}:} 18 requisitos funcionales, siete no funcionales y 20 historias de usuario priorizadas y estimadas con puntos de historia (Anexo~3, Tablas~\ref{tab:rf}, \ref{tab:rnf} y~\ref{tab:backlog}).
-  \item \textbf{\textit{Sprint Backlog}:} tareas de cada sprint en un tablero digital de GitHub Projects, con una tarjeta por historia de usuario.
+  \item \textbf{\textit{Sprint Backlog}:} una \textit{issue} de GitHub por historia de usuario, con sus criterios de aceptación, agrupadas en un hito (\textit{milestone}) por sprint.
   \item \textbf{Incremento:} versión funcional desplegada en un entorno de pruebas al cierre de cada sprint.
   \item \textbf{Software:} versión validada por el grupo de validación que se usa en la intervención.
 \end{itemize}
@@ -1704,6 +1725,37 @@ El sprint~0 corresponde a la actividad de requisitos de Scrum Solo y deja listo 
 
 Después del sprint~5, la plataforma se despliega en la nube y el grupo de validación la usa durante una semana con datos sintéticos y con sus propios perfiles. El nutricionista colaborador revisa una muestra de planes generados y los usuarios piloto informan los problemas de uso. Antes de pasar a la intervención, se corrigen las observaciones y se verifica que se cumplan los casos de prueba y los requisitos no funcionales.
 
+\section{Ejecución de los sprints}
+
+El código de los seis sprints está terminado y en la rama principal del repositorio (Tabla~\ref{tab:ejecucion_sprints}). Se desarrolló antes de las fechas planificadas, por lo que los sprints quedan cerrados recién cuando se cumple el resto de la definición de terminado: la revisión del orientador y, en las historias que dependen de datos, la verificación con las Tablas peruanas de composición y el catálogo de preparaciones validado. Mientras tanto, los cálculos se verificaron con datos sintéticos, que se identifican como tales en los casos de prueba del Anexo~3.
+
+\begingroup
+\estilotabla
+\begin{longtable}{|>{\centering\arraybackslash}p{1.0cm}|>{\raggedright\arraybackslash}p{1.7cm}|>{\raggedright\arraybackslash}p{4.6cm}|>{\raggedright\arraybackslash}p{3.4cm}|>{\raggedright\arraybackslash}p{2.8cm}|}
+\caption{Resultado de los sprints.}
+\label{tab:ejecucion_sprints}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Sprint} & \textbf{Historias} & \textbf{Incremento} & \textbf{Verificación} & \textbf{Estado}\\
+\hline
+\endfirsthead
+\caption[]{Resultado de los sprints (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Sprint} & \textbf{Historias} & \textbf{Incremento} & \textbf{Verificación} & \textbf{Estado}\\
+\hline
+\endhead
+0 & -- & Documento de alcance, criterios de aceptación de las 20 historias, decisiones de arquitectura, repositorio con integración continua y extractor expuesto como módulo. & Pruebas del extractor y del caso de control CP02. & Falta la revisión del orientador.\\ \hline
+1 & HU01 a HU05 & Registro con consentimiento, cribado, perfil, meta energética y extracción diaria de precios. & CP01 a CP03; extracción real de 13\,930 precios. & Falta la revisión del orientador.\\ \hline
+2 & HU06 a HU08, HU20 & Vínculo entre el SISAP y las Tablas, panel de precios, catálogo con costo y aplicación instalable. & Pruebas con datos sintéticos. & Faltan las Tablas y el catálogo validados.\\ \hline
+3 & HU09 y HU10 & Motor de optimización, lista de compras y mercado sugerido. & CP04 a CP06 con datos sintéticos. & Falta el catálogo validado.\\ \hline
+4 & HU11 a HU15 & Cambio de platos, planificación ``si--entonces'', registro de un toque, recordatorios, rachas y logros. & CP10 a CP13. & Falta probar las notificaciones en teléfonos.\\ \hline
+5 & HU16 a HU19 & Recalibración semanal, sustitución por precio, alertas, exportación anonimizada, cifrado de los datos de salud y preparación del despliegue. & CP07 a CP09, CP14, CP15 y una prueba integral de tres semanas de uso. & Falta elegir el servicio de despliegue.\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{Las 20 historias (99 puntos) tienen su código terminado. El registro con las fechas y las observaciones del orientador está en el Anexo~3 (Tabla~\ref{tab:sprints}).}{Elaboración propia.}
+
 \section{Gestión del proyecto y riesgos}
 
 La gestión se hace cada semana, en la retrospectiva del sprint: se comparan los puntos terminados con los planificados, se ajusta el \textit{Product Backlog} y se revisan los riesgos de la Tabla~\ref{tab:riesgos}.
@@ -1743,26 +1795,27 @@ La plataforma sigue una arquitectura cliente-servidor (Figura~\ref{fig:arquitect
 \centering
 \caption{Arquitectura general de la plataforma.}
 \label{fig:arquitectura}
+\setstretch{1.0}
 \begin{tikzpicture}[
   font=\sffamily\scriptsize,
-  mod/.style={draw=black!70, fill=black!7, rounded corners=2pt, text width=30mm, minimum height=10mm, align=center, line width=0.5pt},
-  ext/.style={draw=black!60, dashed, rounded corners=2pt, text width=26mm, minimum height=9mm, align=center, line width=0.5pt},
-  db/.style={draw=black!70, fill=black!15, cylinder, shape border rotate=90, aspect=0.25, text width=24mm, minimum height=13mm, align=center, line width=0.5pt},
+  mod/.style={draw=black!70, fill=black!7, rounded corners=2pt, text width=31mm, minimum height=12mm, align=center, line width=0.5pt},
+  ext/.style={draw=black!60, dashed, rounded corners=2pt, text width=27mm, minimum height=9mm, align=center, line width=0.5pt},
+  db/.style={draw=black!70, fill=black!15, cylinder, shape border rotate=90, aspect=0.25, text width=24mm, minimum height=14mm, align=center, line width=0.5pt},
   flecha/.style={{Stealth[length=1.8mm]}-{Stealth[length=1.8mm]}, line width=0.5pt, black!70},
   uni/.style={-{Stealth[length=1.8mm]}, line width=0.5pt, black!70}
 ]
-\node[draw=black!80, fill=black!20, rounded corners=3pt, text width=110mm, minimum height=10mm, align=center, font=\sffamily\footnotesize\bfseries] (cli) {Cliente: aplicación web progresiva (teléfono móvil)};
-\node[draw=black!80, rounded corners=3pt, text width=110mm, minimum height=7mm, align=center, below=7mm of cli, font=\sffamily\footnotesize\bfseries] (api) {API del servidor (autenticación, validación y orquestación)};
-\node[mod, below=7mm of api, xshift=-37mm] (m1) {Perfil, cribado y requerimientos};
-\node[mod, right=6mm of m1] (m2) {Motor de planes de alimentación (optimización)};
-\node[mod, right=6mm of m2] (m4) {Adopción de hábitos y notificaciones};
-\node[mod, below=10mm of m1] (m5) {Módulo de precios (proceso ETL programado)};
-\node[db, below=10mm of m2, xshift=18mm] (db) {Base de datos};
+\node[draw=black!80, fill=black!20, rounded corners=3pt, text width=112mm, minimum height=10mm, align=center, font=\sffamily\footnotesize\bfseries] (cli) {Cliente: aplicación web progresiva (React, Vite y TypeScript) instalable en el teléfono};
+\node[draw=black!80, rounded corners=3pt, text width=112mm, minimum height=8mm, align=center, below=7mm of cli, font=\sffamily\footnotesize\bfseries] (api) {API REST (FastAPI): sesión con JWT, validación de datos y control de acceso por rol};
+\node[mod, below=7mm of api, xshift=-38mm] (m1) {Perfil, cribado y meta energética};
+\node[mod, right=5mm of m1] (m2) {Motor de planes (PuLP y CBC) y lista de compras};
+\node[mod, right=5mm of m2] (m4) {Hábitos, recalibración, alertas y datos del estudio};
+\node[mod, below=10mm of m1] (m5) {Módulo de precios (extractor del SISAP y tareas programadas)};
+\node[db, below=10mm of m2, xshift=18mm] (db) {Base de datos PostgreSQL};
 \node[ext, below=8mm of m5] (sisap) {Portal SISAP (MIDAGRI)};
-\node[ext, left=4mm of sisap] (tpca) {Tablas peruanas de composición (carga inicial)};
-\node[ext, right=4mm of sisap] (map) {Mapas y ubicación de mercados};
-\node[ext, below=10mm of m4, xshift=16mm, text width=30mm] (notif) {Servicio de notificaciones};
-\draw[flecha] (cli) -- (api);
+\node[ext, left=4mm of sisap] (tpca) {Tablas peruanas y catálogo (carga en CSV)};
+\node[ext, right=4mm of sisap] (map) {Coordenadas de OpenStreetMap};
+\node[ext, below=10mm of m4, xshift=16mm, text width=30mm] (notif) {Servicio Web Push del navegador};
+\draw[flecha] (cli) -- node[right, font=\sffamily\tiny]{HTTPS} (api);
 \foreach \m in {m1,m2,m4} \draw[flecha] (api.south -| \m.north) -- (\m.north);
 \draw[flecha] (m5.east) -- (db.west);
 \draw[flecha] (m1.south east) -- (db.north west);
@@ -1772,13 +1825,108 @@ La plataforma sigue una arquitectura cliente-servidor (Figura~\ref{fig:arquitect
 \draw[uni] (tpca.north) -- (m5.south west);
 \draw[uni] (map.north) -- (m5.south east);
 \draw[uni] (m4.south east) -- (notif.north);
+\draw[uni] (notif.north east) to[bend right=50] node[right, font=\sffamily\tiny, text width=14mm]{recordatorios} (cli.east);
 \end{tikzpicture}
-\notatab{Arquitectura propuesta. \pendiente{ajustar los nombres de los componentes y las tecnologías al código efectivamente desarrollado.}}{Elaboración propia.}
+\notatab{Las Tablas peruanas, el catálogo y las coordenadas se cargan una vez y se actualizan desde la administración.}{Elaboración propia.}
+\end{figure}
+
+El servidor se organiza en capas (Figura~\ref{fig:componentes}): la API recibe las solicitudes y comprueba la sesión y el rol; los servicios de dominio implementan las reglas de cada historia de usuario; los cálculos (requerimientos y optimizador) no dependen de la base de datos y se prueban por separado; y la capa de acceso a datos cifra los datos de salud antes de guardarlos. El extractor del SISAP es un paquete independiente que el servidor usa por una sola función, de modo que un cambio en el portal no obliga a tocar el resto (RNF05).
+
+\begin{figure}[!htbp]
+\centering
+\caption{Diagrama de componentes de la plataforma.}
+\label{fig:componentes}
+\setstretch{1.0}
+\begin{tikzpicture}[
+  font=\sffamily\scriptsize,
+  comp/.style={draw=black!70, fill=black!5, rounded corners=1pt, align=center, inner sep=3pt, line width=0.5pt},
+  paq/.style={draw=black!50, rounded corners=3pt, inner sep=4mm, line width=0.5pt},
+  ext/.style={draw=black!60, dashed, rounded corners=2pt, align=center, inner sep=3pt, line width=0.5pt},
+  usa/.style={-{Stealth[length=1.6mm]}, line width=0.45pt, black!75},
+  et/.style={font=\sffamily\tiny, fill=white, inner sep=1pt}
+]
+% Cliente
+\node[comp, text width=70mm] (app) at (0,0) {\textit{«componente»}\\\textbf{Aplicación web progresiva}\\React y TypeScript: Hoy, Mi plan, Compras, Progreso, Mi rutina, Recetas, Mis datos y Administración};
+\node[comp, text width=34mm, right=6mm of app] (sw) {\textit{«componente»}\\\textbf{Service worker}\\Workbox y push-sw.js: instalación, caché y notificaciones};
+\begin{scope}[on background layer]
+\node[paq, fit=(app)(sw), label={[font=\sffamily\scriptsize\bfseries, anchor=north east]north east:Navegador del usuario}] (cliente) {};
+\end{scope}
+% Servidor
+\node[comp, text width=114mm, below=17mm of app.south west, anchor=north west] (api) {\textit{«componente»}\\\textbf{API REST (FastAPI)}\\auth, cribado, perfil, requerimientos, preparaciones, planes, hábitos, recordatorios, administración e investigación};
+\node[comp, text width=70mm, below=6mm of api.south west, anchor=north west] (serv) {\textit{«componente»}\\\textbf{Servicios de dominio}\\planes, sustituciones, compras, costos, alzas, hábitos, recalibración, metas, alertas, recordatorios, investigación e importación};
+\node[comp, text width=38mm, right=6mm of serv] (calc) {\textit{«componente»}\\\textbf{Cálculos}\\requerimientos (Mifflin-St Jeor) y optimizador (PuLP y CBC)};
+\node[comp, text width=26mm, below=6mm of serv.south west, anchor=north west] (datos) {\textit{«componente»}\\\textbf{Acceso a datos}\\SQLAlchemy, Alembic y cifrado Fernet};
+\node[comp, text width=24mm, right=4mm of datos] (tareas) {\textit{«componente»}\\\textbf{Tareas programadas}\\APScheduler};
+\node[comp, text width=24mm, right=4mm of tareas] (sisap) {\textit{«componente»}\\\textbf{Módulo SISAP}\\sisap.api: obtener\_precios};
+\node[comp, text width=26mm, right=4mm of sisap] (push) {\textit{«componente»}\\\textbf{Envío Web Push}\\pywebpush y claves VAPID};
+\begin{scope}[on background layer]
+\node[paq, fit=(api)(serv)(calc)(datos)(push), label={[font=\sffamily\scriptsize\bfseries, anchor=north east]north east:Servidor de la plataforma (Python 3.12)}] (servidor) {};
+\end{scope}
+% Externos
+\node[ext, text width=28mm, below=14mm of datos] (pg) {\textbf{PostgreSQL}\\base de datos};
+\node[ext, text width=28mm, below=14mm of sisap] (portal) {\textbf{Portal SISAP}\\(MIDAGRI)};
+\node[ext, text width=28mm, below=14mm of push] (srvpush) {\textbf{Servicio push}\\del navegador};
+% Relaciones
+\draw[usa] (app.south) -- node[et]{HTTPS / JSON} (app.south |- api.north);
+\draw[usa] ($(api.south west)+(35mm,0)$) -- ($(serv.north west)+(35mm,0)$);
+\draw[usa] (serv) -- (calc);
+\draw[usa] (datos.north |- serv.south) -- (datos.north);
+\draw[usa] (tareas.north) -- (tareas.north |- serv.south);
+\draw[usa] (sisap.north) -- (sisap.north |- serv.south);
+\draw[usa] (push.north) -- (push.north |- serv.south);
+\draw[usa] (datos) -- node[et]{SQL con TLS} (pg);
+\draw[usa] (sisap) -- node[et]{HTTPS} (portal);
+\draw[usa] (push) -- node[et]{Web Push} (srvpush);
+\draw[usa] (srvpush.east) -- ++(6mm,0) |- node[et, pos=0.25]{notificación} (sw.east);
+\end{tikzpicture}
+\notatab{Las flechas indican dependencia (``usa''). El código de cada componente está en app/frontend, app/backend y SISAP del repositorio del proyecto.}{Elaboración propia.}
+\end{figure}
+
+La plataforma se despliega como un solo servicio web de Python, sin contenedores, más una base de datos PostgreSQL administrada (Figura~\ref{fig:despliegue}). El mismo proceso entrega la aplicación compilada y la API en un único dominio con HTTPS, y ejecuta las tareas programadas: la extracción diaria de precios, la revisión de los recordatorios cada minuto y la generación de los planes semanales de madrugada. Por esas tareas, el servicio corre con un solo proceso y siempre encendido.
+
+\begin{figure}[!htbp]
+\centering
+\caption{Diagrama de despliegue de la plataforma.}
+\label{fig:despliegue}
+\setstretch{1.0}
+\begin{tikzpicture}[
+  font=\sffamily\scriptsize,
+  nodo/.style={draw=black!75, fill=white, align=left, inner sep=4pt, line width=0.55pt, anchor=center},
+  art/.style={draw=black!60, fill=black!6, align=left, inner sep=2pt, font=\sffamily\tiny, text width=#1},
+  con/.style={line width=0.5pt, black!75},
+  et/.style={font=\sffamily\tiny, fill=white, inner sep=1pt, align=center}
+]
+\node[nodo, text width=30mm] (tel) at (0,0) {\textit{«dispositivo»}\\\textbf{Teléfono del participante}\\(Android o iPhone)\\[2pt]
+  \artefacto{27mm}{\textit{«artefacto»} Aplicación web progresiva instalada}\\[1pt]
+  \artefacto{27mm}{\textit{«artefacto»} Service worker}};
+\node[nodo, text width=30mm, below=12mm of tel] (pc) {\textit{«dispositivo»}\\\textbf{Computadora del equipo}\\[2pt]
+  \artefacto{27mm}{\textit{«artefacto»} Navegador: Administración y Datos del estudio}};
+\node[nodo, text width=42mm, right=15mm of tel.north east, anchor=north west] (srv) {\textit{«nodo»}\\\textbf{Servicio web en la nube}\\\textit{«entorno»} Python 3.12, sin contenedores\\[2pt]
+  \artefacto{39mm}{\textit{«artefacto»} uvicorn y FastAPI (app.main)}\\[1pt]
+  \artefacto{39mm}{\textit{«artefacto»} Aplicación compilada (frontend/dist)}\\[1pt]
+  \artefacto{39mm}{\textit{«artefacto»} APScheduler: precios 06:00, recordatorios cada minuto, planes 05:00}\\[1pt]
+  \artefacto{39mm}{\textit{«artefacto»} Paquete sisap}};
+\node[nodo, text width=29mm, right=21mm of srv.north east, anchor=north west] (portal) {\textit{«nodo externo»}\\\textbf{Portal SISAP}\\(MIDAGRI)};
+\node[nodo, text width=29mm, below=10mm of portal] (db) {\textit{«nodo»}\\\textbf{PostgreSQL}\\administrado\\[2pt]
+  \artefacto{26mm}{\textit{«artefacto»} Base de la plataforma (22 tablas; datos de salud cifrados)}};
+\node[nodo, text width=46mm, above=9mm of srv] (push) {\textit{«nodo externo»} \textbf{Servicio push del navegador}\\(FCM, APNs u otro, según el navegador)};
+\foreach \n in {tel,pc,srv,portal,push,db} {
+  \draw[line width=0.55pt, black!75] (\n.north west) -- ++(2mm,2mm) -- ($(\n.north east)+(2mm,2mm)$) -- ($(\n.south east)+(2mm,2mm)$) -- (\n.south east);
+  \draw[line width=0.55pt, black!75] (\n.north east) -- ++(2mm,2mm);
+}
+\draw[con] (tel.east) -- node[et, above]{HTTPS} (tel.east -| srv.west);
+\draw[con] (pc.east) -- node[et, above, sloped]{HTTPS} (srv.south west);
+\draw[con] (portal.west -| srv.east) -- node[et, above]{HTTPS, diario} (portal.west);
+\draw[con] (db.west -| srv.east) -- node[et, above]{TLS (5432)} (db.west);
+\draw[con] (srv.north) -- node[et, right]{Web Push (VAPID)} (push.south);
+\draw[con, dashed] (push.west) -| node[et, pos=0.25, above]{notificación} (tel.north);
+\end{tikzpicture}
+\notatab{\pendiente{indicar el proveedor, la región y el plan del servicio en la nube cuando se elijan (docs/proyecto/DESPLIEGUE.md).}}{Elaboración propia.}
 \end{figure}
 
 \section{Verificación antes de la intervención}
 
-Antes de la intervención, la plataforma se verifica de tres formas. Las pruebas automatizadas comprueban los cálculos en cada cambio del código. El plan de casos de prueba del Anexo~3 (sección~5) verifica los criterios de aceptación de cada historia; su porcentaje de aprobación es el indicador X3.1. Por último, se generan planes para al menos 100 perfiles sintéticos y se comprueba que cumplan la meta energética, los rangos de macronutrientes y el presupuesto, lo que da una primera estimación de los indicadores X1.1 a X1.3. El diseño de cada componente y el detalle de las pruebas están en el Anexo~3, y las pantallas de la plataforma, en el Anexo~5.
+Antes de la intervención, la plataforma se verifica de tres formas. Las pruebas automatizadas comprueban los cálculos en cada cambio del código. El plan de casos de prueba del Anexo~3 (sección~5) verifica los criterios de aceptación de cada historia; su porcentaje de aprobación es el indicador X3.1. Por último, se generan planes para al menos 100 perfiles sintéticos y se comprueba que cumplan la meta energética, los rangos de macronutrientes y el presupuesto, lo que da una primera estimación de los indicadores X1.1 a X1.3. La integración continua ejecuta en cada cambio 127 pruebas automatizadas: 110 del servidor, 6 del extractor de precios y 11 del análisis de datos del estudio, además de la compilación de la aplicación. El diseño de cada componente y el detalle de las pruebas están en el Anexo~3, y las pantallas de la plataforma, en el Anexo~5.
 
 % ---------------------------------------------------------------------
 \chapter{Análisis y discusión de resultados}
@@ -2309,7 +2457,7 @@ D3. Composición corporal. &
 \phantomsection
 \addcontentsline{toc}{section}{Anexo 3: Desarrollo del trabajo de investigación}
 
-Este anexo documenta el desarrollo de la plataforma: el análisis de requisitos, la arquitectura y las tecnologías, la aplicación de Scrum Solo, el diseño de los componentes centrales y las pruebas. \pendiente{ajustar las tecnologías, los nombres y las fechas al proyecto real; incorporar diagramas exportados de tu herramienta de modelado si el asesor los solicita.}
+Este anexo documenta el desarrollo de la plataforma: el análisis de requisitos, con el diagrama de casos de uso; la arquitectura, las tecnologías y el modelo de datos; la aplicación de Scrum Solo; el diseño de los componentes centrales, con diagramas de secuencia de los procesos principales; y las pruebas. Los diagramas de componentes y de despliegue están en el Capítulo~IV.
 
 % ---------------------------------------------------------------------
 \subsection*{1. Análisis de requisitos}
@@ -2435,6 +2583,74 @@ HU20 & Como usuario, quiero instalar la plataforma en mi teléfono, para acceder
 \notatab{Los puntos de historia se estimaron con la serie de Fibonacci. Cada historia tiene criterios de aceptación que se verifican en los casos de prueba (sección~5).}{Elaboración propia.}
 
 % ---------------------------------------------------------------------
+\subsubsection*{1.5 Diagrama de casos de uso}
+
+La Figura~\ref{fig:casos_uso} reúne las 20 historias de usuario en casos de uso. El usuario es el actor principal; el administrador mantiene los precios y el catálogo; el investigador consulta los indicadores y exporta los datos; y el programador de tareas inicia los procesos automáticos: la extracción diaria de precios, la recalibración semanal y los recordatorios, que el usuario recibe en su teléfono.
+
+\begin{figure}[H]
+\centering
+\caption{Diagrama de casos de uso de la plataforma.}
+\label{fig:casos_uso}
+\setstretch{1.0}
+\begin{tikzpicture}[font=\sffamily\scriptsize,
+  cu/.style={draw=black!70, ellipse, fill=black!4, text width=27mm, align=center, inner sep=0.5pt, minimum height=9mm, line width=0.5pt},
+  rel/.style={line width=0.4pt, black!70},
+  dep/.style={-{Stealth[length=1.6mm]}, dashed, line width=0.45pt, black!75}]
+\draw[line width=0.6pt, rounded corners=3pt] (1.7,0.5) rectangle (12.3,-17.7);
+\node[font=\sffamily\footnotesize\bfseries, anchor=north] at (7,0.4) {Plataforma de orientación alimentaria};
+\node[cu] (u1) at (4.3,-1.00) {Registrarse y aceptar el consentimiento (HU01)};
+\node[cu] (u2) at (4.3,-2.45) {Responder el cribado inicial (HU02)};
+\node[cu] (u3) at (4.3,-3.90) {Registrar su perfil y presupuesto (HU03)};
+\node[cu] (u4) at (4.3,-5.35) {Consultar su meta energética (HU04)};
+\node[cu] (u5) at (4.3,-6.80) {Generar el plan semanal (HU09)};
+\node[cu] (u6) at (4.3,-8.25) {Cambiar un plato (HU11)};
+\node[cu] (u7) at (4.3,-9.70) {Ver recetas con costo y nutrientes (HU08)};
+\node[cu] (u8) at (4.3,-11.15) {Ver la lista de compras y el mercado sugerido (HU10)};
+\node[cu] (u9) at (4.3,-12.60) {Definir su rutina ``si--entonces'' (HU12)};
+\node[cu] (u10) at (4.3,-14.05) {Registrar comidas y peso semanal (HU13)};
+\node[cu] (u11) at (4.3,-15.50) {Ver progreso, rachas y logros (HU15)};
+\node[cu] (u12) at (4.3,-16.95) {Instalar la aplicación (HU20)};
+\node[cu] (s1) at (9.7,-1.0) {Extraer los precios del SISAP (HU05)};
+\node[cu] (s2) at (9.7,-2.9) {Supervisar la extracción de precios (HU07)};
+\node[cu] (s3) at (9.7,-4.8) {Vincular productos del SISAP con alimentos (HU06)};
+\node[cu] (s5) at (9.7,-6.8) {Recalibrar el plan semanal (HU16)};
+\node[cu] (s6) at (9.7,-8.7) {Proponer sustitutos por alza de precio (HU17)};
+\node[cu] (s4) at (9.7,-10.6) {Cargar las Tablas y el catálogo (HU08)};
+\node[cu] (s7) at (9.7,-12.4) {Enviar recordatorios y mensajes de reenganche (HU14)};
+\node[cu] (s8) at (9.7,-14.05) {Emitir la alerta por pérdida rápida (HU18)};
+\node[cu] (s9) at (9.7,-16.3) {Consultar indicadores y exportar datos anonimizados (HU19)};
+\actoruml{usuario}{(0.5,-8.6)}{Usuario}
+\node[draw=black!70, fill=black!7, align=center, font=\sffamily\scriptsize, inner sep=2pt] (portal) at (14.1,-0.6) {\textit{«sistema»}\\Portal SISAP};
+\actoruml{admin}{(14.1,-3.9)}{Administrador}
+\actoruml{reloj}{(14.1,-9.2)}{Programador\\de tareas}
+\actoruml{investigador}{(14.1,-15.9)}{Investigador}
+\draw[rel] (usuario) -- (u1.west);
+\draw[rel] (usuario) -- (u2.west);
+\draw[rel] (usuario) -- (u3.west);
+\draw[rel] (usuario) -- (u4.west);
+\draw[rel] (usuario) -- (u5.west);
+\draw[rel] (usuario) -- (u6.west);
+\draw[rel] (usuario) -- (u7.west);
+\draw[rel] (usuario) -- (u8.west);
+\draw[rel] (usuario) -- (u9.west);
+\draw[rel] (usuario) -- (u10.west);
+\draw[rel] (usuario) -- (u11.west);
+\draw[rel] (usuario) -- (u12.west);
+\draw[rel] (portal.west) -- (s1.east);
+\draw[rel] (reloj) -- (s1.east);
+\draw[rel] (reloj) -- (s5.east);
+\draw[rel] (reloj) -- (s7.east);
+\draw[rel] (admin) -- (s2.east);
+\draw[rel] (admin) -- (s3.east);
+\draw[rel] (admin) -- (s4.east);
+\draw[rel] (investigador) -- (s9.east);
+\draw[dep] (s5.west) -- node[above, font=\sffamily\tiny]{«extend»} (u5.east);
+\draw[dep] (s5.south) -- node[right, font=\sffamily\tiny]{«include»} (s6.north);
+\draw[dep] (s8.west) -- node[above, font=\sffamily\tiny]{«extend»} (u10.east);
+\end{tikzpicture}
+\notatab{«extend»: el caso se agrega al caso base cuando se cumple su condición (por ejemplo, la alerta solo se emite si la pérdida de peso es rápida). «include»: el caso base siempre incluye al otro.}{Elaboración propia.}
+\end{figure}
+
 \subsection*{2. Arquitectura y tecnologías}
 \phantomsection
 \addcontentsline{toc}{subsection}{2. Arquitectura y tecnologías}
@@ -2486,7 +2702,62 @@ Gestión del proyecto & GitHub: repositorio, issues por historia, milestones por
 
 \subsubsection*{2.3 Modelo de datos}
 
-Las entidades principales son: \textit{Usuario}, \textit{Consentimiento} y \textit{Cribado}; \textit{Perfil} (datos antropométricos, presupuesto, distrito, preferencias y alergias) y \textit{RegistroPeso}; \textit{Precio} (producto del SISAP, mercado, fecha y valor) y \textit{CorridaExtraccion} (bitácora de cada extracción); \textit{Alimento} (composición según las Tablas peruanas) y \textit{Equivalencia} (vínculo entre un producto del SISAP y un alimento); \textit{Preparación} e \textit{Ingrediente} (receta con cantidades); \textit{PlanAlimentario} y \textit{ComidaPlanificada}; para la adopción de hábitos, \textit{MomentoComida} (planificación ``si--entonces''), \textit{RegistroComida}, \textit{PlatoRechazado}, \textit{Logro}, \textit{SuscripcionPush} y \textit{Notificación}; y, para la adaptación del plan, \textit{MetaEnergetica} (meta vigente desde una fecha), \textit{Recalibracion} (evaluación de cada semana) y \textit{Alerta}. Las coordenadas de los distritos y de los mercados se guardan en un archivo de referencia. El esquema completo de la base, con sus 22 tablas, y el diccionario de datos se generan a partir del código y se conservan en el repositorio del proyecto. \pendiente{incluir el diagrama entidad-relación.}
+Las entidades principales son: \textit{Usuario}, \textit{Consentimiento} y \textit{Cribado}; \textit{Perfil} (datos antropométricos, presupuesto, distrito, preferencias y alergias) y \textit{RegistroPeso}; \textit{Precio} (producto del SISAP, mercado, fecha y valor) y \textit{CorridaExtraccion} (bitácora de cada extracción); \textit{Alimento} (composición según las Tablas peruanas) y \textit{Equivalencia} (vínculo entre un producto del SISAP y un alimento); \textit{Preparación} e \textit{Ingrediente} (receta con cantidades); \textit{PlanAlimentario} y \textit{ComidaPlanificada}; para la adopción de hábitos, \textit{MomentoComida} (planificación ``si--entonces''), \textit{RegistroComida}, \textit{PlatoRechazado}, \textit{Logro}, \textit{SuscripcionPush} y \textit{Notificación}; y, para la adaptación del plan, \textit{MetaEnergetica} (meta vigente desde una fecha), \textit{Recalibracion} (evaluación de cada semana) y \textit{Alerta}. Las coordenadas de los distritos y de los mercados se guardan en un archivo de referencia. El esquema completo de la base, con sus 22 tablas, y el diccionario de datos se generan a partir del código y se conservan en el repositorio del proyecto. La Figura~\ref{fig:er} muestra las tablas y sus relaciones. 
+
+\begin{figure}[H]
+\centering
+\caption{Diagrama entidad-relación de la base de datos de la plataforma.}
+\label{fig:er}
+\setstretch{1.0}
+\begin{tikzpicture}[font=\sffamily\scriptsize,
+  ent/.style={draw=black!70, fill=black!4, text width=38mm, align=left, inner sep=2.5pt, font=\sffamily\tiny, line width=0.5pt},
+  fk/.style={line width=0.4pt, black!70},
+  card/.style={font=\sffamily\tiny, inner sep=1pt}]
+\node[ent] (L0) at (2.0,-0.00) {\textbf{consentimientos}\\id, usuario\_id (FK), version, aceptado\_en};
+\node[ent] (L1) at (2.0,-1.80) {\textbf{cribados}\\id, usuario\_id (FK), scoff\_puntaje, respuestas$^\dagger$, apto, realizado\_en};
+\node[ent] (L2) at (2.0,-3.60) {\textbf{perfiles}\\usuario\_id (PK, FK), edad, sexo, talla\_cm, nivel\_actividad, distrito, presupuesto\_diario, preferencias, alergias$^\dagger$};
+\node[ent] (L3) at (2.0,-5.40) {\textbf{registros\_peso}\\id, usuario\_id (FK), fecha, peso\_kg$^\dagger$};
+\node[ent] (L4) at (2.0,-7.20) {\textbf{metas\_energeticas}\\id, usuario\_id (FK), fecha, peso\_kg$^\dagger$, tmr\_kcal, get\_kcal, meta\_kcal, ajuste\_kcal, motivo};
+\node[ent] (L5) at (2.0,-9.00) {\textbf{alertas}\\id, usuario\_id (FK), fecha, tipo, mensaje$^\dagger$, meta antes y después, leida};
+\node[ent] (R0) at (13.2,-0.00) {\textbf{momentos\_comida}\\id, usuario\_id (FK), tipo\_comida, momento, hora, recordatorio};
+\node[ent] (R1) at (13.2,-1.60) {\textbf{registros\_comida}\\id, usuario\_id (FK), fecha, tipo\_comida, preparacion\_id (FK), registrado\_en};
+\node[ent] (R2) at (13.2,-3.20) {\textbf{platos\_rechazados}\\id, usuario\_id (FK), preparacion\_id (FK), rechazado\_en};
+\node[ent] (R3) at (13.2,-4.80) {\textbf{logros}\\id, usuario\_id (FK), codigo, obtenido\_en};
+\node[ent] (R4) at (13.2,-6.40) {\textbf{recalibraciones}\\id, usuario\_id (FK), semana, adherencia, regla, simplificado, nivel\_meta, mensaje, alzas, dificultad};
+\node[ent] (R5) at (13.2,-8.00) {\textbf{notificaciones}\\id, usuario\_id (FK), fecha, clave, titulo, cuerpo, dispositivos};
+\node[ent] (R6) at (13.2,-9.60) {\textbf{suscripciones\_push}\\id, usuario\_id (FK), endpoint, p256dh, auth};
+\node[ent, text width=26mm, minimum height=104mm] (U) at (7.6,-4.8) {\textbf{usuarios}\\id (PK), email, hash\_clave, rol, creado\_en};
+\node[ent] (planes) at (2.0,-12.6) {\textbf{planes}\\id, usuario\_id (FK), inicio, meta\_kcal, presupuesto\_diario, costo\_semanal, variedad\_relajada, simplificado, vigente};
+\node[ent] (comidas) at (7.6,-12.6) {\textbf{comidas\_planificadas}\\id, plan\_id (FK), preparacion\_id (FK), dia, tipo\_comida, tamano, energia\_kcal, costo, macronutrientes};
+\node[ent] (preparaciones) at (13.2,-12.6) {\textbf{preparaciones}\\id, nombre, tipo\_comida, porciones, pasos, tiempo\_min, revisada, activa};
+\node[ent] (ingredientes) at (13.2,-15.4) {\textbf{ingredientes}\\id, preparacion\_id (FK), alimento\_id (FK), cantidad\_g};
+\node[ent] (alimentos) at (7.6,-15.4) {\textbf{alimentos}\\id, codigo, nombre, grupo, energía y macronutrientes por 100 g, fraccion\_comestible, fruta\_o\_verdura};
+\node[ent] (equivalencias) at (2.0,-15.4) {\textbf{equivalencias}\\id, producto\_sisap, alimento\_id (FK), kg\_por\_unidad, revisado};
+\node[ent] (precios) at (2.0,-18.0) {\textbf{precios}\\id, fecha, fuente, tipo, mercado, ciudad, ubigeo, producto, unidad, precio};
+\node[ent] (corridas) at (7.6,-18.0) {\textbf{corridas\_extraccion}\\id, inicio, fin, estado, registros nuevos y actualizados, errores};
+\draw[fk] (L0.east) -- node[pos=0.12, above, card]{N} node[pos=0.88, above, card]{1} (L0.east -| U.west);
+\draw[fk] (L1.east) -- node[pos=0.12, above, card]{N} node[pos=0.88, above, card]{1} (L1.east -| U.west);
+\draw[fk] (L2.east) -- node[pos=0.12, above, card]{1} node[pos=0.88, above, card]{1} (L2.east -| U.west);
+\draw[fk] (L3.east) -- node[pos=0.12, above, card]{N} node[pos=0.88, above, card]{1} (L3.east -| U.west);
+\draw[fk] (L4.east) -- node[pos=0.12, above, card]{N} node[pos=0.88, above, card]{1} (L4.east -| U.west);
+\draw[fk] (L5.east) -- node[pos=0.12, above, card]{N} node[pos=0.88, above, card]{1} (L5.east -| U.west);
+\draw[fk] (R0.west) -- node[pos=0.12, above, card]{N} node[pos=0.88, above, card]{1} (R0.west -| U.east);
+\draw[fk] (R1.west) -- node[pos=0.12, above, card]{N} node[pos=0.88, above, card]{1} (R1.west -| U.east);
+\draw[fk] (R2.west) -- node[pos=0.12, above, card]{N} node[pos=0.88, above, card]{1} (R2.west -| U.east);
+\draw[fk] (R3.west) -- node[pos=0.12, above, card]{N} node[pos=0.88, above, card]{1} (R3.west -| U.east);
+\draw[fk] (R4.west) -- node[pos=0.12, above, card]{N} node[pos=0.88, above, card]{1} (R4.west -| U.east);
+\draw[fk] (R5.west) -- node[pos=0.12, above, card]{N} node[pos=0.88, above, card]{1} (R5.west -| U.east);
+\draw[fk] (R6.west) -- node[pos=0.12, above, card]{N} node[pos=0.88, above, card]{1} (R6.west -| U.east);
+\draw[fk] (planes.north) |- node[pos=0.25, left, card]{N} node[pos=0.9, above, card]{1} ($(U.south)+(-6mm,-5mm)$) -- ($(U.south)+(-6mm,0)$);
+\draw[fk] (comidas.west) -- node[pos=0.15, above, card]{N} node[pos=0.85, above, card]{1} (planes.east);
+\draw[fk] (comidas.east) -- node[pos=0.15, above, card]{N} node[pos=0.85, above, card]{1} (preparaciones.west);
+\draw[fk] (ingredientes.north) -- node[pos=0.15, right, card]{N} node[pos=0.85, right, card]{1} (preparaciones.south);
+\draw[fk] (ingredientes.west) -- node[pos=0.15, above, card]{N} node[pos=0.85, above, card]{1} (alimentos.east);
+\draw[fk] (equivalencias.east) -- node[pos=0.15, above, card]{N} node[pos=0.85, above, card]{1} (alimentos.west);
+\draw[fk, dashed] (precios.north) -- node[right, font=\sffamily\tiny, text width=22mm]{producto = producto\_sisap} (equivalencias.south);
+\end{tikzpicture}
+\notatab{PK: clave primaria; FK: clave foránea; $^\dagger$: columna cifrada (RNF04). 1 y N indican la cardinalidad. Las tablas registros\_comida y platos\_rechazados también se relacionan con preparaciones. La relación entre precios y equivalencias es lógica (por el nombre del producto del SISAP), no una clave foránea.}{Elaboración propia, a partir de app/backend/app/models.py.}
+\end{figure}
 
 % ---------------------------------------------------------------------
 \subsection*{3. Metodología de desarrollo de software: Scrum Solo}
@@ -2528,7 +2799,7 @@ Gestión & Control semanal del alcance, del cronograma y de los riesgos (por eje
 \multicolumn{2}{|l|}{\cellcolor{general}\textbf{Artefactos}}\\ \hline
 Documento de alcance & Objetivo del producto, módulos y límites de la plataforma.\\ \hline
 \textit{Product Backlog} & Historias de usuario priorizadas (Tabla~\ref{tab:backlog}).\\ \hline
-\textit{Sprint Backlog} & Tareas de cada sprint en un tablero digital.\\ \hline
+\textit{Sprint Backlog} & Una \textit{issue} de GitHub por historia de usuario, agrupadas en un hito por sprint.\\ \hline
 Incremento & Versión funcional desplegada en un entorno de pruebas al cierre de cada sprint.\\ \hline
 Software & Versión validada que se usa en la intervención.\\ \hline
 \multicolumn{2}{|l|}{\cellcolor{general}\textbf{Definición de terminado}}\\ \hline
@@ -2624,6 +2895,45 @@ Precios mayoristas por ciudad & Igual, indicador mayorista & Los mismos campos, 
 \vspace{-6pt}
 \notatab{Las salidas se guardan con la fecha de la corrida. La consulta de Santa Anita llega hasta el día anterior. El histórico mayorista por ciudad está disponible desde 2008. En la extracción del 7 de octubre de 2026 se obtuvieron 45, 59 y 90 productos en los tres primeros mercados mayoristas y 84 en el registro minorista por ciudad.}{Elaboración propia, a partir del código del extractor (carpeta \texttt{SISAP/} del repositorio del proyecto).}
 
+La Figura~\ref{fig:seq_precios} muestra la secuencia de la extracción diaria.
+
+\begin{figure}[H]
+\centering
+\caption{Diagrama de secuencia de la extracción diaria de precios (HU05 y HU07).}
+\label{fig:seq_precios}
+\setstretch{1.0}
+\begin{tikzpicture}[font=\sffamily\scriptsize]
+\node[seqpart] (a) at (0,0) {Tareas programadas (APScheduler)};
+\node[seqpart] (b) at (3.3,0) {Servicio de precios};
+\node[seqpart] (c) at (6.6,0) {Módulo SISAP (sisap.api)};
+\node[seqpart] (d) at (9.9,0) {Portal SISAP (MIDAGRI)};
+\node[seqpart] (e) at (13.2,0) {Base de datos};
+\draw[dashed, black!45] (a.south) -- (0,-9.1);
+\draw[dashed, black!45] (b.south) -- (3.3,-9.1);
+\draw[dashed, black!45] (c.south) -- (6.6,-9.1);
+\draw[dashed, black!45] (d.south) -- (9.9,-9.1);
+\draw[dashed, black!45] (e.south) -- (13.2,-9.1);
+\draw[seqmsg] (0,-1.3) -- node[seqlbl]{1: extracción diaria (06:00)} (3.3,-1.3);
+\draw[seqmsg] (3.3,-2.0) -- node[seqlbl]{2: abre la corrida «en curso»} (13.2,-2.0);
+\draw[seqmsg] (3.3,-2.7) -- node[seqlbl]{3: obtener\_precios(desde, hasta)} (6.6,-2.7);
+\draw[seqfrag] (6.3,-3.05) rectangle (10.9,-4.85);
+\node[seqtag] at (6.3,-3.05) {loop};
+\node[seqguard] at (6.85,-3.05) {[cada fuente y ciudad]};
+\draw[seqmsg] (6.6,-3.8) -- node[seqlbl]{4: consulta (30 s, hasta 3 reintentos)} (9.9,-3.8);
+\draw[seqret] (9.9,-4.5) -- node[seqlbl]{5: tabla HTML} (6.6,-4.5);
+\draw[seqret] (6.6,-5.4) -- node[seqlbl]{6: precios normalizados y errores por fuente} (3.3,-5.4);
+\draw[seqmsg] (3.3,-6.1) -- node[seqlbl]{7: guarda sin duplicar (fecha, fuente, mercado y producto)} (13.2,-6.1);
+\draw[seqfrag] (2.9,-6.5) rectangle (13.8,-8.75);
+\node[seqtag] at (2.9,-6.5) {alt};
+\node[seqguard] at (3.45,-6.5) {[todas las fuentes fallaron]};
+\draw[seqfrag, dashed] (2.9,-7.65) -- (13.8,-7.65);
+\node[seqguard] at (2.9499999999999997,-7.65) {[si no]};
+\draw[seqmsg] (3.3,-7.3) -- node[seqlbl]{8a: corrida «error»; se conservan los últimos precios válidos} (13.2,-7.3);
+\draw[seqmsg] (3.3,-8.45) -- node[seqlbl]{8b: corrida «ok» o «parcial» con su bitácora} (13.2,-8.45);
+\end{tikzpicture}
+\notatab{Si una fuente falla, las demás continúan; la corrida queda como «parcial» y los errores se ven en el panel de administración (RNF03).}{Elaboración propia.}
+\end{figure}
+
 \subsubsection*{4.3 Motor de planes de alimentación según precio y ubicación}
 
 El motor trabaja sobre un catálogo de preparaciones peruanas revisado por el nutricionista colaborador. Cada preparación $r$ tiene su aporte de energía y nutrientes, calculado con las Tablas peruanas, y un costo $c_r$ que se actualiza con los precios vigentes:
@@ -2651,6 +2961,48 @@ S_k = \sum_{i} Q_i\, p_{ik} + \mu\, \text{dist}(u,k), \qquad k^{*} = \arg\min_{k
 \end{equation}
 
 \noindent donde $p_{ik}$ es el precio mayorista del ingrediente si el mercado $k$ lo vende y el precio minorista si no (ese ingrediente se compra en la zona), dist$(u,k)$ la distancia entre el centroide del distrito del usuario y el mercado, y $\mu$ un factor que convierte la distancia en costo; los valores provisionales son $\mu$~=~S/~0,30 por kilómetro y $U$~=~S/~10 semanales. Las coordenadas de los distritos y de los mercados se obtuvieron de OpenStreetMap; las de Santa Anita y el Mercado N.º~2 corresponden al centro de su distrito. Como el precio mayorista corresponde a ventas por volumen, el ahorro calculado es un máximo estimado; por eso se sugiere un mercado mayorista solo si su ahorro frente a la zona supera un umbral $U$. La lista se presenta agrupada por lugar de compra, con el costo estimado de cada grupo. \pendiente{fijar $\mu$ y $U$ con valores de referencia del transporte público de Lima.}
+
+La Figura~\ref{fig:seq_plan} muestra cómo se genera el plan de cada semana, con la recalibración y las alzas de precio.
+
+\begin{figure}[H]
+\centering
+\caption{Diagrama de secuencia de la generación del plan semanal con recalibración (HU09, HU16 y HU17).}
+\label{fig:seq_plan}
+\setstretch{1.0}
+\begin{tikzpicture}[font=\sffamily\scriptsize]
+\node[seqpart] (a) at (0,0) {Aplicación (usuario)};
+\node[seqpart] (b) at (2.65,0) {API de planes};
+\node[seqpart] (c) at (5.3,0) {Recalibración};
+\node[seqpart] (d) at (7.95,0) {Metas y alzas};
+\node[seqpart] (e) at (10.6,0) {Optimizador (PuLP y CBC)};
+\node[seqpart] (f) at (13.25,0) {Base de datos};
+\draw[dashed, black!45] (a.south) -- (0,-11.4);
+\draw[dashed, black!45] (b.south) -- (2.65,-11.4);
+\draw[dashed, black!45] (c.south) -- (5.3,-11.4);
+\draw[dashed, black!45] (d.south) -- (7.95,-11.4);
+\draw[dashed, black!45] (e.south) -- (10.6,-11.4);
+\draw[dashed, black!45] (f.south) -- (13.25,-11.4);
+\draw[seqmsg] (0,-1.3) -- node[seqlbl]{1: POST /api/planes} (2.65,-1.3);
+\draw[seqmsg] (2.65,-2.0) -- node[seqlbl]{2: siguiente\_plan()} (5.3,-2.0);
+\draw[seqmsg] (5.3,-2.7) -- node[seqlbl]{3: adherencia A\_s de la última semana completa} (13.25,-2.7);
+\draw[seqmsg] (5.3,-3.2) -- ++(0.45,0) -- ++(0,-0.4) node[right, font=\sffamily\tiny, midway, text width=30mm]{4: aplica la tabla de reglas} -- (5.3,-3.6);
+\draw[seqmsg] (5.3,-4.3) -- node[seqlbl]{5: meta vigente y alzas} (7.95,-4.3);
+\draw[seqmsg] (7.95,-5.0) -- node[seqlbl]{6: último peso y precios} (13.25,-5.0);
+\draw[seqret] (7.95,-5.7) -- node[seqlbl]{7: meta y sustitutos} (5.3,-5.7);
+\draw[seqmsg] (5.3,-6.4) -- node[seqlbl]{8: guarda la recalibración} (13.25,-6.4);
+\draw[seqmsg] (5.3,-7.1) -- node[seqlbl]{9: generar\_plan(meta, presupuesto, simplificado)} (10.6,-7.1);
+\draw[seqfrag] (-1.05,-7.5) rectangle (13.8,-11.0);
+\node[seqtag] at (-1.05,-7.5) {alt};
+\node[seqguard] at (-0.5,-7.5) {[hay solución]};
+\draw[seqfrag, dashed] (-1.05,-9.95) -- (13.8,-9.95);
+\node[seqguard] at (-1.0,-9.95) {[sin solución]};
+\draw[seqret] (10.6,-8.15) -- node[seqlbl]{10a: comidas de 7 días (menos de 10 s)} (5.3,-8.15);
+\draw[seqmsg] (5.3,-8.85) -- node[seqlbl]{11a: guarda el plan y sus comidas} (13.25,-8.85);
+\draw[seqret] (5.3,-9.55) -- node[seqlbl]{12a: 201: plan y resumen de la semana} (0,-9.55);
+\draw[seqret] (5.3,-10.65) -- node[seqlbl]{10b: 422: presupuesto mínimo} (0,-10.65);
+\end{tikzpicture}
+\notatab{La recalibración solo se aplica una vez por semana completa; si el usuario regenera el plan a mitad de semana, se usa la última recalibración.}{Elaboración propia.}
+\end{figure}
 
 \subsubsection*{4.4 Componentes para la adopción de hábitos}
 
@@ -2682,7 +3034,7 @@ Sustituciones & Alternativas equivalentes ante un plato rechazado o un alimento 
 Rachas, logros y niveles & Días consecutivos de registro (con un comodín semanal) e insignias por hitos. & 10.3 Recompensa no específica\\ \hline
 Recetas paso a paso & Instrucciones para preparar los platos del plan. & 4.1 Instrucción sobre cómo realizar la conducta\\ \hline
 Lista de compras por mercado & Facilita adquirir los alimentos del plan. & 12.1 Reestructuración del entorno físico\\ \hline
-Contenidos breves & Información sobre los beneficios de los cambios para la salud. & 5.1 Información sobre consecuencias para la salud\\ \hline
+Contenidos breves & Información sobre los beneficios de los cambios para la salud. \pendiente{no implementado: requiere los textos del nutricionista.} & 5.1 Información sobre consecuencias para la salud\\ \hline
 \end{longtable}
 \endgroup
 \vspace{-6pt}
@@ -2735,6 +3087,79 @@ En la plataforma, las funciones de la Tabla~\ref{tab:bct} siguen estas reglas:
 
 Los indicadores de la variable independiente se calculan así: X1.1 = (planes que cumplen la energía $\pm$10\,\% y los rangos de macronutrientes / planes generados) $\times$ 100; X1.2 = (planes con costo diario $\leq B$ / planes generados) $\times$ 100; X1.3 = promedio del costo diario de los planes; X2.1 = (comidas registradas como cumplidas / comidas planificadas) $\times$ 100; X2.2 = (participantes con al menos un registro en la semana 12 / participantes que iniciaron) $\times$ 100; X2.3 = promedio del SRBAI (Anexo~4); y X2.4 = puntaje del cuestionario de hábitos alimentarios (Anexo~4).
 
+Las Figuras~\ref{fig:seq_recordatorio} y~\ref{fig:seq_alerta} muestran la secuencia de un recordatorio con el registro de un toque y la del registro del peso con la alerta por pérdida rápida.
+
+\begin{figure}[H]
+\centering
+\caption{Diagrama de secuencia de un recordatorio y del registro de un toque (HU12 a HU15).}
+\label{fig:seq_recordatorio}
+\setstretch{1.0}
+\begin{tikzpicture}[font=\sffamily\scriptsize]
+\node[seqpart] (a) at (0,0) {Tareas programadas};
+\node[seqpart] (b) at (2.65,0) {Servicio de recordatorios};
+\node[seqpart] (c) at (5.3,0) {Base de datos};
+\node[seqpart] (d) at (7.95,0) {Servicio push};
+\node[seqpart] (e) at (10.6,0) {Teléfono (service worker y app)};
+\node[seqpart] (f) at (13.25,0) {API de hábitos};
+\draw[dashed, black!45] (a.south) -- (0,-8.4);
+\draw[dashed, black!45] (b.south) -- (2.65,-8.4);
+\draw[dashed, black!45] (c.south) -- (5.3,-8.4);
+\draw[dashed, black!45] (d.south) -- (7.95,-8.4);
+\draw[dashed, black!45] (e.south) -- (10.6,-8.4);
+\draw[dashed, black!45] (f.south) -- (13.25,-8.4);
+\draw[seqmsg] (0,-1.3) -- node[seqlbl]{1: revisar() cada minuto} (2.65,-1.3);
+\draw[seqmsg] (2.65,-2.0) -- node[seqlbl]{2: momentos con hora alcanzada} (5.3,-2.0);
+\draw[seqret] (5.3,-2.7) -- node[seqlbl]{3: comidas aún no registradas} (2.65,-2.7);
+\draw[seqmsg] (2.65,-3.4) -- node[seqlbl]{4: «Si [momento], entonces [comida]» (VAPID)} (7.95,-3.4);
+\draw[seqmsg] (7.95,-4.1) -- node[seqlbl]{5: notificación} (10.6,-4.1);
+\draw[seqmsg] (2.65,-4.8) -- node[seqlbl]{6: registra el envío} (5.3,-4.8);
+\draw[seqmsg] (10.6,-5.3) -- ++(0.45,0) -- ++(0,-0.4) node[right, font=\sffamily\tiny, midway, text width=30mm]{7: el usuario la toca y se abre «Hoy»} -- (10.6,-5.7);
+\draw[seqmsg] (10.6,-6.4) -- node[seqlbl]{8: POST /api/habitos/registros} (13.25,-6.4);
+\draw[seqmsg] (13.25,-7.1) -- node[seqlbl]{9: guarda la comida cumplida y actualiza los logros} (5.3,-7.1);
+\draw[seqret] (13.25,-7.8) -- node[seqlbl]{10: racha y logros nuevos} (10.6,-7.8);
+\end{tikzpicture}
+\notatab{El recordatorio no se envía si la comida ya está registrada, y se envía una sola vez por día. Si el teléfono no recibe notificaciones, la pantalla «Hoy» muestra las mismas comidas.}{Elaboración propia.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\caption{Diagrama de secuencia del registro del peso semanal y de la alerta por pérdida rápida (HU13 y HU18).}
+\label{fig:seq_alerta}
+\setstretch{1.0}
+\begin{tikzpicture}[font=\sffamily\scriptsize]
+\node[seqpart] (a) at (0,0) {Aplicación (usuario)};
+\node[seqpart] (b) at (3.3,0) {API de hábitos};
+\node[seqpart] (c) at (6.6,0) {Servicio de alertas};
+\node[seqpart] (d) at (9.9,0) {Servicio de metas};
+\node[seqpart] (e) at (13.2,0) {Base de datos};
+\draw[dashed, black!45] (a.south) -- (0,-10.6);
+\draw[dashed, black!45] (b.south) -- (3.3,-10.6);
+\draw[dashed, black!45] (c.south) -- (6.6,-10.6);
+\draw[dashed, black!45] (d.south) -- (9.9,-10.6);
+\draw[dashed, black!45] (e.south) -- (13.2,-10.6);
+\draw[seqmsg] (0,-1.3) -- node[seqlbl]{1: POST /api/habitos/peso} (3.3,-1.3);
+\draw[seqmsg] (3.3,-2.0) -- node[seqlbl]{2: lee el peso anterior} (13.2,-2.0);
+\draw[seqfrag] (-1.05,-2.4) rectangle (13.8,-4.55);
+\node[seqtag] at (-1.05,-2.4) {alt};
+\node[seqguard] at (-0.5,-2.4) {[más de 5 kg por semana sin confirmar]};
+\draw[seqfrag, dashed] (-1.05,-3.5) -- (13.8,-3.5);
+\node[seqguard] at (-1.0,-3.5) {[si no]};
+\draw[seqret] (3.3,-3.15) -- node[seqlbl]{3a: 409: «¿Es correcto?»} (0,-3.15);
+\draw[seqmsg] (3.3,-4.25) -- node[seqlbl]{3b: guarda el peso} (13.2,-4.25);
+\draw[seqmsg] (3.3,-5.2) -- node[seqlbl]{4: revisar\_perdida()} (6.6,-5.2);
+\draw[seqmsg] (6.6,-5.9) -- node[seqlbl]{5: pesos de las últimas semanas} (13.2,-5.9);
+\draw[seqfrag] (6.3,-6.3) rectangle (13.8,-8.85);
+\node[seqtag] at (6.3,-6.3) {opt};
+\node[seqguard] at (6.85,-6.3) {[más de 1 kg por semana, dos semanas seguidas]};
+\draw[seqmsg] (6.6,-7.0) -- node[seqlbl]{6: meta + 250 kcal (sin superar el GET)} (9.9,-7.0);
+\draw[seqmsg] (9.9,-7.7) -- node[seqlbl]{7: guarda la nueva meta} (13.2,-7.7);
+\draw[seqmsg] (6.6,-8.45) -- node[seqlbl]{8: guarda la alerta} (13.2,-8.45);
+\draw[seqret] (6.6,-9.4) -- node[seqlbl]{9: alerta} (3.3,-9.4);
+\draw[seqret] (3.3,-10.1) -- node[seqlbl]{10: 201, alerta y recomendación de consulta} (0,-10.1);
+\end{tikzpicture}
+\notatab{El peso y el mensaje de la alerta se guardan cifrados. El aumento de 250 kcal es provisional y debe validarlo el nutricionista.}{Elaboración propia.}
+\end{figure}
+
 \subsubsection*{4.5 Seguridad y privacidad}
 
 Los datos de salud se tratan como datos sensibles (Congreso de la República del Perú, 2011): se solicita el consentimiento dentro de la plataforma, se recogen solo los datos necesarios, las contraseñas se almacenan con la función de \textit{hash} argon2 y la comunicación se cifra con HTTPS. El peso, las respuestas del cribado, las alergias y los mensajes de alerta se guardan cifrados en la base de datos con una clave que se mantiene fuera de ella; el resto de la información queda protegida por el cifrado del disco del servicio de base de datos y por el control de acceso por rol. Cada participante tiene un código (por ejemplo, P0001) que ve en la plataforma y que se anota en la ficha antropométrica. Solo el rol investigador puede exportar los datos de uso, en un archivo CSV con una fila por participante y semana que contiene el código y los datos para calcular los indicadores X1.1 a X2.2, sin correo, peso, edad, distrito ni otros datos personales. \pendiente{si el servidor queda fuera del Perú, mencionar el flujo transfronterizo de datos en el consentimiento informado.}
@@ -2769,7 +3194,7 @@ Las pruebas se realizan en cuatro niveles: pruebas unitarias automatizadas de lo
 CP01 & HU02 & Usuario con dos respuestas positivas en el SCOFF. & No se genera el plan y se muestra la recomendación de consulta profesional. & Aprobado\\ \hline
 CP02 & HU04 & Mujer de 35 años, 80 kg, 160 cm, sedentaria. & TMR = 1\,464 kcal; GET = 2\,050 kcal (NAF = 1,40); meta = 1\,550 kcal. & Aprobado\\ \hline
 CP03 & HU05 & El portal del SISAP no responde. & Se conservan los últimos precios válidos y se notifica al administrador. & Aprobado\\ \hline
-CP04 & HU09 & Perfil con presupuesto de S/ [x] diarios. & El plan cumple la energía $\pm$10\,\%, los macronutrientes y el presupuesto. & Aprobado (datos sintéticos)\\ \hline
+CP04 & HU09 & Perfiles con presupuestos de S/~12 a S/~25 diarios y metas de 1\,200 a 2\,600 kcal. & El plan cumple la energía $\pm$10\,\%, los macronutrientes y el presupuesto. & Aprobado (datos sintéticos)\\ \hline
 CP05 & HU09 & Presupuesto inferior al mínimo factible. & Se informa el presupuesto mínimo y no se genera un plan inadecuado. & Aprobado (datos sintéticos)\\ \hline
 CP06 & HU10 & Usuario cuya lista incluye verduras, frutas y abarrotes; se comparan la zona y los tres mercados mayoristas. & Se sugiere el lugar con menor $S_k$ solo si el ahorro supera $U$; la lista se agrupa por lugar de compra. & Aprobado (datos sintéticos)\\ \hline
 CP07 & HU16 & Adherencia menor de 0,50 durante dos semanas. & El plan de la semana siguiente se simplifica. & Aprobado (datos sintéticos)\\ \hline
@@ -2784,7 +3209,7 @@ CP15 & RNF04 & Se registran el perfil, el peso y el cribado. & En la base de dat
 \end{longtable}
 \endgroup
 \vspace{-6pt}
-\notatab{CP02: TMR = 10(80) + 6,25(160) $-$ 5(35) $-$ 161 = 1\,464 kcal; GET = 1\,464 $\times$ 1,40 $\approx$ 2\,050 kcal; meta = 2\,050 $-$ 500 = 1\,550 kcal. \pendiente{completar el estado (aprobado o fallido) tras ejecutar cada caso.}}{Elaboración propia.}
+\notatab{CP02: TMR = 10(80) + 6,25(160) $-$ 5(35) $-$ 161 = 1\,464 kcal; GET = 1\,464 $\times$ 1,40 $\approx$ 2\,050 kcal; meta = 2\,050 $-$ 500 = 1\,550 kcal. \pendiente{repetir con el catálogo validado los casos aprobados con datos sintéticos (CP04 a CP08 y CP10).}}{Elaboración propia.}
 
 \subsubsection*{5.3 Verificación de los planes generados}
 
@@ -2792,7 +3217,35 @@ Antes de la intervención se generan planes para un conjunto de al menos 100 per
 
 \subsubsection*{5.4 Evaluación de los requisitos no funcionales}
 
-\pendiente{reportar, para cada requisito de la Tabla~\ref{tab:rnf}, el valor medido (por ejemplo, el tiempo de generación del plan) y si cumple.}
+La Tabla~\ref{tab:eval_rnf} resume lo medido en el entorno de desarrollo (una computadora personal con la base SQLite y datos sintéticos). Las mediciones que dependen del despliegue, de los teléfonos de los participantes o del cuestionario SUS se completan en la implantación y al final de la intervención.
+
+\begingroup
+\estilotabla
+\begin{longtable}{|>{\raggedright\arraybackslash}p{1.3cm}|>{\raggedright\arraybackslash}p{7.6cm}|>{\raggedright\arraybackslash}p{4.8cm}|}
+\caption{Evaluación de los requisitos no funcionales.}
+\label{tab:eval_rnf}\\
+\hline
+\rowcolor{encabezado}
+\textbf{ID} & \textbf{Valor medido o evidencia} & \textbf{Cumple}\\
+\hline
+\endfirsthead
+\caption[]{Evaluación de los requisitos no funcionales (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{ID} & \textbf{Valor medido o evidencia} & \textbf{Cumple}\\
+\hline
+\endhead
+RNF01 & Una comida se marca como cumplida con un toque en la pantalla «Hoy» (Anexo~5). & Sí, en el registro. SUS: \pendiente{medir en el post-test.}\\ \hline
+RNF02 & Generación del plan: mediana de 2,7~s y máximo de 7,7~s en 100 perfiles sintéticos. Operaciones habituales (pantalla «Hoy», plan, progreso, meta y registro de una comida): menos de 0,03~s; lista de compras: 0,12~s (20 repeticiones de cada una). & Sí, en desarrollo. \pendiente{repetir en el servidor de despliegue con el catálogo validado.}\\ \hline
+RNF03 & Ante una falla del portal se conservan los últimos precios válidos, la corrida queda registrada con su estado y el panel de administración muestra la alerta (CP03). & Sí.\\ \hline
+RNF04 & Contraseñas con argon2; sesiones con JWT y control de acceso por rol; peso, cribado, alergias y alertas cifrados en la base (CP15); exportación solo para el investigador (CP14). & Sí, salvo HTTPS: \pendiente{verificar en el despliegue.}\\ \hline
+RNF05 & Servidor organizado en capas y extractor como paquete independiente (Figura~\ref{fig:componentes}); 127 pruebas automatizadas en integración continua. & Sí.\\ \hline
+RNF06 & La aplicación compilada genera el manifiesto y el \textit{service worker} y se instala desde el navegador. & \pendiente{probar en un Android y en un iPhone recientes.}\\ \hline
+RNF07 & Exportación en CSV (UTF-8) por participante y semana (CP14). & Sí.\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{Tiempos medidos con el servidor local y los scripts del repositorio (verificar\_planes.py y una serie de solicitudes a la API).}{Elaboración propia.}
 
 % =====================================================================
 \clearpage
@@ -2937,17 +3390,134 @@ Contenido mínimo: título y objetivo del estudio; investigador responsable y co
 \phantomsection
 \addcontentsline{toc}{section}{Anexo 5: Pantallas del software}
 
-\pendiente{insertar capturas de pantalla de la versión final de la plataforma, cada una como figura con título y una breve descripción. Pantallas sugeridas:}
+Las figuras siguientes muestran las pantallas de la plataforma en un teléfono. Se tomaron en el entorno de desarrollo, con una pantalla de 390 $\times$ 844 puntos, y con datos sintéticos de demostración: las preparaciones llamadas «DEMO», sus nutrientes y sus precios no corresponden al catálogo validado ni a participantes. Solo los precios del panel de administración (Figura~\ref{fig:pantalla_admin}) son reales. \pendiente{reemplazar las capturas por otras con el catálogo validado antes de la sustentación.}
 
-\begin{enumerate}[leftmargin=1.2cm,itemsep=2pt]
-  \item Registro, consentimiento y cribado inicial.
-  \item Perfil: datos personales, presupuesto, distrito y preferencias.
-  \item Plan semanal de alimentación con el costo diario.
-  \item Detalle de una preparación: ingredientes, porciones, nutrientes y costo.
-  \item Lista de compras por mercado sugerido, con mapa.
-  \item Planificación ``si--entonces'' y autorregistro diario.
-  \item Progreso semanal, rachas y logros.
-  \item Panel de administración: estado de la extracción de precios.
-\end{enumerate}
+\begin{figure}[H]
+\centering
+\caption{Registro, consentimiento y cribado.}
+\label{fig:pantalla_1}
+\begin{subfigure}[t]{0.46\textwidth}\centering
+{\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/01_registro.png}}}
+\caption{Crear cuenta con el consentimiento informado (HU01)}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.46\textwidth}\centering
+{\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/02_cribado.png}}}
+\caption{Cribado SCOFF y condiciones de exclusión (HU02)}
+\end{subfigure}
+\notatab{La cuenta solo se crea si se acepta el consentimiento; el cribado deriva a un profesional a quien tiene riesgo o una condición excluyente.}{Captura de la plataforma con datos sintéticos.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\caption{Perfil y meta energética.}
+\label{fig:pantalla_2}
+\begin{subfigure}[t]{0.46\textwidth}\centering
+{\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/03_perfil.png}}}
+\caption{Mis datos, con el código de participante (HU03 y HU19)}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.46\textwidth}\centering
+{\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/04_meta.png}}}
+\caption{Meta energética con su explicación (HU04)}
+\end{subfigure}
+\notatab{La meta muestra el cálculo en palabras sencillas y la fecha en que se actualizará con el último peso.}{Captura de la plataforma con datos sintéticos.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\caption{Plan semanal.}
+\label{fig:pantalla_3}
+\begin{subfigure}[t]{0.46\textwidth}\centering
+{\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/05_plan.png}}}
+\caption{Plan del día con energía y costo (HU09)}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.46\textwidth}\centering
+{\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/06_cambiar_plato.png}}}
+\caption{Alternativas para cambiar un plato (HU11)}
+\end{subfigure}
+\notatab{Cada día cumple la meta, los macronutrientes y el presupuesto; las alternativas mantienen la energía del día y el presupuesto.}{Captura de la plataforma con datos sintéticos.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\caption{Recetas y compras.}
+\label{fig:pantalla_4}
+\begin{subfigure}[t]{0.46\textwidth}\centering
+{\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/07_receta.png}}}
+\caption{Receta con nutrientes y costo por porción (HU08)}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.46\textwidth}\centering
+{\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/08_compras.png}}}
+\caption{Lista de compras con el mercado sugerido (HU10)}
+\end{subfigure}
+\notatab{La lista agrupa los alimentos por lugar de compra y solo sugiere un mercado mayorista si el ahorro supera el costo del traslado.}{Captura de la plataforma con datos sintéticos.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\caption{Pantalla «Hoy».}
+\label{fig:pantalla_5}
+\begin{subfigure}[t]{0.46\textwidth}\centering
+{\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/09_hoy.png}}}
+\caption{Comidas del día con su momento y registro de un toque (HU12 y HU13)}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.46\textwidth}\centering
+{\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/10_resumen_semana.png}}}
+\caption{Resumen de la semana anterior y meta gradual (HU16 y HU17)}
+\end{subfigure}
+\notatab{El resumen explica qué cambió y por qué, propone sustitutos por alzas de precio y pregunta qué dificultó cumplir el plan.}{Captura de la plataforma con datos sintéticos.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\caption{Rutina y recordatorios.}
+\label{fig:pantalla_6}
+\begin{subfigure}[t]{0.46\textwidth}\centering
+{\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/11_rutina.png}}}
+\caption{Planificación «si--entonces» (HU12)}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.46\textwidth}\centering
+{\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/12_recordatorios.png}}}
+\caption{Activación de los recordatorios (HU14)}
+\end{subfigure}
+\notatab{Cada comida se asocia a un momento y a una hora; los recordatorios llegan como notificaciones en el teléfono.}{Captura de la plataforma con datos sintéticos.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\caption{Progreso.}
+\label{fig:pantalla_7}
+\begin{subfigure}[t]{0.46\textwidth}\centering
+{\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/13_progreso.png}}}
+\caption{Racha, nivel y comidas cumplidas por semana (HU15)}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.46\textwidth}\centering
+{\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/14_logros.png}}}
+\caption{Evolución del peso y logros (HU15)}
+\end{subfigure}
+\notatab{Un día sin registro por semana no corta la racha; los logros se conservan aunque la racha se corte.}{Captura de la plataforma con datos sintéticos.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\caption{Alertas y datos del estudio.}
+\label{fig:pantalla_8}
+\begin{subfigure}[t]{0.46\textwidth}\centering
+{\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/17_alerta.png}}}
+\caption{Alerta por pérdida de peso rápida (HU18)}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.46\textwidth}\centering
+{\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/16_investigador.png}}}
+\caption{Indicadores y exportación para el investigador (HU19)}
+\end{subfigure}
+\notatab{La alerta sube la meta y recomienda consultar a un profesional; el investigador ve los indicadores X1.1 a X2.2 y descarga los datos anonimizados.}{Captura de la plataforma con datos sintéticos.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\caption{Panel de administración: estado de la extracción de precios (HU06 y HU07).}
+\label{fig:pantalla_admin}
+{\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.38\textwidth]{img/pantallas/15_admin.png}}}
+\notatab{Muestra la última extracción real del SISAP y los productos que aún deben vincularse con las Tablas peruanas de composición.}{Captura de la plataforma.}
+\end{figure}
 
 \end{document}

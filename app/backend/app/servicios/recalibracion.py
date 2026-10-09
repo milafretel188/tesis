@@ -51,7 +51,7 @@ DIFICULTADES = {
 
 
 def _pct(a: float) -> str:
-    return f"{round(a * 100)} %"
+    return f"{round(a * 100)} %"  # sin salto de línea antes del signo
 
 
 def _kcal(v: float) -> str:

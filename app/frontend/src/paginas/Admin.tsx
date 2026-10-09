@@ -113,7 +113,7 @@ function Vinculo({ producto, puedeEditar, alGuardar }: { producto: ProductoSinVi
   )
 }
 
-const porcentaje = (v: number | null) => (v === null ? '—' : `${v.toFixed(1).replace('.', ',')} %`)
+const porcentaje = (v: number | null) => (v === null ? '—' : `${v.toFixed(1).replace('.', ',')} %`)
 
 function DatosEstudio() {
   const [ind, setInd] = useState<Indicadores | null>(null)
@@ -138,7 +138,7 @@ function DatosEstudio() {
       {ind && (
         <>
           <p className="nota">
-            {ind.participantes} participantes con plan de {ind.usuarios_registrados} registrados · {ind.planes_generados} planes · hasta la semana {ind.semana_maxima}
+            {ind.participantes} {ind.participantes === 1 ? 'participante' : 'participantes'} con plan de {ind.usuarios_registrados} {ind.usuarios_registrados === 1 ? 'registrado' : 'registrados'} · {ind.planes_generados} {ind.planes_generados === 1 ? 'plan' : 'planes'} · hasta la semana {ind.semana_maxima}
           </p>
           <dl className="cifras">
             <div><dt>X1.1 Planes que cumplen energía y macronutrientes</dt><dd>{porcentaje(ind.x1_1)}</dd></div>

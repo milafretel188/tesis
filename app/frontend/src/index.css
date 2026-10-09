@@ -136,7 +136,7 @@ th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--bord
 .dias { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
 .dias button { font-size: 0.8rem; padding: 4px 0; line-height: 1.2; min-height: 48px; }
 a.boton {
-  display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 8px;
+  display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 8px; padding: 0 16px;
   background: var(--verde); color: #fff; text-decoration: none; font-weight: 600;
 }
 .sugerencia { background: var(--verde-claro); border-radius: 8px; padding: 12px; margin: 0; }

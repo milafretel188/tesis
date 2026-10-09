@@ -219,7 +219,7 @@ export function ListaCompras() {
             {c.alzas.map((a) => (
               <li key={a.alimento_id}>
                 <span>
-                  <strong>{a.alimento}</strong>: {soles(a.precio_antes)} → {soles(a.precio_ahora)} el kilo (+{Math.round(a.alza * 100)} %)
+                  <strong>{a.alimento}</strong>: {soles(a.precio_antes)} → {soles(a.precio_ahora)} el kilo (+{Math.round(a.alza * 100)}{' '}%)
                   {a.sustitutos.length > 0 && <><br /><small>Puede reemplazarlo por {a.sustitutos.map((s) => `${s.alimento} (${soles(s.precio_kg)})`).join(' o ')}.</small></>}
                 </span>
               </li>
