@@ -32,7 +32,7 @@ Alrededor de ella hay otras dos bases, que no son el dataset del estudio pero co
 ```
 datos/
 ├── README.md                   este documento
-├── bd_milagros_fretel.zip      la base de datos completa con participantes SIMULADOS, para compartir
+├── bd_milagros_fretel.zip      la base de datos con participantes SIMULADOS, para compartir
 ├── estudio/                    CAPA 1: la base de datos del estudio
 │   ├── diccionario.md          variables, unidades, instrumento e indicador de cada columna
 │   ├── plantillas/             CSV vacíos con el formato de captura de cada instrumento
@@ -45,7 +45,7 @@ datos/
 │   └── diccionario.md          tablas, columnas, columnas cifradas y diagrama entidad-relación
 └── analisis/                   del dato al resultado (como el código de entrenamiento en ML)
     ├── simular_datos.py        genera participantes simulados con el formato de las plantillas
-    ├── empaquetar_bd.py        simula, analiza y arma bd_milagros_fretel.zip (con libro Excel)
+    ├── empaquetar_bd.py        simula, analiza y arma bd_milagros_fretel.zip
     ├── construir_matriz.py     fuentes → matriz_estudio.csv y su versión anonimizada
     ├── analizar.py             descriptivos, Shapiro-Wilk, t o Wilcoxon, tamaño del efecto, Spearman
     ├── validacion.py           V de Aiken (expertos) y alfa de Cronbach (piloto)
@@ -73,10 +73,11 @@ computadora** (8 abandonos), generados con `simular_datos.py` a partir de supues
 script. No son de nadie, así que se pueden compartir; tampoco son resultados y no se citan en la tesis.
 Sirven para mostrarle al asesor cómo es la base de datos y para comprobar que el análisis corre completo.
 
-`bd_milagros_fretel.zip` reúne todo lo que se entrega: un `LEEME.md` con la advertencia de que los datos son
-simulados, la matriz del estudio (completa y anonimizada), las fuentes de cada instrumento, los resultados,
-un libro de Excel con una hoja por tabla, los precios del SISAP, el esquema de la plataforma y los scripts.
-Se regenera, siempre igual para la misma semilla, con:
+`bd_milagros_fretel.zip` es lo que se entrega, y como el dataset de un modelo de *Machine Learning* lleva
+solo lo esencial: una fila por participante con los indicadores X1.1–X3.2 y Y1–Y3 (pre-test y post-test),
+en `bd_milagros_fretel.csv` y en `bd_milagros_fretel.xlsx` (hojas «datos» y «diccionario»). Las fuentes por
+instrumento, la matriz de trabajo y los resultados se quedan en `estudio/simulado/`. Se regenera, siempre
+igual para la misma semilla, con:
 
 ```bash
 .venv/Scripts/python empaquetar_bd.py

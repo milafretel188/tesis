@@ -1,5 +1,6 @@
 """Pruebas de la construcción y el análisis de la base de datos del estudio, con datos SINTÉTICOS generados
 aquí mismo (no son datos de participantes ni resultados de la tesis)."""
+import io
 import random
 import subprocess
 import sys
@@ -197,8 +198,10 @@ def test_empaquetar_zip(tmp_path):
     import zipfile
     ruta = eb.empaquetar(2026, tmp_path / "bd.zip", tmp_path / "simulado")
     with zipfile.ZipFile(ruta) as z:
-        nombres = z.namelist()
-        leeme = z.read(f"{eb.NOMBRE}/LEEME.md").decode("utf-8")
-    assert f"{eb.NOMBRE}/1_estudio/matriz_estudio_anonimizada.csv" in nombres
-    assert f"{eb.NOMBRE}/{eb.NOMBRE}.xlsx" in nombres
-    assert "SIMULADOS" in leeme
+        assert sorted(z.namelist()) == [f"{eb.NOMBRE}/{eb.NOMBRE}.csv", f"{eb.NOMBRE}/{eb.NOMBRE}.xlsx"]
+        bd = pd.read_csv(io.BytesIO(z.read(f"{eb.NOMBRE}/{eb.NOMBRE}.csv")), encoding="utf-8-sig")
+    assert len(bd) == sim.N_INSCRITOS
+    assert list(bd.columns) == [c[1] for c in eb.COLUMNAS]
+    assert bd["y1_imc_post"].notna().sum() == sim.N_INSCRITOS - sim.N_ABANDONOS
+    # el mismo archivo con la misma semilla
+    assert eb.empaquetar(2026, tmp_path / "bd2.zip", tmp_path / "simulado").read_bytes() == ruta.read_bytes()
