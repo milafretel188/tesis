@@ -27,7 +27,7 @@ Problemas, objetivos e hipótesis siguen la regla del asesor descrita en `CLAUDE
 ## 3. Método
 
 - Aplicada, cuantitativa, explicativa; **pre-experimental con pre-test y post-test** (G: O1 X O2).
-- **10 semanas** de intervención (octubre a diciembre de 2026), después del desarrollo en agosto y septiembre de 2026.
+- **10 semanas** de intervención (19 de octubre al 27 de diciembre de 2026); pre-test el 16 y 17 de octubre y post-test del 28 al 30 de diciembre. Sprints del 4 de septiembre al 15 de octubre; implantación del 16 al 22 de octubre, en paralelo con el inicio.
 - Población: adultos de 18 a 59 años con IMC 25,0–39,9 de Lima Metropolitana. **Muestra: 43** (34 por t pareada, dz = 0,5, α = 0,05 bilateral, potencia 0,80, + 20 % de pérdida). Muestreo por conveniencia. Contraste unilateral.
 - Exclusión: embarazo/lactancia, enfermedad con dieta terapéutica, marcapasos (bioimpedancia), SCOFF ≥ 2, otro programa de pérdida de peso.
 - Instrumentos: ficha antropométrica (balanza, tallímetro, cinta, analizador de bioimpedancia), cuestionario de hábitos alimentarios (16 ítems, propio, validar con V de Aiken y alfa), SRBAI, SUS, registros del sistema, SCOFF.

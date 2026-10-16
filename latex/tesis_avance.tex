@@ -1523,7 +1523,7 @@ La automaticidad se mide sobre una conducta concreta y no sobre ``seguir el plan
 
 \subsection{Procedimiento de aplicación}
 
-La recolección de datos se realiza entre octubre y diciembre de 2026, después del desarrollo y la implantación de la plataforma (agosto y septiembre), y sigue el cronograma de la Tabla~\ref{tab:cronograma}.
+La recolección de datos se realiza entre el 16 de octubre y el 30 de diciembre de 2026, una vez terminado el desarrollo de la plataforma (del 4 de septiembre al 15 de octubre), y sigue el cronograma de la Tabla~\ref{tab:cronograma}.
 
 \begin{table}[H]
 \centering
@@ -1537,10 +1537,10 @@ La recolección de datos se realiza entre octubre y diciembre de 2026, después 
 \rowcolor{encabezado}
 \textbf{Semana} & \textbf{Actividad}\\
 \hline
-Previa & Validación de los cuestionarios por juicio de expertos y prueba piloto; capacitación del evaluador y estimación del error técnico de medida; verificación de la plataforma con el plan de pruebas.\\ \hline
-Semana 0 & Convocatoria, inscripción, cribado (SCOFF), consentimiento informado y pre-test (O\textsubscript{1}): medición antropométrica presencial y cuestionarios. Configuración del perfil en la plataforma.\\ \hline
-Semanas 1--10 & Uso de la plataforma: plan semanal de alimentación, lista de compras, autorregistro, recordatorios y recalibración semanal. Registro automático de los datos de uso.\\ \hline
-Semana 11 & Post-test (O\textsubscript{2}): medición antropométrica presencial en las mismas condiciones del pre-test, cuestionarios, cuestionario SUS y cierre de la participación.\\ \hline
+Previa (hasta el 15 de octubre) & Validación de los cuestionarios por juicio de expertos y prueba piloto; capacitación del evaluador y estimación del error técnico de medida; verificación de la plataforma con el plan de pruebas; convocatoria de los participantes.\\ \hline
+Semana 0 (16 al 18 de octubre) & Inscripción, cribado (SCOFF), consentimiento informado y pre-test (O\textsubscript{1}): medición antropométrica presencial y cuestionarios. Configuración del perfil en la plataforma.\\ \hline
+Semanas 1--10 (19 de octubre al 27 de diciembre) & Uso de la plataforma: plan semanal de alimentación, lista de compras, autorregistro, recordatorios y recalibración semanal. Registro automático de los datos de uso.\\ \hline
+Semana 11 (28 al 30 de diciembre) & Post-test (O\textsubscript{2}): medición antropométrica presencial en las mismas condiciones del pre-test, cuestionarios, cuestionario SUS y cierre de la participación.\\ \hline
 \end{tabular}
 \notatab{Las mediciones del pre-test y el post-test se realizan con los mismos equipos, a la misma hora del día y por el mismo evaluador.}{Elaboración propia.}
 \end{table}
@@ -1640,7 +1640,7 @@ La plataforma se desarrolla con Scrum Solo (Pagotto et al., 2016), la adaptació
 
 \subsection{Actividades y ciclo semanal}
 
-Scrum Solo organiza el trabajo en cuatro actividades. En \textbf{requisitos}, que corresponde al sprint~0, se fija el alcance, se escribe el \textit{Product Backlog} y se define la arquitectura. El \textbf{sprint} se repite cinco veces, una por semana, y cada repetición entrega un incremento utilizable. En la \textbf{implantación}, que Pagotto et al. (2016) llaman entrega, la plataforma se despliega y el grupo de validación la usa durante una semana antes de la intervención. La \textbf{gestión} acompaña a las otras tres de principio a fin: controla el alcance, el cronograma y los riesgos.
+Scrum Solo organiza el trabajo en cuatro actividades. En \textbf{requisitos}, que corresponde al sprint~0, se fija el alcance, se escribe el \textit{Product Backlog} y se define la arquitectura. El \textbf{sprint} se repite cinco veces, una por semana, y cada repetición entrega un incremento utilizable. En la \textbf{implantación}, que Pagotto et al. (2016) llaman entrega, la plataforma se despliega y el grupo de validación la usa durante una semana, en paralelo con el pre-test y la primera semana de la intervención. La \textbf{gestión} acompaña a las otras tres de principio a fin: controla el alcance, el cronograma y los riesgos.
 
 Cada sprint sigue el mismo ciclo semanal (Tabla~\ref{tab:ciclo_sprint}). Las historias que no se terminan dentro de la semana vuelven al \textit{Product Backlog} y se repriorizan; no se alarga el sprint.
 
@@ -1690,7 +1690,7 @@ Una historia de usuario se considera terminada cuando cumple todas estas condici
 
 \section{Planificación de los sprints}
 
-El desarrollo comprende seis sprints de una semana, el sprint~0 y cinco sprints de desarrollo, entre el 3 de agosto y el 13 de septiembre de 2026, más una semana de implantación, del 14 al 20 de septiembre (Tabla~\ref{tab:plan_sprints}). El orden sigue las dependencias entre componentes: el perfil y la meta energética van primero porque todo el plan depende de ellos; los precios se integran antes del catálogo de preparaciones, porque el costo de cada preparación se calcula con ellos; y el motor de planes llega cuando ya existen el catálogo y los precios. Los componentes para la adopción de hábitos se construyen sobre un plan que ya funciona, y el último sprint prepara la plataforma para la intervención.
+El desarrollo comprende seis sprints de una semana, el sprint~0 y cinco sprints de desarrollo, entre el 4 de septiembre y el 15 de octubre de 2026, más una semana de implantación, del 16 al 22 de octubre (Tabla~\ref{tab:plan_sprints}). El orden sigue las dependencias entre componentes: el perfil y la meta energética van primero porque todo el plan depende de ellos; los precios se integran antes del catálogo de preparaciones, porque el costo de cada preparación se calcula con ellos; y el motor de planes llega cuando ya existen el catálogo y los precios. Los componentes para la adopción de hábitos se construyen sobre un plan que ya funciona, y el último sprint prepara la plataforma para la intervención.
 
 \begingroup
 \estilotabla
@@ -1738,7 +1738,7 @@ El sprint~0 corresponde a la actividad de requisitos de Scrum Solo y deja listo 
 
 \subsection{Implantación}
 
-Después del sprint~5, la plataforma se despliega en la nube y el grupo de validación la usa durante una semana con datos sintéticos y con sus propios perfiles. El nutricionista colaborador revisa una muestra de planes generados y los usuarios piloto informan los problemas de uso. Antes de pasar a la intervención, se corrigen las observaciones y se verifica que se cumplan los casos de prueba y los requisitos no funcionales.
+Después del sprint~5, del 16 al 22 de octubre de 2026, la plataforma se despliega en la nube y el grupo de validación la usa durante una semana con sus propios perfiles. El nutricionista colaborador revisa una muestra de planes generados y los usuarios piloto informan los problemas de uso. Esta semana coincide con el pre-test y con la primera semana de la intervención, por lo que los casos de prueba y los requisitos no funcionales se verifican antes del despliegue, y las observaciones del grupo de validación se corrigen sobre la marcha, con actualizaciones que no interrumpen el uso de los participantes.
 
 \section{Ejecución de los sprints}
 
@@ -2845,7 +2845,7 @@ Grupo de validación & Cinco usuarios piloto con características similares a la
 \multicolumn{2}{|l|}{\cellcolor{general}\textbf{Actividades}}\\ \hline
 Requisitos & Sprint 0: documento de alcance, requisitos funcionales y no funcionales, \textit{Product Backlog} y arquitectura.\\ \hline
 Sprint & Cinco sprints de una semana, después del sprint~0: selección de historias, registro en el \textit{Sprint Backlog}, desarrollo, pruebas y validación con el orientador al cierre de la semana.\\ \hline
-Entrega (implantación) & Despliegue en la nube y uso por el grupo de validación durante una semana; corrección de las observaciones antes de la intervención.\\ \hline
+Entrega (implantación) & Despliegue en la nube y uso por el grupo de validación durante una semana, en paralelo con el inicio de la intervención; corrección de las observaciones sobre la marcha.\\ \hline
 Gestión & Control semanal del alcance, del cronograma y de los riesgos (por ejemplo, cambios en el portal del SISAP).\\ \hline
 \multicolumn{2}{|l|}{\cellcolor{general}\textbf{Artefactos}}\\ \hline
 Alcance & Objetivo del producto, módulos y límites de la plataforma.\\ \hline
@@ -2882,16 +2882,16 @@ Criterios & El código está en el repositorio, las pruebas automatizadas pasan,
 \textbf{Sprint} & \textbf{Fechas} & \textbf{Objetivo del sprint} & \textbf{Historias} & \textbf{Incremento}\\
 \hline
 \endhead
-0 & 03/08--09/08/2026 & Definir el alcance, los requisitos, el backlog, la arquitectura y el entorno. & -- & Documento de alcance, backlog con criterios de aceptación, repositorio configurado y módulo de precios con interfaz.\\ \hline
-1 & 10/08--16/08/2026 & Registro, cribado, meta energética y precios diarios. & HU01--HU05 & Registro, consentimiento, cribado, perfil, cálculo de requerimientos y extracción programada.\\ \hline
-2 & 17/08--23/08/2026 & Catálogo con costo y precios vinculados; instalación en el teléfono. & HU06--HU08, HU20 & Diccionario de equivalencias, panel de estado, catálogo con costo y aplicación instalable.\\ \hline
-3 & 24/08--30/08/2026 & Plan semanal dentro del presupuesto y dónde comprar. & HU09--HU10 & Motor de optimización y lista de compras por mercado.\\ \hline
-4 & 31/08--06/09/2026 & Sostener el plan día a día. & HU11--HU15 & Sustituciones, planificación ``si--entonces'', autorregistro, recordatorios, rachas y logros.\\ \hline
-5 & 07/09--13/09/2026 & Adaptación del plan y preparación para la intervención. & HU16--HU19 & Recalibración, sustitución por precio, alertas, exportación de datos y pruebas integrales.\\ \hline
+0 & 04/09--10/09/2026 & Definir el alcance, los requisitos, el backlog, la arquitectura y el entorno. & -- & Documento de alcance, backlog con criterios de aceptación, repositorio configurado y módulo de precios con interfaz.\\ \hline
+1 & 11/09--17/09/2026 & Registro, cribado, meta energética y precios diarios. & HU01--HU05 & Registro, consentimiento, cribado, perfil, cálculo de requerimientos y extracción programada.\\ \hline
+2 & 18/09--24/09/2026 & Catálogo con costo y precios vinculados; instalación en el teléfono. & HU06--HU08, HU20 & Diccionario de equivalencias, panel de estado, catálogo con costo y aplicación instalable.\\ \hline
+3 & 25/09--01/10/2026 & Plan semanal dentro del presupuesto y dónde comprar. & HU09--HU10 & Motor de optimización y lista de compras por mercado.\\ \hline
+4 & 02/10--08/10/2026 & Sostener el plan día a día. & HU11--HU15 & Sustituciones, planificación ``si--entonces'', autorregistro, recordatorios, rachas y logros.\\ \hline
+5 & 09/10--15/10/2026 & Adaptación del plan y preparación para la intervención. & HU16--HU19 & Recalibración, sustitución por precio, alertas, exportación de datos y pruebas integrales.\\ \hline
 \end{longtable}
 \endgroup
 \vspace{-6pt}
-\notatab{Sprints de una semana, validados por el orientador, según el plan del Capítulo~IV (Tabla~\ref{tab:plan_sprints}). Después del sprint 5 se ejecuta la actividad de implantación con el grupo de validación. Fechas planificadas; la implantación, del 14 al 20 de septiembre de 2026. %
+\notatab{Sprints de una semana, validados por el orientador, según el plan del Capítulo~IV (Tabla~\ref{tab:plan_sprints}). Después del sprint 5 se ejecuta la actividad de implantación con el grupo de validación. Fechas planificadas; la implantación, del 16 al 22 de octubre de 2026. %
 % \pendiente{al cierre de cada sprint, registrar las historias terminadas y las observaciones del orientador.}
 }{Elaboración propia.}
 

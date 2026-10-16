@@ -87,7 +87,8 @@ Es una investigación aplicada, cuantitativa y de nivel explicativo. El diseño 
 pre-test y post-test en un solo grupo: mido, aplico la plataforma durante diez semanas y vuelvo a medir. Diez
 semanas, es decir 70 días, porque supera los 66 días que toma formar un hábito, porque en ese plazo otros
 estudios con aplicaciones ya observaron cambios en el peso y en los hábitos, y porque así todo el estudio cabe
-en 2026: desarrollo en agosto y septiembre, y trabajo de campo de octubre a diciembre. Reconozco la limitación: sin grupo control no puedo descartar del
+en 2026: desarrollo del 4 de septiembre al 15 de octubre, y trabajo de campo del 16 de octubre al 30 de
+diciembre. Reconozco la limitación: sin grupo control no puedo descartar del
 todo otros factores, y lo discuto en el capítulo.
 
 En la operacionalización, la variable independiente tiene tres dimensiones que verifican que la intervención

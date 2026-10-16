@@ -64,13 +64,13 @@ Se siguió Scrum Solo (Pagotto et al., 2016), verificado con el artículo origin
 
 | Sprint | Fechas (2026) | Historias | Qué se construyó |
 |---|---|---|---|
-| 0 | 3–9 ago | — | Alcance, backlog, arquitectura, repositorio, integración continua, extractor como módulo, pruebas del caso de control |
-| 1 | 10–16 ago | HU01–HU05 | Registro con consentimiento, cribado, perfil, meta energética, extracción diaria de precios |
-| 2 | 17–23 ago | HU06–HU08, HU20 | Vínculo SISAP–alimentos, panel de precios, catálogo con costo, aplicación instalable |
-| 3 | 24–30 ago | HU09–HU10 | Motor de optimización, lista de compras y mercado sugerido |
-| 4 | 31 ago–6 sep | HU11–HU15 | Cambio de platos, rutina «si–entonces», registro de un toque, recordatorios, rachas y logros |
-| 5 | 7–13 sep | HU16–HU19 | Recalibración semanal, sustitución por precio, alertas, exportación anonimizada, cifrado |
-| Implantación | 14–20 sep | — | Despliegue y uso por el grupo de validación |
+| 0 | 4–10 sep | — | Alcance, backlog, arquitectura, repositorio, integración continua, extractor como módulo, pruebas del caso de control |
+| 1 | 11–17 sep | HU01–HU05 | Registro con consentimiento, cribado, perfil, meta energética, extracción diaria de precios |
+| 2 | 18–24 sep | HU06–HU08, HU20 | Vínculo SISAP–alimentos, panel de precios, catálogo con costo, aplicación instalable |
+| 3 | 25 sep–1 oct | HU09–HU10 | Motor de optimización, lista de compras y mercado sugerido |
+| 4 | 2–8 oct | HU11–HU15 | Cambio de platos, rutina «si–entonces», registro de un toque, recordatorios, rachas y logros |
+| 5 | 9–15 oct | HU16–HU19 | Recalibración semanal, sustitución por precio, alertas, exportación anonimizada, cifrado |
+| Implantación | 16–22 oct | — | Despliegue y uso por el grupo de validación, en paralelo con el pre-test (16 y 17 oct) y la primera semana de la intervención |
 
 **Gestión con GitHub:** una *issue* por historia de usuario, un *milestone* por sprint y cada cambio del
 código vinculado a su historia. Las decisiones de arquitectura quedaron como ADR en `docs/decisiones/`

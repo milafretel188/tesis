@@ -103,7 +103,8 @@ def simular(semilla: int = 2026) -> dict[str, pd.DataFrame]:
     rng = np.random.default_rng(semilla)
     generales, ficha, cuest, registro = [], [], [], []
     abandonos = set(rng.choice(np.arange(1, N_INSCRITOS + 1), N_ABANDONOS, replace=False).tolist())
-    inicio_base = date(2026, 10, 5)  # semana 0: inscripción y pre-test, del lunes 05/10 al jueves 08/10
+    inicio_base = date(2026, 10, 16)  # semana 0: inscripción y pre-test, viernes 16/10 y sábado 17/10
+    inicio_intervencion = date(2026, 10, 19)  # semana 1: lunes 19/10; semana 10 termina el 27/12
     pd_w = pesos_distritos()
     for i in range(1, N_INSCRITOS + 1):
         codigo = f"P{i:04d}"
@@ -112,7 +113,7 @@ def simular(semilla: int = 2026) -> dict[str, pd.DataFrame]:
         talla = float(np.clip(rng.normal(155 if sexo == "F" else 167, 6 if sexo == "F" else 7), 140, 190))
         imc0 = float(np.clip(rng.normal(30.5, 3.6), 25.2, 39.6))
         peso0 = imc0 * (talla / 100) ** 2
-        fecha_pre = inicio_base + timedelta(days=int(rng.integers(0, 4)))
+        fecha_pre = inicio_base + timedelta(days=int(rng.integers(0, 2)))
         generales.append({
             "codigo": codigo, "fecha": fecha_pre, "edad": edad, "sexo": sexo,
             "distrito": rng.choice(DISTRITOS, p=pd_w), "ocupacion": rng.choice(OCUPACIONES[0], p=OCUPACIONES[1]),
@@ -135,7 +136,7 @@ def simular(semilla: int = 2026) -> dict[str, pd.DataFrame]:
             semanas_bajas = semanas_bajas + 1 if cumplidas / planificadas < 0.5 else 0
             planes = 2 if (semana == 1 and rng.random() < 0.25) else 1
             presupuesto = generales[-1]["presupuesto_diario"]
-            desde = fecha_pre + timedelta(days=7 * (semana - 1) + 3)
+            desde = inicio_intervencion + timedelta(days=7 * (semana - 1))
             registro.append({
                 "codigo": codigo, "semana": semana, "desde": desde, "hasta": desde + timedelta(days=6),
                 "planes_generados": planes, "planes_cumplen_energia_macros": planes,
@@ -163,7 +164,7 @@ def simular(semilla: int = 2026) -> dict[str, pd.DataFrame]:
             cint1 = cint0 - (0.9 * perdida + rng.normal(0, 1.2))
             grasa1 = grasa0 - (0.45 * perdida + rng.normal(0, 1.0))
             m1, m2, m3 = mediciones_cintura(rng, cint1)
-            ficha.append({"codigo": codigo, "momento": "post", "fecha": fecha_pre + timedelta(weeks=11), "hora": hora,
+            ficha.append({"codigo": codigo, "momento": "post", "fecha": date(2026, 12, 28) + timedelta(days=int(rng.integers(0, 3))), "hora": hora,
                           "evaluador": EVALUADOR, "peso_kg": round(peso1, 1), "talla_cm": None, "cintura_1_cm": m1,
                           "cintura_2_cm": m2, "cintura_3_cm": m3, "grasa_pct": round(grasa1, 1)})
             # Pérdida mayor de 1 kg por semana dos semanas seguidas: la plataforma habría emitido una alerta

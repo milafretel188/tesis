@@ -142,7 +142,8 @@ la metodología Scrum Solo.
   normalidad con Shapiro-Wilk y aplico la t de Student o Wilcoxon, con un contraste unilateral al 5 % y su
   tamaño del efecto. Como complemento, reporto cuántos bajan al menos el 3 % y el 5 % de su peso, y la
   relación entre la adherencia y la reducción del IMC.
-- **Cronograma:** el desarrollo fue en agosto y septiembre de 2026; el trabajo de campo, de octubre a
+- **Cronograma:** el desarrollo fue del 4 de septiembre al 15 de octubre de 2026. El pre-test es el 16 y 17
+  de octubre, la intervención va del 19 de octubre al 27 de diciembre y el post-test, del 28 al 30 de
   diciembre.
 - **Ética:** consentimiento informado; los datos de salud se protegen según la Ley N.º 29733, cifrados y con
   códigos en lugar de nombres.
@@ -155,8 +156,8 @@ persona. Tiene cuatro actividades: requisitos, sprint, entrega (que llamo implan
 yo; el orientador, que es mi asesor y valida cada sprint; y un grupo de validación de usuarios piloto.
 
 El *Product Backlog* tiene 18 requisitos funcionales, 7 no funcionales y **20 historias de usuario**, que
-suman 99 puntos. Las trabajé en seis sprints de una semana, entre el 3 de agosto y el 13 de septiembre, y una
-semana de implantación.
+suman 99 puntos. Las trabajé en seis sprints de una semana, entre el 4 de septiembre y el 15 de octubre, y una
+semana de implantación, del 16 al 22 de octubre, en paralelo con el inicio del trabajo de campo.
 
 ¿Qué hace la plataforma? Es una aplicación web que se instala en el celular:
 
