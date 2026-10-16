@@ -14,7 +14,7 @@ router = APIRouter(prefix="/api/preparaciones", tags=["HU08 preparaciones"])
 
 def _resumen(r: ResumenPreparacion) -> dict:
     p = r.preparacion
-    return dict(id=p.id, nombre=p.nombre, tipo_comida=p.tipo_comida, revisada=p.revisada,
+    return dict(id=p.id, nombre=p.nombre, tipo_comida=p.tipo_comida, revisada=p.revisada, tiempo_min=p.tiempo_min,
                 costo_porcion=round(r.costo_porcion, 2) if r.costo_porcion is not None else None,
                 energia_kcal=round(r.energia_kcal), proteinas_g=round(r.proteinas_g, 1),
                 grasas_g=round(r.grasas_g, 1), carbohidratos_g=round(r.carbohidratos_g, 1),

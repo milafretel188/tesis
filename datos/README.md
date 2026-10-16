@@ -39,7 +39,8 @@ datos/
 │   ├── simulado/               43 participantes simulados: fuentes, matriz y resultados
 │   └── privado/                datos reales (NO se versiona; ver .gitignore)
 ├── insumos/                    CAPA 2
-│   └── precios_sisap.csv.gz    13 930 precios reales del SISAP guardados por la plataforma
+│   ├── precios_sisap.csv.gz    13 930 precios reales del SISAP guardados por la plataforma
+│   └── sintetico/              catálogo SINTÉTICO provisional (alimentos y preparaciones) para probar la plataforma
 ├── plataforma/                 CAPA 3
 │   ├── esquema_postgresql.sql  estructura de la base (22 tablas)
 │   └── diccionario.md          tablas, columnas, columnas cifradas y diagrama entidad-relación

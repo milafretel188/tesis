@@ -114,7 +114,7 @@ Además:
 - **Verificación de planes:** `scripts/verificar_planes.py` (100 perfiles sintéticos; Anexo 3, 5.3).
 
 **Pendientes del sprint 5:**
-- Elegir el proveedor de despliegue, desplegar y probar las notificaciones en teléfonos reales.
+- Contratar el proveedor elegido (Render), desplegar y probar las notificaciones en teléfonos reales.
 - Cargar el catálogo real (con `tiempo_min`) y ejecutar la verificación de los 100 perfiles.
 - Validar los valores provisionales de ADR-005 con el nutricionista y el orientador.
 - Con el catálogo sintético, las metas de más de unas 2 900 kcal (hombres con actividad vigorosa) no se
@@ -122,6 +122,19 @@ Además:
   catálogo real: quizás hagan falta porciones mayores o un segundo refrigerio.
 - Tiempo de generación: hasta 3 resoluciones (2,5 s, 2,5 s y 2 s); con 100 perfiles sintéticos el máximo fue
   7,7 s (RNF02 < 10 s). Medirlo de nuevo en el servidor de despliegue.
+
+## Cierre del sprint 5: diseño de la interfaz y preparación de la implantación (15/10/2026)
+
+Sin historias nuevas (ADR-006):
+- **Diseño visual (RNF01):** paleta cálida, tipografías Fraunces y Plus Jakarta Sans servidas desde la
+  aplicación, íconos de Lucide, componentes con ícono por comida, anillo de avance en «Hoy», efectos suaves
+  al pasar el puntero y contraste de texto ≥ 4,5:1 (WCAG 2.2 AA). Capturas nuevas en el Anexo 5.
+- **Catálogo sintético** en `datos/insumos/sintetico` (43 alimentos, 48 preparaciones) con precios reales
+  del SISAP: 100 perfiles verificados (Anexo 3, 5.3).
+- **Proveedor elegido:** Render, región Virginia; consentimiento `borrador-0.2` con el flujo transfronterizo.
+- **Correcciones:** hora de las extracciones en UTC en la API, gramos en la lista de compras y tiempo de
+  preparación en las recetas.
+- Pruebas: 111 del servidor, 6 del extractor y 13 del análisis (130).
 
 ## Retrospectiva de los sprints 0–3 (borrador para revisar con el orientador)
 

@@ -1,5 +1,6 @@
 // HU07: estado de la extracción de precios. HU06: vincular productos del SISAP con las Tablas.
 // HU19: indicadores y exportación anonimizada (solo investigador).
+import { Database, Download, Link2, RefreshCw } from 'lucide-react'
 import { useCallback, useEffect, useState, type FormEvent } from 'react'
 import { api, descargar, soles, type Alimento, type EstadoPrecios, type Indicadores, type ProductoSinVinculo, type Usuario } from '../api'
 
@@ -26,10 +27,13 @@ export function Admin({ usuario }: { usuario: Usuario }) {
     <>
       {usuario.rol === 'investigador' && <DatosEstudio />}
       <section className="tarjeta">
-        <h2>Precios del SISAP</h2>
+        <div>
+          <span className="ceja">Administración · HU05 y HU07</span>
+          <h2>Precios del SISAP</h2>
+        </div>
         {estado?.alerta && <p className="aviso-texto" role="alert">{estado.alerta}</p>}
         <p>Última fecha con precios: <strong>{estado?.ultima_fecha ?? '—'}</strong></p>
-        {usuario.rol === 'admin' && <button onClick={actualizar}>Actualizar ahora</button>}
+        {usuario.rol === 'admin' && <button onClick={actualizar}><RefreshCw />Actualizar ahora</button>}
         {mensaje && <p className="nota">{mensaje}</p>}
         <h3>Últimas extracciones</h3>
         <div className="tabla">
@@ -39,7 +43,7 @@ export function Admin({ usuario }: { usuario: Usuario }) {
               {estado?.corridas.map((c) => (
                 <tr key={c.id}>
                   <td>{fechaHora(c.inicio)}</td>
-                  <td className={`estado-${c.estado.replace(' ', '-')}`}>{c.estado}</td>
+                  <td><span className={`chip-estado estado-${c.estado.replace(' ', '-')}`}>{c.estado}</span></td>
                   <td>{c.registros_nuevos}</td>
                   <td>{c.errores ?? ''}</td>
                 </tr>
@@ -49,7 +53,7 @@ export function Admin({ usuario }: { usuario: Usuario }) {
         </div>
       </section>
       <section className="tarjeta">
-        <h2>Productos sin vincular ({pendientes.length})</h2>
+        <h3 className="titulo-seccion"><Link2 size={20} />Productos sin vincular ({pendientes.length})</h3>
         <p className="nota">Asigne a cada producto del SISAP el alimento de las Tablas peruanas de composición.</p>
         <ul className="lista compacta">
           {pendientes.slice(0, 50).map((p) => (
@@ -95,7 +99,7 @@ function Vinculo({ producto, puedeEditar, alGuardar }: { producto: ProductoSinVi
           <span className="titulo">{producto.producto}</span>
           <span className="detalle">{soles(producto.ultimo_precio)}{producto.unidad ? ` / ${producto.unidad}` : ''} · {producto.fuentes.join(', ')}</span>
         </span>
-        {puedeEditar && !abierto && <button className="secundario chico" onClick={() => setAbierto(true)}>Vincular</button>}
+        {puedeEditar && !abierto && <button className="secundario chico" onClick={() => setAbierto(true)}><Link2 />Vincular</button>}
       </div>
       {abierto && (
         <form className="vinculo" onSubmit={guardar}>
@@ -133,14 +137,20 @@ function DatosEstudio() {
 
   return (
     <section className="tarjeta">
-      <h2>Datos del estudio</h2>
+      <div className="cabecera-tarjeta">
+        <div>
+          <span className="ceja">Investigación · HU19</span>
+          <h2>Datos del estudio</h2>
+        </div>
+        <span className="burbuja"><Database /></span>
+      </div>
       {error && <p className="error" role="alert">{error}</p>}
       {ind && (
         <>
           <p className="nota">
             {ind.participantes} {ind.participantes === 1 ? 'participante' : 'participantes'} con plan de {ind.usuarios_registrados} {ind.usuarios_registrados === 1 ? 'registrado' : 'registrados'} · {ind.planes_generados} {ind.planes_generados === 1 ? 'plan' : 'planes'} · hasta la semana {ind.semana_maxima}
           </p>
-          <dl className="cifras">
+          <dl className="cifras indicadores">
             <div><dt>X1.1 Planes que cumplen energía y macronutrientes</dt><dd>{porcentaje(ind.x1_1)}</dd></div>
             <div><dt>X1.2 Planes dentro del presupuesto</dt><dd>{porcentaje(ind.x1_2)}</dd></div>
             <div><dt>X1.3 Costo diario promedio</dt><dd>{ind.x1_3 === null ? '—' : soles(ind.x1_3)}</dd></div>
@@ -158,7 +168,7 @@ function DatosEstudio() {
           )}
         </>
       )}
-      <button onClick={exportar}>Descargar datos anonimizados (CSV)</button>
+      <button onClick={exportar}><Download />Descargar datos anonimizados (CSV)</button>
       <p className="nota">Una fila por participante y semana, con su código; sin correo ni datos personales.</p>
     </section>
   )

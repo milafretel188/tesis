@@ -110,7 +110,7 @@ def lista_de_compras(db: Session, plan: PlanAlimentario, perfil: Perfil) -> dict
         lugar = mejor["mercado"] if mejor and mejor["mercado"] in it.precios_mayoristas else ZONA
         precio = it.precios_mayoristas[lugar] if lugar != ZONA else it.precio_zona
         grupos.setdefault(lugar, []).append({
-            "alimento": it.alimento, "cantidad_kg": round(kg(it), 2),
+            "alimento": it.alimento, "cantidad_kg": round(kg(it), 3),
             "costo": round(kg(it) * precio, 2) if precio is not None else None,
         })
     return {

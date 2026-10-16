@@ -60,7 +60,20 @@ python -m alembic upgrade head && python -m uvicorn app.main:app --host 0.0.0.0 
 
 ## Proveedor
 
-**Pendiente de decisión de la autora**, porque tiene costo y los datos quedarían en servidores de otra
-empresa. Antes de elegir, comparar precio vigente, región del servidor y condiciones de tratamiento de
-datos. Si el servidor está fuera del Perú, el consentimiento informado debe mencionar el flujo
-transfronterizo de los datos personales (Ley N.º 29733).
+**Render**, región Virginia (Estados Unidos), elegido para cerrar el diseño del despliegue (octubre de 2026):
+
+| Componente | Servicio |
+|---|---|
+| Aplicación y API | *Web Service* con entorno nativo de Python (sin Docker), plan de pago con al menos 1 GB de memoria y sin suspensión por inactividad |
+| Base de datos | PostgreSQL administrado del mismo proveedor y región, con copias de seguridad |
+| Dominio y HTTPS | Subdominio del proveedor con certificado automático (o dominio propio) |
+
+Motivos: ejecuta Python sin contenedores (ADR-002), mantiene el proceso encendido para las tareas
+programadas, ofrece PostgreSQL administrado en la misma región y HTTPS automático. Virginia es una de las
+regiones del proveedor más cercanas a Lima.
+
+Como el servidor queda fuera del Perú, el consentimiento informado (versión `borrador-0.2` en
+`app/referencia.py`) menciona el flujo transfronterizo de los datos personales (Ley N.º 29733). Antes de
+contratar, verificar el precio vigente y que el portal del SISAP responda desde la región elegida. Si se
+cambia de proveedor, basta con repetir los pasos anteriores: la plataforma no depende de servicios propios
+de Render.

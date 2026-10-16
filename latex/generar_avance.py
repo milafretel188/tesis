@@ -1,4 +1,4 @@
-"""Genera tesis_avance.tex: copia de tesis.tex con lo posterior al diseño y lo pendiente comentado.
+"""Genera tesis_avance.tex: copia de tesis.tex con los Capítulos V y VI y lo pendiente comentados.
 
 Ejecutar después de cada cambio en tesis.tex:  python generar_avance.py && latexmk -pdf tesis_avance.tex
 """
@@ -23,25 +23,12 @@ def comentar(inicio, fin, motivo):
     lineas[fin - 1] = lineas[fin - 1] + "\n% <<< FIN DE LO OMITIDO"
 
 
-# Se calculan los cortes antes de modificar, de atrás hacia adelante para no mover los índices.
-cortes = []
-a5 = indice(r"\subsubsection*{5.2 Casos de prueba}")
-fin_a5 = indice(r"\section*{Anexo 4: Instrumentos de medición}") - 2  # deja «% ====» y \clearpage
-cortes.append((a5, fin_a5, "resultados de las pruebas del software (casos de prueba ejecutados, verificación de planes y evaluación de los RNF)."))
+# El Capítulo IV va completo (incluida la ejecución de los sprints y las pruebas del Anexo 3); solo se omiten
+# los Capítulos V y VI, que dependen del trabajo de campo.
 cap5 = indice(r"\chapter{Análisis y discusión de resultados}")
 refs = indice(r"\capitulosinnumero{Referencias bibliográficas}")
-cortes.append((cap5, refs, "Capítulos V y VI (resultados, discusión, conclusiones y recomendaciones); se completan tras la intervención."))
-ejec = indice(r"\section{Ejecución de los sprints}")
-gest = indice(r"\section{Gestión del proyecto y riesgos}")
-cortes.append((ejec, gest, "ejecución de los sprints (resultado de la implementación del código)."))
-for inicio, fin, motivo in sorted(cortes, reverse=True):
-    comentar(inicio, fin, motivo)
-
+comentar(cap5, refs, "Capítulos V y VI (resultados, discusión, conclusiones y recomendaciones); se completan tras la intervención.")
 texto = "\n".join(lineas)
-frase = (" La integración continua ejecuta en cada cambio 127 pruebas automatizadas: 110 del servidor, 6 del extractor "
-         "de precios y 11 del análisis de datos del estudio, además de la compilación de la aplicación.")
-assert texto.count(frase) == 1
-texto = texto.replace(frase, "\n% [OMITIDO EN EL AVANCE: resultado de la implementación]" + frase + "\n")
 
 
 # --- Versión limpia: se comenta lo que aún falta completar ---------------------------------------------
@@ -105,8 +92,8 @@ assert not any("\\pendiente{" in l and not l.lstrip().startswith("%") for l in t
 
 cabecera = r"""% =====================================================================
 %  AVANCE DE TESIS — Capítulos I a IV
-%  Se comentan (sin borrarse) los resultados de la implementación y del
-%  trabajo de campo y lo que aún está por completar.
+%  Se comentan (sin borrarse) los resultados del trabajo de campo
+%  (Capítulos V y VI) y lo que aún está por completar.
 %  Compilar: latexmk -pdf tesis_avance.tex
 % =====================================================================
 """

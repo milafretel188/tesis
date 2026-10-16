@@ -100,6 +100,7 @@ export type PreparacionResumen = {
   carbohidratos_g: number
   porciones_fruta_verdura: number
   revisada: boolean
+  tiempo_min: number | null
 }
 export type PreparacionDetalle = PreparacionResumen & {
   pasos: string[]

@@ -1,8 +1,10 @@
 // HU13: registro de un toque de las comidas y del peso semanal, con la frase «si-entonces» de HU12,
 // la racha (HU15) y el mensaje de reenganche (HU14).
+import { Award, Check, Flame, Scale, Sprout, Utensils } from 'lucide-react'
 import { useCallback, useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { api, COMIDAS, decimal, ErrorApi, fechaCorta, fechaLarga, type Alerta, type DiaHoy, type EstadoPeso, type Hoy as DatosHoy } from '../api'
+import { BurbujaComida } from '../iconos'
 import { AlertasSalud, ResumenSemanal } from './Semana'
 
 type Respuesta = { racha: number; logros_nuevos: string[] }
@@ -49,7 +51,7 @@ export function Hoy() {
       <AlertasSalud nueva={alertaNueva} />
       {logros.length > 0 && (
         <section className="tarjeta logro-nuevo" role="status">
-          <p><strong>¡Nuevo logro!</strong> {logros.join(' · ')}</p>
+          <p><Award size={26} /><span><strong>¡Nuevo logro!</strong> {logros.join(' · ')}</span></p>
           <div className="acciones">
             <Link to="/progreso" className="boton">Ver mis logros</Link>
             <button className="secundario" onClick={() => setLogros([])}>Cerrar</button>
@@ -58,21 +60,38 @@ export function Hoy() {
       )}
       {datos.reenganche && (
         <section className="tarjeta aviso" role="status">
-          <h3>¿Retomamos?</h3>
+          <h3 className="titulo-seccion"><Sprout size={20} />¿Retomamos?</h3>
           <p>{datos.reenganche}</p>
         </section>
       )}
-      <section className="tarjeta">
-        <div className="fila-lista">
-          <h2>Hoy</h2>
+      <section className="tarjeta destacada">
+        <div className="cabecera-tarjeta">
+          <div>
+            <span className="ceja primera-mayuscula">{fechaLarga(datos.fecha)}</span>
+            <h2>{saludo()}</h2>
+          </div>
           <Link to="/progreso" className="racha" aria-label={`Racha de ${datos.racha} días`}>
-            <strong>{datos.racha}</strong> {datos.racha === 1 ? 'día' : 'días'} de racha
+            <Flame /><strong>{datos.racha}</strong> {datos.racha === 1 ? 'día' : 'días'}
           </Link>
         </div>
-        <p className="nota primera-mayuscula">{fechaLarga(datos.fecha)}</p>
+        {hoy ? (
+          <div className="resumen-dia">
+            <Anillo hechas={hoy.cumplidas} total={hoy.planificadas} />
+            <p className="nota">
+              {hoy.cumplidas === hoy.planificadas
+                ? 'Cumplió todas las comidas de hoy. ¡Muy bien!'
+                : `Lleva ${hoy.cumplidas} de ${hoy.planificadas} comidas. Marque cada una cuando la termine.`}
+            </p>
+          </div>
+        ) : (
+          <p className="nota">No tiene un plan para hoy.</p>
+        )}
+      </section>
+      <section className="tarjeta">
+        <h3 className="titulo-seccion"><Utensils size={20} />Comidas de hoy</h3>
         {error && <p className="error" role="alert">{error}</p>}
         {!hoy && (
-          <p>No tiene un plan para hoy. <Link to="/plan">Genere su plan de esta semana</Link>.</p>
+          <p>Genere su plan de esta semana para ver aquí sus comidas. <Link to="/plan">Ir a mi plan</Link></p>
         )}
         {hoy && !datos.rutina_definida && (
           <p className="sugerencia">
@@ -95,6 +114,28 @@ export function Hoy() {
   )
 }
 
+// Saludo según la hora de Lima
+function saludo() {
+  const hora = Number(new Date().toLocaleString('en-US', { hour: 'numeric', hour12: false, timeZone: 'America/Lima' }))
+  return hora < 12 ? 'Buenos días' : hora < 19 ? 'Buenas tardes' : 'Buenas noches'
+}
+
+function Anillo({ hechas, total }: { hechas: number; total: number }) {
+  const r = 32
+  const largo = 2 * Math.PI * r
+  const avance = total ? hechas / total : 0
+  return (
+    <div className="anillo" role="img" aria-label={`${hechas} de ${total} comidas cumplidas`}>
+      <svg viewBox="0 0 78 78">
+        <circle className="pista" cx="39" cy="39" r={r} fill="none" strokeWidth="7" />
+        <circle className="avance" cx="39" cy="39" r={r} fill="none" strokeWidth="7" strokeLinecap="round"
+          strokeDasharray={largo} strokeDashoffset={largo * (1 - avance)} />
+      </svg>
+      <span>{hechas}/{total}<small>comidas</small></span>
+    </div>
+  )
+}
+
 function ListaComidas({ dia, ocupado, marcar }: {
   dia: DiaHoy
   ocupado: string
@@ -106,24 +147,27 @@ function ListaComidas({ dia, ocupado, marcar }: {
         const clave = `${dia.fecha}-${c.tipo_comida}`
         return (
           <li key={c.tipo_comida} className={c.cumplida ? 'cumplida' : ''}>
-            <div>
-              <span className="detalle">{c.hora} · {COMIDAS[c.tipo_comida]}</span>
-              <Link to={`/recetas/${c.preparacion_id}`} className="titulo">{c.preparacion}</Link>
-              {c.momento && <span className="detalle si-entonces">{siEntonces(c.momento, c.tipo_comida)}</span>}
-            </div>
+            <div className="item">
+              <BurbujaComida tipo={c.tipo_comida} />
+              <div className="cuerpo">
+                <span className="detalle">{c.hora} · {COMIDAS[c.tipo_comida]}</span>
+                <Link to={`/recetas/${c.preparacion_id}`} className="titulo">{c.preparacion}</Link>
+                {c.momento && <span className="detalle si-entonces">{siEntonces(c.momento, c.tipo_comida)}</span>}
+              </div>
             {c.cumplida ? (
               c.puede_deshacer ? (
                 <button className="marca-hecho hecho" disabled={ocupado === clave} aria-pressed="true"
                   aria-label={`${COMIDAS[c.tipo_comida]} cumplido. Tocar para deshacer`} onClick={() => marcar(dia.fecha, c.tipo_comida, true)}>
-                  ✓
+                  <Check strokeWidth={3} />
                 </button>
-              ) : <span className="marca-hecho hecho" aria-label="Cumplido">✓</span>
+              ) : <span className="marca-hecho hecho" aria-label="Cumplido"><Check strokeWidth={3} /></span>
             ) : (
               <button className="marca-hecho" disabled={ocupado === clave} aria-pressed="false"
                 aria-label={`Marcar ${COMIDAS[c.tipo_comida].toLowerCase()} como cumplido`} onClick={() => marcar(dia.fecha, c.tipo_comida, false)}>
                 Hecho
               </button>
             )}
+            </div>
           </li>
         )
       })}
@@ -154,14 +198,14 @@ function PesoSemanal({ estado, alGuardar }: { estado: EstadoPeso; alGuardar: (lo
   if (!estado.toca_registrar) {
     return (
       <p className="nota centrada">
-        Peso registrado: {estado.ultimo_kg !== null ? `${decimal(estado.ultimo_kg)} kg` : '—'}
+        <Scale size={14} style={{ verticalAlign: '-2px', marginRight: 6 }} />Peso registrado: {estado.ultimo_kg !== null ? `${decimal(estado.ultimo_kg)} kg` : '—'}
         {estado.fecha && ` (${fechaCorta(estado.fecha)})`}. Próximo registro: {fechaCorta(estado.proximo)}.
       </p>
     )
   }
   return (
     <section className="tarjeta">
-      <h3>Peso de esta semana</h3>
+      <h3 className="titulo-seccion"><Scale size={20} />Peso de esta semana</h3>
       <p className="nota">Pésese en ayunas, sin zapatos y a la misma hora que la vez anterior.</p>
       <form className="fila-lista" onSubmit={(e) => { e.preventDefault(); guardar(false) }}>
         <label className="crece">

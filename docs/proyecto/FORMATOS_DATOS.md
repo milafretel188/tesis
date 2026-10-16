@@ -15,6 +15,9 @@ cargar un archivo actualiza los registros existentes; no los duplica.
 .venv/Scripts/python -m app.cli importar-preparaciones datos/preparaciones.csv datos/ingredientes.csv
 ```
 
+Mientras no lleguen los datos reales, `datos/insumos/sintetico/` tiene un catálogo **sintético** con este
+mismo formato (43 alimentos y 48 preparaciones) para probar la plataforma; ver su README.
+
 ## alimentos.csv (Tablas peruanas de composición)
 
 | Columna | Obligatoria | Descripción |

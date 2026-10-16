@@ -46,6 +46,7 @@ export function Cribado() {
   if (resultado && !resultado.apto) {
     return (
       <section className="tarjeta aviso">
+        <span className="ceja">Cribado inicial</span>
         <h2>Gracias por responder</h2>
         <p>{resultado.mensaje}</p>
         <ul>{resultado.motivos.map((m) => <li key={m}>{m}</li>)}</ul>
@@ -55,10 +56,13 @@ export function Cribado() {
 
   return (
     <form className="tarjeta" onSubmit={enviar}>
-      <h2>Antes de empezar</h2>
-      <p className="nota">Estas preguntas nos ayudan a saber si la plataforma es segura para usted.</p>
+      <div>
+        <span className="ceja">Cribado inicial</span>
+        <h2>Antes de empezar</h2>
+      </div>
+      <p className="nota">Estas preguntas nos ayudan a saber si la plataforma es segura para usted. Sus respuestas se guardan cifradas.</p>
       {PREGUNTAS_SCOFF.map((pregunta, i) => (
-        <fieldset key={pregunta}>
+        <fieldset key={pregunta} className="si-no">
           <legend>{pregunta}</legend>
           {[true, false].map((valor) => (
             <label key={String(valor)} className="opcion">

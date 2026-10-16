@@ -24,5 +24,5 @@
 ## Pendientes
 
 - Validar los valores provisionales y los textos de los mensajes.
-- Elegir el proveedor de despliegue y revisar el consentimiento si los datos se alojan fuera del Perú.
+- ~~Elegir el proveedor de despliegue y revisar el consentimiento~~: resuelto en ADR-006 (Render, Virginia; consentimiento `borrador-0.2`).
 - Cargar `tiempo_min` en el catálogo para que el plan simplificado use recetas rápidas.

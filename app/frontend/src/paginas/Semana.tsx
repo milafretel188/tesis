@@ -1,5 +1,6 @@
 // HU16: resumen de la semana anterior (qué cambió y por qué), meta gradual y pregunta sobre las dificultades.
 // HU18: alertas por pérdida de peso rápida.
+import { HeartPulse, Sparkles } from 'lucide-react'
 import { useCallback, useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { api, fechaCorta, soles, type Alerta, type ResumenSemana } from '../api'
@@ -27,8 +28,8 @@ export function ResumenSemanal() {
   const r = datos.recalibracion
   return (
     <section className="tarjeta">
-      <h3>Meta de esta semana</h3>
-      <p>{datos.meta_gradual}</p>
+      <span className="ceja">Meta de esta semana</span>
+      <p className="sugerencia con-icono calida"><Sparkles size={22} /><span>{datos.meta_gradual}</span></p>
       {r && (
         <details open={r.regla === 'preguntar' && !r.dificultad}>
           <summary>Cómo le fue en la semana {r.semana} ({fechaCorta(r.desde)}–{fechaCorta(r.hasta)})</summary>
@@ -80,7 +81,7 @@ export function AlertasSalud({ nueva }: { nueva: Alerta | null }) {
     <>
       {alertas.map((a) => (
         <section key={a.id} className="tarjeta alerta-salud" role="alert">
-          <h3>Cuide su ritmo de pérdida de peso</h3>
+          <h3><HeartPulse size={20} />Cuide su ritmo de pérdida de peso</h3>
           <p>{a.mensaje}</p>
           <p className="nota">Para aplicar la nueva meta, genere su plan de nuevo.</p>
           <div className="acciones">

@@ -1,6 +1,8 @@
 // HU12: plan «si [momento], entonces [comida]» de cada comida. HU14: recordatorios en ese momento.
+import { Bell, BellOff, Send } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { api, COMIDAS, type Momento } from '../api'
+import { BurbujaComida } from '../iconos'
 import { activarPush, desactivarPush, estadoPush, type EstadoPush } from '../push'
 
 const OTRO = '__otro__'
@@ -55,13 +57,16 @@ export function Rutina() {
   return (
     <>
       <form className="tarjeta" onSubmit={guardar}>
-        <h2>Mi rutina</h2>
+        <div>
+          <span className="ceja">Planificación «si–entonces»</span>
+          <h2>Mi rutina</h2>
+        </div>
         <p className="nota">
           Elija en qué momento de su día hará cada comida. Unir la comida a algo que ya hace todos los días ayuda a que se vuelva costumbre.
         </p>
         {filas.map((f, i) => (
           <fieldset key={f.tipo_comida} className="momento">
-            <legend>{COMIDAS[f.tipo_comida]}</legend>
+            <legend><BurbujaComida tipo={f.tipo_comida} />{COMIDAS[f.tipo_comida]}</legend>
             <label>
               Si…
               <select value={f.opcion} onChange={(e) => cambiar(i, { opcion: e.target.value })}>
@@ -146,15 +151,15 @@ function Notificaciones() {
 
   return (
     <section className="tarjeta">
-      <h3>Recordatorios en este dispositivo</h3>
+      <h3 className="titulo-seccion"><Bell size={20} />Recordatorios en este dispositivo</h3>
       {estado && <p className="nota">{TEXTO_ESTADO[estado]}</p>}
       {estado === 'inactivo' && config?.clave_publica && (
-        <button disabled={ocupado} onClick={() => accion(() => activarPush(config.clave_publica!))}>Activar recordatorios</button>
+        <button disabled={ocupado} onClick={() => accion(() => activarPush(config.clave_publica!))}><Bell />Activar recordatorios</button>
       )}
       {estado === 'activo' && (
         <div className="acciones">
-          <button className="secundario" disabled={ocupado} onClick={probar}>Enviar una prueba</button>
-          <button className="secundario" disabled={ocupado} onClick={() => accion(desactivarPush)}>Desactivar</button>
+          <button className="secundario" disabled={ocupado} onClick={probar}><Send />Enviar una prueba</button>
+          <button className="secundario" disabled={ocupado} onClick={() => accion(desactivarPush)}><BellOff />Desactivar</button>
         </div>
       )}
       {aviso && <p className="nota" role="status">{aviso}</p>}

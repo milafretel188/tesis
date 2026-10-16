@@ -1,5 +1,5 @@
 """Esquemas de entrada y salida de la API (validación con Pydantic)."""
-from datetime import date, datetime
+from datetime import date, datetime, timezone
 from typing import Literal
 
 from pydantic import BaseModel, EmailStr, Field, field_validator
@@ -128,6 +128,12 @@ class CorridaSalida(BaseModel):
     registros_actualizados: int
     errores: str | None
 
+    @field_validator("inicio", "fin")
+    @classmethod
+    def en_utc(cls, v: datetime | None) -> datetime | None:
+        # SQLite no guarda la zona horaria: las horas de las corridas se registran en UTC
+        return v.replace(tzinfo=timezone.utc) if v is not None and v.tzinfo is None else v
+
 
 # --- Sprint 2: HU06, HU07, HU08 -----------------------------------------------------------------
 class EstadoPrecios(BaseModel):
@@ -178,6 +184,7 @@ class PreparacionResumen(BaseModel):
     carbohidratos_g: float
     porciones_fruta_verdura: float
     revisada: bool
+    tiempo_min: int | None = None
 
 
 class PreparacionDetalle(PreparacionResumen):

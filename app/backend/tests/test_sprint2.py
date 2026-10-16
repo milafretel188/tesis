@@ -83,6 +83,17 @@ def test_estado_precios_al_dia_sin_alerta(cliente, db):
     assert cliente.get("/api/admin/estado-precios", headers=cab).json()["alerta"] is None
 
 
+def test_hora_de_la_corrida_se_entrega_en_utc(cliente, db):
+    # SQLite pierde la zona horaria; la API debe marcar la hora como UTC para que el navegador la muestre en Lima
+    from datetime import datetime
+    cab = registrar(cliente)
+    db.scalar(select(Usuario)).rol = "admin"
+    db.add(CorridaExtraccion(inicio=datetime(2026, 10, 16, 3, 20), estado="ok"))
+    db.commit()
+    corrida = cliente.get("/api/admin/estado-precios", headers=cab).json()["corridas"][0]
+    assert corrida["inicio"] in ("2026-10-16T03:20:00Z", "2026-10-16T03:20:00+00:00")
+
+
 def ds_dt():
     from datetime import datetime, timezone
     return datetime.now(timezone.utc)

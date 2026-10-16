@@ -1,4 +1,5 @@
 // HU15: evolución del peso, porcentaje de comidas cumplidas por semana, racha, nivel y logros.
+import { Award, CalendarCheck, Flame, Scale, Sprout, Star } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { api, decimal, fechaCorta, type Progreso as DatosProgreso } from '../api'
 
@@ -17,15 +18,23 @@ export function Progreso() {
   return (
     <>
       <section className="tarjeta">
-        <h2>Mi progreso</h2>
-        <dl className="cifras">
-          <div><dt>Racha actual</dt><dd>{p.racha} {p.racha === 1 ? 'día' : 'días'}</dd></div>
-          <div><dt>Días con registro</dt><dd>{p.dias_con_registro}</dd></div>
-        </dl>
         <div>
-          <p className="meta">Nivel {p.nivel.numero}: <strong className="nivel">{p.nivel.nombre}</strong></p>
+          <span className="ceja">Formación del hábito</span>
+          <h2>Mi progreso</h2>
+        </div>
+        <dl className="cifras">
+          <div><dt className="titulo-seccion"><Flame size={14} color="var(--terracota)" />Racha actual</dt><dd>{p.racha} {p.racha === 1 ? 'día' : 'días'}</dd></div>
+          <div><dt className="titulo-seccion"><CalendarCheck size={14} />Días con registro</dt><dd>{p.dias_con_registro}</dd></div>
+        </dl>
+        <div className="sugerencia">
+          <p className="titulo-seccion"><Sprout size={20} /><span>Nivel {p.nivel.numero}: <strong>{p.nivel.nombre}</strong></span></p>
           {p.nivel.siguiente && (
-            <p className="nota">Le faltan {p.nivel.faltan_dias} {p.nivel.faltan_dias === 1 ? 'día' : 'días'} con registro para llegar a «{p.nivel.siguiente}».</p>
+            <>
+              <div className="barra-nivel" role="img" aria-label={`Avance hacia «${p.nivel.siguiente}»`}>
+                <div style={{ width: `${Math.round((100 * p.dias_con_registro) / (p.dias_con_registro + p.nivel.faltan_dias || 1))}%` }} />
+              </div>
+              <p className="nota">Le faltan {p.nivel.faltan_dias} {p.nivel.faltan_dias === 1 ? 'día' : 'días'} con registro para llegar a «{p.nivel.siguiente}».</p>
+            </>
           )}
         </div>
         <p className="nota">
@@ -35,18 +44,21 @@ export function Progreso() {
       </section>
 
       <section className="tarjeta">
-        <h3>Comidas cumplidas por semana</h3>
+        <h3 className="titulo-seccion"><CalendarCheck size={20} />Comidas cumplidas por semana</h3>
         {p.semanas.length === 0 && <p className="nota">Aparecerán cuando tenga un plan y registre sus comidas.</p>}
         <ul className="barras">
           {p.semanas.map((s) => {
             const pct = s.adherencia === null ? 0 : Math.round(s.adherencia * 100)
             return (
               <li key={s.semana}>
-                <span className="detalle">Semana {s.semana}{s.completa ? '' : ' (en curso)'} · {fechaCorta(s.desde)}–{fechaCorta(s.hasta)}</span>
+                <div className="fila-lista">
+                  <span className="detalle">Semana {s.semana}{s.completa ? '' : ' (en curso)'} · {fechaCorta(s.desde)}–{fechaCorta(s.hasta)}</span>
+                  <span className="detalle">{pct}{'\u00a0'}%</span>
+                </div>
                 <div className="barra" role="img" aria-label={`${pct} %`}>
                   <div style={{ width: `${pct}%` }} className={pct >= 80 ? 'alta' : pct >= 50 ? 'media' : 'baja'} />
                 </div>
-                <span className="detalle">{s.cumplidas} de {s.planificadas} comidas · {pct}{'\u00a0'}%</span>
+                <span className="detalle">{s.cumplidas} de {s.planificadas} comidas</span>
               </li>
             )
           })}
@@ -54,17 +66,20 @@ export function Progreso() {
       </section>
 
       <section className="tarjeta">
-        <h3>Mi peso</h3>
+        <h3 className="titulo-seccion"><Scale size={20} />Mi peso</h3>
         <GraficoPeso pesos={p.pesos} />
       </section>
 
       <section className="tarjeta">
-        <h3>Logros ({obtenidos} de {p.logros.length})</h3>
+        <h3 className="titulo-seccion"><Award size={20} />Logros ({obtenidos} de {p.logros.length})</h3>
         <ul className="logros">
           {p.logros.map((l) => (
             <li key={l.codigo} className={l.obtenido_en ? 'obtenido' : ''}>
-              <span className="titulo">{l.obtenido_en ? '★' : '☆'} {l.nombre}</span>
-              <span className="detalle">{l.descripcion}{l.obtenido_en && ` (${fechaCorta(l.obtenido_en)})`}</span>
+              <span className="medalla" aria-hidden="true"><Star /></span>
+              <div>
+                <span className="titulo">{l.nombre}</span>
+                <span className="detalle">{l.descripcion}{l.obtenido_en && ` (${fechaCorta(l.obtenido_en)})`}</span>
+              </div>
             </li>
           ))}
         </ul>
@@ -93,10 +108,17 @@ function GraficoPeso({ pesos }: { pesos: { fecha: string; peso_kg: number }[] })
     <>
       <svg viewBox={`0 0 ${ancho} ${alto}`} className="grafico" role="img"
         aria-label={`Peso de ${decimal(primero.peso_kg)} a ${decimal(ultimo.peso_kg)} kg`}>
-        <polyline points={puntos} fill="none" stroke="var(--verde)" strokeWidth="2.5" />
+        <defs>
+          <linearGradient id="relleno-peso" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#84b496" stopOpacity="0.35" />
+            <stop offset="100%" stopColor="#84b496" stopOpacity="0" />
+          </linearGradient>
+        </defs>
+        <polygon points={`${x(t0)},${alto - m + 8} ${puntos} ${x(t1)},${alto - m + 8}`} fill="url(#relleno-peso)" />
+        <polyline points={puntos} fill="none" stroke="var(--verde)" strokeWidth="2.5" strokeLinejoin="round" strokeLinecap="round" />
         {pesos.map((p, i) => (
           <g key={p.fecha}>
-            <circle cx={x(tiempos[i])} cy={y(p.peso_kg)} r="3.5" fill="var(--verde)" />
+            <circle cx={x(tiempos[i])} cy={y(p.peso_kg)} r="4.5" fill="#fff" stroke="var(--verde)" strokeWidth="2.5" />
             {(i === 0 || i === pesos.length - 1) && (
               <text x={x(tiempos[i])} y={y(p.peso_kg) - 9} textAnchor="middle" fontSize="11" fill="currentColor">{decimal(p.peso_kg)}</text>
             )}

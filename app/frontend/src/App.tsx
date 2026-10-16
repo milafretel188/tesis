@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react'
-import { BrowserRouter, Navigate, NavLink, Route, Routes, useLocation, useNavigate } from 'react-router-dom'
+import { CalendarDays, ChefHat, Clock, Leaf, LogOut, ShieldCheck, ShoppingBasket, Sun, Target, TrendingUp, UserRound } from 'lucide-react'
+import { BrowserRouter, Link, Navigate, NavLink, Route, Routes, useLocation, useNavigate } from 'react-router-dom'
 import { api, ErrorApi, guardarToken, leerToken, type Cribado as ResultadoCribado, type Usuario } from './api'
 import { Ingreso, Registro } from './paginas/Acceso'
 import { Admin } from './paginas/Admin'
@@ -67,20 +68,26 @@ function Marco() {
   return (
     <>
       <header className="encabezado">
-        <span className="marca">Orientación alimentaria</span>
-        {usuario && <button className="enlace" onClick={salir}>Salir</button>}
+        <Link to="/" className="marca" aria-label="Inicio">
+          <span className="marca-logo"><Leaf size={21} strokeWidth={2.2} /></span>
+          <span className="marca-texto">
+            <span className="marca-nombre">Orientación alimentaria</span>
+            <span className="marca-lema">Precios de los mercados de Lima</span>
+          </span>
+        </Link>
+        {usuario && <button className="enlace" onClick={salir}><LogOut size={16} />Salir</button>}
       </header>
       {usuario && (
         <nav className="navegacion">
-          <NavLink to="/hoy">Hoy</NavLink>
-          <NavLink to="/plan">Mi plan</NavLink>
-          <NavLink to="/compras">Compras</NavLink>
-          <NavLink to="/progreso">Progreso</NavLink>
-          <NavLink to="/rutina">Mi rutina</NavLink>
-          <NavLink to="/recetas">Recetas</NavLink>
-          <NavLink to="/meta">Mi meta</NavLink>
-          <NavLink to="/perfil">Mis datos</NavLink>
-          {esEquipo && <NavLink to="/admin">Administración</NavLink>}
+          <NavLink to="/hoy"><Sun />Hoy</NavLink>
+          <NavLink to="/plan"><CalendarDays />Mi plan</NavLink>
+          <NavLink to="/compras"><ShoppingBasket />Compras</NavLink>
+          <NavLink to="/progreso"><TrendingUp />Progreso</NavLink>
+          <NavLink to="/rutina"><Clock />Mi rutina</NavLink>
+          <NavLink to="/recetas"><ChefHat />Recetas</NavLink>
+          <NavLink to="/meta"><Target />Mi meta</NavLink>
+          <NavLink to="/perfil"><UserRound />Mis datos</NavLink>
+          {esEquipo && <NavLink to="/admin"><ShieldCheck />Administración</NavLink>}
         </nav>
       )}
       <main className="contenedor">
@@ -102,6 +109,9 @@ function Marco() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
+      <footer className="pie">
+        Orientación alimentaria · Precios: SISAP (MIDAGRI) · No reemplaza la atención de un profesional de la salud.
+      </footer>
     </>
   )
 }

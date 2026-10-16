@@ -1,7 +1,7 @@
 % =====================================================================
 %  AVANCE DE TESIS — Capítulos I a IV
-%  Se comentan (sin borrarse) los resultados de la implementación y del
-%  trabajo de campo y lo que aún está por completar.
+%  Se comentan (sin borrarse) los resultados del trabajo de campo
+%  (Capítulos V y VI) y lo que aún está por completar.
 %  Compilar: latexmk -pdf tesis_avance.tex
 % =====================================================================
 % =====================================================================
@@ -1255,18 +1255,16 @@ Varias estrategias de diseño buscan sostener ese compromiso:
 
 \textbf{Métodos ágiles y Scrum.} La ingeniería de software ofrece modelos de proceso que organizan las actividades de especificación, diseño, implementación, validación y evolución del software (Sommerville, 2016). Los métodos ágiles privilegian, según su manifiesto, a los individuos y sus interacciones, el software funcionando, la colaboración con el cliente y la respuesta al cambio (Beck et al., 2001), y entregan el producto en incrementos cortos que permiten incorporar la retroalimentación. Scrum, el más difundido de ellos, es un marco de trabajo ligero basado en el empirismo, con tres pilares: transparencia, inspección y adaptación (Schwaber y Sutherland, 2020). Organiza el trabajo en \textit{sprints} de duración fija, con un \textit{Product Backlog} que reúne lo que el producto necesita, un \textit{Sprint Backlog} con el trabajo de cada sprint y un incremento utilizable al final de cada uno. Sin embargo, Scrum supone un equipo con tres responsabilidades distintas (\textit{Product Owner}, \textit{Scrum Master} y \textit{Developers}) y eventos colectivos, como el Scrum diario, que pierden sentido cuando el software lo desarrolla una sola persona.
 
-\textbf{Scrum Solo.} Pagotto et al. (2016) propusieron Scrum Solo, una adaptación de Scrum para el desarrollo individual de software, pensada para proyectos académicos y para desarrolladores independientes que trabajan bajo la supervisión de un orientador. El proceso conserva las prácticas de Scrum que tienen sentido para una persona (\textit{backlogs}, sprints cortos y entregas incrementales validadas) y se organiza en cuatro actividades (Figura~\ref{fig:scrumsolo}):
+\textbf{Scrum Solo.} Pagotto et al. (2016) propusieron Scrum Solo, una adaptación de Scrum para el desarrollo individual de software que incorpora prácticas del \textit{Personal Software Process}. Sus autores lo aplicaron en un laboratorio universitario, en trabajos de fin de carrera y en empresas con un solo desarrollador. Conserva el \textit{Product Backlog} y el \textit{Sprint Backlog} de Scrum, reduce los sprints a una semana, elimina las reuniones diarias y prevé reuniones de orientación cuando hacen falta. Se organiza en cuatro actividades (Figura~\ref{fig:scrumsolo}):
 
 \begin{itemize}[leftmargin=1.2cm,itemsep=4pt]
-  \item \textbf{Requisitos:} se define el alcance del producto y se elabora el \textit{Product Backlog} con la funcionalidad priorizada.
-  \item \textbf{Sprint:} en cada iteración, de una semana, el desarrollador selecciona elementos del \textit{Product Backlog}, los registra en el \textit{Sprint Backlog}, los implementa y presenta el resultado al orientador, que lo valida o solicita cambios. El producto de cada sprint es un incremento del software.
-  \item \textbf{Implantación:} el software se instala en el entorno de los usuarios y un grupo de validación lo prueba antes de su uso definitivo.
-  \item \textbf{Gestión:} actividad transversal en la que se controlan el alcance, el cronograma y los riesgos del proyecto a lo largo de todo el proceso.
+  \item \textbf{Requisitos:} con la información del cliente y del orientador se define el alcance del producto, se caracteriza al cliente y se elabora el \textit{Product Backlog}. Produce el alcance, el \textit{Product Backlog} y el prototipo del software.
+  \item \textbf{Sprint:} en un máximo de una semana se desarrollan los elementos seleccionados del \textit{Product Backlog}. Produce el \textit{Sprint Backlog}, el producto, el acta con la validación del orientador y la planta de desarrollo.
+  \item \textbf{Entrega:} el producto se pone a disposición del cliente, que lo valida. Produce el producto y el acta de validación. En esta tesis se le llama implantación.
+  \item \textbf{Gestión:} se planifica, monitorea y controla el desarrollo con la estructura analítica del proyecto (EAP), el cronograma y las planillas de costos y de control.
 \end{itemize}
 
-\noindent Sus participantes son el \textit{Product Owner}, que define y prioriza la funcionalidad; el desarrollador, que ejecuta todas las tareas técnicas; el orientador, que valida cada sprint; y el grupo de validación, formado por usuarios que prueban el producto. Sus artefactos son el documento de alcance, el \textit{Product Backlog}, el \textit{Sprint Backlog}, el incremento de cada sprint y el software final. %
-% \pendiente{verificar los nombres de las actividades, participantes y artefactos con el artículo original de Pagotto et al. (2016).}
- Los requisitos se expresan como historias de usuario, descripciones breves de una funcionalidad desde la perspectiva de quien la usa (Cohn, 2004).
+\noindent Sus actores son el \textit{Product Owner}, propietario del producto, que puede ser una persona o un grupo de usuarios que interactúa con él; el desarrollador individual, que ejecuta el proceso y construye el producto; el orientador, un consultor que conoce a fondo el proceso y tiene una visión amplia de la tecnología y del alcance; y el grupo de validación, formado por posibles usuarios del producto. Entre sus artefactos destacan el prototipo del software, que reúne las pantallas asociadas a cada elemento del \textit{Product Backlog}; la planta de desarrollo, que agrupa los diagramas de casos de uso, de secuencia, de clases y entidad-relación, y que puede adaptarse al proyecto; el acta, que registra la validación de cada funcionalidad; y un repositorio en la nube que guarda todos los artefactos. Los requisitos se expresan como historias de usuario, descripciones breves de una funcionalidad desde la perspectiva de quien la usa (Cohn, 2004).
 
 \begin{figure}[!htbp]
 \centering
@@ -1280,13 +1278,13 @@ Varias estrategias de diseño buscan sostener ese compromiso:
 ]
 \node[act] (req) {Requisitos};
 \node[act, right=14mm of req] (spr) {Sprint\\ \normalfont(1 semana)};
-\node[act, right=14mm of spr] (imp) {Implantación};
-\node[art, below=7mm of req] (a1) {Documento de alcance\\ Product Backlog};
-\node[art, below=7mm of spr] (a2) {Sprint Backlog\\ Incremento};
-\node[art, below=7mm of imp] (a3) {Software\\ validado};
+\node[act, right=14mm of spr] (imp) {Entrega\\ \normalfont(implantación)};
+\node[art, below=7mm of req] (a1) {Alcance\\ Product Backlog\\ Prototipo};
+\node[art, below=7mm of spr] (a2) {Sprint Backlog\\ Producto y acta\\ Planta de desarrollo};
+\node[art, below=7mm of imp] (a3) {Producto\\ Acta de validación};
 \coordinate (top) at ([yshift=13mm]spr.north);
 \node[draw=black!70, dashed, rounded corners=3pt, fit=(req)(imp)(a1)(a3)(top), inner sep=4mm] (g) {};
-\node[anchor=north, font=\sffamily\footnotesize\bfseries] at ([yshift=-1mm]g.south) {Gestión (alcance, cronograma y riesgos)};
+\node[anchor=north, font=\sffamily\footnotesize\bfseries] at ([yshift=-1mm]g.south) {Gestión (EAP, cronograma y planillas de costos y de control)};
 \draw[flecha] (req) -- (spr);
 \draw[flecha] (spr) -- (imp);
 \draw[flecha] (spr.north east) to[out=70, in=110, looseness=3] node[above, font=\sffamily\scriptsize]{validación con el orientador} (spr.north west);
@@ -1294,7 +1292,7 @@ Varias estrategias de diseño buscan sostener ese compromiso:
 \draw[-, dashed, black!50] (spr) -- (a2);
 \draw[-, dashed, black!50] (imp) -- (a3);
 \end{tikzpicture}
-\notatab{El sprint se repite hasta completar el \textit{Product Backlog}; cada incremento se valida con el orientador antes de iniciar el siguiente.}{Elaboración propia, basada en Pagotto et al. (2016).}
+\notatab{El sprint se repite hasta completar el \textit{Product Backlog}; el orientador valida cada funcionalidad al cierre del sprint y el cliente la valida en la entrega.}{Elaboración propia, basada en Pagotto et al. (2016).}
 \end{figure}
 
 \subsubsection{Calidad del software y usabilidad}
@@ -1635,14 +1633,15 @@ La plataforma se desarrolla con Scrum Solo (Pagotto et al., 2016), la adaptació
 \subsection{Roles}
 
 \begin{itemize}[leftmargin=1.2cm,itemsep=4pt]
-  \item \textbf{\textit{Product Owner} y desarrollo:} quien elabora la tesis cumple ambos roles. Define y prioriza las historias de usuario a partir de las necesidades del usuario final y de las observaciones del nutricionista colaborador, y ejecuta todas las tareas técnicas: diseño, programación, pruebas y despliegue.
+  \item \textbf{\textit{Product Owner}:} los adultos con exceso de peso de Lima Metropolitana que usarán la plataforma, como grupo de usuarios. Como no participan en el desarrollo, sus necesidades las representa quien elabora la tesis, que define y prioriza las historias de usuario a partir de los antecedentes y de las observaciones del nutricionista colaborador.
+  \item \textbf{Desarrollador individual:} quien elabora la tesis, que ejecuta todas las tareas técnicas: diseño, programación, pruebas y despliegue.
   \item \textbf{Orientador:} el asesor de la tesis. Al cierre de cada sprint revisa el incremento, lo valida o pide cambios, y aprueba el paso al sprint siguiente.
-  \item \textbf{Grupo de validación:} un nutricionista colaborador, que revisa las reglas de cálculo, el catálogo de preparaciones y una muestra de los planes, y cinco usuarios piloto con características similares a las de la muestra, que prueban la plataforma en la implantación.
+  \item \textbf{Grupo de validación:} cinco usuarios piloto con características similares a las de la muestra, que prueban la plataforma en la implantación; su validación queda registrada en el acta. Además, un nutricionista colaborador revisa las reglas de cálculo, el catálogo de preparaciones y una muestra de los planes.
 \end{itemize}
 
 \subsection{Actividades y ciclo semanal}
 
-Scrum Solo organiza el trabajo en cuatro actividades. En \textbf{requisitos}, que corresponde al sprint~0, se fija el alcance, se escribe el \textit{Product Backlog} y se define la arquitectura. El \textbf{sprint} se repite cinco veces, una por semana, y cada repetición entrega un incremento utilizable. En la \textbf{implantación}, la plataforma se despliega y el grupo de validación la usa durante una semana antes de la intervención. La \textbf{gestión} acompaña a las otras tres de principio a fin: controla el alcance, el cronograma y los riesgos.
+Scrum Solo organiza el trabajo en cuatro actividades. En \textbf{requisitos}, que corresponde al sprint~0, se fija el alcance, se escribe el \textit{Product Backlog} y se define la arquitectura. El \textbf{sprint} se repite cinco veces, una por semana, y cada repetición entrega un incremento utilizable. En la \textbf{implantación}, que Pagotto et al. (2016) llaman entrega, la plataforma se despliega y el grupo de validación la usa durante una semana antes de la intervención. La \textbf{gestión} acompaña a las otras tres de principio a fin: controla el alcance, el cronograma y los riesgos.
 
 Cada sprint sigue el mismo ciclo semanal (Tabla~\ref{tab:ciclo_sprint}). Las historias que no se terminan dentro de la semana vuelven al \textit{Product Backlog} y se repriorizan; no se alarga el sprint.
 
@@ -1669,21 +1668,22 @@ Cierre de la semana & Retrospectiva escrita: qué funcionó, qué no y qué se c
 \end{longtable}
 \endgroup
 \vspace{-6pt}
-\notatab{Ciclo definido para este proyecto a partir de las actividades de Scrum Solo (Pagotto et al., 2016). %
-% \pendiente{verificar la terminología con el artículo original de Pagotto et al. (2016).}
-}{Elaboración propia.}
+\notatab{Ciclo definido para este proyecto a partir de la actividad de sprint de Scrum Solo, que no tiene reuniones diarias (Pagotto et al., 2016); la retrospectiva escrita se agrega en este proyecto.}{Elaboración propia.}
 
 \subsection{Artefactos y herramientas}
 
 \begin{itemize}[leftmargin=1.2cm,itemsep=4pt]
-  \item \textbf{Documento de alcance:} objetivo del producto, módulos, usuarios y límites de la plataforma; se elabora en el sprint~0.
+  \item \textbf{Alcance:} objetivo del producto, módulos, usuarios y límites de la plataforma; se elabora en el sprint~0.
   \item \textbf{\textit{Product Backlog}:} 18 requisitos funcionales, siete no funcionales y 20 historias de usuario priorizadas y estimadas con puntos de historia (Anexo~3, Tablas~\ref{tab:rf}, \ref{tab:rnf} y~\ref{tab:backlog}).
+  \item \textbf{Prototipo del software:} las pantallas de la plataforma, cada una asociada a las historias de usuario que atiende (Anexo~5).
   \item \textbf{\textit{Sprint Backlog}:} una \textit{issue} de GitHub por historia de usuario, con sus criterios de aceptación, agrupadas en un hito (\textit{milestone}) por sprint.
-  \item \textbf{Incremento:} versión funcional desplegada en un entorno de pruebas al cierre de cada sprint.
-  \item \textbf{Software:} versión validada por el grupo de validación que se usa en la intervención.
+  \item \textbf{Planta de desarrollo:} diagramas de casos de uso, de secuencia, de componentes, de despliegue y entidad-relación (Anexo~3). El diagrama de componentes reemplaza al de clases, porque el servidor se organiza en módulos y servicios más que en jerarquías de clases; el proceso permite adaptar la planta al proyecto.
+  \item \textbf{Producto:} el incremento funcional desplegado en un entorno de pruebas al cierre de cada sprint y, al final, la versión validada que se usa en la intervención.
+  \item \textbf{Acta:} registro de la validación del orientador al cierre de cada sprint y del grupo de validación en la implantación (Anexo~3, Tabla~\ref{tab:sprints}).
+  \item \textbf{Artefactos de gestión:} el plan de sprints hace de cronograma (Tabla~\ref{tab:plan_sprints}) y el tablero del proyecto, de planilla de control. No se elaboran la EAP ni la planilla de costos: el alcance está desglosado en el \textit{Product Backlog} y el desarrollo no tiene costos de personal; el costo del servicio en la nube se registra en el documento de despliegue.
 \end{itemize}
 
-El código vive en un repositorio Git privado que reúne el extractor de precios, la plataforma y este documento. Cada historia de usuario se registra como una tarea en el tablero, y cada cambio del código se vincula con la historia que atiende, de modo que cualquier funcionalidad puede rastrearse hasta el requisito que le dio origen. Las pruebas automatizadas se ejecutan en cada cambio mediante integración continua.
+El repositorio del proceso es un repositorio Git privado en GitHub que reúne el extractor de precios, la plataforma, los artefactos y este documento. Cada historia de usuario se registra como una tarea en el tablero, y cada cambio del código se vincula con la historia que atiende, de modo que cualquier funcionalidad puede rastrearse hasta el requisito que le dio origen. Las pruebas automatizadas se ejecutan en cada cambio mediante integración continua.
 
 \subsection{Definición de terminado}
 
@@ -1741,39 +1741,39 @@ El sprint~0 corresponde a la actividad de requisitos de Scrum Solo y deja listo 
 
 Después del sprint~5, la plataforma se despliega en la nube y el grupo de validación la usa durante una semana con datos sintéticos y con sus propios perfiles. El nutricionista colaborador revisa una muestra de planes generados y los usuarios piloto informan los problemas de uso. Antes de pasar a la intervención, se corrigen las observaciones y se verifica que se cumplan los casos de prueba y los requisitos no funcionales.
 
-% >>> OMITIDO EN EL AVANCE: ejecución de los sprints (resultado de la implementación del código).
-% \section{Ejecución de los sprints}
-% 
-% El código de los seis sprints está terminado y en la rama principal del repositorio (Tabla~\ref{tab:ejecucion_sprints}). Se desarrolló antes de las fechas planificadas, por lo que los sprints quedan cerrados recién cuando se cumple el resto de la definición de terminado: la revisión del orientador y, en las historias que dependen de datos, la verificación con las Tablas peruanas de composición y el catálogo de preparaciones validado. Mientras tanto, los cálculos se verificaron con datos sintéticos, que se identifican como tales en los casos de prueba del Anexo~3.
-% 
-% \begingroup
-% \estilotabla
-% \begin{longtable}{|>{\centering\arraybackslash}p{1.0cm}|>{\raggedright\arraybackslash}p{1.7cm}|>{\raggedright\arraybackslash}p{4.6cm}|>{\raggedright\arraybackslash}p{3.4cm}|>{\raggedright\arraybackslash}p{2.8cm}|}
-% \caption{Resultado de los sprints.}
-% \label{tab:ejecucion_sprints}\\
-% \hline
-% \rowcolor{encabezado}
-% \textbf{Sprint} & \textbf{Historias} & \textbf{Incremento} & \textbf{Verificación} & \textbf{Estado}\\
-% \hline
-% \endfirsthead
-% \caption[]{Resultado de los sprints (continuación).}\\
-% \hline
-% \rowcolor{encabezado}
-% \textbf{Sprint} & \textbf{Historias} & \textbf{Incremento} & \textbf{Verificación} & \textbf{Estado}\\
-% \hline
-% \endhead
-% 0 & -- & Documento de alcance, criterios de aceptación de las 20 historias, decisiones de arquitectura, repositorio con integración continua y extractor expuesto como módulo. & Pruebas del extractor y del caso de control CP02. & Falta la revisión del orientador.\\ \hline
-% 1 & HU01 a HU05 & Registro con consentimiento, cribado, perfil, meta energética y extracción diaria de precios. & CP01 a CP03; extracción real de 13\,930 precios. & Falta la revisión del orientador.\\ \hline
-% 2 & HU06 a HU08, HU20 & Vínculo entre el SISAP y las Tablas, panel de precios, catálogo con costo y aplicación instalable. & Pruebas con datos sintéticos. & Faltan las Tablas y el catálogo validados.\\ \hline
-% 3 & HU09 y HU10 & Motor de optimización, lista de compras y mercado sugerido. & CP04 a CP06 con datos sintéticos. & Falta el catálogo validado.\\ \hline
-% 4 & HU11 a HU15 & Cambio de platos, planificación ``si--entonces'', registro de un toque, recordatorios, rachas y logros. & CP10 a CP13. & Falta probar las notificaciones en teléfonos.\\ \hline
-% 5 & HU16 a HU19 & Recalibración semanal, sustitución por precio, alertas, exportación anonimizada, cifrado de los datos de salud y preparación del despliegue. & CP07 a CP09, CP14, CP15 y una prueba integral de tres semanas de uso. & Falta elegir el servicio de despliegue.\\ \hline
-% \end{longtable}
-% \endgroup
-% \vspace{-6pt}
-% \notatab{Las 20 historias (99 puntos) tienen su código terminado. El registro con las fechas y las observaciones del orientador está en el Anexo~3 (Tabla~\ref{tab:sprints}).}{Elaboración propia.}
-% 
-% <<< FIN DE LO OMITIDO
+\section{Ejecución de los sprints}
+
+El código de los seis sprints está terminado y en la rama principal del repositorio (Tabla~\ref{tab:ejecucion_sprints}). Se desarrolló antes de las fechas planificadas, por lo que los sprints quedan cerrados recién cuando se cumple el resto de la definición de terminado: la revisión del orientador y, en las historias que dependen de datos, la verificación con las Tablas peruanas de composición y el catálogo de preparaciones validado. Mientras tanto, los cálculos se verificaron con datos sintéticos, que se identifican como tales en los casos de prueba del Anexo~3.
+
+\begingroup
+\estilotabla
+\begin{longtable}{|>{\centering\arraybackslash}p{1.0cm}|>{\raggedright\arraybackslash}p{1.7cm}|>{\raggedright\arraybackslash}p{4.6cm}|>{\raggedright\arraybackslash}p{3.4cm}|>{\raggedright\arraybackslash}p{2.8cm}|}
+\caption{Resultado de los sprints.}
+\label{tab:ejecucion_sprints}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Sprint} & \textbf{Historias} & \textbf{Incremento} & \textbf{Verificación} & \textbf{Estado}\\
+\hline
+\endfirsthead
+\caption[]{Resultado de los sprints (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Sprint} & \textbf{Historias} & \textbf{Incremento} & \textbf{Verificación} & \textbf{Estado}\\
+\hline
+\endhead
+0 & -- & Documento de alcance, criterios de aceptación de las 20 historias, decisiones de arquitectura, repositorio con integración continua y extractor expuesto como módulo. & Pruebas del extractor y del caso de control CP02. & Falta la revisión del orientador.\\ \hline
+1 & HU01 a HU05 & Registro con consentimiento, cribado, perfil, meta energética y extracción diaria de precios. & CP01 a CP03; extracción real de 13\,930 precios. & Falta la revisión del orientador.\\ \hline
+2 & HU06 a HU08, HU20 & Vínculo entre el SISAP y las Tablas, panel de precios, catálogo con costo y aplicación instalable. & Pruebas con datos sintéticos. & Faltan las Tablas y el catálogo validados.\\ \hline
+3 & HU09 y HU10 & Motor de optimización, lista de compras y mercado sugerido. & CP04 a CP06 con datos sintéticos. & Falta el catálogo validado.\\ \hline
+4 & HU11 a HU15 & Cambio de platos, planificación ``si--entonces'', registro de un toque, recordatorios, rachas y logros. & CP10 a CP13. & Falta probar las notificaciones en teléfonos.\\ \hline
+5 & HU16 a HU19 & Recalibración semanal, sustitución por precio, alertas, exportación anonimizada, cifrado de los datos de salud y preparación del despliegue. & CP07 a CP09, CP14, CP15 y una prueba integral de tres semanas de uso. & Falta contratar el servicio elegido.\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{Las 20 historias (99 puntos) tienen su código terminado. El registro con las fechas y las observaciones del orientador está en el Anexo~3 (Tabla~\ref{tab:sprints}).}{Elaboración propia.}
+
+Al cerrar el sprint~5, como preparación de la implantación, se refinó el diseño visual de la interfaz (sección~\ref{sec:diseno_interfaz}) y se cargó un catálogo sintético de 48 preparaciones peruanas, vinculado a los precios reales del SISAP, para probar el flujo completo mientras se completan las Tablas peruanas de composición y el catálogo revisado por el nutricionista. Ninguno de los dos cambios altera las historias de usuario.
+
 \section{Gestión del proyecto y riesgos}
 
 La gestión se hace cada semana, en la retrospectiva del sprint: se comparan los puntos terminados con los planificados, se ajusta el \textit{Product Backlog} y se revisan los riesgos de la Tabla~\ref{tab:riesgos}.
@@ -1900,7 +1900,7 @@ El servidor se organiza en capas (Figura~\ref{fig:componentes}): la API recibe l
 \notatab{Las flechas indican dependencia (``usa''). El código de cada componente está en app/frontend, app/backend y SISAP del repositorio del proyecto.}{Elaboración propia.}
 \end{figure}
 
-La plataforma se despliega como un solo servicio web de Python, sin contenedores, más una base de datos PostgreSQL administrada (Figura~\ref{fig:despliegue}). El mismo proceso entrega la aplicación compilada y la API en un único dominio con HTTPS, y ejecuta las tareas programadas: la extracción diaria de precios, la revisión de los recordatorios cada minuto y la generación de los planes semanales de madrugada. Por esas tareas, el servicio corre con un solo proceso y siempre encendido.
+La plataforma se despliega como un solo servicio web de Python, sin contenedores, más una base de datos PostgreSQL administrada (Figura~\ref{fig:despliegue}). Se eligió el proveedor Render, en su región de Virginia (Estados Unidos), porque ejecuta Python sin contenedores, mantiene el proceso siempre encendido, ofrece PostgreSQL administrado en la misma región y certificados HTTPS automáticos; como el servidor queda fuera del Perú, el consentimiento informado menciona el flujo transfronterizo de los datos. El mismo proceso entrega la aplicación compilada y la API en un único dominio con HTTPS, y ejecuta las tareas programadas: la extracción diaria de precios, la revisión de los recordatorios cada minuto y la generación de los planes semanales de madrugada. Por esas tareas, el servicio corre con un solo proceso y siempre encendido.
 
 \begin{figure}[!htbp]
 \centering
@@ -1919,7 +1919,7 @@ La plataforma se despliega como un solo servicio web de Python, sin contenedores
   \artefacto{27mm}{\textit{«artefacto»} Service worker}};
 \node[nodo, text width=30mm, below=12mm of tel] (pc) {\textit{«dispositivo»}\\\textbf{Computadora del equipo}\\[2pt]
   \artefacto{27mm}{\textit{«artefacto»} Navegador: Administración y Datos del estudio}};
-\node[nodo, text width=42mm, right=15mm of tel.north east, anchor=north west] (srv) {\textit{«nodo»}\\\textbf{Servicio web en la nube}\\\textit{«entorno»} Python 3.12, sin contenedores\\[2pt]
+\node[nodo, text width=42mm, right=15mm of tel.north east, anchor=north west] (srv) {\textit{«nodo»}\\\textbf{Servicio web en Render}\\(región Virginia, EE.~UU.)\\\textit{«entorno»} Python 3.12, sin contenedores\\[2pt]
   \artefacto{39mm}{\textit{«artefacto»} uvicorn y FastAPI (app.main)}\\[1pt]
   \artefacto{39mm}{\textit{«artefacto»} Aplicación compilada (frontend/dist)}\\[1pt]
   \artefacto{39mm}{\textit{«artefacto»} APScheduler: precios 06:00, recordatorios cada minuto, planes 05:00}\\[1pt]
@@ -1939,16 +1939,44 @@ La plataforma se despliega como un solo servicio web de Python, sin contenedores
 \draw[con] (srv.north) -- node[et, right]{Web Push (VAPID)} (push.south);
 \draw[con, dashed] (push.west) -| node[et, pos=0.25, above]{notificación} (tel.north);
 \end{tikzpicture}
-\notatab{%
-% \pendiente{indicar el proveedor, la región y el plan del servicio en la nube cuando se elijan (docs/proyecto/DESPLIEGUE.md).}
-}{Elaboración propia.}
+\notatab{El servicio web y la base de datos se contratan en Render, región Virginia (Estados Unidos); los pasos y las variables de entorno están en el documento de despliegue del repositorio.}{Elaboración propia.}
 \end{figure}
+
+\section{Diseño de la interfaz}
+\label{sec:diseno_interfaz}
+
+La interfaz se diseñó para un adulto que la usará desde el teléfono varias veces al día durante doce semanas y que no necesariamente tiene experiencia con aplicaciones de salud. Responde a tres criterios: que la acción más frecuente, registrar una comida, requiera un solo toque (RNF01); que cada pantalla responda una pregunta concreta, como qué como hoy, qué compro o cómo voy; y que el tono visual sea cálido y cercano a la cocina y al mercado, en lugar del aspecto clínico de una herramienta médica. La Tabla~\ref{tab:diseno_interfaz} resume las decisiones, y las pantallas resultantes, que cumplen el papel del prototipo del software de Scrum Solo, están en el Anexo~5.
+
+\begingroup
+\estilotabla
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.4cm}|>{\raggedright\arraybackslash}p{6.9cm}|>{\raggedright\arraybackslash}p{4.4cm}|}
+\caption{Decisiones de diseño de la interfaz.}
+\label{tab:diseno_interfaz}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Elemento} & \textbf{Decisión} & \textbf{Propósito}\\
+\hline
+\endfirsthead
+\caption[]{Decisiones de diseño de la interfaz (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Elemento} & \textbf{Decisión} & \textbf{Propósito}\\
+\hline
+\endhead
+Paleta & Fondo crema, verde salvia como color principal y terracota y mostaza como acentos; cada tipo de comida tiene su color e ícono. & Asociar la plataforma con alimentos frescos y distinguir las comidas de un vistazo.\\ \hline
+Tipografía & Fraunces en los títulos y Plus Jakarta Sans en los textos, incluidas en la aplicación. & Jerarquía clara y lectura cómoda en pantallas pequeñas, también sin conexión.\\ \hline
+Componentes & Tarjetas, filas con el ícono de cada comida, etiquetas de energía y costo, anillo de avance del día, barras de cumplimiento semanal y medallas de logros. & Mostrar en cada pantalla la información de la historia que atiende (por ejemplo, HU09, HU13 y HU15).\\ \hline
+Interacción & Registro de una comida con un toque y una animación breve de confirmación; al pasar el puntero, las tarjetas y las filas se elevan levemente y un halo suave sigue al puntero sobre el fondo. & Dar retroalimentación inmediata sin distraer (RNF01).\\ \hline
+Accesibilidad & Texto con un contraste de al menos 4,5:1 frente a su fondo, foco visible al usar el teclado, etiquetas en los controles, controles principales de al menos 44 píxeles de alto y desactivación de las animaciones si el usuario prefiere reducir el movimiento. & Cumplir el nivel AA de las pautas de accesibilidad WCAG~2.2 (World Wide Web Consortium [W3C], 2023).\\ \hline
+Adaptación & Diseño pensado primero para el teléfono, que se amplía en tabletas y computadoras; navegación fija con íconos. & Uso principal desde el celular (INEI, 2026a).\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{Los íconos provienen de la biblioteca Lucide. El contraste se calculó con la fórmula de luminancia relativa de las WCAG~2.2 para cada combinación de texto y fondo.}{Elaboración propia.}
 
 \section{Verificación antes de la intervención}
 
-Antes de la intervención, la plataforma se verifica de tres formas. Las pruebas automatizadas comprueban los cálculos en cada cambio del código. El plan de casos de prueba del Anexo~3 (sección~5) verifica los criterios de aceptación de cada historia; su porcentaje de aprobación es el indicador X3.1. Por último, se generan planes para al menos 100 perfiles sintéticos y se comprueba que cumplan la meta energética, los rangos de macronutrientes y el presupuesto, lo que da una primera estimación de los indicadores X1.1 a X1.3.
-% [OMITIDO EN EL AVANCE: resultado de la implementación] La integración continua ejecuta en cada cambio 127 pruebas automatizadas: 110 del servidor, 6 del extractor de precios y 11 del análisis de datos del estudio, además de la compilación de la aplicación.
- El diseño de cada componente y el detalle de las pruebas están en el Anexo~3, y las pantallas de la plataforma, en el Anexo~5.
+Antes de la intervención, la plataforma se verifica de tres formas. Las pruebas automatizadas comprueban los cálculos en cada cambio del código. El plan de casos de prueba del Anexo~3 (sección~5) verifica los criterios de aceptación de cada historia; su porcentaje de aprobación es el indicador X3.1. Por último, se generan planes para al menos 100 perfiles sintéticos y se comprueba que cumplan la meta energética, los rangos de macronutrientes y el presupuesto, lo que da una primera estimación de los indicadores X1.1 a X1.3. La integración continua ejecuta en cada cambio 130 pruebas automatizadas: 111 del servidor, 6 del extractor de precios y 13 del análisis de datos del estudio, además de la compilación y la revisión de estilo de la aplicación. El diseño de cada componente y el detalle de las pruebas están en el Anexo~3, y las pantallas de la plataforma, en el Anexo~5.
 
 % ---------------------------------------------------------------------
 % >>> OMITIDO EN EL AVANCE: Capítulos V y VI (resultados, discusión, conclusiones y recomendaciones); se completan tras la intervención.
@@ -2324,6 +2352,8 @@ World Health Organization. (2011a). \textit{Waist circumference and waist-hip ra
 World Health Organization. (2011b). \textit{mHealth: New horizons for health through mobile technologies} (Global Observatory for eHealth Series, Vol. 3). WHO.
 
 World Health Organization. (2025). \textit{Obesidad y sobrepeso} [Nota descriptiva]. \url{https://www.who.int/es/news-room/fact-sheets/detail/obesity-and-overweight}
+
+World Wide Web Consortium. (2023). \textit{Web Content Accessibility Guidelines (WCAG) 2.2} [Recomendación del W3C]. \url{https://www.w3.org/TR/WCAG22/}
 
 Yoshioka Vargas, A. M., Zea León, M. del P., Girón Cruz, L. E., González Gómez, D. E., Barona Montoya, S. A., Rankin-Cortázar, S., y González Rodríguez, C. E. (2026). Cost and affordability of three levels of diet quality for urban households in Colombia. \textit{Public Health Nutrition, 29}, e70, 1–13. \url{https://doi.org/10.1017/S1368980025000564}
 
@@ -2708,6 +2738,7 @@ La plataforma sigue el patrón cliente-servidor (Figura~\ref{fig:arquitectura}).
 \hline
 \endhead
 Cliente & React, Vite y TypeScript, como aplicación web progresiva & Una sola base de código para Android e iOS, instalable y sin pasar por tiendas de aplicaciones.\\ \hline
+Diseño de la interfaz & Íconos de Lucide (lucide-react) y fuentes Fraunces y Plus Jakarta Sans servidas desde la aplicación (Fontsource) & Íconos coherentes y livianos; las fuentes se guardan con la aplicación y funcionan sin conexión.\\ \hline
 Servidor (API) & Python 3.12 con FastAPI & Mismo lenguaje que el extractor y el optimizador; documentación automática de la API.\\ \hline
 Extracción de precios & Extractor propio del SISAP (httpx, requests, BeautifulSoup y pandas), instalado como paquete & Ya desarrollado; el backend lo usa mediante una interfaz que entrega los precios normalizados.\\ \hline
 Optimización & PuLP con el solver CBC & Modelado de problemas de programación lineal entera con solvers libres.\\ \hline
@@ -2715,9 +2746,7 @@ Base de datos & SQLAlchemy y Alembic; SQLite en desarrollo y PostgreSQL en el de
 Tareas programadas & APScheduler, dentro del servidor & Ejecución periódica de la extracción diaria, de los recordatorios y de la recalibración semanal.\\ \hline
 Notificaciones & Web Push con claves VAPID (pywebpush) y el \textit{service worker} de la aplicación & Recordatorios y mensajes de reenganche sin servicios de mensajería pagados. En iPhone requieren la aplicación instalada (iOS 16.4 o posterior); por eso los mensajes también se muestran dentro de la aplicación.\\ \hline
 Seguridad & argon2 (contraseñas), JWT (sesiones) y Fernet de la biblioteca cryptography (cifrado de los datos de salud) & Bibliotecas estándar y auditadas para cumplir RNF04.\\ \hline
-Despliegue & Un solo servicio web de Python que entrega la aplicación compilada y la API, con PostgreSQL administrado y HTTPS, sin contenedores & Un solo proceso ejecuta también las tareas programadas; el servidor no arranca en producción sin las claves de sesión y de cifrado. %
-% \pendiente{elegir el proveedor y su región.}
-\\ \hline
+Despliegue & Render (región Virginia, Estados Unidos): un solo servicio web de Python que entrega la aplicación compilada y la API, con PostgreSQL administrado y HTTPS, sin contenedores & Un solo proceso ejecuta también las tareas programadas; el servidor no arranca en producción sin las claves de sesión y de cifrado.\\ \hline
 Gestión del proyecto & GitHub: repositorio, issues por historia, milestones por sprint e integración continua con GitHub Actions & Tablero del \textit{Product Backlog} y del \textit{Sprint Backlog}, y trazabilidad entre historias y código.\\ \hline
 \end{longtable}
 \endgroup
@@ -2790,7 +2819,7 @@ Las entidades principales son: \textit{Usuario}, \textit{Consentimiento} y \text
 
 \subsubsection*{3.1 Justificación}
 
-Se eligió Scrum Solo (Pagotto et al., 2016) porque la plataforma la desarrolla una sola persona, el tesista, bajo la supervisión del asesor. Scrum Solo conserva lo que Scrum aporta a un proyecto con requisitos que se precisan sobre la marcha (el \textit{Product Backlog} priorizado, los sprints cortos y los incrementos utilizables) y reemplaza los roles y eventos pensados para equipos por la validación semanal con un orientador, que en una tesis coincide con la revisión periódica del asesor. Los sprints de una semana permiten detectar desviaciones a tiempo y alinear el avance con los hitos del calendario de la tesis.
+Se eligió Scrum Solo (Pagotto et al., 2016) porque la plataforma la desarrolla una sola persona, quien elabora la tesis, bajo la supervisión del asesor. Scrum Solo conserva lo que Scrum aporta a un proyecto con requisitos que se precisan sobre la marcha (el \textit{Product Backlog} priorizado, los sprints cortos y los incrementos utilizables) y reemplaza los roles y eventos pensados para equipos por la validación semanal con un orientador, que en una tesis coincide con la revisión periódica del asesor. Los sprints de una semana permiten detectar desviaciones a tiempo y alinear el avance con los hitos del calendario de la tesis.
 
 \subsubsection*{3.2 Aplicación de Scrum Solo en el proyecto}
 
@@ -2811,29 +2840,31 @@ Se eligió Scrum Solo (Pagotto et al., 2016) porque la plataforma la desarrolla 
 \hline
 \endhead
 \multicolumn{2}{|l|}{\cellcolor{general}\textbf{Participantes}}\\ \hline
-\textit{Product Owner} & El tesista, que define y prioriza las historias de usuario a partir de las necesidades del usuario final y de las observaciones del nutricionista colaborador.\\ \hline
-Desarrollador & El tesista, que ejecuta todas las tareas técnicas.\\ \hline
+\textit{Product Owner} & Los adultos con exceso de peso de Lima Metropolitana, como grupo de usuarios. Los representa quien elabora la tesis, que define y prioriza las historias de usuario a partir de los antecedentes y de las observaciones del nutricionista colaborador.\\ \hline
+Desarrollador individual & Quien elabora la tesis, que ejecuta todas las tareas técnicas.\\ \hline
 Orientador & El asesor de la tesis, que valida el incremento de cada sprint y aprueba el paso al siguiente.\\ \hline
-Grupo de validación & El nutricionista colaborador y cinco usuarios piloto con características similares a las de la muestra, que prueban la plataforma en la actividad de implantación.\\ \hline
+Grupo de validación & Cinco usuarios piloto con características similares a las de la muestra, que prueban la plataforma en la implantación. El nutricionista colaborador revisa las reglas de cálculo, el catálogo y una muestra de los planes.\\ \hline
 \multicolumn{2}{|l|}{\cellcolor{general}\textbf{Actividades}}\\ \hline
 Requisitos & Sprint 0: documento de alcance, requisitos funcionales y no funcionales, \textit{Product Backlog} y arquitectura.\\ \hline
 Sprint & Cinco sprints de una semana, después del sprint~0: selección de historias, registro en el \textit{Sprint Backlog}, desarrollo, pruebas y validación con el orientador al cierre de la semana.\\ \hline
-Implantación & Despliegue en la nube y uso por el grupo de validación durante una semana; corrección de las observaciones antes de la intervención.\\ \hline
+Entrega (implantación) & Despliegue en la nube y uso por el grupo de validación durante una semana; corrección de las observaciones antes de la intervención.\\ \hline
 Gestión & Control semanal del alcance, del cronograma y de los riesgos (por ejemplo, cambios en el portal del SISAP).\\ \hline
 \multicolumn{2}{|l|}{\cellcolor{general}\textbf{Artefactos}}\\ \hline
-Documento de alcance & Objetivo del producto, módulos y límites de la plataforma.\\ \hline
+Alcance & Objetivo del producto, módulos y límites de la plataforma.\\ \hline
 \textit{Product Backlog} & Historias de usuario priorizadas (Tabla~\ref{tab:backlog}).\\ \hline
+Prototipo del software & Pantallas de la plataforma asociadas a sus historias de usuario (Anexo~5).\\ \hline
 \textit{Sprint Backlog} & Una \textit{issue} de GitHub por historia de usuario, agrupadas en un hito por sprint.\\ \hline
-Incremento & Versión funcional desplegada en un entorno de pruebas al cierre de cada sprint.\\ \hline
-Software & Versión validada que se usa en la intervención.\\ \hline
+Planta de desarrollo & Diagramas de casos de uso, de secuencia, de componentes, de despliegue y entidad-relación (secciones 1 y 2 de este anexo y Capítulo~IV).\\ \hline
+Producto & Incremento desplegado en un entorno de pruebas al cierre de cada sprint y versión validada que se usa en la intervención.\\ \hline
+Acta & Validación del orientador en cada sprint y del grupo de validación en la implantación (Tabla~\ref{tab:sprints}).\\ \hline
+Repositorio del proceso & Repositorio Git en GitHub con el código, los artefactos y el documento de la tesis.\\ \hline
+Gestión & Plan de sprints como cronograma y tablero del proyecto como planilla de control; sin EAP ni planilla de costos, porque el alcance está en el \textit{Product Backlog} y el desarrollo no tiene costos de personal.\\ \hline
 \multicolumn{2}{|l|}{\cellcolor{general}\textbf{Definición de terminado}}\\ \hline
 Criterios & El código está en el repositorio, las pruebas automatizadas pasan, se cumplen los criterios de aceptación de la historia, el incremento está desplegado en el entorno de pruebas y el orientador lo validó.\\ \hline
 \end{longtable}
 \endgroup
 \vspace{-6pt}
-\notatab{%
-% \pendiente{verificar la terminología con el artículo original de Pagotto et al. (2016).}
-}{Elaboración propia, basada en Pagotto et al. (2016).}
+\notatab{Nombres de las actividades, los actores y los artefactos según Pagotto et al. (2016).}{Elaboración propia, basada en Pagotto et al. (2016).}
 
 \subsubsection*{3.3 Registro de los sprints}
 
@@ -3198,9 +3229,7 @@ Las Figuras~\ref{fig:seq_recordatorio} y~\ref{fig:seq_alerta} muestran la secuen
 
 \subsubsection*{4.5 Seguridad y privacidad}
 
-Los datos de salud se tratan como datos sensibles (Congreso de la República del Perú, 2011): se solicita el consentimiento dentro de la plataforma, se recogen solo los datos necesarios, las contraseñas se almacenan con la función de \textit{hash} argon2 y la comunicación se cifra con HTTPS. El peso, las respuestas del cribado, las alergias y los mensajes de alerta se guardan cifrados en la base de datos con una clave que se mantiene fuera de ella; el resto de la información queda protegida por el cifrado del disco del servicio de base de datos y por el control de acceso por rol. Cada participante tiene un código (por ejemplo, P0001) que ve en la plataforma y que se anota en la ficha antropométrica. Solo el rol investigador puede exportar los datos de uso, en un archivo CSV con una fila por participante y semana que contiene el código y los datos para calcular los indicadores X1.1 a X2.2, sin correo, peso, edad, distrito ni otros datos personales. %
-% \pendiente{si el servidor queda fuera del Perú, mencionar el flujo transfronterizo de datos en el consentimiento informado.}
-
+Los datos de salud se tratan como datos sensibles (Congreso de la República del Perú, 2011): se solicita el consentimiento dentro de la plataforma, se recogen solo los datos necesarios, las contraseñas se almacenan con la función de \textit{hash} argon2 y la comunicación se cifra con HTTPS. El peso, las respuestas del cribado, las alergias y los mensajes de alerta se guardan cifrados en la base de datos con una clave que se mantiene fuera de ella; el resto de la información queda protegida por el cifrado del disco del servicio de base de datos y por el control de acceso por rol. Cada participante tiene un código (por ejemplo, P0001) que ve en la plataforma y que se anota en la ficha antropométrica. Solo el rol investigador puede exportar los datos de uso, en un archivo CSV con una fila por participante y semana que contiene el código y los datos para calcular los indicadores X1.1 a X2.2, sin correo, peso, edad, distrito ni otros datos personales. Como el servidor se ubica en los Estados Unidos, el consentimiento informa del flujo transfronterizo de los datos personales.
 
 % ---------------------------------------------------------------------
 \subsection*{5. Pruebas y validación}
@@ -3211,82 +3240,94 @@ Los datos de salud se tratan como datos sensibles (Congreso de la República del
 
 Las pruebas se realizan en cuatro niveles: pruebas unitarias automatizadas de los cálculos (requerimientos, costos, índice de adherencia), pruebas de integración entre el extractor, la base de datos y el motor de planes, pruebas de sistema sobre los flujos completos del usuario y pruebas de aceptación con los criterios de cada historia de usuario, que el orientador revisa al cierre de cada sprint. En la actividad de implantación, el grupo de validación usa la plataforma durante una semana. La usabilidad se evalúa con el cuestionario SUS al final de la intervención.
 
-% >>> OMITIDO EN EL AVANCE: resultados de las pruebas del software (casos de prueba ejecutados, verificación de planes y evaluación de los RNF).
-% \subsubsection*{5.2 Casos de prueba}
-% 
-% \begingroup
-% \estilotabla
-% \begin{longtable}{|>{\raggedright\arraybackslash}p{1.1cm}|>{\raggedright\arraybackslash}p{1.2cm}|>{\raggedright\arraybackslash}p{4.2cm}|>{\raggedright\arraybackslash}p{4.6cm}|>{\centering\arraybackslash}p{2.0cm}|}
-% \caption{Casos de prueba principales.}
-% \label{tab:casos_prueba}\\
-% \hline
-% \rowcolor{encabezado}
-% \textbf{ID} & \textbf{HU} & \textbf{Escenario} & \textbf{Resultado esperado} & \textbf{Estado}\\
-% \hline
-% \endfirsthead
-% \caption[]{Casos de prueba principales (continuación).}\\
-% \hline
-% \rowcolor{encabezado}
-% \textbf{ID} & \textbf{HU} & \textbf{Escenario} & \textbf{Resultado esperado} & \textbf{Estado}\\
-% \hline
-% \endhead
-% CP01 & HU02 & Usuario con dos respuestas positivas en el SCOFF. & No se genera el plan y se muestra la recomendación de consulta profesional. & Aprobado\\ \hline
-% CP02 & HU04 & Mujer de 35 años, 80 kg, 160 cm, sedentaria. & TMR = 1\,464 kcal; GET = 2\,050 kcal (NAF = 1,40); meta = 1\,550 kcal. & Aprobado\\ \hline
-% CP03 & HU05 & El portal del SISAP no responde. & Se conservan los últimos precios válidos y se notifica al administrador. & Aprobado\\ \hline
-% CP04 & HU09 & Perfiles con presupuestos de S/~12 a S/~25 diarios y metas de 1\,200 a 2\,600 kcal. & El plan cumple la energía $\pm$10\,\%, los macronutrientes y el presupuesto. & Aprobado (datos sintéticos)\\ \hline
-% CP05 & HU09 & Presupuesto inferior al mínimo factible. & Se informa el presupuesto mínimo y no se genera un plan inadecuado. & Aprobado (datos sintéticos)\\ \hline
-% CP06 & HU10 & Usuario cuya lista incluye verduras, frutas y abarrotes; se comparan la zona y los tres mercados mayoristas. & Se sugiere el lugar con menor $S_k$ solo si el ahorro supera $U$; la lista se agrupa por lugar de compra. & Aprobado (datos sintéticos)\\ \hline
-% CP07 & HU16 & Adherencia menor de 0,50 durante dos semanas. & El plan de la semana siguiente se simplifica. & Aprobado (datos sintéticos)\\ \hline
-% CP08 & HU17 & Un ingrediente sube 20\,\% sobre el precio del plan. & Se propone un sustituto del mismo grupo con menor costo. & Aprobado (datos sintéticos)\\ \hline
-% CP09 & HU18 & Pérdida de 1,3 kg por semana durante dos semanas. & Se emite la alerta y se ajusta la meta energética. & Aprobado\\ \hline
-% CP10 & HU11 & El usuario rechaza un plato de su plan. & Se proponen hasta tres alternativas que mantienen la energía del día y el presupuesto; el plato rechazado no vuelve a proponerse. & Aprobado (datos sintéticos)\\ \hline
-% CP11 & HU13 & Peso 6,2~kg menor que el de la semana anterior. & Se pide confirmación antes de guardarlo. & Aprobado\\ \hline
-% CP12 & HU15 & Registros todos los días de la semana salvo uno. & La racha continúa; el día sin registro no suma. & Aprobado\\ \hline
-% CP13 & HU14 & Tres días seguidos sin registros. & Se envía un mensaje de reenganche con una acción concreta, como máximo uno cada tres días. & Aprobado (envío simulado)\\ \hline
-% CP14 & HU19 & El investigador exporta los datos; un usuario y un administrador lo intentan. & Se descarga un CSV con códigos y sin datos personales; a los demás roles se les niega el acceso. & Aprobado\\ \hline
-% CP15 & RNF04 & Se registran el perfil, el peso y el cribado. & En la base de datos esos valores quedan cifrados y la plataforma los muestra al usuario. & Aprobado\\ \hline
-% \end{longtable}
-% \endgroup
-% \vspace{-6pt}
-% \notatab{CP02: TMR = 10(80) + 6,25(160) $-$ 5(35) $-$ 161 = 1\,464 kcal; GET = 1\,464 $\times$ 1,40 $\approx$ 2\,050 kcal; meta = 2\,050 $-$ 500 = 1\,550 kcal. \pendiente{repetir con el catálogo validado los casos aprobados con datos sintéticos (CP04 a CP08 y CP10).}}{Elaboración propia.}
-% 
-% \subsubsection*{5.3 Verificación de los planes generados}
-% 
-% Antes de la intervención se generan planes para un conjunto de al menos 100 perfiles de prueba que combinan edad, sexo, peso, talla, nivel de actividad habitual, presupuesto y distrito. Con ellos se calculan los indicadores X1.1 a X1.3 y se identifican los presupuestos con los que el modelo no encuentra solución. Además, el nutricionista colaborador revisa una muestra de 20 planes y valora su adecuación y su aceptabilidad cultural. La verificación se automatizó: un programa genera los perfiles con una semilla fija, arma un plan para cada uno con el catálogo vigente, comprueba cada día la energía, los macronutrientes y el presupuesto, y registra el tiempo de generación (RNF02). \pendiente{ejecutar la verificación con el catálogo real y reportar los resultados.}
-% 
-% \subsubsection*{5.4 Evaluación de los requisitos no funcionales}
-% 
-% La Tabla~\ref{tab:eval_rnf} resume lo medido en el entorno de desarrollo (una computadora personal con la base SQLite y datos sintéticos). Las mediciones que dependen del despliegue, de los teléfonos de los participantes o del cuestionario SUS se completan en la implantación y al final de la intervención.
-% 
-% \begingroup
-% \estilotabla
-% \begin{longtable}{|>{\raggedright\arraybackslash}p{1.3cm}|>{\raggedright\arraybackslash}p{7.6cm}|>{\raggedright\arraybackslash}p{4.8cm}|}
-% \caption{Evaluación de los requisitos no funcionales.}
-% \label{tab:eval_rnf}\\
-% \hline
-% \rowcolor{encabezado}
-% \textbf{ID} & \textbf{Valor medido o evidencia} & \textbf{Cumple}\\
-% \hline
-% \endfirsthead
-% \caption[]{Evaluación de los requisitos no funcionales (continuación).}\\
-% \hline
-% \rowcolor{encabezado}
-% \textbf{ID} & \textbf{Valor medido o evidencia} & \textbf{Cumple}\\
-% \hline
-% \endhead
-% RNF01 & Una comida se marca como cumplida con un toque en la pantalla «Hoy» (Anexo~5). & Sí, en el registro. SUS: \pendiente{medir en el post-test.}\\ \hline
-% RNF02 & Generación del plan: mediana de 2,7~s y máximo de 7,7~s en 100 perfiles sintéticos. Operaciones habituales (pantalla «Hoy», plan, progreso, meta y registro de una comida): menos de 0,03~s; lista de compras: 0,12~s (20 repeticiones de cada una). & Sí, en desarrollo. \pendiente{repetir en el servidor de despliegue con el catálogo validado.}\\ \hline
-% RNF03 & Ante una falla del portal se conservan los últimos precios válidos, la corrida queda registrada con su estado y el panel de administración muestra la alerta (CP03). & Sí.\\ \hline
-% RNF04 & Contraseñas con argon2; sesiones con JWT y control de acceso por rol; peso, cribado, alergias y alertas cifrados en la base (CP15); exportación solo para el investigador (CP14). & Sí, salvo HTTPS: \pendiente{verificar en el despliegue.}\\ \hline
-% RNF05 & Servidor organizado en capas y extractor como paquete independiente (Figura~\ref{fig:componentes}); 127 pruebas automatizadas en integración continua. & Sí.\\ \hline
-% RNF06 & La aplicación compilada genera el manifiesto y el \textit{service worker} y se instala desde el navegador. & \pendiente{probar en un Android y en un iPhone recientes.}\\ \hline
-% RNF07 & Exportación en CSV (UTF-8) por participante y semana (CP14). & Sí.\\ \hline
-% \end{longtable}
-% \endgroup
-% \vspace{-6pt}
-% \notatab{Tiempos medidos con el servidor local y los scripts del repositorio (verificar\_planes.py y una serie de solicitudes a la API).}{Elaboración propia.}
-% 
-% <<< FIN DE LO OMITIDO
+\subsubsection*{5.2 Casos de prueba}
+
+\begingroup
+\estilotabla
+\begin{longtable}{|>{\raggedright\arraybackslash}p{1.1cm}|>{\raggedright\arraybackslash}p{1.2cm}|>{\raggedright\arraybackslash}p{4.2cm}|>{\raggedright\arraybackslash}p{4.6cm}|>{\centering\arraybackslash}p{2.0cm}|}
+\caption{Casos de prueba principales.}
+\label{tab:casos_prueba}\\
+\hline
+\rowcolor{encabezado}
+\textbf{ID} & \textbf{HU} & \textbf{Escenario} & \textbf{Resultado esperado} & \textbf{Estado}\\
+\hline
+\endfirsthead
+\caption[]{Casos de prueba principales (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{ID} & \textbf{HU} & \textbf{Escenario} & \textbf{Resultado esperado} & \textbf{Estado}\\
+\hline
+\endhead
+CP01 & HU02 & Usuario con dos respuestas positivas en el SCOFF. & No se genera el plan y se muestra la recomendación de consulta profesional. & Aprobado\\ \hline
+CP02 & HU04 & Mujer de 35 años, 80 kg, 160 cm, sedentaria. & TMR = 1\,464 kcal; GET = 2\,050 kcal (NAF = 1,40); meta = 1\,550 kcal. & Aprobado\\ \hline
+CP03 & HU05 & El portal del SISAP no responde. & Se conservan los últimos precios válidos y se notifica al administrador. & Aprobado\\ \hline
+CP04 & HU09 & Perfiles con presupuestos de S/~12 a S/~25 diarios y metas de 1\,200 a 2\,600 kcal. & El plan cumple la energía $\pm$10\,\%, los macronutrientes y el presupuesto. & Aprobado (datos sintéticos)\\ \hline
+CP05 & HU09 & Presupuesto inferior al mínimo factible. & Se informa el presupuesto mínimo y no se genera un plan inadecuado. & Aprobado (datos sintéticos)\\ \hline
+CP06 & HU10 & Usuario cuya lista incluye verduras, frutas y abarrotes; se comparan la zona y los tres mercados mayoristas. & Se sugiere el lugar con menor $S_k$ solo si el ahorro supera $U$; la lista se agrupa por lugar de compra. & Aprobado (datos sintéticos)\\ \hline
+CP07 & HU16 & Adherencia menor de 0,50 durante dos semanas. & El plan de la semana siguiente se simplifica. & Aprobado (datos sintéticos)\\ \hline
+CP08 & HU17 & Un ingrediente sube 20\,\% sobre el precio del plan. & Se propone un sustituto del mismo grupo con menor costo. & Aprobado (datos sintéticos)\\ \hline
+CP09 & HU18 & Pérdida de 1,3 kg por semana durante dos semanas. & Se emite la alerta y se ajusta la meta energética. & Aprobado\\ \hline
+CP10 & HU11 & El usuario rechaza un plato de su plan. & Se proponen hasta tres alternativas que mantienen la energía del día y el presupuesto; el plato rechazado no vuelve a proponerse. & Aprobado (datos sintéticos)\\ \hline
+CP11 & HU13 & Peso 6,2~kg menor que el de la semana anterior. & Se pide confirmación antes de guardarlo. & Aprobado\\ \hline
+CP12 & HU15 & Registros todos los días de la semana salvo uno. & La racha continúa; el día sin registro no suma. & Aprobado\\ \hline
+CP13 & HU14 & Tres días seguidos sin registros. & Se envía un mensaje de reenganche con una acción concreta, como máximo uno cada tres días. & Aprobado (envío simulado)\\ \hline
+CP14 & HU19 & El investigador exporta los datos; un usuario y un administrador lo intentan. & Se descarga un CSV con códigos y sin datos personales; a los demás roles se les niega el acceso. & Aprobado\\ \hline
+CP15 & RNF04 & Se registran el perfil, el peso y el cribado. & En la base de datos esos valores quedan cifrados y la plataforma los muestra al usuario. & Aprobado\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{CP02: TMR = 10(80) + 6,25(160) $-$ 5(35) $-$ 161 = 1\,464 kcal; GET = 1\,464 $\times$ 1,40 $\approx$ 2\,050 kcal; meta = 2\,050 $-$ 500 = 1\,550 kcal. %
+% \pendiente{repetir con el catálogo validado los casos aprobados con datos sintéticos (CP04 a CP08 y CP10).}
+}{Elaboración propia.}
+
+\subsubsection*{5.3 Verificación de los planes generados}
+
+Antes de la intervención se generan planes para un conjunto de al menos 100 perfiles de prueba que combinan edad, sexo, peso, talla, nivel de actividad habitual, presupuesto y distrito. Con ellos se calculan los indicadores X1.1 a X1.3 y se identifican los presupuestos con los que el modelo no encuentra solución. Además, el nutricionista colaborador revisa una muestra de 20 planes y valora su adecuación y su aceptabilidad cultural. La verificación se automatizó: un programa genera los perfiles con una semilla fija, arma un plan para cada uno con el catálogo vigente, comprueba cada día la energía, los macronutrientes y el presupuesto, y registra el tiempo de generación (RNF02).
+
+Con el catálogo sintético de 48 preparaciones y los precios del SISAP del 15 de octubre de 2026, 78 de los 100 perfiles recibieron un plan, con metas de 1\,200 a 3\,324 kcal. Todos esos planes cumplieron cada día la energía $\pm$10\,\% y los rangos de macronutrientes (X1.1 = 100\,\%) y respetaron el presupuesto (X1.2 = 100\,\%), con un costo diario medio de S/~10,01 (X1.3); en 14 fue necesario relajar la restricción de variedad. De los 22 perfiles sin plan, 21 declararon un presupuesto insuficiente y recibieron el presupuesto mínimo con el que se puede cumplir el plan (mediana de S/~10,50): ocurrió en 12 de los 19 perfiles con S/~8 diarios, en 8 de los 25 con S/~10 o S/~12 y en 1 de los 11 con S/~15. El perfil restante tenía una meta de 3\,808 kcal, que el catálogo no alcanza con porciones de hasta una y media. La generación tomó una mediana de 2,7~s y un máximo de 5,7~s. Estos valores comprueban el funcionamiento del modelo, pero no sustituyen la verificación con el catálogo validado. %
+% \pendiente{ejecutar la verificación con el catálogo real y reportar los resultados.}
+
+
+\subsubsection*{5.4 Evaluación de los requisitos no funcionales}
+
+La Tabla~\ref{tab:eval_rnf} resume lo medido en el entorno de desarrollo (una computadora personal con la base SQLite y datos sintéticos). Las mediciones que dependen del despliegue, de los teléfonos de los participantes o del cuestionario SUS se completan en la implantación y al final de la intervención.
+
+\begingroup
+\estilotabla
+\begin{longtable}{|>{\raggedright\arraybackslash}p{1.3cm}|>{\raggedright\arraybackslash}p{7.6cm}|>{\raggedright\arraybackslash}p{4.8cm}|}
+\caption{Evaluación de los requisitos no funcionales.}
+\label{tab:eval_rnf}\\
+\hline
+\rowcolor{encabezado}
+\textbf{ID} & \textbf{Valor medido o evidencia} & \textbf{Cumple}\\
+\hline
+\endfirsthead
+\caption[]{Evaluación de los requisitos no funcionales (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{ID} & \textbf{Valor medido o evidencia} & \textbf{Cumple}\\
+\hline
+\endhead
+RNF01 & Una comida se marca como cumplida con un toque en la pantalla «Hoy» (Anexo~5). & Sí, en el registro. SUS: %
+% \pendiente{medir en el post-test.}
+\\ \hline
+RNF02 & Generación del plan: mediana de 2,7~s y máximo de 5,7~s en 100 perfiles sintéticos con el catálogo sintético de 48 preparaciones. Operaciones habituales (pantalla «Hoy», plan, progreso, meta y registro de una comida): menos de 0,03~s; lista de compras: 0,12~s (20 repeticiones de cada una). & Sí, en desarrollo. %
+% \pendiente{repetir en el servidor de despliegue con el catálogo validado.}
+\\ \hline
+RNF03 & Ante una falla del portal se conservan los últimos precios válidos, la corrida queda registrada con su estado y el panel de administración muestra la alerta (CP03). & Sí.\\ \hline
+RNF04 & Contraseñas con argon2; sesiones con JWT y control de acceso por rol; peso, cribado, alergias y alertas cifrados en la base (CP15); exportación solo para el investigador (CP14). & Sí, salvo HTTPS: %
+% \pendiente{verificar en el despliegue.}
+\\ \hline
+RNF05 & Servidor organizado en capas y extractor como paquete independiente (Figura~\ref{fig:componentes}); 130 pruebas automatizadas en integración continua. & Sí.\\ \hline
+RNF06 & La aplicación compilada genera el manifiesto y el \textit{service worker} y se instala desde el navegador. & %
+% \pendiente{probar en un Android y en un iPhone recientes.}
+\\ \hline
+RNF07 & Exportación en CSV (UTF-8) por participante y semana (CP14). & Sí.\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{Tiempos medidos con el servidor local y los scripts del repositorio (verificar\_planes.py y una serie de solicitudes a la API).}{Elaboración propia.}
+
 % =====================================================================
 \clearpage
 \section*{Anexo 4: Instrumentos de medición}
@@ -3424,7 +3465,7 @@ Cada experto registra sus datos (nombre, profesión, grado académico, años de 
 
 \subsubsection*{4.7 Consentimiento informado}
 
-Contenido mínimo: título y objetivo del estudio; investigador responsable y contacto; procedimientos, incluidas las dos mediciones antropométricas presenciales, y duración; riesgos y molestias posibles; beneficios; carácter voluntario y gratuito; derecho a retirarse; confidencialidad y tratamiento de datos conforme a la Ley N.º~29733; aclaración de que la plataforma no reemplaza la atención médica ni nutricional; firma del participante y del investigador. %
+Contenido mínimo: título y objetivo del estudio; investigador responsable y contacto; procedimientos, incluidas las dos mediciones antropométricas presenciales, y duración; riesgos y molestias posibles; beneficios; carácter voluntario y gratuito; derecho a retirarse; confidencialidad y tratamiento de datos conforme a la Ley N.º~29733, incluido su almacenamiento cifrado en servidores ubicados en los Estados Unidos (flujo transfronterizo); aclaración de que la plataforma no reemplaza la atención médica ni nutricional; firma del participante y del investigador. %
 % \pendiente{redactar el documento completo.}
 
 
@@ -3438,9 +3479,17 @@ Contenido mínimo: título y objetivo del estudio; investigador responsable y co
 \phantomsection
 \addcontentsline{toc}{section}{Anexo 5: Pantallas del software}
 
-Las figuras siguientes muestran las pantallas de la plataforma en un teléfono. Se tomaron en el entorno de desarrollo, con una pantalla de 390 $\times$ 844 puntos, y con datos sintéticos de demostración: las preparaciones llamadas «DEMO», sus nutrientes y sus precios no corresponden al catálogo validado ni a participantes. Solo los precios del panel de administración (Figura~\ref{fig:pantalla_admin}) son reales. %
+Las figuras siguientes muestran las pantallas de la plataforma en un teléfono, con el diseño descrito en el Capítulo~IV (sección~\ref{sec:diseno_interfaz}). Se tomaron en el entorno de desarrollo, con una pantalla de 390 $\times$ 844 puntos. Los precios son los reales del SISAP, extraídos el 15 de octubre de 2026; las preparaciones, sus ingredientes y sus nutrientes provienen de un catálogo sintético de 48 preparaciones peruanas, con valores aproximados que no son los de las Tablas peruanas de composición ni fueron revisados por el nutricionista; y la participante es ficticia (código P0002), con el perfil del caso de control: mujer de 35 años, 80 kg, 160 cm y vida sedentaria. Para mostrar la sustitución por alza, el precio del tomate y de la zanahoria se redujo en un 25\,\% en las fechas de la semana anterior. %
 % \pendiente{reemplazar las capturas por otras con el catálogo validado antes de la sustentación.}
 
+
+\begin{figure}[H]
+\centering
+\caption{Pantalla de ingreso.}
+\label{fig:pantalla_ingreso}
+{\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.38\textwidth]{img/pantallas/00_ingreso.png}}}
+\notatab{La presentación resume en tres ideas lo que ofrece la plataforma: precios reales, dónde comprar y hábitos que se sostienen.}{Captura de la plataforma.}
+\end{figure}
 
 \begin{figure}[H]
 \centering

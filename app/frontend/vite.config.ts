@@ -10,7 +10,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.png', 'apple-touch-icon.png'],
       // Recordatorios Web Push (HU14)
-      workbox: { importScripts: ['push-sw.js'] },
+      workbox: { importScripts: ['push-sw.js'], globPatterns: ['**/*.{js,css,html,png,woff2}'] },
       manifest: {
         id: '/',
         scope: '/',
@@ -24,8 +24,8 @@ export default defineConfig({
         short_name: 'Orientación alimentaria',
         description: 'Planes de alimentación con precios de los mercados de Lima',
         lang: 'es-PE',
-        theme_color: '#2f6b3a',
-        background_color: '#ffffff',
+        theme_color: '#2d6a4f',
+        background_color: '#f6f1e8',
         display: 'standalone',
         start_url: '/',
       },

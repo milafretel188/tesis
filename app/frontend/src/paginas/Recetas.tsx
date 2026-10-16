@@ -1,7 +1,9 @@
 // HU08: catálogo de preparaciones con receta, porciones, nutrientes y costo actualizado.
+import { ArrowLeft, ChevronRight, Clock3, Flame, Wallet } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { api, decimal, soles, type PreparacionDetalle, type PreparacionResumen } from '../api'
+import { BurbujaComida } from '../iconos'
 
 const TIPOS: [string, string][] = [
   ['desayuno', 'Desayuno'],
@@ -22,7 +24,10 @@ export function Recetas() {
 
   return (
     <section className="tarjeta">
-      <h2>Recetas</h2>
+      <div>
+        <span className="ceja">Catálogo de preparaciones peruanas</span>
+        <h2>Recetas</h2>
+      </div>
       <div className="pestanas" role="tablist">
         {TIPOS.map(([valor, texto]) => (
           <button key={valor} role="tab" aria-selected={tipo === valor} className={tipo === valor ? '' : 'secundario'}
@@ -37,11 +42,16 @@ export function Recetas() {
       <ul className="lista">
         {lista?.map((p) => (
           <li key={p.id}>
-            <Link to={`/recetas/${p.id}`}>
-              <span className="titulo">{p.nombre}</span>
-              <span className="detalle">
-                {p.energia_kcal} kcal · {p.costo_porcion !== null ? `${soles(p.costo_porcion)} por porción` : 'precio pendiente'}
+            <Link to={`/recetas/${p.id}`} className="item">
+              <BurbujaComida tipo={tipo} />
+              <span className="cuerpo">
+                <span className="titulo">{p.nombre}</span>
+                <span className="etiquetas">
+                  <span className="etiqueta"><Flame />{p.energia_kcal} kcal</span>
+                  <span className="etiqueta"><Wallet />{p.costo_porcion !== null ? `${soles(p.costo_porcion)} por porción` : 'precio pendiente'}</span>
+                </span>
               </span>
+              <ChevronRight className="flecha" />
             </Link>
           </li>
         ))}
@@ -64,8 +74,11 @@ export function Receta() {
 
   return (
     <section className="tarjeta">
-      <Link to="/recetas" className="volver">← Recetas</Link>
-      <h2>{p.nombre}</h2>
+      <Link to="/recetas" className="volver"><ArrowLeft />Recetas</Link>
+      <div>
+        <span className="ceja">Receta para 1 porción{p.tiempo_min ? ` · ${p.tiempo_min} min` : ''}</span>
+        <h2>{p.nombre}</h2>
+      </div>
       <dl className="cifras">
         <div><dt>Energía</dt><dd>{p.energia_kcal} kcal</dd></div>
         <div><dt>Costo por porción</dt><dd>{p.costo_porcion !== null ? soles(p.costo_porcion) : 'pendiente'}</dd></div>
@@ -74,7 +87,7 @@ export function Receta() {
         <div><dt>Carbohidratos</dt><dd>{decimal(p.carbohidratos_g)} g</dd></div>
         <div><dt>Frutas y verduras</dt><dd>{decimal(p.porciones_fruta_verdura)} porciones</dd></div>
       </dl>
-      <h3>Ingredientes (1 porción)</h3>
+      <h3>Ingredientes</h3>
       <ul className="macros">
         {p.ingredientes.map((i) => (
           <li key={i.alimento}>
@@ -84,7 +97,7 @@ export function Receta() {
         ))}
       </ul>
       {p.sin_precio.length > 0 && <p className="aviso-texto">Sin precio vigente: {p.sin_precio.join(', ')}.</p>}
-      <h3>Preparación</h3>
+      <h3 className="titulo-seccion"><Clock3 size={19} />Preparación</h3>
       <ol className="pasos">{p.pasos.map((paso) => <li key={paso}>{paso}</li>)}</ol>
       <p className="nota">Precios del SISAP (MIDAGRI), mercados de Lima.</p>
     </section>
