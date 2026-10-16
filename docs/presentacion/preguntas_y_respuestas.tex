@@ -1,0 +1,805 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-nodecimaldot,es-tabla]{babel}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[a4paper,top=2.2cm,bottom=2.2cm,left=2.4cm,right=2.4cm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\definecolor{verde}{HTML}{2D6A4F}
+\definecolor{gris}{HTML}{5D6A62}
+\titleformat{\section}{\large\bfseries\color{verde}}{\thesection.}{0.6em}{}
+\titlespacing*{\section}{0pt}{16pt}{6pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlist{leftmargin=1.2em,itemsep=1pt,topsep=2pt}
+\newcounter{preg}
+\newcommand{\pr}[1]{\par\medskip\refstepcounter{preg}\noindent{\bfseries\color{verde}\thepreg.~#1}\par\nopagebreak\noindent}
+\newcommand{\nota}[1]{{\small\color{gris}\textit{#1}}}
+
+\title{\bfseries Preguntas y respuestas sobre la tesis\\[4pt]
+\large Plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables para reducir el exceso de peso en adultos de Lima Metropolitana, 2026}
+\author{Milagros Valeria Fretel Calderon}
+\date{Guía de preparación para la sustentación del avance (Capítulos I a IV)}
+
+\begin{document}
+\maketitle
+
+\noindent Las preguntas están ordenadas como la tesis. Cada respuesta es la versión corta que conviene decir;
+cuando algo no está escrito en la tesis y es un argumento para defenderla, se indica en gris.
+
+\tableofcontents
+\newpage
+
+% =====================================================================
+\section{Título y enfoque general}
+
+\pr{¿De qué trata la tesis, en una frase?}
+De una plataforma digital que arma planes de comidas peruanas con los precios reales de los mercados de Lima y el presupuesto de cada persona, la ayuda a sostener el cambio hasta formar hábitos, y de medir si su uso durante diez semanas reduce el exceso de peso.
+
+\pr{¿Por qué el título es tan largo?}
+Porque sigue la regla del asesor: variable independiente + «para reducir el» + variable dependiente + unidad de análisis + lugar + año. Así, el título solo ya dice qué se propone, qué se mide, en quién, dónde y cuándo.
+
+\pr{¿Cuál es la variable independiente y cuál la dependiente?}
+La independiente (X) es la solución: la plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables. La dependiente (Y) es el problema: el exceso de peso.
+
+\pr{¿Qué significa «integral»?}
+Que reúne en una sola herramienta lo que en otras aplicaciones está separado: el cálculo de la meta, el plan con precios reales, la lista de compras con el mercado sugerido y los componentes para sostener el cambio.
+
+\pr{¿Qué significa «personalizada»?}
+Que el plan se calcula con los datos de cada persona: su meta de energía (según edad, sexo, peso, talla y actividad), su presupuesto diario, su distrito, sus alergias y los alimentos que no le gustan.
+
+\pr{¿Por qué «orientación alimentaria» y no «tratamiento» o «dieta»?}
+Porque la plataforma orienta sobre qué comer dentro de recomendaciones generales; no reemplaza la atención médica ni nutricional, y deriva a un profesional cuando detecta un riesgo.
+
+\pr{¿Es una tesis de ingeniería o de salud?}
+De ingeniería de sistemas aplicada a un problema de salud: se desarrolla un software con una metodología de ingeniería (Scrum Solo) y se evalúa su efecto con un diseño de investigación cuantitativo.
+
+\pr{¿Por qué solo alimentación y no actividad física?}
+Para delimitar el alcance: la intervención es solo alimentaria. La actividad física se registra como nivel de actividad habitual (para calcular el gasto energético), se declara como factor no controlado y queda como recomendación para trabajos futuros.
+
+% =====================================================================
+\section{El problema}
+
+\pr{¿Cuál es el problema central?}
+El exceso de peso en los adultos de Lima Metropolitana.
+
+\pr{¿Cuántos peruanos tienen exceso de peso?}
+Según la ENDES 2025, el 63,8\,\% de las personas de 15 años a más: 36,5\,\% con sobrepeso y 27,2\,\% con obesidad. En Lima Metropolitana, el 67,2\,\%, dos de cada tres.
+
+\pr{Si 36,5 + 27,2 da 63,7, ¿por qué dice 63,8?}
+Porque el INEI calcula cada porcentaje con más decimales y redondea cada cifra por separado; 63,8 es la cifra oficial publicada.
+
+\pr{¿Qué es la ENDES y quién la hace?}
+La Encuesta Demográfica y de Salud Familiar, que realiza cada año el INEI (Instituto Nacional de Estadística e Informática). Se usó la edición 2025, publicada en 2026; por eso se cita como INEI (2026b).
+
+\pr{¿El problema está creciendo?}
+Sí: la obesidad pasó del 18,3\,\% en 2016 al 27,2\,\% en 2025, el valor más alto de la serie; son 8,9 puntos porcentuales más.
+
+\pr{¿Por qué adultos y no niños?}
+Porque es el grupo con más exceso de peso (78,8\,\% entre los 30 y 59 años según el INS, 2024) y porque los adultos deciden y pagan su propia comida, que es lo que la plataforma orienta.
+
+\pr{¿Cuáles son las causas del problema?}
+Las del árbol de problemas: hábitos alimentarios inadecuados (pocas frutas y verduras, muchos ultraprocesados), planes que no consideran el presupuesto ni los precios locales, desconocimiento de dónde comprar más barato, herramientas sin mecanismos para sostener el cambio y aplicaciones diseñadas para otros mercados.
+
+\pr{¿Y los efectos?}
+Mayor riesgo de diabetes, hipertensión y enfermedad cardiovascular; mayor gasto en salud y pérdida de productividad (4\,022 millones de dólares en 2019, según el Programa Mundial de Alimentos); y frustración por ciclos de dieta y abandono.
+
+\pr{¿Qué dato muestra que la alimentación es el problema?}
+Solo el 9,6\,\% de las personas de 15 años a más come al menos cinco porciones diarias de frutas y verduras (ENDES 2025), y el 33\,\% de los peruanos (11,3 millones) no puede costear una dieta saludable (FAO, 2024).
+
+\pr{¿Qué hacen mal las aplicaciones existentes, como Fitia o MyFitnessPal?}
+No arman el plan con los precios reales de los mercados ni respetan un presupuesto, no sugieren dónde comprar según la ubicación y sus mecanismos para sostener el cambio se limitan a recordatorios y gráficos de progreso, sin ajustar el plan cuando la persona no lo cumple.
+
+\pr{¿Por qué es importante «sostener el cambio»?}
+Porque el abandono medio en las intervenciones dietarias digitales es del 38\,\% (Wang et al., 2024) y formar un hábito toma una mediana de 66 días (Lally et al., 2010): si la persona deja la app antes, no llega a formar el hábito.
+
+\pr{¿Qué es el árbol de problemas?}
+Una herramienta de planificación que pone el problema central al medio, sus causas abajo y sus efectos arriba. Ordena el razonamiento y muestra qué causas ataca la solución.
+
+% =====================================================================
+\section{Problemas, objetivos e hipótesis}
+
+\pr{¿Cuál es el problema general?}
+¿De qué manera la plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables reduce el exceso de peso en adultos de Lima Metropolitana, 2026?
+
+\pr{¿Cuáles son los problemas específicos?}
+La misma pregunta para cada indicador de la variable dependiente: ¿de qué manera la plataforma reduce el índice de masa corporal (PE1), la circunferencia de cintura (PE2) y el porcentaje de grasa corporal (PE3) en adultos de Lima Metropolitana, 2026?
+
+\pr{¿Cómo se construyen los objetivos?}
+Con el verbo «Determinar» + el problema. Objetivo general: determinar de qué manera la plataforma reduce el exceso de peso en adultos de Lima Metropolitana, 2026. Los específicos: determinar de qué manera reduce el IMC, la cintura y el porcentaje de grasa.
+
+\pr{¿Cuál es la hipótesis general?}
+La plataforma reduce significativamente el exceso de peso en adultos de Lima Metropolitana, 2026.
+
+\pr{¿Y las específicas?}
+La plataforma reduce significativamente el índice de masa corporal (HE1), la circunferencia de cintura (HE2) y el porcentaje de grasa corporal (HE3) en adultos de Lima Metropolitana, 2026.
+
+\pr{¿Qué significa «significativamente»?}
+Que la reducción se comprueba con una prueba estadística: es significativa cuando el valor $p$ es menor que 0,05, es decir, cuando es poco probable que una reducción así aparezca por azar si en realidad no hubiera efecto.
+
+\pr{¿Qué son la hipótesis nula y la alterna?}
+Para cada indicador, la nula (H$_0$) dice que la plataforma no lo reduce y la alterna (H$_1$) dice que sí. La prueba estadística decide si se rechaza la nula. Se formulan en el Capítulo V, junto con la prueba.
+
+\pr{¿Cuándo se acepta la hipótesis general?}
+Cuando se rechazan las hipótesis nulas de las tres hipótesis específicas, es decir, cuando los tres indicadores se reducen significativamente.
+
+\pr{¿Por qué hay tres problemas específicos y no más?}
+Porque de cada dimensión de la variable dependiente nace un indicador, y de cada indicador, un problema, un objetivo y una hipótesis específicos. La VD tiene tres dimensiones.
+
+\pr{¿Por qué los problemas específicos no mencionan las dimensiones de la VI?}
+Porque, según la regla del asesor, los problemas específicos se forman con la VI y cada indicador de la VD: lo que se quiere probar es el efecto sobre el problema. Las dimensiones de la VI verifican que la intervención se entregó como se diseñó.
+
+\pr{¿Por qué el verbo es «reduce» y no «mejora» o «influye»?}
+Porque el propósito es disminuir el exceso de peso; «reduce» indica la dirección esperada del cambio, y por eso el contraste estadístico es unilateral.
+
+% =====================================================================
+\section{Justificación y limitantes}
+
+\pr{¿Cuál es la justificación teórica?}
+Integra tres campos que suelen estudiarse por separado: la nutrición aplicada al control del peso, la ciencia del cambio de conducta y la formación de hábitos, y los sistemas de recomendación y optimización de menús. Mostrará si una intervención que combina costo, disponibilidad local y técnicas de cambio de conducta reduce el exceso de peso.
+
+\pr{¿Y la práctica?}
+Responde a tres barreras del adulto limeño: el costo de los alimentos, no saber dónde comprar más barato y la dificultad de sostener los cambios. Aprovecha datos que el Estado ya publica (los precios del SISAP) y los convierte en planes con lista de compras.
+
+\pr{¿Y la social y económica?}
+El exceso de peso afecta a dos de cada tres limeños y costó al país 4\,022 millones de dólares en 2019. Es una herramienta de bajo costo que funciona en el celular, al que accede casi toda la población.
+
+\pr{¿Qué evidencia hay de que la gente usa el celular?}
+En Lima Metropolitana, el 98,4\,\% de los hogares tiene telefonía móvil y el 90,3\,\% de la población de 6 años a más usa internet, el 91,0\,\% a través del celular (INEI, 2026a).
+
+\pr{¿Cuáles son los limitantes teóricos?}
+No se miden marcadores clínicos (glucosa, lípidos, presión arterial); la bioimpedancia es una estimación; la intervención es solo alimentaria; y la orientación es general, para adultos sin enfermedades que requieran dieta terapéutica.
+
+\pr{¿Y los temporales?}
+Diez semanas bastan para observar cambios en el peso, pero no para saber si la reducción se mantiene después; y los precios corresponden a los de 2026.
+
+\pr{¿Y los espaciales?}
+Solo Lima Metropolitana. La sugerencia de dónde comprar se limita a los mercados con precios del SISAP (no incluye supermercados ni bodegas), y el precio minorista se publica como un promedio de Lima, no por distrito.
+
+% =====================================================================
+\section{Antecedentes y brecha}
+
+\pr{¿Cómo buscaste los antecedentes?}
+Con una búsqueda reproducible el 5 de octubre de 2026 en siete bases: Scopus, Web of Science, PubMed/MEDLINE, IEEE Xplore, SciELO, LILACS y ALICIA (CONCYTEC), limitada a publicaciones de 2021 a 2026, organizada en cinco líneas de investigación.
+
+\pr{¿Por qué esas bases?}
+Scopus y Web of Science cubren la literatura internacional; PubMed, la de salud; IEEE Xplore, la de ingeniería y computación; SciELO y LILACS, la latinoamericana; y ALICIA, las tesis y artículos peruanos.
+
+\pr{¿Por qué de 2021 a 2026?}
+Porque cubre la masificación de las aplicaciones de salud después de la pandemia y los modelos de recomendación más recientes.
+
+\pr{¿Cuáles son las cinco líneas?}
+L1, intervenciones digitales de alimentación para reducir el exceso de peso; L2, recomendación y planificación de menús; L3, adopción de hábitos y adherencia; L4, precios y asequibilidad de los alimentos; y L5, Perú y América Latina.
+
+\pr{¿Cómo llegaste a 33 estudios?}
+De 10\,607 registros se quitaron 4\,766 duplicados (quedaron 5\,841); se excluyeron 4\,323 por título y resumen; 1\,518 se clasificaron por línea y 823 correspondían a alguna; se preseleccionaron 79 y se consideraron elegibles 34; uno no tenía texto completo, y quedaron 33.
+
+\pr{¿Es una revisión sistemática?}
+No. Toma como referencia las etapas de PRISMA 2020, pero no es una revisión sistemática formal: busca conocer el estado del arte y la brecha con un procedimiento reproducible.
+
+\pr{¿Qué es PRISMA?}
+Una guía internacional para reportar cómo se buscaron y seleccionaron los estudios en una revisión; su diagrama de flujo muestra cuántos registros se quedan en cada etapa.
+
+\pr{¿Qué es un metaanálisis y un ECA?}
+Un metaanálisis combina estadísticamente los resultados de varios estudios para estimar un efecto promedio. Un ECA (ensayo controlado aleatorizado) compara un grupo que recibe la intervención con otro que no, asignados al azar; es el diseño más sólido para probar un efecto.
+
+\pr{¿Cuánto peso se pierde con apps según los antecedentes?}
+Poco: de 1,37 a 2,80 kg más que el grupo control en los metaanálisis. Antoun et al. (2022) hallaron 1,99 kg más a los tres meses y 2,80 kg a los seis.
+
+\pr{¿Qué antecedente mide los mismos tres indicadores?}
+Li et al. (2024): en su metaanálisis, las aplicaciones redujeron el peso en 1,38 kg, el IMC en 0,44 kg/m\textsuperscript{2} y la cintura en 2,13 cm, pero no tuvieron un efecto significativo sobre el porcentaje de grasa.
+
+\pr{¿Qué antecedentes peruanos hay?}
+Ponte-Isminio et al. (2025), una app web de Lima que calcula la meta con Mifflin y recomienda comidas, sin medir el IMC; Cornejo et al. (2021), NutriCAM, que reconoce platos peruanos, probado con diez usuarios; Veramendi Veramendi (2023) y Mar Porras y Valdivia Huarac (2024), tesis con apps de seguimiento que no midieron el exceso de peso; y Atalaya Benites y Mamani-Urrutia (2026), que evaluaron la calidad de las apps de nutrición y el uso de Foodvisor durante diez semanas.
+
+\pr{¿Cuál es la brecha?}
+Ninguno de los 33 estudios integra la orientación alimentaria, la adopción de hábitos, el precio de los alimentos y la ubicación a la vez; el precio aparece en once estudios, casi todos poblacionales, y la ubicación se considera por completo en uno (Taylor et al., 2023).
+
+\pr{¿Qué tipos de brecha identificaste?}
+Tecnológica (recomendadores poco probados con personas y sin costo ni ubicación), contextual (en el Perú no se midió el exceso de peso o las muestras fueron muy pequeñas), empírica (efecto modesto y pocos datos de cintura y grasa) y metodológica (abandono alto y compromiso medido de formas distintas).
+
+\pr{¿Cómo responde tu tesis a cada brecha?}
+Integra un optimizador individual con precios del SISAP, el mercado sugerido y la recalibración semanal, y lo prueba con personas; se dirige a Lima con preparaciones peruanas y respeta el presupuesto; mide tres indicadores presenciales; y registra la adherencia, la permanencia y la automaticidad.
+
+% =====================================================================
+\section{Marco teórico y conceptual}
+
+\pr{¿Cómo está organizado el marco teórico?}
+Por variables y dimensiones: para la VD, la masa corporal (Y1), la adiposidad abdominal (Y2) y la composición corporal (Y3); para la VI, la personalización del plan (X1), la adopción de hábitos (X2) y la usabilidad (X3), además de los fundamentos de la construcción: la planificación de menús según precio y la metodología Scrum Solo.
+
+\pr{¿Cómo define la OMS el exceso de peso?}
+Como una acumulación anormal o excesiva de grasa que puede ser perjudicial para la salud. En adultos se clasifica con el IMC: sobrepeso de 25,0 a 29,9 kg/m\textsuperscript{2} y obesidad desde 30 (grado I de 30 a 34,9, grado II de 35 a 39,9 y grado III desde 40).
+
+\pr{¿Qué es el IMC y cómo se calcula?}
+El índice de masa corporal: peso en kilogramos dividido entre la talla en metros al cuadrado. Por ejemplo, 80 kg y 1,60 m: 80 $\div$ 2,56 = 31,25 (obesidad grado I).
+
+\pr{¿Cuál es la limitación del IMC?}
+No distingue la grasa del músculo ni dice dónde se acumula la grasa; por eso se complementa con la cintura y el porcentaje de grasa.
+
+\pr{¿Qué mide la circunferencia de cintura?}
+La adiposidad abdominal, la grasa del abdomen, que se asocia con más riesgo de diabetes tipo 2 y enfermedad cardiovascular incluso con el mismo IMC. El riesgo aumenta desde 94 cm en hombres y 80 cm en mujeres, y aumenta sustancialmente desde 102 y 88 cm (WHO, 2011).
+
+\pr{¿Qué es la bioimpedancia?}
+Un método que hace pasar una corriente eléctrica muy débil por el cuerpo: la grasa la conduce peor que el músculo, y con esa oposición el equipo estima el porcentaje de grasa. Es rápida y no invasiva, pero depende de la hidratación, por eso se estandariza la medición (Kyle et al., 2004).
+
+\pr{¿Qué es el balance energético?}
+La relación entre la energía que se consume y la que se gasta: se baja de peso cuando se consume menos de lo que se gasta. Al bajar de peso, el gasto también baja, por eso la meta se recalcula (Hall et al., 2011).
+
+\pr{¿Cuánto peso hay que bajar para tener beneficios?}
+Entre el 3\,\% y el 5\,\% del peso inicial ya mejora la glucosa, los lípidos y la presión arterial (Jensen et al., 2014); por eso se reportan esos umbrales como análisis complementario.
+
+\pr{¿Qué es la ecuación de Mifflin-St Jeor?}
+La fórmula que estima la tasa metabólica en reposo (TMR): 10 $\times$ peso + 6,25 $\times$ talla $-$ 5 $\times$ edad, más 5 en hombres o menos 161 en mujeres (Mifflin et al., 1990).
+
+\pr{¿Por qué Mifflin-St Jeor y no Harris-Benedict?}
+\nota{La tesis no lo justifica explícitamente. Argumento: en las comparaciones entre ecuaciones de gasto en reposo, Mifflin-St Jeor es la que se considera más precisa en adultos, incluidos los que tienen obesidad, y es la de uso habitual en la práctica dietética; también la usa el antecedente peruano de Ponte-Isminio et al. (2025).}
+
+\pr{¿Qué es el NAF?}
+El nivel de actividad física de la FAO: el número por el que se multiplica la TMR para obtener el gasto energético total (GET). La plataforma usa el límite inferior de cada rango (1,40 sedentario o ligero, 1,70 activo y 2,00 vigoroso) para no sobrestimar el gasto de personas con exceso de peso.
+
+\pr{¿Qué es un hábito?}
+Una conducta que se activa de forma automática ante una señal del contexto, como resultado de repetirla en esa situación (Lally et al., 2010).
+
+\pr{¿Qué encontró Lally?}
+Que la automaticidad crece con las repeticiones hasta estabilizarse, con una mediana de 66 días para alcanzar el 95\,\% de su máximo, y que omitir una repetición aislada no afecta apreciablemente la formación del hábito.
+
+\pr{¿Qué es el modelo COM-B?}
+Un modelo de Michie et al. (2011) según el cual toda conducta resulta de la interacción entre la capacidad, la oportunidad y la motivación. Sirve para diseñar qué debe ofrecer una intervención.
+
+\pr{¿Qué es la taxonomía de técnicas de cambio de conducta (BCT)?}
+Una clasificación de Michie et al. (2013) de 93 técnicas en 16 grupos, cada una con un código. Cada función de la plataforma corresponde a una técnica; por ejemplo, los recordatorios son la 7.1, «indicaciones o señales».
+
+\pr{¿Qué son las intenciones de implementación?}
+Planes del tipo «si se presenta la situación X, entonces haré Y» que aumentan la probabilidad de actuar, porque vinculan la conducta a una señal concreta (Gollwitzer, 1999). Es la base de «Mi rutina».
+
+\pr{¿Qué es la gamificación?}
+El uso de elementos de juego, como rachas, insignias y niveles, en contextos que no son juegos (Deterding et al., 2011). En la plataforma refuerza la repetición diaria.
+
+\pr{¿Qué son las intervenciones adaptativas?}
+Intervenciones que ajustan el apoyo según el estado cambiante de la persona, con reglas de decisión (Nahum-Shani et al., 2018). La recalibración semanal sigue esa lógica.
+
+\pr{¿Qué es el compromiso (engagement) y la «ley del abandono»?}
+El compromiso combina cuánto se usa una intervención y la experiencia de usarla (Perski et al., 2017). La «ley del abandono» describe que una parte importante de los usuarios deja las intervenciones digitales al poco tiempo (Eysenbach, 2005).
+
+\pr{¿Qué es la usabilidad y cómo se mide?}
+El grado en que un producto puede usarse con eficacia, eficiencia y satisfacción; la norma ISO/IEC 25010 la llama capacidad de interacción. Se mide con la escala SUS (Brooke, 1996).
+
+\pr{¿Qué es la norma ISO/IEC 25010?}
+La norma internacional que define el modelo de calidad del producto de software: adecuación funcional, eficiencia de desempeño, compatibilidad, capacidad de interacción, fiabilidad, seguridad, mantenibilidad y flexibilidad.
+
+\pr{¿Qué es un sistema de recomendación?}
+Un sistema que sugiere ítems relevantes a un usuario según sus preferencias y su contexto (Trattner y Elsweiler, 2017). En este caso se combina con un modelo de optimización que respeta reglas nutricionales y de costo.
+
+% =====================================================================
+\section{Variables, dimensiones e indicadores}
+
+\pr{¿Qué es operacionalizar una variable?}
+Convertir un concepto abstracto en algo medible: variable $\rightarrow$ dimensiones $\rightarrow$ indicadores $\rightarrow$ instrumentos.
+
+\pr{¿Cuáles son las dimensiones e indicadores de la VD?}
+Y1, masa corporal $\rightarrow$ Y1.1, índice de masa corporal (kg/m\textsuperscript{2}); Y2, adiposidad abdominal $\rightarrow$ Y2.1, circunferencia de cintura (cm); Y3, composición corporal $\rightarrow$ Y3.1, porcentaje de grasa corporal (\%).
+
+\pr{¿Por qué un solo indicador por dimensión?}
+Porque es la regla del asesor: de cada dimensión nace un indicador, y de cada indicador, un problema, un objetivo y una hipótesis.
+
+\pr{¿Cuáles son las dimensiones e indicadores de la VI?}
+X1, personalización del plan alimentario: X1.1 \% de planes que cumplen la meta energética $\pm$10\,\% y los macronutrientes; X1.2 \% de planes dentro del presupuesto; X1.3 costo diario medio (S/). X2, adopción de hábitos saludables: X2.1 \% de comidas cumplidas; X2.2 \% de usuarios activos en la semana 10; X2.3 automaticidad (SRBAI, 1--7); X2.4 puntaje de hábitos (0--100). X3, usabilidad: X3.1 SUS (0--100).
+
+\pr{¿Para qué sirven las dimensiones de la VI si la hipótesis es sobre la VD?}
+Para verificar que la intervención se entregó como fue diseñada (fidelidad): que los planes fueron adecuados y asequibles, que la gente usó la plataforma y formó hábitos, y que le resultó fácil de usar. Si no se usa, no puede tener efecto.
+
+\pr{¿Por qué la VI tiene varios indicadores por dimensión?}
+Porque cada dimensión de una plataforma tiene varios aspectos verificables; la teoría de la operacionalización lo permite. La regla de un indicador por dimensión se aplica a la VD, de la que nacen las hipótesis.
+
+\pr{¿Por qué el ±10\,\% en X1.1?}
+Porque el modelo exige que la energía de cada día esté entre el 90\,\% y el 110\,\% de la meta; es un margen razonable porque las porciones se ajustan en pasos de un cuarto.
+
+\pr{¿Qué son los macronutrientes y qué rangos usa?}
+Los nutrientes que aportan energía: proteínas (15 a 25\,\% de la energía), grasas (20 a 30\,\%) y carbohidratos (45 a 60\,\%), dentro de los intervalos aceptables del Institute of Medicine (2005).
+
+\pr{¿Por qué «activos en la semana 10»?}
+Porque la semana 10 es la última de la intervención: quien sigue registrando comidas ese momento permaneció en el estudio. Mide la permanencia, el gran problema de las apps.
+
+\pr{¿Qué es el SRBAI?}
+El \textit{Self-Report Behavioural Automaticity Index} de Gardner et al. (2012): cuatro ítems de 1 a 7 sobre qué tan automática es una conducta (la hago automáticamente, sin pensar, sin recordarlo conscientemente y antes de darme cuenta). Se tomó del índice de hábito autorreportado (SRHI), quedándose con los ítems de automaticidad.
+
+\pr{¿Sobre qué conducta se aplica el SRBAI?}
+Sobre «comer verduras en el almuerzo y en la cena», porque existe antes de la intervención (así el pre-test y el post-test son comparables), se repite a diario en momentos estables, es una recomendación de las Guías alimentarias peruanas y la plataforma la promueve directamente.
+
+\pr{¿Cómo se calcula el puntaje de hábitos?}
+El cuestionario tiene 16 ítems de 1 a 5; los ítems negativos se invierten como 6 $-$ respuesta. Puntaje = (suma $-$ 16) $\div$ 64 $\times$ 100: la suma va de 16 a 80, y así el resultado va de 0 a 100.
+
+\pr{¿De dónde sale el cuestionario de hábitos?}
+Es de elaboración propia, a partir de las Guías alimentarias para la población peruana (MINSA, 2019); por eso se valida con juicio de expertos y una prueba piloto.
+
+\pr{¿Cómo se calcula el SUS y qué significa 68?}
+Diez ítems de 1 a 5: SUS = 2,5 $\times$ [$\sum$(ítems impares $-$ 1) + $\sum$(5 $-$ ítems pares)], de 0 a 100. El valor 68 es el promedio de referencia (Sauro y Lewis, 2016): por encima, la usabilidad es mejor que la media.
+
+\pr{¿Por qué los casos de prueba ya no son un indicador?}
+Porque todos los indicadores deben salir de la base de datos del estudio, que tiene una fila por participante, y los casos de prueba no son un dato de los participantes. Se reportan en el Capítulo IV como verificación del software.
+
+\pr{¿Qué escala de medición tienen los indicadores?}
+Las Y y los porcentajes y costos de X1 y X2 son de razón; el SRBAI, el puntaje de hábitos y el SUS se tratan como de intervalo.
+
+% =====================================================================
+\section{Tipo, nivel y diseño}
+
+\pr{¿Qué tipo de investigación es?}
+Aplicada, porque usa conocimientos existentes para resolver un problema concreto; con enfoque cuantitativo, porque mide con instrumentos y contrasta hipótesis con estadística (Hernández-Sampieri y Mendoza, 2018).
+
+\pr{¿Qué nivel tiene?}
+Explicativo, porque busca determinar el efecto de la VI sobre la VD.
+
+\pr{¿Qué diseño usa?}
+Experimental, del tipo pre-experimental con pre-test y post-test en un solo grupo: G O$_1$ X O$_2$.
+
+\pr{¿Qué significa G O\texorpdfstring{$_1$}{1} X O\texorpdfstring{$_2$}{2}?}
+G es el grupo de adultos; O$_1$, la medición inicial (pre-test) de los tres indicadores; X, el uso de la plataforma durante diez semanas; y O$_2$, la medición final (post-test) con los mismos instrumentos.
+
+\pr{¿Por qué pre-experimental y no cuasiexperimental o experimental puro?}
+Por factibilidad: reclutar y medir en persona a 43 adultos ocupa los recursos disponibles, y no fue posible sumar un grupo control ni una lista de espera.
+
+\pr{¿Qué limita no tener grupo control?}
+La atribución causal: el cambio podría deberse en parte a otros factores, como eventos externos, la maduración, el efecto de la primera medición o la regresión a la media. Se declara como limitación.
+
+\pr{¿Qué es la regresión a la media?}
+La tendencia de quien tiene un valor extremo en la primera medición a acercarse al promedio en la segunda, por pura variación. Como se recluta a personas con exceso de peso, parte de la baja podría deberse a ese efecto.
+
+\pr{¿Cómo se fortalece el análisis sin grupo control?}
+Reportando el tamaño del efecto, el porcentaje que baja al menos el 3\,\% y el 5\,\% del peso (relevancia clínica) y la relación entre la adherencia y la reducción del IMC: si quienes más usan la plataforma bajan más, el efecto se atribuye con más fuerza a ella.
+
+\pr{¿Por qué diez semanas?}
+Porque 70 días superan los 66 que, en mediana, toma formar un hábito (Lally et al., 2010); porque en ese plazo otros estudios con aplicaciones observaron cambios (1,5 kg en ocho semanas en Payne et al., 2022, y mejora de hábitos en diez semanas en Atalaya Benites y Mamani-Urrutia, 2026); y porque así el estudio se completa en 2026.
+
+\pr{¿Diez semanas no es poco?}
+Es poco para saber si la reducción se mantiene, y está declarado como limitante temporal; pero basta para observar cambios en el peso y para que la conducta objetivo alcance su automaticidad.
+
+% =====================================================================
+\section{Población y muestra}
+
+\pr{¿Cuál es la población?}
+Los adultos de 18 a 59 años con exceso de peso (IMC entre 25,0 y 39,9 kg/m\textsuperscript{2}) que residen en Lima Metropolitana en 2026.
+
+\pr{¿Cuántas personas son?}
+Lima tenía 10\,432\,133 habitantes a mediados de 2025; el 63,6\,\% tenía de 15 a 59 años; con una prevalencia de 67,2\,\%, son alrededor de 4,5 millones de personas con exceso de peso (10,43 millones $\times$ 0,636 $\times$ 0,672). Por su tamaño, se considera infinita para el cálculo de la muestra.
+
+\pr{¿Por qué 18 a 59 años?}
+18 es la mayoría de edad y el inicio de la adultez. \nota{La tesis no justifica el límite de 59 años con una frase; el argumento es que desde los 60 años cambian los requerimientos nutricionales y es más frecuente tener enfermedades que requieren una dieta terapéutica, que son un criterio de exclusión.}
+
+\pr{¿Por qué el IMC entre 25 y 39,9?}
+25 es donde empieza el sobrepeso según la OMS. El tope deja fuera la obesidad de grado III (40 a más). \nota{La tesis no lo justifica con una frase; el argumento es que ese grado suele requerir manejo médico especializado, en línea con excluir a quien necesita una dieta terapéutica.}
+
+\pr{¿Cuál es el tamaño de la muestra y cómo se calculó?}
+34 participantes, calculados para una t de Student para muestras relacionadas con un tamaño del efecto medio ($d_z$ = 0,5), una significancia de 0,05 (bilateral, más conservadora que la unilateral) y una potencia de 0,80, como lo calcula G*Power. Con una pérdida esperada del 20\,\%: 34 $\div$ 0,80 = 42,5 $\rightarrow$ 43.
+
+\pr{¿Qué es la potencia estadística?}
+La probabilidad de detectar el efecto si realmente existe; 0,80 (80\,\%) es el valor convencional (Cohen, 1988).
+
+\pr{¿Qué es un tamaño del efecto «medio»?}
+Según Cohen (1988), $d$ = 0,2 es pequeño, 0,5 mediano y 0,8 grande; es la diferencia expresada en desviaciones estándar.
+
+\pr{¿Por qué 20\,\% de pérdida si el abandono medio es 38\,\%?}
+El 38\,\% es un promedio de estudios de distinta duración y diseño; Kohl et al. (2023), con un programa de 12 semanas, tuvieron un 22,9\,\% de abandono aun con seguimiento a 12 meses, y esta intervención dura diez semanas con dos mediciones presenciales. Si el abandono fuera mayor, bajaría la potencia; está declarado como limitación.
+
+\pr{¿Qué tipo de muestreo usas?}
+No probabilístico por conveniencia: una convocatoria abierta en redes sociales y en la comunidad universitaria; entran quienes cumplen los criterios y firman el consentimiento.
+
+\pr{¿Qué implica el muestreo por conveniencia?}
+Que los participantes son voluntarios, probablemente más motivados que la población general, así que los resultados no se generalizan estadísticamente. Se declara como limitación.
+
+\pr{¿Cuáles son los criterios de inclusión?}
+Edad de 18 a 59 años, IMC entre 25,0 y 39,9 medido en la evaluación inicial, residencia en Lima Metropolitana, teléfono inteligente con internet, disposición para usar la plataforma diez semanas y asistir a las dos mediciones, y consentimiento firmado.
+
+\pr{¿Y los de exclusión?}
+Embarazo o lactancia; enfermedad que requiera dieta terapéutica o tratamiento farmacológico o quirúrgico para bajar de peso; marcapasos u otro dispositivo electrónico implantado; riesgo de trastorno de la conducta alimentaria según el SCOFF; y participar en otro programa de pérdida de peso.
+
+\pr{¿Por qué se excluye a quien tiene marcapasos?}
+Porque la bioimpedancia hace pasar una corriente por el cuerpo y está contraindicada con dispositivos electrónicos implantados (Kyle et al., 2004).
+
+\pr{¿Qué es el SCOFF?}
+Un cuestionario de cribado de trastornos de la conducta alimentaria de cinco preguntas (Morgan et al., 1999). Su nombre viene de las iniciales en inglés: \textit{Sick} (provocarse el vómito), \textit{Control} (perder el control al comer), \textit{One stone} (perder más de una «piedra», unos 6 kg, en tres meses), \textit{Fat} (creerse gordo o gorda) y \textit{Food} (la comida domina la vida). Con dos o más respuestas positivas se excluye y se recomienda consultar a un profesional.
+
+% =====================================================================
+\section{Técnicas e instrumentos}
+
+\pr{¿Qué técnicas de recolección usas?}
+Medición antropométrica (para la VD), encuesta (para hábitos, automaticidad y usabilidad) y análisis de registros del sistema (para el uso de la plataforma).
+
+\pr{¿Qué instrumentos?}
+La ficha antropométrica, el cuestionario de hábitos alimentarios, el SRBAI, el registro del sistema, el cuestionario SUS, la ficha de datos generales y el SCOFF. El plan de pruebas verifica el software.
+
+\pr{¿Qué equipos se usan?}
+Un monitor de composición corporal Omron HBF-514C (peso y porcentaje de grasa por bioimpedancia mano-pie), un tallímetro de madera móvil según las especificaciones del CENAN y una cinta antropométrica metálica Cescorf. Se eligieron por su costo accesible y su disponibilidad en el Perú.
+
+\pr{¿Qué es el CENAN?}
+El Centro Nacional de Alimentación y Nutrición, del Instituto Nacional de Salud, que define las especificaciones del tallímetro.
+
+\pr{¿Cómo se mide la cintura?}
+En el punto medio entre el borde inferior de la última costilla y la cresta ilíaca, al final de una espiración normal, con la cinta horizontal (WHO, 2011). Se mide dos veces y se promedia; si las mediciones difieren en más de 1 cm, se toma una tercera.
+
+\pr{¿Cómo se asegura que las mediciones sean comparables?}
+Mismos equipos, misma hora del día, mismo evaluador y mismas condiciones de ayuno e hidratación en el pre-test y el post-test.
+
+\pr{¿Cuándo se aplica cada instrumento?}
+La ficha antropométrica, el cuestionario de hábitos y el SRBAI, en el pre-test y el post-test; el SUS, solo en el post-test; el registro del sistema, de forma continua; la ficha de datos generales, en el pre-test; y el SCOFF, en la inscripción.
+
+\pr{¿Qué es la ficha de datos generales?}
+Registra edad, sexo, distrito, ocupación, presupuesto diario de alimentación y nivel de actividad habitual, para describir la muestra.
+
+% =====================================================================
+\section{Validez y confiabilidad}
+
+\pr{¿Cómo validas los cuestionarios?}
+Con juicio de cinco expertos (nutricionistas y profesionales de la salud o la investigación), que valoran cada ítem por su pertinencia, relevancia y claridad; se calcula la V de Aiken.
+
+\pr{¿Qué es la V de Aiken?}
+Un coeficiente de acuerdo entre jueces: V = S $\div$ [$n$ $\times$ ($c$ $-$ 1)], donde $S$ es la suma de las diferencias entre cada valoración y el mínimo de la escala, $n$ el número de expertos y $c$ el número de valores de la escala. Va de 0 a 1 (Aiken, 1985).
+
+\pr{¿Por qué 0,80?}
+Es el valor mínimo con el que se conserva un ítem según Escurra (1988), un criterio muy usado en validaciones en el Perú.
+
+\pr{¿Qué es el alfa de Cronbach?}
+Un coeficiente de consistencia interna: indica si los ítems de un cuestionario miden lo mismo. Se considera aceptable desde 0,70 (Cronbach, 1951).
+
+\pr{¿Dónde se calcula el alfa?}
+En una prueba piloto con 15 a 20 personas de características similares a la muestra que no participan en el estudio.
+
+\pr{¿Por qué el SRBAI no se crea desde cero?}
+Porque ya existe y tiene evidencia de validez convergente y predictiva (Gardner et al., 2012); su versión en español también pasa por el juicio de expertos.
+
+\pr{¿Qué es el error técnico de medida?}
+Una estimación de cuánto varían las mediciones repetidas del mismo evaluador; se calcula en la prueba piloto para asegurar la confiabilidad de las mediciones antropométricas.
+
+% =====================================================================
+\section{Procedimiento y cronograma}
+
+\pr{¿Cuál es el cronograma completo?}
+Desarrollo de la plataforma en seis sprints, del 4 de septiembre al 15 de octubre de 2026; implantación del 16 al 22 de octubre; pre-test (semana 0) del 16 al 18 de octubre; intervención (semanas 1 a 10) del 19 de octubre al 27 de diciembre; y post-test (semana 11) del 28 al 30 de diciembre.
+
+\pr{¿Qué se hace antes de la semana 0?}
+Hasta el 15 de octubre: validación de los cuestionarios por expertos y prueba piloto, capacitación del evaluador y estimación del error técnico de medida, verificación de la plataforma y convocatoria de participantes.
+
+\pr{¿Qué ocurre en la semana 0?}
+Inscripción, cribado (SCOFF), consentimiento informado y pre-test: medición antropométrica presencial y cuestionarios; configuración del perfil en la plataforma.
+
+\pr{¿Qué hace el participante en las diez semanas?}
+Usa la plataforma: plan semanal, lista de compras, registro de comidas y del peso semanal, recordatorios y recalibración semanal; la plataforma registra automáticamente los datos de uso.
+
+\pr{¿Por qué la implantación coincide con el pre-test?}
+Porque los sprints terminaron el 15 de octubre y el estudio debe completarse en 2026. Los casos de prueba se verifican antes del despliegue; el grupo de validación usa la plataforma esa semana y sus observaciones se corrigen sobre la marcha, sin interrumpir a los participantes.
+
+% =====================================================================
+\section{Análisis de datos}
+
+\pr{¿Qué análisis descriptivo haces?}
+Media, desviación estándar, mediana, rango intercuartílico, mínimo y máximo de cada indicador en el pre-test y el post-test, y frecuencias de la clasificación del IMC y del riesgo por cintura.
+
+\pr{¿Qué prueba usas para las hipótesis?}
+Para cada indicador calculo la diferencia post $-$ pre de cada participante, compruebo su normalidad con Shapiro-Wilk y aplico la t de Student para muestras relacionadas si es normal, o la prueba de rangos con signo de Wilcoxon si no lo es.
+
+\pr{¿Por qué Shapiro-Wilk?}
+Porque es la prueba de normalidad más adecuada para muestras menores de 50 (Shapiro y Wilk, 1965).
+
+\pr{¿Por qué t de Student para muestras relacionadas?}
+Porque compara dos mediciones de las mismas personas (antes y después).
+
+\pr{¿Y si los datos no son normales?}
+Se usa Wilcoxon, que no exige normalidad porque trabaja con rangos.
+
+\pr{¿Por qué el contraste es unilateral?}
+Porque las hipótesis predicen una dirección: que los indicadores bajen.
+
+\pr{¿Qué nivel de significancia usas?}
+$\alpha$ = 0,05: se acepta la hipótesis si $p$ $<$ 0,05.
+
+\pr{¿Qué es el tamaño del efecto y cuál reportas?}
+Cuánto cambió, no solo si cambió. Para la t, la $d_z$ de Cohen (media de las diferencias dividida entre su desviación estándar); para Wilcoxon, $r$ = Z $\div$ $\sqrt{N}$ (Cohen, 1988).
+
+\pr{¿Qué análisis complementarios haces?}
+El porcentaje de participantes que bajó al menos el 3\,\% y el 5\,\% de su peso (umbrales de beneficio clínico de Jensen et al., 2014) y la correlación de Spearman entre la adherencia (X2.1) y el cambio del IMC.
+
+\pr{¿Por qué Spearman y no Pearson?}
+Porque Spearman trabaja con rangos y no exige normalidad ni una relación lineal; es más robusto con 35 participantes.
+
+\pr{¿Quiénes entran al análisis?}
+Los participantes que completaron el pre-test y el post-test.
+
+\pr{¿Con qué herramientas analizas?}
+Programas en Python con pandas y SciPy, probados y guardados en el repositorio; los resultados se verifican con Jamovi o SPSS.
+
+% =====================================================================
+\section{Ética}
+
+\pr{¿Cómo cuidas a los participantes?}
+Consentimiento informado; participación voluntaria y gratuita con derecho a retirarse; déficit moderado con un mínimo de ingesta; cribado inicial; alertas ante una pérdida rápida con recomendación de consultar a un profesional; y mediciones en un ambiente privado.
+
+\pr{¿Qué dice la Ley N.º 29733?}
+Es la Ley de Protección de Datos Personales del Perú (2011); los datos de salud son datos sensibles. Por eso se recogen solo los necesarios, se guardan cifrados, se analizan con códigos y se eliminan al terminar, salvo los anonimizados.
+
+\pr{¿Dónde quedan los datos?}
+En un servidor en la nube en Estados Unidos (Render, región Virginia), cifrados. Como salen del Perú, el consentimiento informa del flujo transfronterizo de datos.
+
+\pr{¿Pasa por un comité de ética?}
+Se consultará con el asesor si el protocolo debe someterse al comité de ética de la universidad, porque involucra personas y datos de salud.
+
+\pr{¿Es ético usar precios del SISAP?}
+Sí: es una fuente pública, se consulta con una frecuencia limitada que no afecta el portal y se cita la fuente en la plataforma.
+
+% =====================================================================
+\section{Metodología de desarrollo: Scrum Solo}
+
+\pr{¿Qué es Scrum?}
+Un marco de trabajo ágil que organiza el desarrollo en ciclos cortos (sprints) con una lista priorizada de trabajo (Product Backlog) y un incremento utilizable al final de cada ciclo (Schwaber y Sutherland, 2020).
+
+\pr{¿Qué es Scrum Solo?}
+La adaptación de Scrum para una sola persona, propuesta por Pagotto et al. (2016), que incorpora prácticas del \textit{Personal Software Process}: conserva los backlogs, reduce los sprints a una semana, elimina las reuniones diarias y prevé reuniones de orientación cuando hacen falta.
+
+\pr{¿Por qué Scrum Solo y no Scrum?}
+Porque Scrum supone un equipo con roles y eventos colectivos, que no tienen sentido cuando desarrolla una sola persona; Scrum Solo conserva lo útil (backlogs, sprints cortos y validación externa).
+
+\pr{¿Cuáles son sus actividades?}
+Requisitos (alcance, Product Backlog y prototipo), sprint (desarrollo semanal validado por el orientador), entrega (que en la tesis se llama implantación) y gestión (EAP, cronograma y planillas de costos y de control).
+
+\pr{¿Quiénes son los actores?}
+El Product Owner (los adultos con exceso de peso, como grupo de usuarios, representados por la autora), el desarrollador individual (la autora), el orientador (el asesor) y el grupo de validación (cinco usuarios piloto). Un nutricionista colaborador revisa las reglas de cálculo y el catálogo.
+
+\pr{¿Por qué el Product Owner no es la tesista?}
+Porque en Scrum Solo el Product Owner es el propietario del producto, la persona o el grupo de usuarios que interactúa con él. La tesista representa sus necesidades porque los usuarios no participan en el desarrollo.
+
+\pr{¿Qué artefactos se usan?}
+Alcance, Product Backlog, prototipo del software (Anexo 5), Sprint Backlog, planta de desarrollo (diagramas del Anexo 3), producto, acta de validación y repositorio del proceso. El plan de sprints hace de cronograma y el tablero, de planilla de control; no se elaboran la EAP ni la planilla de costos porque el alcance está en el backlog y no hay costos de personal.
+
+\pr{¿Cuántos sprints hubo y qué se hizo en cada uno?}
+Seis, de una semana: sprint 0 (requisitos y entorno), sprint 1 (registro, cribado, meta y precios), sprint 2 (catálogo con costo y app instalable), sprint 3 (plan semanal y compras), sprint 4 (hábitos: cambios de plato, rutina, registro, recordatorios, rachas) y sprint 5 (recalibración, alzas, alertas y exportación), del 4 de septiembre al 15 de octubre de 2026.
+
+\pr{¿Qué es una historia de usuario?}
+Un requisito escrito desde la perspectiva de quien lo usa: «Como [usuario], quiero [acción], para [beneficio]» (Cohn, 2004). Hay 20 (HU01 a HU20).
+
+\pr{¿Qué son los puntos de historia?}
+Una estimación del esfuerzo relativo de cada historia con la serie de Fibonacci (1, 2, 3, 5, 8, 13\ldots); el backlog suma 99 puntos, unos 20 por sprint.
+
+\pr{¿Qué es la definición de terminado?}
+Las condiciones para dar una historia por cerrada: código en el repositorio, pruebas automatizadas aprobadas, criterios de aceptación cumplidos, incremento desplegado y validación del orientador.
+
+\pr{¿Cuáles fueron los riesgos y cómo se respondieron?}
+Cambios en el portal del SISAP (extractor aislado y últimos precios válidos), precio minorista solo como promedio de Lima (combinar con los mayoristas), demora del catálogo (empezar en paralelo), velocidad menor a la planificada (pasar historias al sprint siguiente), notificaciones en iPhone (guiar la instalación y mostrar los mensajes dentro de la app) y disponibilidad del nutricionista y los usuarios piloto (fijar fechas desde el sprint 0).
+
+% =====================================================================
+\section{Requisitos}
+
+\pr{¿Cuántos requisitos tiene la plataforma?}
+18 funcionales (RF01 a RF18), 7 no funcionales (RNF01 a RNF07) y 20 historias de usuario.
+
+\pr{¿Cuáles son los requisitos funcionales principales?}
+Registro seguro y consentimiento; cribado; perfil; cálculo de la meta y los macronutrientes; extracción y normalización de precios; plan semanal dentro del presupuesto; recetas con costo; lista de compras con mercado sugerido; sustituciones; planificación «si--entonces»; registro de un toque; recordatorios; progreso, rachas y logros; recalibración semanal; alertas; y panel de administración con exportación anonimizada.
+
+\pr{¿Cuáles son los no funcionales?}
+RNF01 capacidad de interacción (registrar una comida en dos toques como máximo y SUS de 68 o más); RNF02 eficiencia (plan en menos de 10 s y operaciones en menos de 2 s); RNF03 fiabilidad (usar los últimos precios si falla la extracción); RNF04 seguridad (hash de contraseñas, HTTPS, cifrado y roles, según la Ley 29733); RNF05 mantenibilidad (módulos desacoplados y pruebas); RNF06 flexibilidad (Android, iOS e instalable); RNF07 compatibilidad (exportar en CSV).
+
+\pr{¿Por qué esos nombres de RNF?}
+Son las características de calidad de la norma ISO/IEC 25010 (2023).
+
+% =====================================================================
+\section{Arquitectura y tecnologías}
+
+\pr{¿Qué arquitectura tiene?}
+Cliente-servidor: una aplicación web progresiva en el teléfono y un servidor en Python con una API REST y una base de datos PostgreSQL, organizado en capas (rutas, servicios, cálculos y acceso a datos).
+
+\pr{¿Qué es una aplicación web progresiva (PWA)?}
+Una aplicación web que se instala desde el navegador como si fuera una app, sin pasar por tiendas, funciona en Android y iPhone y conserva lo ya cargado sin conexión.
+
+\pr{¿Por qué una PWA y no una app nativa?}
+Porque con una sola base de código funciona en Android e iOS, se instala sin tiendas de aplicaciones y es más barata de mantener.
+
+\pr{¿Qué tecnologías usa el cliente?}
+React y TypeScript con Vite, React Router para la navegación, vite-plugin-pwa para la instalación, íconos de Lucide y las fuentes Fraunces y Plus Jakarta Sans.
+
+\pr{¿Y el servidor?}
+Python 3.12 con FastAPI (la API), SQLAlchemy y Alembic (base de datos y migraciones), APScheduler (tareas programadas), PuLP con el solver CBC (optimización) y pywebpush (notificaciones).
+
+\pr{¿Por qué Python?}
+Porque el extractor del SISAP y el optimizador ya estaban en Python y FastAPI genera la documentación de la API automáticamente.
+
+\pr{¿Qué es una API REST?}
+Una interfaz por la que el cliente pide y envía datos al servidor mediante direcciones web (por ejemplo, «/api/planes»), con mensajes en formato JSON.
+
+\pr{¿Cuántas tablas tiene la base de datos de la plataforma?}
+22, entre ellas usuarios, perfiles, cribados, precios, alimentos, preparaciones, planes, comidas planificadas, registros de comidas y de peso, metas, recalibraciones y alertas (diagrama entidad-relación en el Anexo 3).
+
+\pr{¿Por qué SQLite y PostgreSQL?}
+SQLite en desarrollo, porque no requiere instalar un servidor; PostgreSQL en producción, porque es robusto y lo ofrecen administrado los proveedores. El mismo código funciona con ambos gracias a SQLAlchemy.
+
+\pr{¿Dónde se despliega?}
+En Render, región Virginia (Estados Unidos): un servicio web de Python sin contenedores, siempre encendido para las tareas programadas, con PostgreSQL administrado y HTTPS automático.
+
+\pr{¿Por qué sin contenedores (Docker)?}
+Por simplicidad: el entorno se reproduce con entornos virtuales de Python y dependencias con versiones fijadas, y el proveedor ejecuta Python directamente.
+
+% =====================================================================
+\section{Funcionamiento de la plataforma}
+
+\pr{¿Cómo calcula la meta de calorías?}
+TMR con Mifflin-St Jeor; GET = TMR $\times$ NAF; meta = GET $-$ 500 kcal, sin bajar de 1\,200 kcal en mujeres ni de 1\,500 en hombres. Se recalcula cada 14 días con el último peso.
+
+\pr{¿Por qué 500 kcal menos y esos mínimos?}
+Porque las guías de Jensen et al. (2014) recomiendan un déficit de 500 a 750 kcal diarias, o una ingesta de 1\,200 a 1\,500 kcal en mujeres y de 1\,500 a 1\,800 en hombres. Se usa el déficit más moderado y el mínimo de cada rango.
+
+\pr{¿Cuál es el caso de control?}
+Mujer de 35 años, 80 kg, 160 cm y sedentaria: TMR 1\,464 kcal, GET 2\,050 kcal y meta 1\,550 kcal. Se comprueba con pruebas automatizadas.
+
+\pr{¿Cómo obtiene los precios?}
+Con un proceso diario de extracción, transformación y carga (ETL) a las 06:00: el extractor consulta el portal del SISAP (que no tiene API), lee sus tablas, las lleva a un formato común, vincula cada producto con un alimento y guarda los precios sin duplicar.
+
+\pr{¿Qué es el SISAP?}
+El Sistema de Abastecimiento y Precios del MIDAGRI (Ministerio de Desarrollo Agrario y Riego). Publica precios de los mercados mayoristas de Lima (Santa Anita, Gran Mercado Mayorista, Mercado N.º 2 de Frutas y aves vivas) y precios minoristas y mayoristas de 28 ciudades.
+
+\pr{¿Qué pasa si el portal del SISAP falla?}
+Cada consulta tiene 30 segundos de espera y hasta tres reintentos; si una fuente falla, las demás siguen; y si todo falla, se usan los últimos precios válidos y se avisa al administrador (RNF03).
+
+\pr{¿Qué precio se usa para cada alimento?}
+La mediana del último precio minorista de Lima (con 14 días de antigüedad como máximo). Si no hay, se estima con el mayorista multiplicado por la razón minorista/mayorista (unos 2,1 en octubre de 2026, con al menos tres productos comparables). Si tampoco hay, el alimento queda sin precio y sus platos no entran al plan.
+
+\pr{¿Cómo calcula el costo de una preparación?}
+Suma, para cada ingrediente, la cantidad por su precio por kilo dividido entre su fracción comestible (la parte que se come; por ejemplo, el plátano sin cáscara).
+
+\pr{¿Cómo arma el plan semanal?}
+Con un modelo de programación lineal entera que elige, para cada comida de los siete días, una preparación y su tamaño (¾, 1, 1¼ o 1½ porciones), minimizando el costo con un premio por las preparaciones preferidas.
+
+\pr{¿Qué restricciones cumple el plan?}
+Energía diaria entre el 90\,\% y el 110\,\% de la meta; macronutrientes en sus rangos; costo diario dentro del presupuesto; al menos cinco porciones de frutas y verduras al día (80 g cada una); cada plato como máximo dos veces por semana; y sin alérgenos ni platos rechazados.
+
+\pr{¿Qué es la programación lineal entera?}
+Un método de optimización que busca la mejor combinación de decisiones (aquí, sí o no a cada plato en cada comida) que cumple un conjunto de restricciones lineales.
+
+\pr{¿Qué son PuLP y CBC?}
+PuLP es una biblioteca de Python para escribir modelos de optimización; CBC (\textit{COIN-OR Branch and Cut}) es el programa libre que los resuelve.
+
+\pr{¿Qué pasa si el presupuesto no alcanza?}
+Primero relaja la restricción de variedad; si aún no hay solución, informa el presupuesto mínimo con el que se puede cumplir el plan, en lugar de dar un plan inadecuado.
+
+\pr{¿Cómo decide dónde comprar?}
+Calcula el costo de la lista en el mercado de la zona (precio minorista) y en cada mercado mayorista, más S/ 0,30 por kilómetro de distancia desde el distrito; solo sugiere un mayorista si ahorra más de S/ 10 en la semana. Las distancias usan coordenadas de OpenStreetMap.
+
+\pr{¿De dónde salen S/ 0,30 por km y S/ 10?}
+Son valores provisionales del diseño, que se validarán con referencias del transporte público de Lima; el umbral evita sugerir un viaje por un ahorro pequeño, porque el precio mayorista es por volumen.
+
+\pr{¿Qué funciones ayudan a formar hábitos?}
+Cambiar un plato por otro equivalente, la rutina «si--entonces», el registro de un toque, los recordatorios, las rachas (con un día comodín por semana), los logros, los niveles, el resumen semanal con metas graduales, las recetas paso a paso y la lista de compras; cada una aplica una técnica de la taxonomía de Michie.
+
+\pr{¿Por qué la racha tiene un día comodín?}
+Porque Lally et al. (2010) observaron que omitir una repetición aislada no afecta apreciablemente la formación del hábito; así no se castiga un día perdido.
+
+\pr{¿Por qué los niveles son a los 7, 21, 42 y 66 días?}
+El último coincide con la mediana de 66 días de Lally para alcanzar la automaticidad; los anteriores son etapas intermedias para mantener la motivación.
+
+\pr{¿Cómo se recalibra el plan cada semana?}
+Según la adherencia (comidas cumplidas $\div$ planificadas): con 80\,\% o más, se propone una meta gradual más exigente; entre 50\,\% y 80\,\%, se pregunta qué dificultó (tiempo, costo, gusto u horario) y se da un consejo; con menos de 50\,\% dos semanas seguidas, se simplifica el plan (menos platos distintos y recetas de hasta 30 minutos).
+
+\pr{¿Qué hace si sube el precio de un alimento?}
+Si sube más de 15\,\% respecto del inicio del plan, propone hasta dos sustitutos más baratos del mismo grupo de alimentos.
+
+\pr{¿Qué hace si alguien deja de registrar?}
+Tras tres días sin registros, envía un mensaje de reenganche con una acción pequeña y concreta.
+
+\pr{¿Qué hace si alguien baja de peso demasiado rápido?}
+Si pierde más de 1 kg por semana dos semanas seguidas, emite una alerta, sube la meta 250 kcal (sin superar el gasto total) y recomienda consultar a un profesional. Son umbrales de seguridad provisionales, a validar con el nutricionista.
+
+\pr{¿Cómo funcionan los recordatorios?}
+Por Web Push: notificaciones del navegador enviadas con claves VAPID (\textit{Voluntary Application Server Identification}), hasta 30 minutos después de la hora elegida y solo si la comida no se registró. En iPhone requieren la app instalada; por eso los mensajes también aparecen dentro de la aplicación.
+
+% =====================================================================
+\section{Seguridad y privacidad}
+
+\pr{¿Cómo se protegen las contraseñas?}
+Se guardan con argon2, una función de hash diseñada para contraseñas (ganadora de la competencia de hashing de contraseñas de 2015); nunca se guarda la contraseña en texto.
+
+\pr{¿Cómo se manejan las sesiones?}
+Con JWT (\textit{JSON Web Token}): un token firmado que identifica al usuario y su rol; el control de acceso por rol impide que un participante vea datos de otros.
+
+\pr{¿Qué datos se cifran?}
+El peso, las respuestas del cribado, las alergias, el peso usado en la meta y los mensajes de alerta, con Fernet (cifrado AES con verificación de integridad), con una clave guardada fuera de la base.
+
+\pr{¿Cómo se identifican los participantes?}
+Con un código (P0001, P0002\ldots) que ven en «Mis datos» y que se anota en la ficha antropométrica; el análisis nunca usa nombres ni correos.
+
+\pr{¿Qué exporta el investigador?}
+Un CSV anonimizado con una fila por participante y semana, con el código y los datos para calcular X1.1 a X2.2, sin correo, peso, edad ni distrito. Solo el rol investigador puede descargarlo.
+
+% =====================================================================
+\section{Diseño de la interfaz}
+
+\pr{¿Qué criterios guiaron el diseño?}
+Que registrar una comida requiera un solo toque, que cada pantalla responda una pregunta concreta (qué como hoy, qué compro, cómo voy) y que el tono visual sea cálido y cercano a la cocina, no clínico.
+
+\pr{¿Cómo es visualmente?}
+Fondo crema, verde salvia como color principal, terracota y mostaza como acentos, un color e ícono por tipo de comida, tipografías Fraunces y Plus Jakarta Sans, y efectos suaves al pasar el puntero.
+
+\pr{¿Es accesible?}
+Sí: el texto tiene un contraste de al menos 4,5:1 con su fondo (nivel AA de las WCAG 2.2, del W3C), el foco es visible con el teclado, los controles principales miden al menos 44 píxeles de alto y las animaciones se desactivan si el usuario prefiere reducir el movimiento.
+
+\pr{¿Qué son las WCAG?}
+Las \textit{Web Content Accessibility Guidelines}, pautas del World Wide Web Consortium (W3C) para que los sitios web sean accesibles a personas con discapacidad.
+
+\pr{¿Dónde están las pantallas?}
+En el Anexo 5; cumplen el papel del prototipo del software de Scrum Solo.
+
+% =====================================================================
+\section{Verificación del software}
+
+\pr{¿Cómo se verificó la plataforma?}
+De tres formas: pruebas automatizadas en cada cambio, un plan de casos de prueba por historia de usuario y la generación de planes para 100 perfiles sintéticos.
+
+\pr{¿Cuántas pruebas automatizadas hay?}
+130: 111 del servidor, 6 del extractor de precios y 13 del análisis de datos, que se ejecutan en cada cambio con GitHub Actions, además de la compilación y la revisión de estilo de la aplicación.
+
+\pr{¿Qué es la integración continua?}
+Un servicio (aquí, GitHub Actions) que ejecuta automáticamente todas las pruebas cada vez que se sube un cambio al repositorio, para detectar errores a tiempo.
+
+\pr{¿Qué resultados dio la verificación de 100 perfiles?}
+78 recibieron un plan, con metas de 1\,200 a 3\,324 kcal; todos esos planes cumplieron la energía, los macronutrientes y el presupuesto (X1.1 y X1.2 = 100\,\%), con un costo medio de S/ 10,01 al día. De los 22 sin plan, 21 tenían un presupuesto insuficiente y recibieron el mínimo, y uno tenía una meta de 3\,808 kcal que el catálogo no alcanza.
+
+\pr{¿Cuánto tarda en generar un plan?}
+Mediana de 2,7 segundos y máximo de 5,7, por debajo de los 10 segundos del RNF02.
+
+\pr{¿Qué son los perfiles sintéticos?}
+Perfiles inventados por un programa con una semilla fija (para que sean reproducibles) que combinan sexo, edad, talla, IMC, actividad y presupuesto; no son personas reales.
+
+% =====================================================================
+\section{Base de datos del estudio}
+
+\pr{¿Qué es la base de datos de tu tesis?}
+La matriz del estudio: una tabla con una fila por participante y una columna por cada indicador, medido antes y después cuando corresponde. Es el equivalente del dataset de una tesis de Machine Learning: de ella salen todos los resultados.
+
+\pr{¿Por qué no es la base de datos PostgreSQL de la plataforma?}
+Porque esa base no contiene las mediciones del cuerpo (se toman en persona) y tiene datos personales que no pueden compartirse. De ella solo se exportan los indicadores de uso, que pasan a la matriz.
+
+\pr{¿Cómo se construye?}
+Se juntan por código cuatro fuentes: la ficha de datos generales, la ficha antropométrica, los cuestionarios y el registro exportado por la plataforma. Un programa (\texttt{construir\_matriz.py}) calcula el IMC con la talla del pre-test, el promedio de la cintura, los puntajes de los cuestionarios y los indicadores de uso.
+
+\pr{¿Qué significan sus columnas?}
+Código, sexo y grupo de edad; X1.1 a X1.3 (planes que cumplen la meta, planes dentro del presupuesto, costo diario); X2.1 y X2.2 (adherencia y activo en la semana 10); X2.3 y X2.4 antes y después (automaticidad y hábitos); X3.1 (SUS); e Y1.1, Y2.1 e Y3.1 antes y después (IMC, cintura y grasa).
+
+\pr{¿Qué significan las celdas vacías?}
+Son participantes que abandonaron: tienen pre-test pero no post-test, y su X2.2 es 0. No se borran porque informan cuántos se perdieron.
+
+\pr{¿Los datos de la BD son reales?}
+No: son 43 participantes simulados con supuestos tomados de los antecedentes, para mostrar la estructura y comprobar que el análisis funciona. Los reales tendrán la misma estructura y se entregará la versión anonimizada.
+
+\pr{¿Por qué X1.1 y X1.2 son siempre 100?}
+Porque la plataforma solo entrega un plan si cumple la meta, los nutrientes y el presupuesto; si no puede, informa el presupuesto mínimo.
+
+\pr{¿Dónde se guardan los datos reales?}
+Fuera del repositorio, cifrados; al asesor y al jurado se entrega la versión anonimizada, sin edad exacta, distrito ni ocupación.
+
+% =====================================================================
+\section{Preguntas críticas}
+
+\pr{¿Qué aporta tu tesis si ya existen apps para bajar de peso?}
+La integración que no existe en los antecedentes: planes con los precios reales de los mercados de Lima y dentro del presupuesto, la sugerencia de dónde comprar y los componentes para sostener el hábito, evaluados con tres indicadores medidos en persona.
+
+\pr{¿Cómo sabes que el efecto es por la plataforma y no por otra cosa?}
+No se puede afirmar con total certeza sin grupo control; por eso se declara la limitación y se refuerza con el tamaño del efecto, la relevancia clínica y la relación entre adherencia y reducción del IMC.
+
+\pr{¿El efecto podría deberse solo al déficit calórico y no a los precios?}
+Sí, el déficit es parte de cualquier plan para bajar de peso. El aporte del precio es que el plan sea asequible y sostenible, lo que se refleja en la adherencia y la permanencia (X2.1 y X2.2), y en que los planes respetan el presupuesto (X1.2).
+
+\pr{¿Por qué confiar en la bioimpedancia?}
+Es una estimación, no una medición directa, y depende de la hidratación; por eso se estandarizan las condiciones y se usa el mismo equipo. Lo que interesa es el cambio dentro de la misma persona, no el valor absoluto.
+
+\pr{¿Qué pasa si los resultados no son significativos?}
+Se rechaza la hipótesis y se discute por qué (duración, adherencia, abandono), lo que también es un resultado válido; los indicadores de la VI ayudan a explicar el resultado.
+
+\pr{¿El catálogo de recetas es real?}
+Por ahora es sintético (48 preparaciones con nutrientes aproximados), porque faltan las Tablas peruanas de composición del INS y el catálogo revisado por el nutricionista; se reemplaza con los mismos archivos de carga antes de la intervención. Los precios sí son reales.
+
+\pr{¿Una persona sin conocimientos de nutrición puede diseñar planes?}
+La plataforma aplica reglas de guías reconocidas (Jensen, FAO, Institute of Medicine, Guías alimentarias del MINSA) y un nutricionista colaborador valida los parámetros, el catálogo y una muestra de planes.
+
+\pr{¿Qué harías distinto con más recursos?}
+Un ensayo con grupo control aleatorizado, un seguimiento más largo para evaluar si la reducción se mantiene, marcadores clínicos y la inclusión de la actividad física.
+
+\end{document}
