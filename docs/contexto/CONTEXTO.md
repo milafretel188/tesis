@@ -13,18 +13,21 @@ Este documento resume lo decidido en la conversación en la que se construyó la
 | Variable | Dimensión | Indicador |
 |---|---|---|
 | **VI (X):** plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables | X1. Personalización del plan alimentario | X1.1 % de planes que cumplen la meta energética ±10 % y los macronutrientes; X1.2 % de planes dentro del presupuesto; X1.3 costo diario medio del plan (S/) |
-| | X2. Adopción de hábitos saludables | X2.1 % de comidas registradas como cumplidas; X2.2 % de usuarios activos en la semana 12; X2.3 automaticidad SRBAI (1–7); X2.4 puntaje de hábitos alimentarios (0–100) |
-| | X3. Calidad del software | X3.1 % de casos de prueba aprobados; X3.2 SUS (0–100) |
-| **VD (Y):** exceso de peso | D1. Masa corporal | Y1. IMC (kg/m²) |
-| | D2. Adiposidad abdominal | Y2. Circunferencia de cintura (cm) |
-| | D3. Composición corporal | Y3. Porcentaje de grasa corporal (bioimpedancia) |
+| | X2. Adopción de hábitos saludables | X2.1 % de comidas registradas como cumplidas; X2.2 % de usuarios activos en la semana 10; X2.3 automaticidad SRBAI (1–7); X2.4 puntaje de hábitos alimentarios (0–100) |
+| | X3. Usabilidad | X3.1 Usabilidad percibida, SUS (0–100) |
+| **VD (Y):** exceso de peso | Y1. Masa corporal | Y1.1 IMC (kg/m²) |
+| | Y2. Adiposidad abdominal | Y2.1 Circunferencia de cintura (cm) |
+| | Y3. Composición corporal | Y3.1 Porcentaje de grasa corporal (bioimpedancia) |
+
+Cada indicador es una columna de la base de datos del estudio (`datos/`). Los casos de prueba aprobados ya no son un
+indicador: se reportan como verificación del software en el Capítulo IV.
 
 Problemas, objetivos e hipótesis siguen la regla del asesor descrita en `CLAUDE.md`; la matriz de consistencia (Anexo 2) muestra la correspondencia fila por fila.
 
 ## 3. Método
 
 - Aplicada, cuantitativa, explicativa; **pre-experimental con pre-test y post-test** (G: O1 X O2).
-- **12 semanas** de intervención (pendiente confirmar con el asesor; 8 semanas es el mínimo alternativo).
+- **10 semanas** de intervención (octubre a diciembre de 2026), después del desarrollo en agosto y septiembre de 2026.
 - Población: adultos de 18 a 59 años con IMC 25,0–39,9 de Lima Metropolitana. **Muestra: 43** (34 por t pareada, dz = 0,5, α = 0,05 bilateral, potencia 0,80, + 20 % de pérdida). Muestreo por conveniencia. Contraste unilateral.
 - Exclusión: embarazo/lactancia, enfermedad con dieta terapéutica, marcapasos (bioimpedancia), SCOFF ≥ 2, otro programa de pérdida de peso.
 - Instrumentos: ficha antropométrica (balanza, tallímetro, cinta, analizador de bioimpedancia), cuestionario de hábitos alimentarios (16 ítems, propio, validar con V de Aiken y alfa), SRBAI, SUS, registros del sistema, SCOFF.

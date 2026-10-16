@@ -84,9 +84,10 @@ Scrum Solo y la usabilidad.
 **7. Método** *(2 min)* [Diseño G O1 X O2, tabla de operacionalización]
 
 Es una investigación aplicada, cuantitativa y de nivel explicativo. El diseño es pre-experimental, con
-pre-test y post-test en un solo grupo: mido, aplico la plataforma durante doce semanas y vuelvo a medir. Doce
-semanas porque es el plazo en que se reportan los primeros resultados de estas intervenciones y porque supera
-los 66 días que toma formar un hábito. Reconozco la limitación: sin grupo control no puedo descartar del
+pre-test y post-test en un solo grupo: mido, aplico la plataforma durante diez semanas y vuelvo a medir. Diez
+semanas, es decir 70 días, porque supera los 66 días que toma formar un hábito, porque en ese plazo otros
+estudios con aplicaciones ya observaron cambios en el peso y en los hábitos, y porque así todo el estudio cabe
+en 2026: desarrollo en agosto y septiembre, y trabajo de campo de octubre a diciembre. Reconozco la limitación: sin grupo control no puedo descartar del
 todo otros factores, y lo discuto en el capítulo.
 
 En la operacionalización, la variable independiente tiene tres dimensiones que verifican que la intervención
@@ -132,9 +133,9 @@ de las pantallas.
 
 **9. Siguientes pasos y cierre** *(40 s)*
 
-Antes de la intervención, la plataforma se verifica con el plan de casos de prueba, que da el indicador X3.1,
-y generando planes para al menos 100 perfiles sintéticos. Lo que sigue es validar los cuestionarios con los
-expertos, la prueba piloto, la implantación y, luego, las doce semanas de trabajo de campo, de las que salen
+Antes de la intervención, la plataforma se verifica con el plan de casos de prueba y generando planes para
+al menos 100 perfiles sintéticos. Lo que sigue es validar los cuestionarios con los
+expertos, la prueba piloto, la implantación y, luego, las diez semanas de trabajo de campo, de las que salen
 los Capítulos V y VI. Muchas gracias; quedo a la espera de sus observaciones.
 
 ---

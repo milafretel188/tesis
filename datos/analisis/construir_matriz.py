@@ -24,7 +24,7 @@ import puntajes as pt
 
 DIR_DATOS = Path(__file__).resolve().parents[1]
 DIR_PRIVADO = DIR_DATOS / "estudio" / "privado"
-SEMANAS_INTERVENCION = 12
+SEMANAS_INTERVENCION = 10
 GRUPOS_EDAD = [(18, 29, "18-29"), (30, 44, "30-44"), (45, 59, "45-59")]
 QUITAR_AL_ANONIMIZAR = ["edad", "distrito", "ocupacion", "lugar_compra"]
 
@@ -93,7 +93,7 @@ def registro_sistema(registro: pd.DataFrame) -> pd.DataFrame:
     salida["comidas_cumplidas"] = g["comidas_cumplidas"].sum()
     salida["x2_1_pct"] = salida["comidas_cumplidas"] / salida["comidas_planificadas"] * 100
     semana_final = r[r["semana"] == SEMANAS_INTERVENCION].set_index("codigo")["activo"]
-    salida["activo_semana_12"] = semana_final.reindex(salida.index).fillna(0).astype(int)
+    salida["activo_semana_10"] = semana_final.reindex(salida.index).fillna(0).astype(int)
     salida["semanas_con_registro"] = g["activo"].sum()
     salida["semanas_simplificadas"] = g["plan_simplificado"].sum()
     salida["cambios_de_plato"] = g["cambios_de_plato"].sum()

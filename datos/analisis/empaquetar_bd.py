@@ -40,24 +40,24 @@ COLUMNAS = [
     ("x1_2_pct", "x1_2_planes_en_presupuesto", 1, "Planes que respetan el presupuesto diario", "%", "X1.2"),
     ("x1_3_costo", "x1_3_costo_diario", 2, "Costo diario medio del plan", "S/", "X1.3"),
     ("x2_1_pct", "x2_1_adherencia", 1, "Comidas planificadas registradas como cumplidas", "%", "X2.1"),
-    ("activo_semana_12", "x2_2_activo_semana_12", 0, "Registró al menos una comida en la semana 12", "0 = no, 1 = sí",
+    ("activo_semana_10", "x2_2_activo_semana_10", 0, "Registró al menos una comida en la semana 10", "0 = no, 1 = sí",
      "X2.2"),
     ("srbai_pre", "x2_3_automaticidad_pre", 2, "Automaticidad de la conducta objetivo (SRBAI), pre-test", "1–7", "X2.3"),
     ("srbai_post", "x2_3_automaticidad_post", 2, "Automaticidad de la conducta objetivo (SRBAI), post-test", "1–7",
      "X2.3"),
     ("habitos_pre", "x2_4_habitos_pre", 1, "Puntaje de hábitos alimentarios, pre-test", "0–100", "X2.4"),
     ("habitos_post", "x2_4_habitos_post", 1, "Puntaje de hábitos alimentarios, post-test", "0–100", "X2.4"),
-    ("sus", "x3_2_usabilidad_sus", 1, "Usabilidad percibida (SUS), post-test", "0–100", "X3.2"),
-    ("imc_pre", "y1_imc_pre", 2, "Índice de masa corporal, pre-test", "kg/m²", "Y1"),
-    ("imc_post", "y1_imc_post", 2, "Índice de masa corporal, post-test", "kg/m²", "Y1"),
-    ("cintura_pre", "y2_cintura_pre", 1, "Circunferencia de cintura, pre-test", "cm", "Y2"),
-    ("cintura_post", "y2_cintura_post", 1, "Circunferencia de cintura, post-test", "cm", "Y2"),
-    ("grasa_pre", "y3_grasa_pre", 1, "Porcentaje de grasa corporal, pre-test", "%", "Y3"),
-    ("grasa_post", "y3_grasa_post", 1, "Porcentaje de grasa corporal, post-test", "%", "Y3"),
+    ("sus", "x3_1_usabilidad_sus", 1, "Usabilidad percibida (SUS), post-test", "0–100", "X3.1"),
+    ("imc_pre", "y1_imc_pre", 2, "Índice de masa corporal, pre-test", "kg/m²", "Y1.1"),
+    ("imc_post", "y1_imc_post", 2, "Índice de masa corporal, post-test", "kg/m²", "Y1.1"),
+    ("cintura_pre", "y2_cintura_pre", 1, "Circunferencia de cintura, pre-test", "cm", "Y2.1"),
+    ("cintura_post", "y2_cintura_post", 1, "Circunferencia de cintura, post-test", "cm", "Y2.1"),
+    ("grasa_pre", "y3_grasa_pre", 1, "Porcentaje de grasa corporal, pre-test", "%", "Y3.1"),
+    ("grasa_post", "y3_grasa_post", 1, "Porcentaje de grasa corporal, post-test", "%", "Y3.1"),
 ]
 NOTA_DICCIONARIO = ("Una fila por participante. Las celdas vacías en el post-test corresponden a quienes abandonaron "
-                    "el estudio; el análisis de las hipótesis usa a quienes tienen pre-test y post-test. X3.1 (casos "
-                    "de prueba aprobados) no es un dato de los participantes.")
+                    "el estudio; el análisis de las hipótesis usa a quienes tienen pre-test y post-test. Cada "
+                    "indicador de la tesis corresponde a una columna de esta base, o a dos si se mide antes y después.")
 
 
 def generar(semilla: int, carpeta: Path = SIMULADO) -> pd.DataFrame:

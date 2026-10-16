@@ -8,7 +8,7 @@ personal. Una fila por participante y semana de intervención (contada desde su 
   X1.2 = planes con costo diario ≤ presupuesto todos los días / planes generados × 100
   X1.3 = promedio del costo diario de los planes
   X2.1 = comidas registradas como cumplidas / comidas planificadas × 100
-  X2.2 = participantes con al menos un registro en la semana 12 / participantes que iniciaron × 100
+  X2.2 = participantes con al menos un registro en la semana 10 / participantes que iniciaron × 100
 """
 import csv
 import io
@@ -23,7 +23,7 @@ from ..models import Alerta, ComidaPlanificada, PlanAlimentario, PlatoRechazado,
 from ..tiempo import ZONA_LIMA
 from .habitos import adherencia_semanal
 
-SEMANA_FINAL = 12
+SEMANA_FINAL = 10
 COLUMNAS = ["codigo", "semana", "desde", "hasta", "planes_generados", "planes_cumplen_energia_macros",
             "planes_dentro_presupuesto", "costo_diario_promedio", "comidas_planificadas", "comidas_cumplidas",
             "adherencia", "activo", "plan_simplificado", "cambios_de_plato", "alertas_perdida_rapida"]
@@ -122,7 +122,7 @@ def indicadores(db: Session, hoy: date) -> dict:
         "x1_2": pct(sum(f["planes_dentro_presupuesto"] for f in datos), planes),
         "x1_3": round(statistics.mean(costos), 2) if costos else None,
         "x2_1": pct(sum(f["comidas_cumplidas"] for f in datos), planificadas),
-        # Solo se calcula cuando alguien llegó a la semana 12
+        # Solo se calcula cuando alguien llegó a la semana 10
         "x2_2": pct(sum(f["activo"] for f in en_final), len(iniciaron)) if en_final else None,
         "semana_maxima": max((f["semana"] for f in datos), default=0),
         "alertas": [{"codigo": codigo(u), "fecha": f} for u, f in alertas],

@@ -24,8 +24,8 @@ resultados. Sirven para mostrar la estructura de la base y comprobar que el aná
 principio a fin.
 
 La simulación no es arbitraria: usa supuestos tomados de los antecedentes. Por ejemplo, alrededor del 70 % son
-mujeres, como en el metaanálisis de Lee y Park (2026), y la pérdida de peso media ronda los 2 kg, cercana a
-la que reportan Antoun et al. (2022) a los tres meses.
+mujeres, como en el metaanálisis de Lee y Park (2026), y la pérdida de peso media en las diez semanas queda
+entre los 1,5 kg en ocho semanas de Payne et al. (2022) y los 1,99 kg a tres meses de Antoun et al. (2022).
 
 **3. Estructura** *(señalar las columnas)*
 
@@ -35,10 +35,10 @@ más un 20 % de pérdida prevista. Hay 19 columnas:
 - El código del participante, el sexo y el grupo de edad, para describir la muestra.
 - X1, la personalización del plan: el porcentaje de planes que cumplen la meta energética y los
   macronutrientes, el porcentaje dentro del presupuesto y el costo diario medio del plan.
-- X2, la adopción de hábitos: la adherencia, si la persona seguía activa en la semana 12, la automaticidad
+- X2, la adopción de hábitos: la adherencia, si la persona seguía activa en la semana 10, la automaticidad
   medida con el SRBAI y el puntaje de hábitos alimentarios, estos dos en el pre-test y el post-test.
 - X3, la usabilidad, con el cuestionario SUS.
-- Y1, Y2 e Y3, en el pre-test y en el post-test.
+- Y1.1, Y2.1 e Y3.1, en el pre-test y en el post-test.
 
 Las celdas vacías del post-test son los participantes que abandonan: en la simulación son 8 de 43, cerca del
 20 % previsto. El análisis principal usa a quienes tienen ambas mediciones.

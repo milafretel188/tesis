@@ -6,7 +6,7 @@ En una tesis de *Machine Learning*, la base de datos es el **dataset**: los dato
 resultados. Con ellos se entrena y evalúa el modelo, y cualquiera que los tenga puede reproducir lo que
 reporta la tesis.
 
-Esta tesis es aplicada, con diseño pre-experimental (pre-test, intervención de 12 semanas y post-test). Lo
+Esta tesis es aplicada, con diseño pre-experimental (pre-test, intervención de 10 semanas y post-test). Lo
 que se contrasta no es un modelo, sino las hipótesis: que la plataforma reduce el IMC (H1), la
 circunferencia de cintura (H2) y el porcentaje de grasa (H3). Por eso **el equivalente del dataset es la
 base de datos del estudio**: una matriz con una fila por participante, con las mediciones del pre-test y
@@ -109,5 +109,5 @@ Para actualizar las capas 2 y 3 desde la base de la plataforma (en `app/backend`
 |---|---|
 | Ahora (proyecto) | `bd_milagros_fretel.zip`: esta estructura con participantes simulados, el corte de precios del SISAP y los scripts de análisis probados |
 | Tras la validación de instrumentos | `v_aiken.csv` y `alfa_cronbach.csv` |
-| Tras el post-test (semana 13) | `matriz_estudio_anonimizada.csv` y los resultados de `analizar.py` (Capítulo V) |
+| Tras el post-test (semana 11) | `matriz_estudio_anonimizada.csv` y los resultados de `analizar.py` (Capítulo V) |
 | Antes de la intervención | Las Tablas y el catálogo en `insumos/` y la verificación de 100 perfiles (Anexo 3, 5.3) |

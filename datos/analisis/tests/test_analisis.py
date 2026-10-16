@@ -75,7 +75,7 @@ def sinteticos(n=40, reduccion=1.5, semilla=7, abandonos=3):
                 for item in range(1, 11):
                     cuest.append({"codigo": codigo, "momento": "post", "instrumento": "sus", "item": item,
                                   "respuesta": azar.randint(1, 5)})
-        for semana in range(1, 13 if i > abandonos else 4):
+        for semana in range(1, 11 if i > abandonos else 4):
             cumplidas = azar.randint(10, 28)
             registro.append({"codigo": codigo, "semana": semana, "desde": "", "hasta": "", "planes_generados": 1,
                              "planes_cumplen_energia_macros": 1, "planes_dentro_presupuesto": 1,
@@ -94,7 +94,7 @@ def test_construir_matriz():
     assert fila["imc_pre"] == pytest.approx(pt.imc(fila["peso_pre"], fila["talla_cm"]))
     assert fila["imc_post"] == pytest.approx(pt.imc(fila["peso_post"], fila["talla_cm"]))  # talla del pre-test
     assert fila["dif_imc"] == pytest.approx(fila["imc_post"] - fila["imc_pre"])
-    assert m.iloc[0]["activo_semana_12"] == 0 and m.iloc[10]["activo_semana_12"] == 1
+    assert m.iloc[0]["activo_semana_10"] == 0 and m.iloc[10]["activo_semana_10"] == 1
     assert m.iloc[0]["planes_generados"] == 3 and m.iloc[10]["x1_1_pct"] == 100
     assert pd.isna(m.iloc[0]["sus"]) and 0 <= m.iloc[10]["sus"] <= 100
     anonima = cm.anonimizar(m)

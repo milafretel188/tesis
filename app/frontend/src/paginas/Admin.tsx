@@ -155,7 +155,7 @@ function DatosEstudio() {
             <div><dt>X1.2 Planes dentro del presupuesto</dt><dd>{porcentaje(ind.x1_2)}</dd></div>
             <div><dt>X1.3 Costo diario promedio</dt><dd>{ind.x1_3 === null ? '—' : soles(ind.x1_3)}</dd></div>
             <div><dt>X2.1 Comidas cumplidas</dt><dd>{porcentaje(ind.x2_1)}</dd></div>
-            <div><dt>X2.2 Activos en la semana 12</dt><dd>{ind.x2_2 === null ? 'Aún nadie llega' : porcentaje(ind.x2_2)}</dd></div>
+            <div><dt>X2.2 Activos en la semana 10</dt><dd>{ind.x2_2 === null ? 'Aún nadie llega' : porcentaje(ind.x2_2)}</dd></div>
           </dl>
           {ind.alertas.length > 0 && (
             <>

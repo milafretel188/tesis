@@ -115,9 +115,9 @@ def complementarios(m: pd.DataFrame) -> dict:
         "x1_2_pct": 100 * (m["x1_2_pct"] * m["planes_generados"] / 100).sum() / planes if planes else None,
         "x1_3_costo": (m["x1_3_costo"] * m["planes_generados"]).sum() / planes if planes else None,
         "x2_1_pct": 100 * m["comidas_cumplidas"].sum() / m["comidas_planificadas"].sum(),
-        "x2_2_pct": 100 * m.loc[iniciaron, "activo_semana_12"].sum() / iniciaron.sum(),
+        "x2_2_pct": 100 * m.loc[iniciaron, "activo_semana_10"].sum() / iniciaron.sum(),
         "x2_3_srbai_post": m["srbai_post"].mean(), "x2_4_habitos_post": m["habitos_post"].mean(),
-        "x3_2_sus": m["sus"].mean(),
+        "x3_1_sus": m["sus"].mean(),
     }
 
 

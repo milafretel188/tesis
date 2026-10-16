@@ -38,30 +38,30 @@ Para la validación de los cuestionarios (Capítulo III, «Validez y confiabilid
 | `nivel_actividad` | Nivel de actividad habitual | sedentario, ligero, activo, vigoroso | Ficha 4.1 | Descriptivo |
 | `talla_cm` | Talla (pre-test) | cm | Ficha 4.2 | — |
 | `peso_pre`, `peso_post` | Peso | kg | Ficha 4.2 | Complementario |
-| `imc_pre`, `imc_post` | Índice de masa corporal = peso / talla² | kg/m² | Calculado | **Y1** |
-| `cintura_pre`, `cintura_post` | Promedio de las mediciones de cintura | cm | Calculado | **Y2** |
-| `grasa_pre`, `grasa_post` | Porcentaje de grasa (bioimpedancia) | % | Ficha 4.2 | **Y3** |
+| `imc_pre`, `imc_post` | Índice de masa corporal = peso / talla² | kg/m² | Calculado | **Y1.1** |
+| `cintura_pre`, `cintura_post` | Promedio de las mediciones de cintura | cm | Calculado | **Y2.1** |
+| `grasa_pre`, `grasa_post` | Porcentaje de grasa (bioimpedancia) | % | Ficha 4.2 | **Y3.1** |
 | `completo` | Tiene pre-test y post-test | 0, 1 | Calculado | Análisis principal |
 | `dif_imc`, `dif_cintura`, `dif_grasa` | Post − pre (negativo = reducción) | kg/m², cm, puntos % | Calculado | H1, H2, H3 |
 | `cambio_peso_pct` | (peso post − peso pre) / peso pre × 100 | % | Calculado | Complementario |
 | `perdio_3pct`, `perdio_5pct` | Redujo al menos 3 % / 5 % de su peso | 0, 1 | Calculado | Complementario |
 | `habitos_pre`, `habitos_post` | Puntaje de hábitos alimentarios | 0–100 | Cuestionario 4.3 | **X2.4** |
 | `srbai_pre`, `srbai_post` | Automaticidad de la conducta objetivo | 1–7 | SRBAI 4.4 | **X2.3** |
-| `sus` | Usabilidad percibida (post-test) | 0–100 | SUS 4.5 | **X3.2** |
-| `planes_generados` | Planes generados en las semanas 1–12 | n | Registro | Base de X1 |
+| `sus` | Usabilidad percibida (post-test) | 0–100 | SUS 4.5 | **X3.1** |
+| `planes_generados` | Planes generados en las semanas 1–10 | n | Registro | Base de X1 |
 | `x1_1_pct` | Planes que cumplen energía ±10 % y macronutrientes | % | Registro | **X1.1** |
 | `x1_2_pct` | Planes dentro del presupuesto | % | Registro | **X1.2** |
 | `x1_3_costo` | Costo diario medio de sus planes | S/ | Registro | **X1.3** |
 | `comidas_planificadas`, `comidas_cumplidas` | Comidas del plan y comidas registradas como cumplidas | n | Registro | Base de X2.1 |
 | `x2_1_pct` | Comidas cumplidas / planificadas | % | Registro | **X2.1** |
-| `activo_semana_12` | Registró al menos una comida en la semana 12 | 0, 1 | Registro | **X2.2** |
+| `activo_semana_10` | Registró al menos una comida en la semana 10 | 0, 1 | Registro | **X2.2** |
 | `semanas_con_registro` | Semanas con al menos un registro | 0–12 | Registro | Descriptivo |
 | `semanas_simplificadas` | Semanas con plan simplificado (HU16) | n | Registro | Descriptivo |
 | `cambios_de_plato` | Platos cambiados (HU11) | n | Registro | Descriptivo |
 | `alertas_perdida_rapida` | Alertas por pérdida rápida (HU18) | n | Registro | Seguridad |
 
-X3.1 (casos de prueba aprobados) no es un dato de los participantes: sale del plan de pruebas (Anexo 3,
-sección 5.2).
+Cada indicador de la tesis corresponde a una columna de esta matriz (dos si se mide en el pre-test y el
+post-test): la tesis no tiene indicadores que no salgan de esta base de datos.
 
 ## Versión anonimizada (`matriz_estudio_anonimizada.csv`)
 

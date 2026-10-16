@@ -1,14 +1,14 @@
 ﻿variable,momento,categoria,n,porcentaje
-Clasificación del IMC,pre,Obesidad I,25,58.13953488372093
-Clasificación del IMC,pre,Sobrepeso,11,25.58139534883721
-Clasificación del IMC,pre,Obesidad II,7,16.27906976744186
-Riesgo por cintura,pre,Sustancialmente aumentado,38,88.37209302325581
-Riesgo por cintura,pre,Aumentado,3,6.976744186046512
-Riesgo por cintura,pre,Bajo,2,4.651162790697675
-Clasificación del IMC,post,Obesidad I,20,57.142857142857146
-Clasificación del IMC,post,Sobrepeso,10,28.571428571428573
+Clasificación del IMC,pre,Obesidad I,22,51.16279069767442
+Clasificación del IMC,pre,Sobrepeso,15,34.883720930232556
+Clasificación del IMC,pre,Obesidad II,6,13.953488372093023
+Riesgo por cintura,pre,Sustancialmente aumentado,35,81.3953488372093
+Riesgo por cintura,pre,Aumentado,5,11.627906976744185
+Riesgo por cintura,pre,Bajo,3,6.976744186046512
+Clasificación del IMC,post,Sobrepeso,16,45.714285714285715
+Clasificación del IMC,post,Obesidad I,14,40.0
 Clasificación del IMC,post,Obesidad II,4,11.428571428571429
 Clasificación del IMC,post,Normal,1,2.857142857142857
-Riesgo por cintura,post,Sustancialmente aumentado,30,85.71428571428571
-Riesgo por cintura,post,Aumentado,4,11.428571428571429
-Riesgo por cintura,post,Bajo,1,2.857142857142857
+Riesgo por cintura,post,Sustancialmente aumentado,26,74.28571428571429
+Riesgo por cintura,post,Aumentado,7,20.0
+Riesgo por cintura,post,Bajo,2,5.714285714285714

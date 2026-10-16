@@ -72,7 +72,7 @@ Motivos: ejecuta Python sin contenedores (ADR-002), mantiene el proceso encendid
 programadas, ofrece PostgreSQL administrado en la misma región y HTTPS automático. Virginia es una de las
 regiones del proveedor más cercanas a Lima.
 
-Como el servidor queda fuera del Perú, el consentimiento informado (versión `borrador-0.2` en
+Como el servidor queda fuera del Perú, el consentimiento informado (versión `borrador-0.3` en
 `app/referencia.py`) menciona el flujo transfronterizo de los datos personales (Ley N.º 29733). Antes de
 contratar, verificar el precio vigente y que el portal del SISAP responda desde la región elegida. Si se
 cambia de proveedor, basta con repetir los pasos anteriores: la plataforma no depende de servicios propios

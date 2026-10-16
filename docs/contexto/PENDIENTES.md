@@ -7,7 +7,7 @@ Generado a partir de las marcas `\pendiente{}` de `latex/tesis.tex` (46 marcas).
 - Datos de portada pendientes: asesores y ORCID (autor, facultad y especialidad ya registrados).
 - Descargar el informe ENDES 2025 del INEI y actualizar cifras nacionales y de Lima Metropolitana.
 - Confirmar en el portal del SISAP la unidad de los precios mayoristas de Lima (el CSV extraído no la indica). La cobertura, la frecuencia y el histórico ya están descritos en el Cap. I y el Cap. II.
-- Confirmar con el asesor: duración de 12 semanas, comité de ética, conducta objetivo del SRBAI.
+- Confirmar con el asesor: comité de ética y conducta objetivo del SRBAI (la duración quedó en 10 semanas).
 - Equipos de medición (marca, modelo, calibración) y nutricionista colaborador.
 - Probar las apps comerciales para completar la tabla benchmark (celdas [v]).
 - Trabajo de campo: validación por expertos, piloto, pre-test, post-test.

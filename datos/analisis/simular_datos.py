@@ -14,8 +14,9 @@ Supuestos (declarados, no medidos):
   - Cintura a partir del IMC y el sexo; grasa corporal con la ecuación de Deurenberg et al. (1991):
     %G = 1,2·IMC + 0,23·edad − 10,8·sexo(1 = hombre) − 5,4, más el error propio de la bioimpedancia.
   - Adherencia individual Beta(3; 2,5) (media ≈ 0,55) que decae levemente cada semana.
-  - Pérdida de peso en 12 semanas = 0,3 + 4·adherencia + ruido (DE 1,6 kg): con la adherencia simulada, la
-    media queda cerca de los 1,99 kg a 3 meses del metaanálisis de Antoun et al. (2022).
+  - Pérdida de peso en 10 semanas = 0,2 + 3·adherencia + ruido (DE 1,5 kg): con la adherencia simulada, la
+    media queda entre los 1,5 kg en ocho semanas de Payne et al. (2022) y los 1,99 kg a 3 meses del metaanálisis
+    de Antoun et al. (2022).
 """
 import argparse
 from datetime import date, timedelta
@@ -29,7 +30,7 @@ from puntajes import HABITOS_INVERSOS
 DIR_SALIDA = Path(__file__).resolve().parents[1] / "estudio" / "simulado" / "fuentes"
 N_INSCRITOS = 43
 N_ABANDONOS = 8
-SEMANAS = 12
+SEMANAS = 10
 TIPOS_COMIDA = 4
 
 DISTRITOS = [
@@ -102,7 +103,7 @@ def simular(semilla: int = 2026) -> dict[str, pd.DataFrame]:
     rng = np.random.default_rng(semilla)
     generales, ficha, cuest, registro = [], [], [], []
     abandonos = set(rng.choice(np.arange(1, N_INSCRITOS + 1), N_ABANDONOS, replace=False).tolist())
-    inicio_base = date(2026, 11, 30)  # semana 0: inscripción y pre-test, del lunes 30/11 al viernes 04/12
+    inicio_base = date(2026, 10, 5)  # semana 0: inscripción y pre-test, del lunes 05/10 al jueves 08/10
     pd_w = pesos_distritos()
     for i in range(1, N_INSCRITOS + 1):
         codigo = f"P{i:04d}"
@@ -111,7 +112,7 @@ def simular(semilla: int = 2026) -> dict[str, pd.DataFrame]:
         talla = float(np.clip(rng.normal(155 if sexo == "F" else 167, 6 if sexo == "F" else 7), 140, 190))
         imc0 = float(np.clip(rng.normal(30.5, 3.6), 25.2, 39.6))
         peso0 = imc0 * (talla / 100) ** 2
-        fecha_pre = inicio_base + timedelta(days=int(rng.integers(0, 5)))
+        fecha_pre = inicio_base + timedelta(days=int(rng.integers(0, 4)))
         generales.append({
             "codigo": codigo, "fecha": fecha_pre, "edad": edad, "sexo": sexo,
             "distrito": rng.choice(DISTRITOS, p=pd_w), "ocupacion": rng.choice(OCUPACIONES[0], p=OCUPACIONES[1]),
@@ -149,25 +150,25 @@ def simular(semilla: int = 2026) -> dict[str, pd.DataFrame]:
             planificadas_total += planificadas
         adherencia = cumplidas_total / planificadas_total
 
-        # Ficha antropométrica: pre-test y, si completa, post-test (semana 13)
+        # Ficha antropométrica: pre-test y, si completa, post-test (semana 11)
         cint0, grasa0 = cintura(rng, imc0, sexo), grasa(rng, imc0, edad, sexo)
         m1, m2, m3 = mediciones_cintura(rng, cint0)
         hora = f"{int(rng.integers(7, 10)):02d}:{int(rng.choice([0, 15, 30, 45])):02d}"
         ficha.append({"codigo": codigo, "momento": "pre", "fecha": fecha_pre, "hora": hora, "evaluador": EVALUADOR,
                       "peso_kg": round(peso0, 1), "talla_cm": round(talla, 1), "cintura_1_cm": m1, "cintura_2_cm": m2,
                       "cintura_3_cm": m3, "grasa_pct": round(grasa0, 1)})
-        perdida = 0.3 + 4.0 * adherencia + rng.normal(0, 1.6)
+        perdida = 0.2 + 3.0 * adherencia + rng.normal(0, 1.5)
         if not abandona:
             peso1 = peso0 - perdida
             cint1 = cint0 - (0.9 * perdida + rng.normal(0, 1.2))
             grasa1 = grasa0 - (0.45 * perdida + rng.normal(0, 1.0))
             m1, m2, m3 = mediciones_cintura(rng, cint1)
-            ficha.append({"codigo": codigo, "momento": "post", "fecha": fecha_pre + timedelta(weeks=13), "hora": hora,
+            ficha.append({"codigo": codigo, "momento": "post", "fecha": fecha_pre + timedelta(weeks=11), "hora": hora,
                           "evaluador": EVALUADOR, "peso_kg": round(peso1, 1), "talla_cm": None, "cintura_1_cm": m1,
                           "cintura_2_cm": m2, "cintura_3_cm": m3, "grasa_pct": round(grasa1, 1)})
             # Pérdida mayor de 1 kg por semana dos semanas seguidas: la plataforma habría emitido una alerta
-            if perdida / 12 > 0.6 and rng.random() < 0.5:
-                semana_alerta = int(rng.integers(4, 9))
+            if perdida / SEMANAS > 0.6 and rng.random() < 0.5:
+                semana_alerta = int(rng.integers(4, 8))
                 for fila in registro:
                     if fila["codigo"] == codigo and fila["semana"] == semana_alerta:
                         fila["alertas_perdida_rapida"] = 1

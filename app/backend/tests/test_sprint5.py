@@ -209,7 +209,7 @@ def test_verificar_plan_y_filas_de_exportacion(db, reloj):
     assert texto.startswith("﻿codigo,semana,")
     assert "@" not in texto and "u1@example.com" not in texto
     ind = inv.indicadores(db, date(2026, 11, 9))
-    assert ind["x1_1"] == 100 and ind["x1_2"] == 100 and ind["x2_2"] is None   # nadie llegó a la semana 12
+    assert ind["x1_1"] == 100 and ind["x1_2"] == 100 and ind["x2_2"] is None   # nadie llegó a la semana 10
 
 
 def test_api_exportacion_solo_para_investigador(cliente, db):
