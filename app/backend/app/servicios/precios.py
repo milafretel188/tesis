@@ -10,7 +10,7 @@ import pandas as pd
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from sisap.api import ErrorExtraccion, obtener_precios
+from sisap.api import COLUMNAS, ErrorExtraccion, obtener_precios
 
 from ..models import CorridaExtraccion, Precio
 from ..tiempo import hoy as hoy_lima
@@ -76,6 +76,26 @@ def actualizar_precios(db: Session, desde: date | None = None, hasta: date | Non
     db.commit()
     db.refresh(corrida)
     return corrida
+
+
+def leer_relevo(ruta_csv: str, errores: list[str] | None = None) -> pd.DataFrame:
+    """Lee los precios extraídos en otro equipo (relevo). El portal del SISAP no responde desde servidores fuera
+    del Perú, así que un equipo en Lima ejecuta la extracción y envía el CSV al servidor."""
+    df = pd.read_csv(ruta_csv, dtype={"ubigeo": str, "mercado": str, "producto": str, "unidad": str},
+                     keep_default_na=False, na_values={"precio": [""]}, encoding="utf-8")
+    faltan = set(COLUMNAS) - set(df.columns)
+    if faltan:
+        raise ErrorExtraccion(f"El archivo de relevo no tiene las columnas {sorted(faltan)}")
+    df = df.dropna(subset=["precio"])
+    df["fecha"] = pd.to_datetime(df["fecha"]).dt.date
+    df["unidad"] = df["unidad"].where(df["unidad"] != "", None)
+    df.attrs["errores"] = list(errores or [])
+    return df
+
+
+def importar_relevo(db: Session, ruta_csv: str, errores: list[str] | None = None) -> CorridaExtraccion:
+    """Registra los precios del relevo como una corrida más, con las mismas reglas que la extracción directa."""
+    return actualizar_precios(db, obtener=lambda _desde, _hasta: leer_relevo(ruta_csv, errores))
 
 
 def ultima_fecha_con_precios(db: Session) -> date | None:

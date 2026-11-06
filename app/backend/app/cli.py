@@ -22,7 +22,7 @@ from .db import SessionLocal
 from .models import ROLES, Usuario
 from .seguridad import hash_clave
 from .servicios import importacion
-from .servicios.precios import actualizar_precios
+from .servicios.precios import actualizar_precios, importar_relevo
 
 
 def crear_usuario(email: str, rol: str) -> None:
@@ -74,6 +74,9 @@ def main() -> None:
     c.add_argument("email")
     c.add_argument("rol", choices=ROLES)
     sub.add_parser("actualizar-precios", help="Ejecuta ahora la extracción de precios del SISAP")
+    c = sub.add_parser("importar-precios", help="Registra los precios extraídos en otro equipo (relevo)")
+    c.add_argument("csv")
+    c.add_argument("--errores", default="", help="Errores parciales de la extracción, separados por « | »")
     sub.add_parser("importar-alimentos", help="Carga las Tablas peruanas de composición").add_argument("csv")
     sub.add_parser("importar-equivalencias", help="Carga el vínculo producto SISAP -> alimento").add_argument("csv")
     c = sub.add_parser("importar-preparaciones", help="Carga el catálogo de preparaciones")
@@ -96,6 +99,11 @@ def main() -> None:
         if args.comando == "actualizar-precios":
             corrida = actualizar_precios(db)
             print(f"Extracción: {corrida.estado}; {corrida.registros_nuevos} nuevos, "
+                  f"{corrida.registros_actualizados} actualizados. {corrida.errores or ''}")
+        elif args.comando == "importar-precios":
+            errores = [e for e in args.errores.split(" | ") if e]
+            corrida = importar_relevo(db, args.csv, errores)
+            print(f"Relevo: {corrida.estado}; {corrida.registros_nuevos} nuevos, "
                   f"{corrida.registros_actualizados} actualizados. {corrida.errores or ''}")
         elif args.comando == "importar-alimentos":
             print(f"{importacion.importar_alimentos(db, args.csv)} alimentos cargados.")

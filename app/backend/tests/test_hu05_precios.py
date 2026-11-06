@@ -75,3 +75,18 @@ def test_bitacora_solo_para_admin_e_investigador(cliente, db):
     r = cliente.get("/api/admin/extracciones", headers=cab)
     assert r.status_code == 200
     assert r.json()[0]["registros_nuevos"] == 3
+
+
+def test_relevo_desde_csv_registra_la_corrida(db, tmp_path):
+    """El portal no responde desde el servidor: un equipo en Lima extrae y envía el CSV (relevo)."""
+    from app.servicios.precios import importar_relevo
+
+    ruta = tmp_path / "relevo.csv"
+    _precios().to_csv(ruta, index=False, encoding="utf-8")
+    c = importar_relevo(db, str(ruta), ["Sin datos mayorista por ciudad"])
+    assert (c.estado, c.registros_nuevos) == ("parcial", 3)
+    assert db.scalar(select(Precio.mercado).where(Precio.tipo == "minorista")) == ""
+    assert db.scalar(select(Precio.unidad).where(Precio.tipo == "mayorista")) is None
+    assert db.scalar(select(Precio.ubigeo).where(Precio.tipo == "minorista")) == "150000"
+    # Reenviar el mismo archivo no duplica nada
+    assert importar_relevo(db, str(ruta)).registros_nuevos == 0

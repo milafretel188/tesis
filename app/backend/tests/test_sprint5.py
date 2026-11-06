@@ -236,7 +236,8 @@ def test_datos_de_salud_cifrados_en_la_base(cliente, db):
     peso, alergias = db.execute(text("SELECT r.peso_kg, p.alergias FROM registros_peso r "
                                      "JOIN perfiles p ON p.usuario_id = r.usuario_id")).one()
     respuestas = db.execute(text("SELECT respuestas FROM cribados")).scalar()
-    assert "80" not in peso and "maní" not in alergias and "scoff" not in respuestas
+    # El texto cifrado es aleatorio y puede contener «80» por azar: se compara el valor completo
+    assert peso not in ("80", "80.0") and "maní" not in alergias and "scoff" not in respuestas
     assert all(v.startswith("gAAAAA") for v in (peso, alergias, respuestas))  # formato Fernet
     assert cliente.get("/api/perfil", headers=cab).json()["alergias"] == ["maní"]
 
