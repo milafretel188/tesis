@@ -23,7 +23,7 @@
 \title{\bfseries Preguntas y respuestas sobre la tesis\\[4pt]
 \large Plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables para reducir el exceso de peso en adultos de Lima Metropolitana, 2026}
 \author{Milagros Valeria Fretel Calderon}
-\date{Guía de preparación para la sustentación del avance (Capítulos I a IV)}
+\date{Guía de preparación para la sustentación del entregable (Capítulos I a VI)}
 
 \begin{document}
 \maketitle
@@ -509,7 +509,7 @@ Porque Spearman trabaja con rangos y no exige normalidad ni una relación lineal
 Los participantes que completaron el pre-test y el post-test.
 
 \pr{¿Con qué herramientas analizas?}
-Programas en Python con pandas y SciPy, probados y guardados en el repositorio; los resultados se verifican con Jamovi o SPSS.
+Programas en Python con pandas y SciPy, probados y guardados en el repositorio, de modo que cualquiera puede volver a ejecutarlos y obtener los mismos resultados. La base se entrega también en Excel, con su diccionario de variables.
 
 % =====================================================================
 \section{Ética}
@@ -776,13 +776,60 @@ Porque la plataforma solo entrega un plan si cumple la meta, los nutrientes y el
 Fuera del repositorio, cifrados; al asesor y al jurado se entrega la versión anonimizada, sin edad exacta, distrito ni ocupación.
 
 % =====================================================================
+\section{Resultados, discusión y conclusiones}
+
+\nota{Por ahora las cifras salen de la base simulada; con los datos reales se vuelven a ejecutar los mismos programas y solo cambian los números.}
+
+\pr{¿Cuántos participantes hubo y cuántos terminaron?}
+Se inscribieron 43 y terminaron 35; abandonaron 8 (18,6\,\%), menos que el 20\,\% previsto. Los 35 superan el mínimo de 34 del cálculo de la muestra.
+
+\pr{¿Los que abandonaron eran distintos de los que terminaron?}
+Tenían un IMC inicial parecido (31,35 frente a 31,63), pero usaron menos la plataforma: su adherencia fue de 24,1\,\% frente a 48,1\,\%.
+
+\pr{¿Cuál es el resultado principal?}
+Los tres indicadores bajaron de forma significativa: el IMC de 31,63 a 30,95 kg/m\textsuperscript{2}, la cintura de 97,51 a 96,44 cm y la grasa de 37,84\,\% a 36,84\,\%. Se rechazaron las tres hipótesis nulas, así que se acepta la hipótesis general.
+
+\pr{¿Qué prueba usaste y por qué?}
+La t de Student para muestras relacionadas, porque Shapiro-Wilk no rechazó la normalidad de las diferencias en ningún indicador ($p$ entre 0,61 y 0,95). Es unilateral porque la hipótesis anticipa una reducción.
+
+\pr{¿Qué significa un $d_z$ de 1,09 si el IMC solo bajó 0,68?}
+Que el cambio fue muy consistente entre personas (30 de 35 bajaron), no que fuera grande. Por eso la tesis no se queda en el valor $p$ ni en el tamaño del efecto y compara la pérdida de peso con los umbrales clínicos.
+
+\pr{¿Es clínicamente relevante?}
+De forma modesta: en promedio se perdió 1,71 kg (2,2\,\%), por debajo del 3\,\%. El 40\,\% superó el 3\,\% y el 8,6\,\% llegó al 5\,\%. La discusión lo dice abiertamente.
+
+\pr{¿Por qué se perdió menos peso del que predice el déficit de 500 kcal?}
+Por la adherencia: en promedio se cumplió el 48,1\,\% de las comidas del plan y solo 3 personas llegaron al 80\,\%. Además, el gasto energético baja a medida que se pierde peso (Hall et al., 2011).
+
+\pr{¿La adherencia se relaciona con la pérdida de peso?}
+El signo es el esperado (a más adherencia, más pérdida; $\rho$ = $-$0,29), pero no es significativo con 35 personas ($p$ = 0,096). Se reporta así, sin forzarlo.
+
+\pr{¿Por qué la cintura bajó tan poco y casi nadie cambió de categoría de riesgo?}
+Porque la mayoría de mujeres estaba muy por encima del corte de 88 cm, y 1 cm en diez semanas no basta para cruzarlo. Además, es la medida más variable; Chew et al. (2022) ni siquiera encontraron efecto sobre la cintura.
+
+\pr{¿Cómo se comparan tus resultados con los antecedentes?}
+La pérdida de 1,71 kg está en el rango de los metaanálisis (1,37 a 2,18 kg). Pero ellos comparan contra un grupo control y esta tesis compara antes y después, así que el efecto atribuible podría ser menor. Lo que sí destaca es el abandono: 18,6\,\%, frente al 38\,\% que estimaron Wang et al. (2024) en intervenciones dietarias digitales.
+
+\pr{¿Qué pasó con los hábitos y la automaticidad?}
+La automaticidad subió de 2,84 a 4,33 (de 1 a 7) y el puntaje de hábitos de 47,8 a 54,9. Avanzó pero no llegó a su máximo, coherente con Lally et al. (2010): 70 días están apenas por encima de la mediana de 66 días.
+
+\pr{¿El post-test después de Navidad no afecta los resultados?}
+Sí, pero en contra de la hipótesis: las fiestas dificultan seguir el plan. Por eso es poco probable que la fecha haya inflado la reducción.
+
+\pr{¿Cuál es tu conclusión?}
+Que la plataforma reduce significativamente el exceso de peso en adultos de Lima Metropolitana, 2026, con una reducción consistente pero modesta en diez semanas; una conclusión por cada objetivo, con su dato.
+
+\pr{¿Qué recomiendas a partir de los resultados?}
+Reforzar la adherencia (registro más rápido, recordatorios según el horario), extender la intervención a seis meses o más, registrar las comidas fuera del plan y evitar medir después de periodos festivos.
+
+% =====================================================================
 \section{Preguntas críticas}
 
 \pr{¿Qué aporta tu tesis si ya existen apps para bajar de peso?}
 La integración que no existe en los antecedentes: planes con los precios reales de los mercados de Lima y dentro del presupuesto, la sugerencia de dónde comprar y los componentes para sostener el hábito, evaluados con tres indicadores medidos en persona.
 
 \pr{¿Cómo sabes que el efecto es por la plataforma y no por otra cosa?}
-No se puede afirmar con total certeza sin grupo control; por eso se declara la limitación y se refuerza con el tamaño del efecto, la relevancia clínica y la relación entre adherencia y reducción del IMC.
+No se puede afirmar con total certeza sin grupo control; por eso se declara la limitación, se compara la magnitud con los antecedentes que sí tienen control y se explora la relación entre adherencia y reducción, que tuvo el signo esperado aunque no fue significativa.
 
 \pr{¿El efecto podría deberse solo al déficit calórico y no a los precios?}
 Sí, el déficit es parte de cualquier plan para bajar de peso. El aporte del precio es que el plan sea asequible y sostenible, lo que se refleja en la adherencia y la permanencia (X2.1 y X2.2), y en que los planes respetan el presupuesto (X1.2).

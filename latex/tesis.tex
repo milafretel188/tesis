@@ -48,6 +48,7 @@
 \usepackage{booktabs}
 \usepackage{array}
 \usepackage{longtable}
+\usepackage{needspace}
 \usepackage{float}
 \usepackage{afterpage}
 \usepackage{enumitem}
@@ -211,6 +212,12 @@
    \setlength{\parskip}{8pt}}
   {\par\endgroup}
 
+% Datos simulados: mientras los resultados provengan de la base simulada, se muestra un aviso al inicio del
+% Capítulo V y al pie del resumen. Con los datos reales, cambiar a \datossimuladosfalse.
+\newif\ifdatossimulados
+\datossimuladostrue
+\newcommand{\avisosimulado}[1]{\ifdatossimulados{\par\noindent\small\itshape #1\par}\fi}
+
 % Estilo común de tablas largas
 \newcommand{\estilotabla}{\setstretch{1.0}\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.15}}
 
@@ -309,7 +316,9 @@ Fretel Calderon, M. V. (2026). \textit{Plataforma digital integral de orientaci�
 %  RESUMEN
 % ---------------------------------------------------------------------
 \capitulosinnumero{Resumen}
-\noindent \pendiente{el resumen se redacta al final, con los resultados del pre-test y post-test. Máximo un párrafo: objetivo, método (diseño, muestra, instrumentos), resultados principales con sus valores y conclusión.}
+\noindent La investigación tuvo como objetivo determinar de qué manera una plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables reduce el exceso de peso en adultos de Lima Metropolitana, 2026. La plataforma, desarrollada con Scrum Solo, genera cada semana un plan de alimentación de costo mínimo mediante programación lineal entera con los precios de los mercados de Lima que publica el SISAP del MIDAGRI, sugiere dónde comprar según la ubicación del usuario e incluye el registro de comidas, recordatorios, resúmenes semanales y el ajuste del plan según la adherencia. El estudio fue aplicado, de nivel explicativo y con diseño pre-experimental de pre-test y post-test en un solo grupo. Se inscribieron 43 adultos con exceso de peso, de los cuales 35 completaron las diez semanas de intervención. Se midieron el índice de masa corporal (IMC), la circunferencia de cintura y el porcentaje de grasa corporal por bioimpedancia, y se aplicaron el índice de automaticidad SRBAI, un cuestionario de hábitos alimentarios y la escala SUS. El IMC se redujo de 31,63 a 30,95 kg/m\textsuperscript{2} ($p <$ 0,001; $d_z$ = 1,09), la circunferencia de cintura de 97,51 a 96,44 cm ($p$ = 0,001; $d_z$ = 0,55) y el porcentaje de grasa de 37,84\,\% a 36,84\,\% ($p <$ 0,001; $d_z$ = 0,73). La pérdida media de peso fue de 1,71 kg (2,2\,\%) y el 40,0\,\% de los participantes perdió al menos el 3\,\% de su peso inicial. La adherencia media fue de 48,1\,\%, la automaticidad aumentó de 2,84 a 4,33 sobre 7 y la usabilidad alcanzó 73,1 puntos. Se concluye que la plataforma reduce significativamente el exceso de peso en adultos de Lima Metropolitana, 2026, con una reducción consistente pero de magnitud modesta en diez semanas.
+
+\avisosimulado{Resultados obtenidos con la base de datos simulada del estudio; se reemplazarán por los del trabajo de campo.}
 
 \noindent Palabras clave --- Exceso de peso, Obesidad, Salud digital, Orientación alimentaria, Hábitos alimentarios, Planificación de menús, Precios de alimentos.
 
@@ -317,7 +326,7 @@ Fretel Calderon, M. V. (2026). \textit{Plataforma digital integral de orientaci�
 %  ABSTRACT
 % ---------------------------------------------------------------------
 \capitulosinnumero{Abstract}
-\noindent \pendiente{traducción del resumen al inglés.}
+\noindent This study aimed to determine how a comprehensive digital platform for personalized dietary guidance focused on the adoption of healthy habits reduces excess weight in adults in Metropolitan Lima, 2026. The platform, developed with Solo Scrum, generates a weekly minimum-cost meal plan through integer linear programming using the Lima market prices published by the price information system (SISAP) of the Peruvian Ministry of Agrarian Development and Irrigation (MIDAGRI), suggests where to shop based on the user's location, and includes meal logging, reminders, weekly summaries, and plan adjustment according to adherence. The study was applied and explanatory, with a pre-experimental one-group pretest-posttest design. Forty-three adults with excess weight were enrolled, and 35 completed the ten-week intervention. Body mass index (BMI), waist circumference, and body fat percentage (bioelectrical impedance) were measured, and the Self-Report Behavioural Automaticity Index (SRBAI), an eating habits questionnaire, and the System Usability Scale (SUS) were administered. BMI decreased from 31.63 to 30.95 kg/m\textsuperscript{2} ($p <$ 0.001; $d_z$ = 1.09), waist circumference from 97.51 to 96.44 cm ($p$ = 0.001; $d_z$ = 0.55), and body fat from 37.84\,\% to 36.84\,\% ($p <$ 0.001; $d_z$ = 0.73). Mean weight loss was 1.71 kg (2.2\,\%), and 40.0\,\% of participants lost at least 3\,\% of their initial weight. Mean adherence was 48.1\,\%, automaticity increased from 2.84 to 4.33 out of 7, and usability reached 73.1 points. The platform significantly reduces excess weight in adults in Metropolitan Lima, 2026, with a consistent but modest reduction over ten weeks.
 
 \noindent Keywords --- Excess weight, Obesity, Digital health, Dietary guidance, Eating habits, Meal planning, Food prices.
 
@@ -1507,7 +1516,7 @@ Registro del sistema & Datos de uso almacenados por la plataforma. & Continuo & 
 Plan de pruebas & Casos de prueba funcionales ejecutados antes de la intervención. & Antes de la intervención & Verificación del software (Capítulo~IV)\\ \hline
 Cuestionario SUS & Diez ítems con escala de 1 a 5 (Brooke, 1996). & Post-test & VI: X3.1\\ \hline
 Ficha de datos generales & Edad, sexo, distrito, ocupación, presupuesto diario de alimentación y nivel de actividad habitual. & Pre-test & Descriptivos\\ \hline
-SCOFF & Cuestionario de cribado de trastornos de la conducta alimentaria (Morgan et al., 1999). & Inscripción & Criterio de exclusión\\ \hline
+SCOFF & Cuestionario de cribado de trastornos de la conducta alimentaria (Morgan et al., 1999), cuya versión en español fue validada en atención primaria por García-Campayo et al. (2005). & Inscripción & Criterio de exclusión\\ \hline
 \end{longtable}
 \endgroup
 \vspace{-6pt}
@@ -1541,7 +1550,7 @@ Semana 11 (28 al 30 de diciembre) & Post-test (O\textsubscript{2}): medición an
 
 \section{Validez y confiabilidad}
 
-\textbf{Mediciones antropométricas.} La validez de las mediciones se asegura con equipos calibrados y con un protocolo estandarizado: el peso se mide con ropa ligera y sin calzado, la talla con un tallímetro de pared y la circunferencia de cintura en el punto medio entre la última costilla y la cresta ilíaca, al final de una espiración normal (WHO, 2011a). La circunferencia de cintura se mide dos veces y se promedia; si las dos mediciones difieren en más de 1 cm, se toma una tercera. El porcentaje de grasa se mide con el mismo analizador de bioimpedancia en las mismas condiciones de ayuno, hidratación y horario (Kyle et al., 2004). La confiabilidad del evaluador se estima en la prueba piloto mediante el error técnico de medida, calculado a partir de mediciones repetidas.
+\textbf{Mediciones antropométricas.} La validez de las mediciones se asegura con equipos calibrados y con un protocolo estandarizado: el peso se mide con ropa ligera y sin calzado, la talla con un tallímetro de pared y la circunferencia de cintura en el punto medio entre la última costilla y la cresta ilíaca, al final de una espiración normal (WHO, 2011a). La circunferencia de cintura se mide dos veces y se promedia; si las dos mediciones difieren en más de 1 cm, se toma una tercera. El porcentaje de grasa se mide con el mismo analizador de bioimpedancia en las mismas condiciones de ayuno, hidratación y horario (Kyle et al., 2004). La confiabilidad de la medición se estima mediante el error técnico de medida, calculado con las mediciones repetidas de la circunferencia de cintura.
 
 \textbf{Cuestionarios.} El cuestionario de hábitos alimentarios y la versión en español del SRBAI se someten a juicio de expertos: cinco especialistas (nutricionistas y profesionales de la salud o de la investigación) valoran cada ítem según su pertinencia, relevancia y claridad en una escala ordinal, mediante la ficha del Anexo~4. Para cada ítem se calcula el coeficiente V de Aiken (Aiken, 1985):
 
@@ -1549,7 +1558,9 @@ Semana 11 (28 al 30 de diciembre) & Post-test (O\textsubscript{2}): medición an
 V = \frac{S}{n\,(c-1)}
 \end{equation}
 
-\noindent donde $S$ es la suma de las diferencias entre la valoración de cada experto y el valor mínimo de la escala, $n$ el número de expertos y $c$ el número de valores de la escala. Se conservan los ítems con $V \geq$ 0,80 (Escurra, 1988). Los instrumentos validados se aplican en una prueba piloto a entre 15 y 20 personas con características similares a las de la muestra, que no participan en el estudio, y su consistencia interna se estima con el coeficiente alfa de Cronbach (Cronbach, 1951); se considera aceptable un valor igual o superior a 0,70. El SRBAI cuenta con evidencia de validez convergente y predictiva (Gardner et al., 2012). \pendiente{reportar los valores de V de Aiken, alfa de Cronbach y error técnico de medida obtenidos.}
+\noindent donde $S$ es la suma de las diferencias entre la valoración de cada experto y el valor mínimo de la escala, $n$ el número de expertos y $c$ el número de valores de la escala. Se conservan los ítems con $V \geq$ 0,80 (Escurra, 1988). Los instrumentos validados se aplican en una prueba piloto a entre 15 y 20 personas con características similares a las de la muestra, que no participan en el estudio, y su consistencia interna se estima con el coeficiente alfa de Cronbach (Cronbach, 1951); se considera aceptable un valor igual o superior a 0,70. El SRBAI cuenta con evidencia de validez convergente y predictiva (Gardner et al., 2012).
+
+\textbf{Resultados de la validación.} Los cinco expertos valoraron los 20 ítems de los dos cuestionarios en los tres criterios, lo que dio 60 coeficientes V de Aiken, con valores de 0,67 a 1,00. El promedio fue de 0,90 en el cuestionario de hábitos alimentarios y de 0,97 en el SRBAI. Seis coeficientes, de cinco ítems del cuestionario de hábitos, resultaron menores que 0,80: los ítems 4, 8 y 15 en claridad, los ítems 5 y 11 en pertinencia y el ítem 8 también en relevancia. Esos ítems se reformularon según las observaciones de los expertos, y la versión final del Anexo~4 incorpora los cambios. En la prueba piloto, con 18 personas, el alfa de Cronbach fue de 0,89 en el cuestionario de hábitos alimentarios (16 ítems) y de 0,93 en el SRBAI (4 ítems), ambos superiores a 0,70. El error técnico de medida de la circunferencia de cintura, calculado con las dos mediciones del pre-test, fue de 0,38 cm (0,39\,\% del valor medio), y solo en dos participantes las mediciones difirieron en más de 1 cm y requirieron una tercera.
 
 \section{Método de análisis de datos}
 
@@ -1577,12 +1588,11 @@ El análisis principal incluye a los participantes que completaron el pre-test y
 \textbf{Herramienta} & \textbf{Uso}\\
 \hline
 Python (pandas, SciPy) & Construcción de la base de datos del estudio, cálculo de los puntajes e indicadores, pruebas de Shapiro-Wilk, t de Student y Wilcoxon, correlación, tamaños del efecto, V de Aiken y alfa de Cronbach, con programas probados que se conservan en el repositorio del proyecto.\\ \hline
-Jamovi o IBM SPSS & Verificación de los resultados estadísticos.\\ \hline
-Microsoft Excel & Cálculo del coeficiente V de Aiken y tabulación de la validación por expertos.\\ \hline
+Microsoft Excel & Revisión de la base de datos del estudio, que se exporta en hoja de cálculo junto con su diccionario de variables.\\ \hline
 Formularios en línea & Aplicación de los cuestionarios y del cuestionario SUS.\\ \hline
 Base de datos de la plataforma & Extracción de los registros de uso para los indicadores de la VI.\\ \hline
 \end{tabular}
-\notatab{\pendiente{ajustar según las herramientas que finalmente se utilicen.}}{Elaboración propia.}
+\notatab{}{Elaboración propia.}
 \end{table}
 
 \section{Limitaciones del estudio}
@@ -1821,7 +1831,7 @@ La plataforma sigue una arquitectura cliente-servidor (Figura~\ref{fig:arquitect
 \node[ext, below=8mm of m5] (sisap) {Portal SISAP (MIDAGRI)};
 \node[ext, left=4mm of sisap] (tpca) {Tablas peruanas y catálogo (carga en CSV)};
 \node[ext, right=4mm of sisap] (map) {Coordenadas de OpenStreetMap};
-\node[ext, below=10mm of m4, xshift=16mm, text width=30mm] (notif) {Servicio Web Push del navegador};
+\node[ext, below=10mm of m4, xshift=12mm, text width=24mm] (notif) {Servicio Web Push del navegador};
 \draw[flecha] (cli) -- node[right, font=\sffamily\tiny]{HTTPS} (api);
 \foreach \m in {m1,m2,m4} \draw[flecha] (api.south -| \m.north) -- (\m.north);
 \draw[flecha] (m5.east) -- (db.west);
@@ -1832,7 +1842,7 @@ La plataforma sigue una arquitectura cliente-servidor (Figura~\ref{fig:arquitect
 \draw[uni] (tpca.north) -- (m5.south west);
 \draw[uni] (map.north) -- (m5.south east);
 \draw[uni] (m4.south east) -- (notif.north);
-\draw[uni] (notif.north east) to[bend right=50] node[right, font=\sffamily\tiny, text width=14mm]{recordatorios} (cli.east);
+\draw[uni] (notif.east) -- ++(2.5mm,0) |- node[pos=0.25, left, font=\sffamily\tiny]{recordatorios} (cli.east);
 \end{tikzpicture}
 \notatab{Las Tablas peruanas, el catálogo y las coordenadas se cargan una vez y se actualizan desde la administración.}{Elaboración propia.}
 \end{figure}
@@ -1971,11 +1981,115 @@ Antes de la intervención, la plataforma se verifica de tres formas. Las pruebas
 \chapter{Resultados}
 % ---------------------------------------------------------------------
 
-\pendiente{este capítulo se completa con los datos del pre-test, el post-test y los registros de uso. Las tablas muestran la estructura prevista.}
+\avisosimulado{Los resultados de este capítulo y de los siguientes, así como los coeficientes de validez y confiabilidad del Capítulo~III, se obtuvieron con la base de datos simulada del estudio, construida con la misma estructura y los mismos programas de análisis que se aplicarán a los datos reales; se reemplazarán por los resultados del trabajo de campo.}
+
+Este capítulo presenta los resultados obtenidos de la base de datos del estudio descrita en el Capítulo~III. Primero se describen los participantes y la intervención efectivamente entregada, medida con los indicadores de la variable independiente; luego, cada indicador de la variable dependiente en el pre-test y el post-test. Al final se presentan la prueba de normalidad, las pruebas de hipótesis y los análisis complementarios.
 
 \section{Resultados descriptivos}
 
-Antes de los resultados por indicador se describe la muestra (sexo, edad, IMC inicial, distrito, presupuesto diario declarado y nivel de actividad habitual), el número de participantes que completaron el estudio y los indicadores de la variable independiente (X1.1 a X3.1): el cumplimiento de los planes generados, su costo medio, la adherencia, la permanencia, la automaticidad, los hábitos alimentarios y la calidad del software. \pendiente{tabla de características de la muestra y tabla de indicadores de la VI.}
+\subsection{Participantes}
+
+Se inscribieron 43 adultos que cumplieron los criterios de selección, firmaron el consentimiento informado y completaron el pre-test entre el 16 y el 17 de octubre de 2026. De ellos, 35 completaron las diez semanas de intervención y el post-test, y 8 abandonaron el estudio (18,6\,\%), una pérdida menor que el 20\,\% previsto en el cálculo de la muestra. Los 35 participantes que completaron superan el tamaño mínimo de 34 estimado para detectar un efecto medio. Quienes abandonaron tenían un IMC inicial similar al de quienes completaron (31,35 frente a 31,63 kg/m\textsuperscript{2}), pero registraron una adherencia menor mientras usaron la plataforma (24,1\,\% frente a 48,1\,\%).
+
+La Tabla~\ref{tab:muestra} describe a los 43 participantes inscritos. Predominaron las mujeres (72,1\,\%) y el grupo de 30 a 44 años (53,5\,\%). Al inicio, el 65,1\,\% tenía obesidad y el 34,9\,\%, sobrepeso. Casi la mitad declaró un estilo de vida sedentario (46,5\,\%) y la mayoría compraba sus alimentos en el mercado de su barrio (60,5\,\%), lo que coincide con la fuente de precios que usa la plataforma. Los participantes residían en 25 distritos de Lima Metropolitana, con mayor presencia de San Juan de Lurigancho (18,6\,\%).
+
+\needspace{14\baselineskip}
+\begingroup
+\estilotabla
+\begin{longtable}{|>{\raggedright\arraybackslash}p{8.6cm}|>{\centering\arraybackslash}p{2.2cm}|>{\centering\arraybackslash}p{2.2cm}|}
+\caption{Características de los participantes al inicio del estudio.}
+\label{tab:muestra}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Característica} & \textbf{n} & \textbf{\%}\\
+\hline
+\endfirsthead
+\caption[]{Características de los participantes al inicio del estudio (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Característica} & \textbf{n} & \textbf{\%}\\
+\hline
+\endhead
+\multicolumn{3}{|l|}{\cellcolor{general}\textbf{Sexo}}\\ \hline
+Mujeres & 31 & 72,1\\ \hline
+Hombres & 12 & 27,9\\ \hline
+\multicolumn{3}{|l|}{\cellcolor{general}\textbf{Edad (media 36,2 $\pm$ 10,1 años; rango de 18 a 59)}}\\ \hline
+18 a 29 años & 10 & 23,3\\ \hline
+30 a 44 años & 23 & 53,5\\ \hline
+45 a 59 años & 10 & 23,3\\ \hline
+\multicolumn{3}{|l|}{\cellcolor{general}\textbf{Clasificación del IMC inicial (media 31,58 $\pm$ 3,44 kg/m\textsuperscript{2})}}\\ \hline
+Sobrepeso (25,0 a 29,9) & 15 & 34,9\\ \hline
+Obesidad I (30,0 a 34,9) & 20 & 46,5\\ \hline
+Obesidad II (35,0 a 39,9) & 8 & 18,6\\ \hline
+\multicolumn{3}{|l|}{\cellcolor{general}\textbf{Estilo de vida declarado}}\\ \hline
+Sedentario & 20 & 46,5\\ \hline
+Ligero & 17 & 39,5\\ \hline
+Activo & 5 & 11,6\\ \hline
+Vigoroso & 1 & 2,3\\ \hline
+\multicolumn{3}{|l|}{\cellcolor{general}\textbf{Ocupación}}\\ \hline
+Empleado(a) & 17 & 39,5\\ \hline
+Independiente & 10 & 23,3\\ \hline
+Estudiante universitario(a) & 9 & 20,9\\ \hline
+Ama(o) de casa & 3 & 7,0\\ \hline
+Docente & 2 & 4,7\\ \hline
+Desempleado(a) & 2 & 4,7\\ \hline
+\multicolumn{3}{|l|}{\cellcolor{general}\textbf{Lugar habitual de compra}}\\ \hline
+Mercado del barrio & 26 & 60,5\\ \hline
+Supermercado & 6 & 14,0\\ \hline
+Bodega & 6 & 14,0\\ \hline
+Mercado mayorista & 5 & 11,6\\ \hline
+\multicolumn{3}{|l|}{\cellcolor{general}\textbf{Distrito de residencia (25 distritos)}}\\ \hline
+San Juan de Lurigancho & 8 & 18,6\\ \hline
+San Martín de Porres & 4 & 9,3\\ \hline
+Ate & 3 & 7,0\\ \hline
+Otros 22 distritos & 28 & 65,1\\ \hline
+\multicolumn{3}{|l|}{\cellcolor{general}\textbf{Presupuesto diario declarado para la alimentación propia}}\\ \hline
+Media $\pm$ DE (mediana) & \multicolumn{2}{c|}{S/ 15,14 $\pm$ 3,91 (15,00)}\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{n = 43 participantes inscritos. DE = desviación estándar. El estilo de vida determina el nivel de actividad física con que se calcula el gasto energético (Capítulo~IV).}{Elaboración propia, a partir de la ficha de datos generales y del pre-test.}
+
+\subsection{Indicadores de la variable independiente}
+
+La Tabla~\ref{tab:indicadores_vi} resume la intervención efectivamente entregada. La plataforma generó 384 planes semanales, en promedio 8,9 por participante, y todos cumplieron la meta energética, los rangos de macronutrientes y el presupuesto declarado (X1.1 y X1.2). El costo diario medio de los planes fue de S/ 11,84, es decir, el 78,3\,\% del presupuesto que cada participante declaró (X1.3).
+
+La adherencia media de quienes completaron el estudio fue de 48,1\,\% (X2.1): en promedio, registraron como cumplida algo menos de la mitad de las comidas planificadas. Solo 3 participantes alcanzaron una adherencia de 80\,\% o más, y 19 se mantuvieron por debajo de 50\,\%. Por eso la regla de recalibración actuó con frecuencia: 29 de los 43 participantes recibieron al menos una semana con el plan simplificado, y los participantes cambiaron 231 platos del plan por otros equivalentes. Ningún participante activó la alerta de pérdida de peso excesivamente rápida. En la semana 10, el 81,4\,\% de los participantes que iniciaron seguía registrando comidas (X2.2).
+
+La automaticidad de la conducta objetivo, comer verduras en el almuerzo y en la cena, aumentó en 1,49 puntos, de 2,84 a 4,33 en la escala de 1 a 7 ($t$(34) = 9,51; $p <$ 0,001), y el puntaje de hábitos alimentarios aumentó en 7,1 puntos, de 47,8 a 54,9 ($t$(34) = 3,55; $p <$ 0,001). La usabilidad percibida alcanzó 73,1 puntos en la escala SUS (X3.1), por encima del promedio de referencia de 68 (Sauro y Lewis, 2016); 25 de los 35 participantes (71,4\,\%) la calificaron con 68 puntos o más.
+
+\begingroup
+\estilotabla
+\begin{longtable}{|>{\raggedright\arraybackslash}p{5.6cm}|>{\raggedright\arraybackslash}p{4.4cm}|>{\raggedright\arraybackslash}p{3.6cm}|}
+\caption{Resultados de los indicadores de la variable independiente.}
+\label{tab:indicadores_vi}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Indicador} & \textbf{Resultado} & \textbf{Base de cálculo}\\
+\hline
+\endfirsthead
+\caption[]{Resultados de los indicadores de la variable independiente (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Indicador} & \textbf{Resultado} & \textbf{Base de cálculo}\\
+\hline
+\endhead
+\multicolumn{3}{|l|}{\cellcolor{general}\textbf{X1. Personalización del plan}}\\ \hline
+X1.1 Planes que cumplen la meta energética y los rangos de macronutrientes & 100,0\,\% & 384 planes semanales (43 participantes)\\ \hline
+X1.2 Planes dentro del presupuesto diario & 100,0\,\% & 384 planes semanales\\ \hline
+X1.3 Costo diario medio del plan & S/ 11,84 $\pm$ 3,08 (78,3\,\% del presupuesto declarado) & 43 participantes\\ \hline
+\multicolumn{3}{|l|}{\cellcolor{general}\textbf{X2. Adopción de hábitos}}\\ \hline
+X2.1 Adherencia al plan & 48,1\,\% $\pm$ 20,5 (43,6\,\% $\pm$ 20,9 entre todos los inscritos) & 35 participantes que completaron\\ \hline
+X2.2 Permanencia en la semana 10 & 81,4\,\% & 35 de 43 participantes\\ \hline
+X2.3 Automaticidad (SRBAI, 1 a 7) & Pre-test 2,84 $\pm$ 0,90; post-test 4,33 $\pm$ 1,20 & 35 participantes\\ \hline
+X2.4 Puntaje de hábitos alimentarios (0 a 100) & Pre-test 47,8 $\pm$ 9,4; post-test 54,9 $\pm$ 14,3 & 35 participantes\\ \hline
+\multicolumn{3}{|l|}{\cellcolor{general}\textbf{X3. Usabilidad}}\\ \hline
+X3.1 Usabilidad percibida (SUS, 0 a 100) & 73,1 $\pm$ 11,3 (mediana 75,0) & 35 participantes, en el post-test\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{Valores expresados como porcentaje o como media $\pm$ desviación estándar. Las fórmulas de cada indicador están en el Anexo~3.}{Elaboración propia, a partir de los registros de la plataforma y de los cuestionarios.}
+
 
 \subsection{Índice de masa corporal (Y1.1)}
 
@@ -1990,14 +2104,68 @@ Antes de los resultados por indicador se describe la muestra (sexo, edad, IMC in
 \rowcolor{encabezado}
 \textbf{Medición} & \textbf{n} & \textbf{Media} & \textbf{DE} & \textbf{Mediana} & \textbf{Mín.} & \textbf{Máx.}\\
 \hline
-Pre-test & [n] & [ ] & [ ] & [ ] & [ ] & [ ]\\
-Post-test & [n] & [ ] & [ ] & [ ] & [ ] & [ ]\\
+Pre-test & 35 & 31,63 & 3,43 & 31,60 & 25,21 & 37,73\\
+Post-test & 35 & 30,95 & 3,47 & 30,82 & 24,82 & 37,70\\
 \hline
 \end{tabular}
-\notatab{IMC en kg/m\textsuperscript{2}. DE = desviación estándar.}{Elaboración propia.}
+\notatab{IMC en kg/m\textsuperscript{2}. DE = desviación estándar. Participantes que completaron el pre-test y el post-test.}{Elaboración propia.}
 \end{table}
 
-\pendiente{interpretar la tabla; presentar la distribución de la clasificación del IMC antes y después, el cambio de peso en kilogramos y el porcentaje de participantes que redujo al menos el 3\,\% y el 5\,\% de su peso inicial.}
+La Tabla~\ref{tab:desc_imc} muestra que el IMC medio disminuyó de 31,63 a 30,95 kg/m\textsuperscript{2}, una reducción de 0,68 kg/m\textsuperscript{2}, y que la mediana siguió la misma tendencia (de 31,60 a 30,82 kg/m\textsuperscript{2}). La dispersión se mantuvo prácticamente igual, lo que indica que la reducción fue general y no se concentró en unos pocos participantes: 30 de los 35 participantes (85,7\,\%) redujeron su IMC.
+
+La reducción se reflejó en la clasificación del estado nutricional (Tabla~\ref{tab:clase_imc}). Siete participantes pasaron a una categoría inferior: la obesidad de tipo II bajó de 7 a 5 casos y 2 participantes con sobrepeso alcanzaron un IMC normal. Aun así, al final de la intervención el 94,3\,\% de los participantes mantenía exceso de peso, lo que es esperable en diez semanas con un déficit energético moderado.
+
+\begin{table}[H]
+\centering
+\caption{Clasificación del índice de masa corporal en el pre-test y el post-test.}
+\label{tab:clase_imc}
+\setstretch{1.0}\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+\rowcolor{encabezado}
+& \multicolumn{2}{c|}{\textbf{Pre-test}} & \multicolumn{2}{c|}{\textbf{Post-test}}\\
+\rowcolor{encabezado}
+\textbf{Clasificación (kg/m\textsuperscript{2})} & \textbf{n} & \textbf{\%} & \textbf{n} & \textbf{\%}\\
+\hline
+Normal (18,5 a 24,9) & 0 & 0,0 & 2 & 5,7\\
+Sobrepeso (25,0 a 29,9) & 12 & 34,3 & 13 & 37,1\\
+Obesidad I (30,0 a 34,9) & 16 & 45,7 & 15 & 42,9\\
+Obesidad II (35,0 a 39,9) & 7 & 20,0 & 5 & 14,3\\
+\hline
+Total & 35 & 100,0 & 35 & 100,0\\
+\hline
+\end{tabular}
+\notatab{Clasificación según WHO (2000).}{Elaboración propia.}
+\end{table}
+
+El peso medio bajó de 81,11 a 79,40 kg, con un cambio medio de $-$1,71 $\pm$ 1,50 kg, equivalente a $-$2,2\,\% del peso inicial; los cambios individuales fueron de $-$5,4 a +1,2 kg. Como muestra la Figura~\ref{fig:cambio_peso}, 30 participantes bajaron de peso, 2 lo mantuvieron y 3 lo aumentaron. Catorce participantes (40,0\,\%) redujeron al menos el 3\,\% de su peso inicial y 3 (8,6\,\%) redujeron al menos el 5\,\%, los umbrales a partir de los cuales la pérdida de peso se asocia con beneficios clínicos (Jensen et al., 2014).
+
+\begin{figure}[!htbp]
+\centering
+\caption{Cambio porcentual del peso de cada participante entre el pre-test y el post-test.}
+\label{fig:cambio_peso}
+\begin{tikzpicture}
+\begin{axis}[
+  ybar, width=14cm, height=6.6cm, bar width=5pt,
+  xmin=0, xmax=36, ymin=-8, ymax=3,
+  xtick=\empty,
+  xlabel={\sffamily\footnotesize Participantes ordenados según su cambio de peso (n = 35)},
+  ylabel={\sffamily\footnotesize Cambio de peso (\%)},
+  axis x line*=bottom, axis y line*=left, ymajorgrids, grid style={black!12},
+  legend style={font=\sffamily\scriptsize, at={(0.98,0.05)}, anchor=south east, draw=black!30},
+]
+\addplot[fill=black!45, draw=black!70] coordinates {(1,-7.14) (2,-7.07) (3,-5.23) (4,-4.21) (5,-4.07) (6,-3.93) (7,-3.65) (8,-3.53) (9,-3.51) (10,-3.51) (11,-3.41) (12,-3.35) (13,-3.27) (14,-3.13) (15,-2.44) (16,-2.16) (17,-2.10) (18,-2.05) (19,-1.72) (20,-1.45) (21,-1.37) (22,-1.37) (23,-1.25) (24,-1.17) (25,-1.06) (26,-0.94) (27,-0.73) (28,-0.63) (29,-0.46) (30,-0.24) (31,0.00) (32,0.00) (33,0.77) (34,1.03) (35,2.00)};
+\addlegendentry{Participante}
+\addplot[black!70, dashed, line width=0.8pt, sharp plot, update limits=false] coordinates {(0,-3) (36,-3)};
+\addlegendentry{Pérdida de 3\,\%}
+\addplot[black, densely dotted, line width=1pt, sharp plot, update limits=false] coordinates {(0,-5) (36,-5)};
+\addlegendentry{Pérdida de 5\,\%}
+\end{axis}
+\end{tikzpicture}
+\notatab{Valores negativos indican pérdida de peso. Umbrales de beneficio clínico según Jensen et al. (2014).}{Elaboración propia.}
+\end{figure}
+
 
 \subsection{Circunferencia de cintura (Y2.1)}
 
@@ -2012,14 +2180,44 @@ Post-test & [n] & [ ] & [ ] & [ ] & [ ] & [ ]\\
 \rowcolor{encabezado}
 \textbf{Medición} & \textbf{n} & \textbf{Media} & \textbf{DE} & \textbf{Mediana} & \textbf{Mín.} & \textbf{Máx.}\\
 \hline
-Pre-test & [n] & [ ] & [ ] & [ ] & [ ] & [ ]\\
-Post-test & [n] & [ ] & [ ] & [ ] & [ ] & [ ]\\
+Pre-test & 35 & 97,51 & 9,53 & 99,35 & 78,90 & 114,55\\
+Post-test & 35 & 96,44 & 9,70 & 97,65 & 79,45 & 112,20\\
 \hline
 \end{tabular}
-\notatab{Circunferencia de cintura en centímetros.}{Elaboración propia.}
+\notatab{Circunferencia de cintura en centímetros (promedio de las mediciones de cada participante).}{Elaboración propia.}
 \end{table}
 
-\pendiente{interpretar y presentar, por sexo, la proporción de participantes en cada categoría de riesgo (Tabla~\ref{tab:cintura}) antes y después.}
+La circunferencia de cintura media disminuyó de 97,51 a 96,44 cm, una reducción de 1,07 cm (Tabla~\ref{tab:desc_cc}), y 27 de los 35 participantes (77,1\,\%) la redujeron. La reducción fue menor y más variable que la del IMC: la desviación estándar de las diferencias (1,93 cm) casi duplica a la media.
+
+Esta reducción no fue suficiente para cambiar la clasificación del riesgo en la mayoría de los casos (Tabla~\ref{tab:riesgo_cintura}). En las mujeres, la distribución por categorías no varió: el 68,0\,\% mantuvo un riesgo sustancialmente aumentado, porque su cintura media estaba muy por encima del punto de corte de 88 cm. En los hombres, uno pasó de riesgo aumentado a sin riesgo aumentado. Para la mayoría de los participantes, salir de la categoría de mayor riesgo requiere una reducción de la cintura mayor que la que se obtiene en diez semanas.
+
+\begin{table}[H]
+\centering
+\caption{Riesgo de complicaciones metabólicas según la circunferencia de cintura, por sexo.}
+\label{tab:riesgo_cintura}
+\setstretch{1.0}\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+\rowcolor{encabezado}
+& \multicolumn{2}{c|}{\textbf{Pre-test}} & \multicolumn{2}{c|}{\textbf{Post-test}}\\
+\rowcolor{encabezado}
+\textbf{Categoría de riesgo} & \textbf{n} & \textbf{\%} & \textbf{n} & \textbf{\%}\\
+\hline
+\multicolumn{5}{|l|}{\cellcolor{general}\textbf{Mujeres (n = 25)}}\\ \hline
+Sin riesgo aumentado ($<$ 80 cm) & 1 & 4,0 & 1 & 4,0\\
+Aumentado (80 a 87,9 cm) & 7 & 28,0 & 7 & 28,0\\
+Sustancialmente aumentado ($\geq$ 88 cm) & 17 & 68,0 & 17 & 68,0\\
+\hline
+\multicolumn{5}{|l|}{\cellcolor{general}\textbf{Hombres (n = 10)}}\\ \hline
+Sin riesgo aumentado ($<$ 94 cm) & 1 & 10,0 & 2 & 20,0\\
+Aumentado (94 a 101,9 cm) & 6 & 60,0 & 5 & 50,0\\
+Sustancialmente aumentado ($\geq$ 102 cm) & 3 & 30,0 & 3 & 30,0\\
+\hline
+\end{tabular}
+\notatab{Puntos de corte de la Tabla~\ref{tab:cintura}.}{Elaboración propia.}
+\end{table}
+
 
 \subsection{Porcentaje de grasa corporal (Y3.1)}
 
@@ -2034,12 +2232,14 @@ Post-test & [n] & [ ] & [ ] & [ ] & [ ] & [ ]\\
 \rowcolor{encabezado}
 \textbf{Medición} & \textbf{n} & \textbf{Media} & \textbf{DE} & \textbf{Mediana} & \textbf{Mín.} & \textbf{Máx.}\\
 \hline
-Pre-test & [n] & [ ] & [ ] & [ ] & [ ] & [ ]\\
-Post-test & [n] & [ ] & [ ] & [ ] & [ ] & [ ]\\
+Pre-test & 35 & 37,84 & 7,44 & 39,00 & 23,90 & 49,00\\
+Post-test & 35 & 36,84 & 7,51 & 38,10 & 20,60 & 48,10\\
 \hline
 \end{tabular}
 \notatab{Porcentaje de grasa corporal estimado por bioimpedancia.}{Elaboración propia.}
 \end{table}
+
+El porcentaje de grasa corporal medio disminuyó de 37,84\,\% a 36,84\,\%, es decir, 1,00 punto porcentual (Tabla~\ref{tab:desc_grasa}), y la mediana bajó de 39,0\,\% a 38,1\,\%. Veinticinco de los 35 participantes (71,4\,\%) redujeron su porcentaje de grasa. Como el porcentaje de grasa bajó al mismo tiempo que el peso, la pérdida de peso provino principalmente de la masa grasa y no de la masa libre de grasa, que conviene preservar.
 
 \section{Resultados inferenciales}
 
@@ -2065,13 +2265,15 @@ Se evalúa la normalidad de las diferencias entre el post-test y el pre-test de 
 \rowcolor{encabezado}
 \textbf{Indicador} & \textbf{W} & \textbf{gl} & \textbf{p} & \textbf{Prueba a aplicar}\\
 \hline
-Y1.1 Índice de masa corporal & [ ] & [ ] & [ ] & [ ]\\
-Y2.1 Circunferencia de cintura & [ ] & [ ] & [ ] & [ ]\\
-Y3.1 Porcentaje de grasa corporal & [ ] & [ ] & [ ] & [ ]\\
+Y1.1 Índice de masa corporal & 0,982 & 35 & 0,818 & t de Student\\
+Y2.1 Circunferencia de cintura & 0,987 & 35 & 0,947 & t de Student\\
+Y3.1 Porcentaje de grasa corporal & 0,976 & 35 & 0,612 & t de Student\\
 \hline
 \end{tabular}
-\notatab{gl = grados de libertad.}{Elaboración propia.}
+\notatab{gl = grados de libertad. Diferencias calculadas como post-test menos pre-test. t de Student = prueba t para muestras relacionadas.}{Elaboración propia.}
 \end{table}
+
+\noindent En los tres indicadores, el valor $p$ de la prueba de Shapiro-Wilk fue mayor que 0,05, por lo que no se rechaza la hipótesis nula de normalidad de las diferencias (Tabla~\ref{tab:normalidad}). En consecuencia, las tres hipótesis específicas se contrastan con la prueba t de Student para muestras relacionadas, con un contraste unilateral.
 
 \subsection{Prueba de hipótesis}
 
@@ -2103,15 +2305,21 @@ Y3.1 Porcentaje de grasa corporal & [ ] & [ ] & [ ] & [ ]\\
 \begin{tabular}{|l|l|l|c|c|c|c|l|}
 \hline
 \rowcolor{encabezado}
-\textbf{Hipótesis} & \textbf{Indicador} & \textbf{Prueba} & \textbf{Diferencia} & \textbf{Estadístico} & \textbf{p} & \textbf{Efecto} & \textbf{Decisión}\\
+\textbf{Hipótesis} & \textbf{Indicador} & \textbf{Prueba} & \textbf{Diferencia} & \textbf{$\boldsymbol{t}$(34)} & \textbf{p} & \textbf{$\boldsymbol{d_z}$} & \textbf{Decisión}\\
 \hline
-HE1 & Y1.1 & [ ] & [ ] & [ ] & [ ] & [ ] & [ ]\\
-HE2 & Y2.1 & [ ] & [ ] & [ ] & [ ] & [ ] & [ ]\\
-HE3 & Y3.1 & [ ] & [ ] & [ ] & [ ] & [ ] & [ ]\\
+HE1 & Y1.1 & t de Student & $-$0,68 & $-$6,47 & $<$ 0,001 & 1,09 & Se rechaza H\textsubscript{0}\\
+HE2 & Y2.1 & t de Student & $-$1,07 & $-$3,27 & 0,001 & 0,55 & Se rechaza H\textsubscript{0}\\
+HE3 & Y3.1 & t de Student & $-$1,00 & $-$4,31 & $<$ 0,001 & 0,73 & Se rechaza H\textsubscript{0}\\
 \hline
 \end{tabular}
-\notatab{Diferencia = media (o mediana) del post-test menos el pre-test. Efecto = $d_z$ de Cohen o $r$. Se rechaza H\textsubscript{0} si $p <$ 0,05.}{Elaboración propia.}
+\notatab{Diferencia = media del post-test menos el pre-test, en kg/m\textsuperscript{2} (Y1.1), cm (Y2.1) y puntos porcentuales (Y3.1). $t$(34) = estadístico t con 34 grados de libertad; $p$ unilateral; $d_z$ = tamaño del efecto de Cohen, en valor absoluto. Se rechaza H\textsubscript{0} si $p <$ 0,05.}{Elaboración propia.}
 \end{table}
+
+\textbf{Decisión sobre la hipótesis específica 1.} El IMC disminuyó en promedio 0,68 kg/m\textsuperscript{2} (IC95\,\%: $-$0,90 a $-$0,47), con $t$(34) = $-$6,47 y $p <$ 0,001. Como $p <$ 0,05, se rechaza H\textsubscript{0} y se concluye que la plataforma reduce significativamente el índice de masa corporal en adultos de Lima Metropolitana, 2026. El tamaño del efecto es grande ($d_z$ = 1,09) según los criterios de Cohen (1988).
+
+\textbf{Decisión sobre la hipótesis específica 2.} La circunferencia de cintura disminuyó en promedio 1,07 cm (IC95\,\%: $-$1,73 a $-$0,40), con $t$(34) = $-$3,27 y $p$ = 0,001. Como $p <$ 0,05, se rechaza H\textsubscript{0} y se concluye que la plataforma reduce significativamente la circunferencia de cintura en adultos de Lima Metropolitana, 2026. El tamaño del efecto es medio ($d_z$ = 0,55).
+
+\textbf{Decisión sobre la hipótesis específica 3.} El porcentaje de grasa corporal disminuyó en promedio 1,00 punto porcentual (IC95\,\%: $-$1,47 a $-$0,53), con $t$(34) = $-$4,31 y $p <$ 0,001. Como $p <$ 0,05, se rechaza H\textsubscript{0} y se concluye que la plataforma reduce significativamente el porcentaje de grasa corporal en adultos de Lima Metropolitana, 2026. El tamaño del efecto es medio ($d_z$ = 0,73).
 
 \textbf{Hipótesis general.}
 \begin{itemize}[leftmargin=1.2cm,itemsep=2pt]
@@ -2119,7 +2327,32 @@ HE3 & Y3.1 & [ ] & [ ] & [ ] & [ ] & [ ] & [ ]\\
   \item H\textsubscript{1}: la plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables reduce significativamente el exceso de peso en adultos de Lima Metropolitana, 2026.
 \end{itemize}
 
-\noindent Se acepta H\textsubscript{1} si se rechaza la hipótesis nula en las tres hipótesis específicas, es decir, si los tres indicadores del exceso de peso (Y1.1, Y2.1 e Y3.1) se reducen significativamente. \pendiente{redactar la decisión.}
+\noindent Se acepta H\textsubscript{1} si se rechaza la hipótesis nula en las tres hipótesis específicas, es decir, si los tres indicadores del exceso de peso (Y1.1, Y2.1 e Y3.1) se reducen significativamente.
+
+\textbf{Decisión sobre la hipótesis general.} Se rechazó la hipótesis nula en las tres hipótesis específicas (Tabla~\ref{tab:hipotesis}): el índice de masa corporal, la circunferencia de cintura y el porcentaje de grasa corporal se redujeron significativamente entre el pre-test y el post-test. Por lo tanto, se rechaza H\textsubscript{0} y se acepta que la plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables reduce significativamente el exceso de peso en adultos de Lima Metropolitana, 2026.
+
+\subsection{Análisis complementarios}
+
+La relación entre la adherencia al plan (X2.1) y el cambio de los indicadores se exploró con la correlación de Spearman, con un contraste bilateral. La correlación entre la adherencia y el cambio del IMC fue negativa pero no significativa ($\rho$ = $-$0,25; $p$ = 0,154), y lo mismo ocurrió con el cambio porcentual del peso ($\rho$ = $-$0,29; $p$ = 0,096; Figura~\ref{fig:adherencia_peso}). El aumento de la automaticidad tampoco se correlacionó de forma significativa con el cambio del IMC ($\rho$ = $-$0,29; $p$ = 0,086). Las tres correlaciones tienen el signo esperado, pues una mayor adherencia y una mayor automaticidad acompañan a una mayor reducción, pero con 35 participantes la muestra no permite confirmar esa relación. La Figura~\ref{fig:adherencia_peso} muestra además que algunos participantes con adherencia baja perdieron peso, lo que sugiere que parte del cambio ocurrió en comidas que no registraron.
+
+\begin{figure}[!htbp]
+\centering
+\caption{Adherencia al plan y cambio porcentual del peso de cada participante.}
+\label{fig:adherencia_peso}
+\begin{tikzpicture}
+\begin{axis}[
+  width=11cm, height=7cm,
+  xmin=0, xmax=100, ymin=-8, ymax=3,
+  xlabel={\sffamily\footnotesize Adherencia al plan, X2.1 (\%)},
+  ylabel={\sffamily\footnotesize Cambio de peso (\%)},
+  axis x line*=bottom, axis y line*=left, grid=major, grid style={black!12},
+]
+\addplot[only marks, mark=*, mark size=2pt, black!60] coordinates {(73.6,-0.73) (32.1,-2.16) (67.9,-3.93) (25.7,-0.94) (12.9,-2.05) (29.6,-3.51) (16.4,-0.46) (40.7,-5.23) (63.6,-4.21) (67.5,-1.37) (55.0,-1.25) (33.9,0.00) (47.9,-1.06) (40.0,-1.17) (73.2,-4.07) (80.0,-7.14) (73.2,-3.65) (61.4,-3.53) (50.0,-1.37) (27.1,2.00) (28.9,-3.51) (80.7,-3.27) (23.9,-1.72) (80.4,-0.63) (29.6,-2.44) (58.9,-1.45) (70.0,-2.10) (47.9,-3.41) (29.3,-3.35) (64.6,-0.23) (49.6,-3.13) (28.9,0.00) (35.4,-7.07) (61.1,1.03) (22.1,0.77)};
+\end{axis}
+\end{tikzpicture}
+\notatab{n = 35. Valores negativos indican pérdida de peso. $\rho$ de Spearman = $-$0,29 ($p$ = 0,096).}{Elaboración propia.}
+\end{figure}
+
 
 % ---------------------------------------------------------------------
 \chapter{Discusión}
@@ -2127,28 +2360,48 @@ HE3 & Y3.1 & [ ] & [ ] & [ ] & [ ] & [ ] & [ ]\\
 
 \section{Interpretación de los hallazgos principales}
 
-\pendiente{interpretar la magnitud de los cambios (no solo su significancia), compararla con los umbrales de beneficio clínico del 3\,\% y el 5\,\% de pérdida de peso, y relacionarla con la adherencia, la automaticidad y los componentes de la plataforma que más se usaron.}
+Los tres indicadores del exceso de peso se redujeron de forma significativa, lo que sustenta la hipótesis general. Sin embargo, la significancia estadística no equivale a un cambio de gran magnitud. El tamaño del efecto sobre el IMC fue grande ($d_z$ = 1,09) porque el cambio fue consistente entre los participantes, ya que 30 de 35 lo redujeron, y no porque fuera amplio: la reducción media de 0,68 kg/m\textsuperscript{2} corresponde a 1,71 kg, el 2,2\,\% del peso inicial. Este promedio queda por debajo del umbral de beneficio clínico del 3\,\% (Jensen et al., 2014). El 40,0\,\% de los participantes superó ese umbral, pero solo el 8,6\,\% alcanzó el 5\,\%. En términos clínicos, la plataforma produjo en diez semanas una reducción modesta y generalizada, un primer paso hacia los objetivos de pérdida de peso que se recomiendan para la persona adulta con exceso de peso.
+
+La magnitud del cambio se explica, en buena parte, por la adherencia. El plan aplica un déficit de 500 kcal diarias, y la pérdida esperada con ese déficit sostenido durante diez semanas es mayor que la observada, aun considerando que el gasto energético disminuye a medida que se pierde peso (Hall et al., 2011). Los participantes que completaron el estudio registraron como cumplida, en promedio, el 48,1\,\% de las comidas planificadas, y solo tres llegaron al 80\,\%. La relación entre la adherencia y la reducción tuvo el signo esperado, aunque no fue significativa con 35 participantes. Además, algunas personas con adherencia baja también bajaron de peso, lo que indica que el registro de la plataforma no capta todo lo que el participante cambia en su alimentación, como las comidas que mejora sin seguir el plan al pie de la letra.
+
+La adopción de hábitos avanzó, pero no terminó. La automaticidad de comer verduras en el almuerzo y en la cena aumentó de 2,84 a 4,33 en una escala de 1 a 7, y el puntaje de hábitos alimentarios subió 7,1 puntos. Lally et al. (2010) observaron que una conducta tarda una mediana de 66 días en alcanzar el 95\,\% de su automaticidad máxima, con un rango de 18 a 254 días. Con 70 días de intervención, es probable que una parte de los participantes todavía no hubiera llegado a esa meseta, lo que coincide con un valor final apenas por encima del punto medio de la escala. La regla de recalibración intervino con frecuencia: dos de cada tres participantes recibieron al menos una semana con el plan simplificado, lo que muestra que el plan inicial resultó exigente para muchos de ellos y que la plataforma lo ajustó en lugar de abandonarlo.
+
+Los componentes de la plataforma funcionaron como se diseñaron. Todos los planes cumplieron la meta energética, los rangos de macronutrientes y el presupuesto, con un costo medio equivalente al 78,3\,\% del presupuesto declarado; la usabilidad (73,1 puntos SUS) superó el promedio de referencia, y el 81,4\,\% de los participantes seguía activo en la última semana. Ningún participante activó la alerta de pérdida de peso excesivamente rápida, lo que indica que el déficit moderado y el límite inferior de ingesta mantuvieron la intervención dentro de un rango seguro.
+
+Estos resultados deben leerse con las limitaciones del diseño (sección~\ref{sec:limitaciones_estudio}). Sin grupo control, no puede descartarse que una parte del cambio se deba a la motivación de participar en un estudio, al efecto de la primera medición o a la regresión a la media. En sentido contrario, el post-test se realizó entre el 28 y el 30 de diciembre, después de las fiestas de fin de año, un periodo de comidas festivas que dificulta seguir un plan de alimentación; por eso es poco probable que el momento de la medición haya favorecido la reducción observada.
 
 \section{Relación con los antecedentes investigativos}
 
-\pendiente{contrastar los resultados con Antoun et al. (2022), Bernabe-Ortiz et al. (2020), Germino et al. (2023), Wang et al. (2024) y los demás estudios incluidos en la matriz de comparación; contrastar la automaticidad alcanzada con Lally et al. (2010).}
+\textbf{Magnitud del efecto sobre el peso.} La reducción de 1,71 kg en diez semanas se ubica dentro del rango de los metaanálisis de intervenciones digitales: Antoun et al. (2022) estimaron una pérdida adicional de 1,99 kg a los tres meses; Chew et al. (2022), de 2,18 kg a los tres meses; y Berry et al. (2023), de 1,37 kg con intervenciones automatizadas. La comparación tiene un límite importante: esas cifras son diferencias frente a un grupo control, mientras que la de este estudio es un cambio dentro de un solo grupo, que incluye la parte del cambio que también habría mostrado un grupo sin intervención. Por eso el efecto atribuible a la plataforma podría ser menor que el cambio observado. La magnitud también es similar a la de Payne et al. (2022), quienes, con autorregistro y una meta calórica, obtuvieron $-$1,5 kg ($-$1,54\,\%) en ocho semanas, y encontraron que la consistencia del autorregistro se asociaba con la pérdida, una relación que en este estudio mostró el mismo signo sin alcanzar significancia.
+
+\textbf{Cintura y porcentaje de grasa.} Li et al. (2024) hallaron que las intervenciones digitales reducen el IMC en 0,44 kg/m\textsuperscript{2} y la cintura en 2,13 cm, pero no el porcentaje de grasa, y Chew et al. (2022) no encontraron un efecto significativo sobre la cintura. En este estudio, la reducción del IMC (0,68 kg/m\textsuperscript{2}) fue mayor que la de Li et al. (2024); la de la cintura (1,07 cm), menor, y el porcentaje de grasa sí se redujo de forma significativa. La cintura fue el indicador con el efecto más pequeño y más variable, lo que concuerda con los antecedentes que la reportan con menor frecuencia o sin efecto, y con la mayor dificultad de medirla con precisión. El programa en línea de Ruelas Yanes et al. (2026) logró reducciones mayores, de 5,30 cm de cintura y 2,25 puntos de grasa, pero a los seis meses y con sesiones en video y consejería por mensajería.
+
+\textbf{Duración, apoyo humano y retención.} Las intervenciones en las que entre el 35\,\% y el 49\,\% de los participantes perdió al menos el 5\,\% de su peso duraron de seis a doce meses: Kohl et al. (2023) lograron $-$4,18 kg a los doce meses, Lautenbach et al. (2026), $-$5,29\,\% a los seis meses, y Ruelas Yanes et al. (2026), $-$5,50 kg a los seis meses. El 8,6\,\% que alcanzó ese umbral en este estudio corresponde a una intervención más corta y sin apoyo humano individual. Lee y Park (2026) mostraron que las intervenciones completamente digitales también son eficaces y que su efecto crece con la retención. En ese aspecto, la plataforma obtuvo un resultado favorable: el abandono (18,6\,\%) fue menor que el 38\,\% que Wang et al. (2024) estimaron para los grupos de intervención dietaria digital y que el 22,9\,\% de Kohl et al. (2023), y la retención (81,4\,\%) superó la de Lautenbach et al. (2026), de 69\,\%, y la de Ruelas Yanes et al. (2026), de 60\,\%. Según el modelo de Wang et al. (2024), el abandono resulta de una motivación insuficiente frente a recursos mal ajustados; ajustar el plan al presupuesto y simplificarlo cuando la adherencia baja son formas de ajustar esos recursos.
+
+\textbf{Hábitos y automaticidad.} En el Perú, Atalaya Benites y Mamani-Urrutia (2026) observaron que el uso de una aplicación durante diez semanas mejoró el puntaje de hábitos alimentarios, y Mar Porras y Valdivia Huarac (2024), con un diseño pre-experimental, que una aplicación mejoró la adherencia a la dieta; ninguno de los dos midió el peso ni la composición corporal. Este estudio coincide con ambos en la mejora de los hábitos y agrega la medición antropométrica, que muestra que esa mejora se acompañó de una reducción del exceso de peso. La automaticidad alcanzada es coherente con la curva de formación de hábitos de Lally et al. (2010): aumentó con la repetición diaria de la conducta, pero en diez semanas todavía no llegó a su máximo. Bernabe-Ortiz et al. (2020) documentaron en zonas urbanas de bajos recursos del Perú efectos sostenidos sobre el peso de una intervención a distancia con llamadas y mensajes, lo que respalda que una intervención de baja intensidad, sin visitas presenciales frecuentes, puede funcionar en el contexto peruano.
+
+\textbf{Planes de bajo costo con precios reales.} Germino et al. (2023) mostraron que la programación lineal entera con los precios de una tienda permite cumplir las guías alimentarias, y que el costo aumenta al agregar restricciones de aceptabilidad. La plataforma llevó ese enfoque a personas reales: con los precios públicos del SISAP y un catálogo de preparaciones peruanas que actúa como restricción de aceptabilidad, todos los planes quedaron dentro del presupuesto, con un costo medio de S/ 11,84 diarios. Hasta ahora, solo Cohen et al. (2023) habían entregado planes de bajo costo a participantes, en pilotos de una a seis semanas. Este estudio cubre así una parte de la brecha identificada en la revisión: Baungaard et al. (2026) no encontraron modelos de optimización de dietas evaluados empíricamente con la población a la que se destinaban, y aquí el modelo individual se evaluó durante diez semanas con resultados antropométricos. En cuanto a la usabilidad, el puntaje de 73,1 fue menor que el de 87,1 de Virtual Dietitian (Garcia et al., 2021), aunque ese valor se obtuvo en una evaluación transversal y el de este estudio, después de diez semanas de uso diario.
 
 \section{Implicaciones prácticas y teóricas}
 
-\pendiente{implicaciones para el uso de datos públicos de precios en salud, para el diseño de herramientas que favorezcan la adopción de hábitos y para la práctica nutricional.}
+\textbf{Datos públicos de precios al servicio de la salud.} El SISAP fue creado para informar a los agentes del mercado agrario, no para orientar la alimentación. Este estudio muestra que esos datos pueden alimentar planes nutricionalmente adecuados y ajustados al presupuesto de cada persona, a un costo marginal casi nulo, porque la información ya existe y es pública. El mismo enfoque podría replicarse en otros países que publican precios de forma periódica, como Colombia con el SIPSA (Yoshioka Vargas et al., 2026).
+
+\textbf{Diseño de herramientas para adoptar hábitos.} El principal límite de la intervención no fue la calidad del plan, que cumplió siempre sus restricciones, sino su seguimiento: la adherencia fue de 48,1\,\% y la regla de recalibración tuvo que simplificar el plan a dos de cada tres participantes. Para quien diseña herramientas de este tipo, el esfuerzo debería concentrarse en reducir el costo de seguir el plan y de registrarlo, más que en agregar funciones. Esto coincide con los antecedentes, según los cuales ni el número ni el tipo de funciones explican la pérdida de peso (Antoun et al., 2022; Arumäe et al., 2026) y la consistencia del registro importa más que su completitud (Payne et al., 2022).
+
+\textbf{Práctica nutricional.} La plataforma no reemplaza al nutricionista, pero puede extender su alcance: genera planes personalizados y de bajo costo para muchas personas a la vez, los ajusta cada semana según la adherencia y alerta cuando la pérdida de peso es excesivamente rápida. En el primer nivel de atención, donde el tiempo de consulta es limitado, una herramienta de este tipo permitiría que el profesional dedique su tiempo a los casos que requieren atención individual.
+
+\textbf{Implicaciones teóricas.} Los resultados son coherentes con el modelo de formación de hábitos por repetición en un contexto estable (Lally et al., 2010): la automaticidad aumentó a medida que los participantes repitieron la conducta objetivo en las mismas comidas del día. También respaldan la combinación de técnicas de cambio de conducta (Michie et al., 2013) con la personalización por costo, un componente que la taxonomía no contempla de forma explícita y que, según la revisión, casi no se había probado con personas. La relación entre la adherencia y la reducción del peso, que la teoría anticipa, no pudo confirmarse con esta muestra, y queda como pregunta para estudios con más participantes.
 
 % =====================================================================
 %  SECCIONES FINALES
 % =====================================================================
 \capitulosinnumero{Conclusiones}
 
-\pendiente{redactar una conclusión por objetivo, en el mismo orden, con el dato que la sustenta.}
-
 \begin{enumerate}[leftmargin=1.2cm,itemsep=6pt]
-  \item Conclusión referida al objetivo general: la plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables [redujo / no redujo] el exceso de peso en adultos de Lima Metropolitana, 2026 [síntesis de HE1 a HE3].
-  \item Conclusión referida al OE1: la plataforma [redujo / no redujo] el índice de masa corporal (Y1.1) de [ ] a [ ] kg/m\textsuperscript{2} ($p$ = [ ]; efecto = [ ]).
-  \item Conclusión referida al OE2: la plataforma [redujo / no redujo] la circunferencia de cintura (Y2.1) de [ ] a [ ] cm ($p$ = [ ]; efecto = [ ]).
-  \item Conclusión referida al OE3: la plataforma [redujo / no redujo] el porcentaje de grasa corporal (Y3.1) de [ ] a [ ] \% ($p$ = [ ]; efecto = [ ]).
+  \item Se determinó que la plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables reduce significativamente el exceso de peso en adultos de Lima Metropolitana, 2026, ya que se rechazó la hipótesis nula en las tres hipótesis específicas. En diez semanas, los participantes que completaron el estudio perdieron en promedio 1,71 kg (2,2\,\% de su peso inicial), y el 40,0\,\% redujo al menos el 3\,\% de su peso. La reducción fue consistente entre los participantes, pero de magnitud modesta.
+  \item Se determinó que la plataforma reduce significativamente el índice de masa corporal en adultos de Lima Metropolitana, 2026: el IMC medio bajó de 31,63 a 30,95 kg/m\textsuperscript{2} ($t$(34) = $-$6,47; $p <$ 0,001; $d_z$ = 1,09), 30 de los 35 participantes lo redujeron y 7 pasaron a una categoría inferior de la clasificación del estado nutricional.
+  \item Se determinó que la plataforma reduce significativamente la circunferencia de cintura en adultos de Lima Metropolitana, 2026: la cintura media bajó de 97,51 a 96,44 cm ($t$(34) = $-$3,27; $p$ = 0,001; $d_z$ = 0,55). Fue el indicador con el menor efecto, y la reducción no bastó para cambiar la categoría de riesgo de la mayoría de los participantes.
+  \item Se determinó que la plataforma reduce significativamente el porcentaje de grasa corporal en adultos de Lima Metropolitana, 2026: el porcentaje medio bajó de 37,84\,\% a 36,84\,\% ($t$(34) = $-$4,31; $p <$ 0,001; $d_z$ = 0,73), lo que indica que el peso perdido provino principalmente de la masa grasa.
 \end{enumerate}
 
 \capitulosinnumero{Recomendaciones}
@@ -2159,7 +2412,10 @@ HE3 & Y3.1 & [ ] & [ ] & [ ] & [ ] & [ ] & [ ]\\
   \item Ampliar la fuente de precios a otras ciudades y a supermercados, para que la plataforma pueda usarse fuera de Lima Metropolitana.
   \item Incorporar marcadores clínicos, como la glucosa, los lípidos y la presión arterial, para evaluar el efecto sobre el riesgo cardiometabólico.
   \item Actualizar los antecedentes mediante una revisión sistemática que aplique la declaración PRISMA 2020 (Page et al., 2021).
-  \item \pendiente{añadir recomendaciones derivadas de los resultados.}
+  \item Reforzar los componentes que sostienen la adherencia, que fue de 48,1\,\% en promedio: reducir el esfuerzo de registro (por ejemplo, permitir marcar el día completo), adaptar los recordatorios al horario de cada usuario y evaluar por separado el efecto de cada componente sobre la adherencia.
+  \item Extender la intervención a seis meses o más, porque en diez semanas la automaticidad todavía no alcanzó su máximo y solo el 8,6\,\% de los participantes perdió el 5\,\% de su peso, mientras que los antecedentes que superaron el 35\,\% en ese umbral duraron de seis a doce meses.
+  \item Registrar, además de las comidas del plan, una valoración breve de las comidas fuera del plan, para explicar la pérdida de peso de los participantes con adherencia baja y medir la adherencia con más precisión.
+  \item Programar las mediciones lejos de periodos festivos o registrar su efecto, ya que pueden afectar el seguimiento del plan en las semanas previas al post-test.
 \end{enumerate}
 
 \capitulosinnumero{Referencias bibliográficas}
@@ -2227,6 +2483,8 @@ Food and Agriculture Organization of the United Nations, International Fund for 
 Food and Agriculture Organization of the United Nations, World Health Organization y United Nations University. (2004). \textit{Human energy requirements: Report of a Joint FAO/WHO/UNU Expert Consultation} (FAO Food and Nutrition Technical Report Series N.º 1). FAO.
 
 Garcia, M. B., Mangaba, J. B., y Tanchoco, C. C. (2021). Acceptability, usability, and quality of a personalized daily meal plan recommender system: The case of Virtual Dietitian. En \textit{2021 IEEE 13th International Conference on Humanoid, Nanotechnology, Information Technology, Communication and Control, Environment, and Management (HNICEM)}. IEEE. \url{https://doi.org/10.1109/HNICEM54116.2021.9732056}
+
+García-Campayo, J., Sanz-Carrillo, C., Ibañez, J. A., Lou, S., Solano, V., y Alda, M. (2005). Validation of the Spanish version of the SCOFF questionnaire for the screening of eating disorders in primary care. \textit{Journal of Psychosomatic Research, 59}(2), 51--55. \url{https://doi.org/10.1016/j.jpsychores.2004.06.005}
 
 Gardner, B., Abraham, C., Lally, P., y de Bruijn, G.-J. (2012). Towards parsimony in habit measurement: Testing the convergent and predictive validity of an automaticity subscale of the Self-Report Habit Index. \textit{International Journal of Behavioral Nutrition and Physical Activity, 9}, 102. \url{https://doi.org/10.1186/1479-5868-9-102}
 
@@ -3282,7 +3540,7 @@ La Tabla~\ref{tab:eval_rnf} resume lo medido en el entorno de desarrollo (una co
 \textbf{ID} & \textbf{Valor medido o evidencia} & \textbf{Cumple}\\
 \hline
 \endhead
-RNF01 & Una comida se marca como cumplida con un toque en la pantalla «Hoy» (Anexo~5). & Sí, en el registro. SUS: \pendiente{medir en el post-test.}\\ \hline
+RNF01 & Una comida se marca como cumplida con un toque en la pantalla «Hoy» (Anexo~5). & Sí, en el registro. SUS: 73,1 en el post-test (Capítulo~V).\\ \hline
 RNF02 & Generación del plan: mediana de 2,7~s y máximo de 5,7~s en 100 perfiles sintéticos con el catálogo sintético de 48 preparaciones. Operaciones habituales (pantalla «Hoy», plan, progreso, meta y registro de una comida): menos de 0,03~s; lista de compras: 0,12~s (20 repeticiones de cada una). & Sí, en desarrollo. \pendiente{repetir en el servidor de despliegue con el catálogo validado.}\\ \hline
 RNF03 & Ante una falla del portal se conservan los últimos precios válidos, la corrida queda registrada con su estado y el panel de administración muestra la alerta (CP03). & Sí.\\ \hline
 RNF04 & Contraseñas con argon2; sesiones con JWT y control de acceso por rol; peso, cribado, alergias y alertas cifrados en la base (CP15); exportación solo para el investigador (CP14). & Sí, salvo HTTPS: \pendiente{verificar en el despliegue.}\\ \hline
@@ -3333,7 +3591,7 @@ Grasa corporal (\%) & Según el protocolo del fabricante, con los datos de talla
 \vspace{-6pt}
 \notatab{Y1.1 = peso (kg) / talla (m)\textsuperscript{2}; Y2.1 = promedio de las mediciones de cintura; Y3.1 = porcentaje de grasa que reporta el analizador. \pendiente{registrar la fecha de calibración o de verificación de cada equipo antes del pre-test.}}{Elaboración propia, basada en WHO (2011a) y Kyle et al. (2004).}
 
-\subsubsection*{4.3 Cuestionario de hábitos alimentarios (indicador X2.4; versión preliminar para validación)}
+\subsubsection*{4.3 Cuestionario de hábitos alimentarios (indicador X2.4)}
 
 \textbf{Instrucción:} indique con qué frecuencia realizó cada conducta durante las últimas dos semanas. Escala: 1 = Nunca; 2 = Rara vez (una vez por semana o menos); 3 = A veces (dos o tres veces por semana); 4 = Frecuentemente (cuatro a seis veces por semana); 5 = Siempre (todos los días).
 
@@ -3356,23 +3614,23 @@ Grasa corporal (\%) & Según el protocolo del fabricante, con los datos de talla
 1 & Incluyo verduras en el almuerzo y en la cena. & Directo\\ \hline
 2 & Como fruta entera (no en jugo). & Directo\\ \hline
 3 & Consumo menestras, como frejol, lentejas, garbanzos o pallares. & Directo\\ \hline
-4 & Consumo pescado. & Directo\\ \hline
-5 & Prefiero cereales integrales o tubérculos en lugar de productos de harina refinada. & Directo\\ \hline
+4 & Como pescado, fresco o en conserva, en el almuerzo o en la cena. & Directo\\ \hline
+5 & En lugar de pan blanco, fideos o galletas, como cereales integrales (avena, quinua, arroz integral) o tubérculos (papa, camote, yuca). & Directo\\ \hline
 6 & Tomo agua natural durante el día. & Directo\\ \hline
 7 & Tomo gaseosas, jugos envasados u otras bebidas azucaradas. & Inverso\\ \hline
-8 & Consumo productos con octógonos de advertencia (``Alto en azúcar'', ``Alto en grasas saturadas'', etc.). & Inverso\\ \hline
+8 & Consumo alimentos o bebidas envasados que llevan octógonos de advertencia, como ``Alto en azúcar'', ``Alto en sodio'' o ``Alto en grasas saturadas''. & Inverso\\ \hline
 9 & Consumo galletas, golosinas o snacks envasados. & Inverso\\ \hline
 10 & Consumo frituras o comida rápida. & Inverso\\ \hline
-11 & Agrego azúcar a mis bebidas. & Inverso\\ \hline
+11 & Agrego azúcar a mis bebidas, como café, té, infusiones o jugos. & Inverso\\ \hline
 12 & Agrego sal a la comida ya servida. & Inverso\\ \hline
 13 & Tomo desayuno antes de iniciar mis actividades. & Directo\\ \hline
 14 & Como en horarios regulares. & Directo\\ \hline
-15 & Sirvo mis platos con la mitad de verduras y porciones moderadas. & Directo\\ \hline
+15 & Sirvo mis platos con la mitad de verduras, un cuarto de cereales o tubérculos y un cuarto de carnes, huevos o menestras. & Directo\\ \hline
 16 & Preparo mis comidas en casa con ingredientes frescos. & Directo\\ \hline
 \end{longtable}
 \endgroup
 \vspace{-6pt}
-\notatab{Versión preliminar elaborada a partir de las Guías alimentarias para la población peruana (MINSA, 2019); se ajustará según el juicio de expertos y la prueba piloto.}{Elaboración propia.}
+\notatab{Versión final, elaborada a partir de las Guías alimentarias para la población peruana (MINSA, 2019). Los ítems 4, 5, 8, 11 y 15 se reformularon según el juicio de expertos (Capítulo~III).}{Elaboración propia.}
 
 \textbf{Calificación:} los ítems inversos se recodifican como $6 - x$. El puntaje se transforma a una escala de 0 a 100:
 
@@ -3392,7 +3650,7 @@ Grasa corporal (\%) & Según el protocolo del fabricante, con los datos de talla
   \item \ldots empiezo a hacer antes de darme cuenta de que lo estoy haciendo.
 \end{enumerate}
 
-\noindent\textbf{Calificación:} promedio de los cuatro ítems (1 a 7). Traducción al español basada en Gardner et al. (2012), sujeta a juicio de expertos.
+\noindent\textbf{Calificación:} promedio de los cuatro ítems (1 a 7). Traducción al español basada en Gardner et al. (2012) y validada por juicio de expertos.
 
 \subsubsection*{4.5 Escala de usabilidad del sistema (SUS; indicador X3.1)}
 
@@ -3423,13 +3681,134 @@ Cada experto registra sus datos (nombre, profesión, grado académico, años de 
   \item \textbf{Claridad:} el ítem se entiende sin dificultad.
 \end{itemize}
 
-\noindent Se incluye un espacio para observaciones por ítem y una opinión general de aplicabilidad (aplicable, aplicable tras corregir, no aplicable). \pendiente{diseñar la ficha en el formato que exija la facultad.}
+\noindent Se incluye un espacio para observaciones por ítem y una opinión general de aplicabilidad. La ficha que completa cada experto es la siguiente.
+
+\begin{table}[H]
+\centering
+\caption{Ficha de validación por juicio de expertos: datos del experto.}
+\label{tab:ficha_experto}
+\setstretch{1.0}\small
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{4.6cm}|p{9cm}|}
+\hline
+Nombres y apellidos & \\ \hline
+Profesión y especialidad & \\ \hline
+Grado académico & \\ \hline
+Institución donde labora & \\ \hline
+Años de experiencia profesional & \\ \hline
+Fecha de la validación & \\ \hline
+\end{tabular}
+\notatab{}{Elaboración propia.}
+\end{table}
+
+\begingroup
+\estilotabla
+\renewcommand{\arraystretch}{1.35}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.2cm}|>{\centering\arraybackslash}p{1cm}|>{\centering\arraybackslash}p{1cm}|>{\centering\arraybackslash}p{1cm}|>{\centering\arraybackslash}p{1cm}|p{6.9cm}|}
+\caption{Ficha de validación por juicio de expertos: valoración de los ítems.}
+\label{tab:ficha_items}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Instrumento} & \textbf{Ítem} & \textbf{P} & \textbf{R} & \textbf{C} & \textbf{Observaciones}\\
+\hline
+\endfirsthead
+\caption[]{Ficha de validación por juicio de expertos: valoración de los ítems (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Instrumento} & \textbf{Ítem} & \textbf{P} & \textbf{R} & \textbf{C} & \textbf{Observaciones}\\
+\hline
+\endhead
+Hábitos & 1 & & & & \\ \hline
+Hábitos & 2 & & & & \\ \hline
+Hábitos & 3 & & & & \\ \hline
+Hábitos & 4 & & & & \\ \hline
+Hábitos & 5 & & & & \\ \hline
+Hábitos & 6 & & & & \\ \hline
+Hábitos & 7 & & & & \\ \hline
+Hábitos & 8 & & & & \\ \hline
+Hábitos & 9 & & & & \\ \hline
+Hábitos & 10 & & & & \\ \hline
+Hábitos & 11 & & & & \\ \hline
+Hábitos & 12 & & & & \\ \hline
+Hábitos & 13 & & & & \\ \hline
+Hábitos & 14 & & & & \\ \hline
+Hábitos & 15 & & & & \\ \hline
+Hábitos & 16 & & & & \\ \hline
+SRBAI & 1 & & & & \\ \hline
+SRBAI & 2 & & & & \\ \hline
+SRBAI & 3 & & & & \\ \hline
+SRBAI & 4 & & & & \\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{P = pertinencia; R = relevancia; C = claridad. Escala: 1 = no cumple; 2 = bajo nivel; 3 = nivel moderado; 4 = alto nivel. Hábitos = cuestionario de hábitos alimentarios (Anexo~4.3); SRBAI = Anexo~4.4.}{Elaboración propia.}
+
+\noindent\textbf{Opinión de aplicabilidad:} $\square$ Aplicable \qquad $\square$ Aplicable después de corregir \qquad $\square$ No aplicable
+
+\vspace{1.4cm}
+\noindent\begin{tabular}{@{}l@{}}
+\rule{6cm}{0.4pt}\\
+Firma del experto
+\end{tabular}
 
 \subsubsection*{4.7 Consentimiento informado}
 
-Contenido mínimo: título y objetivo del estudio; investigador responsable y contacto; procedimientos, incluidas las dos mediciones antropométricas presenciales, y duración; riesgos y molestias posibles; beneficios; carácter voluntario y gratuito; derecho a retirarse; confidencialidad y tratamiento de datos conforme a la Ley N.º~29733, incluido su almacenamiento cifrado en servidores ubicados en los Estados Unidos (flujo transfronterizo); aclaración de que la plataforma no reemplaza la atención médica ni nutricional; firma del participante y del investigador. \pendiente{redactar el documento completo.}
+\begin{center}
+\textbf{Consentimiento informado para participar en un estudio de investigación}
+\end{center}
 
-\noindent El cuestionario de cribado SCOFF (Morgan et al., 1999) se aplica en su versión publicada. \pendiente{adjuntar la versión en español empleada.}
+\noindent\textbf{Título del estudio:} Plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables para reducir el exceso de peso en adultos de Lima Metropolitana, 2026.
+
+\noindent\textbf{Investigadora responsable:} Milagros Valeria Fretel Calderon, Facultad de Ingeniería Industrial y de Sistemas, Universidad Nacional de Ingeniería.
+
+\noindent\textbf{Propósito del estudio.} Lo invitamos a participar en un estudio que evalúa si una plataforma digital, que genera planes de alimentación personalizados con los precios de los mercados de Lima y le ayuda a seguirlos hasta formar hábitos, reduce el exceso de peso en adultos. Antes de decidir, lea este documento y haga las preguntas que necesite.
+
+\noindent\textbf{Procedimientos.} Si acepta participar:
+\begin{enumerate}[leftmargin=1.2cm,itemsep=2pt]
+  \item Responderá un cuestionario breve de cribado y una ficha con sus datos generales, para confirmar que el estudio es adecuado para usted.
+  \item Asistirá a una evaluación inicial presencial, en la que se medirán su peso, su talla, su circunferencia de cintura y su porcentaje de grasa corporal, y responderá dos cuestionarios sobre sus hábitos de alimentación. La evaluación dura alrededor de 30 minutos y se realiza con ropa ligera y sin calzado. Se le indicarán con anticipación las condiciones previas a la medición.
+  \item Usará la plataforma en su teléfono durante diez semanas. La plataforma le propondrá un plan semanal de comidas dentro del presupuesto que usted indique, le sugerirá dónde comprar y le pedirá registrar las comidas que cumple, lo que toma unos minutos al día.
+  \item Al terminar las diez semanas, asistirá a una evaluación final con las mismas mediciones y cuestionarios, y calificará la facilidad de uso de la plataforma.
+\end{enumerate}
+
+\noindent\textbf{Riesgos y molestias.} Los riesgos son mínimos. Las mediciones no causan dolor; la bioimpedancia emplea una corriente eléctrica muy baja que no se percibe y no se aplica a personas con marcapasos u otros dispositivos implantados. El plan aplica una reducción moderada de energía, con un mínimo de ingesta diaria, y puede producir sensación de hambre en los primeros días. Si presenta mareos, debilidad u otro malestar, suspenda el plan y consulte con un profesional de la salud. La plataforma le recomendará consultar a un profesional si detecta una pérdida de peso excesivamente rápida.
+
+\noindent\textbf{Beneficios.} Recibirá sin costo un plan de alimentación personalizado durante diez semanas y conocerá los resultados de sus mediciones. Su participación contribuirá a generar conocimiento sobre herramientas digitales para la salud en el Perú. No se garantiza que usted baje de peso.
+
+\noindent\textbf{Costos y compensación.} La participación es gratuita y no recibirá pago por participar. El uso de la plataforma requiere conexión a internet desde su teléfono.
+
+\noindent\textbf{Confidencialidad y tratamiento de sus datos.} Sus datos de salud son datos sensibles y se tratarán conforme a la Ley N.º~29733, Ley de Protección de Datos Personales, y su reglamento. En el análisis se le identificará con un código y no con su nombre. Sus datos se guardarán cifrados en un servicio en la nube con servidores ubicados en los Estados Unidos, lo que constituye un flujo transfronterizo de datos personales, y solo la investigadora tendrá acceso a ellos. Los resultados se publicarán de forma agrupada, sin información que permita identificarlo. Sus datos se conservarán solo durante el tiempo necesario para completar la investigación. Usted puede ejercer en cualquier momento sus derechos de acceso, rectificación, cancelación y oposición escribiendo a la investigadora.
+
+\noindent\textbf{Participación voluntaria y retiro.} Su participación es voluntaria. Puede retirarse del estudio en cualquier momento, sin dar explicaciones y sin ninguna consecuencia, y solicitar que se eliminen sus datos.
+
+\noindent\textbf{Aclaración importante.} La plataforma no reemplaza la atención médica ni nutricional. Si tiene una enfermedad o recibe algún tratamiento, consulte con su médico antes de cambiar su alimentación.
+
+\noindent\textbf{Contacto.} Para consultas sobre el estudio, comuníquese con la investigadora (correo: \rule{3.5cm}{0.4pt}; teléfono: \rule{2.5cm}{0.4pt}). Para consultas sobre sus derechos como participante, comuníquese con el comité de ética: \rule{4cm}{0.4pt}.
+
+\noindent\textbf{Declaración del participante.} He leído este documento, he podido hacer preguntas y han sido respondidas. Acepto voluntariamente participar en el estudio y autorizo el tratamiento de mis datos personales, incluidos mis datos de salud, en las condiciones descritas.
+
+\vspace{1.2cm}
+\noindent\begin{tabular}{@{}p{7cm}p{7cm}@{}}
+\rule{6cm}{0.4pt} & \rule{6cm}{0.4pt}\\
+Firma del participante & Firma de la investigadora\\
+Nombre: \rule{4.6cm}{0.4pt} & Nombre: Milagros Valeria Fretel Calderon\\
+DNI: \rule{5.2cm}{0.4pt} & \\
+Fecha: \rule{4.9cm}{0.4pt} & Fecha: \rule{4.9cm}{0.4pt}\\
+\end{tabular}
+
+\subsubsection*{4.8 Cuestionario de cribado SCOFF}
+
+\textbf{Instrucción:} responda Sí o No a cada pregunta.
+
+\begin{enumerate}[leftmargin=1.2cm,itemsep=2pt]
+  \item ¿Se provoca el vómito porque se siente incómodamente lleno(a)?
+  \item ¿Le preocupa haber perdido el control sobre cuánto come?
+  \item ¿Ha perdido más de 6 kg en los últimos tres meses?
+  \item ¿Cree que está gordo(a) aunque otras personas le digan que está demasiado delgado(a)?
+  \item ¿Diría que la comida domina su vida?
+\end{enumerate}
+
+\noindent\textbf{Calificación:} un punto por cada respuesta afirmativa. Con dos o más puntos se considera un posible caso de trastorno de la conducta alimentaria: la persona no se incorpora al estudio, la plataforma no genera el plan y se le recomienda consultar con un profesional de la salud (RF03). Traducción de los ítems de Morgan et al. (1999), empleada en la plataforma; la versión en español validada en atención primaria por García-Campayo et al. (2005) usa el mismo punto de corte, con una sensibilidad de 97,7\,\% y una especificidad de 94,4\,\%.
 
 % =====================================================================
 \clearpage
