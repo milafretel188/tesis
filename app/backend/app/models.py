@@ -193,7 +193,7 @@ class ComidaPlanificada(Base):
     tamano: Mapped[float] = mapped_column(Float)  # fracción de la porción estándar
     energia_kcal: Mapped[float] = mapped_column(Float)
     costo: Mapped[float] = mapped_column(Float)
-    # Macronutrientes de la comida (g), para verificar el plan (indicador X1.1)
+    # Macronutrientes de la comida (g), para verificar el plan (indicador F1.1)
     proteinas_g: Mapped[float | None] = mapped_column(Float, nullable=True)
     grasas_g: Mapped[float | None] = mapped_column(Float, nullable=True)
     carbohidratos_g: Mapped[float | None] = mapped_column(Float, nullable=True)

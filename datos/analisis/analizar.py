@@ -6,7 +6,7 @@
    post − pre; Shapiro-Wilk; si es normal, t de Student para muestras relacionadas; si no, Wilcoxon;
    contraste unilateral (se espera una reducción), α = 0,05; tamaño del efecto d_z o r = Z/√N.
 3. Complementario: participantes que redujeron al menos 3 % y 5 % de su peso; correlación de Spearman
-   entre la adherencia (X2.1) y el cambio del IMC; resumen de los indicadores de la VI.
+   entre la adherencia (F2.1) y el cambio del IMC; resumen de los indicadores de la VI.
 
 Solo entran al análisis principal los participantes con pre-test y post-test.
 
@@ -42,8 +42,8 @@ def descriptivos(m: pd.DataFrame) -> pd.DataFrame:
     for _, ind, nombre in HIPOTESIS:
         for momento in ("pre", "post"):
             filas.append({"indicador": nombre, "momento": momento, **describir(m[f"{ind}_{momento}"])})
-    for col, nombre in [("peso", "Peso (kg)"), ("habitos", "Hábitos alimentarios X2.4 (0–100)"),
-                        ("srbai", "Automaticidad X2.3 (1–7)")]:
+    for col, nombre in [("peso", "Peso (kg)"), ("habitos", "Hábitos alimentarios F2.4 (0–100)"),
+                        ("srbai", "Automaticidad F2.3 (1–7)")]:
         for momento in ("pre", "post"):
             filas.append({"indicador": nombre, "momento": momento, **describir(m[f"{col}_{momento}"])})
     return pd.DataFrame(filas)

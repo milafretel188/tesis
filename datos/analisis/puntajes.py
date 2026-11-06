@@ -3,9 +3,9 @@
 - Y1 (IMC) = peso (kg) / talla (m)²; la talla se mide solo en el pre-test.
 - Y2 (cintura) = promedio de las mediciones registradas (dos, o tres si las dos primeras difieren en más de 1 cm).
 - Y3 (% de grasa) = valor que reporta el analizador de bioimpedancia.
-- X2.4 (hábitos, 0–100) = (Σ ítems − 16) / 64 × 100, con los ítems inversos recodificados como 6 − x.
-- X2.3 (SRBAI, 1–7) = promedio de los cuatro ítems.
-- X3.2 (SUS, 0–100) = 2,5 × [Σ(impares − 1) + Σ(5 − pares)].
+- F2.4 (hábitos, 0–100) = (Σ ítems − 16) / 64 × 100, con los ítems inversos recodificados como 6 − x.
+- F2.3 (SRBAI, 1–7) = promedio de los cuatro ítems.
+- F3.2 (SUS, 0–100) = 2,5 × [Σ(impares − 1) + Σ(5 − pares)].
 """
 import pandas as pd
 

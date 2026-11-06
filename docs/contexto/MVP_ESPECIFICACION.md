@@ -9,7 +9,7 @@ Que un adulto con exceso de peso de Lima Metropolitana, desde su celular:
 2. Reciba su meta energética y un **plan semanal de comidas peruanas** que cumpla energía, macronutrientes y **su presupuesto diario**, calculado con **precios vigentes del SISAP**.
 3. Obtenga la **lista de compras agrupada en el mercado más conveniente** según su distrito.
 4. Registre con un toque lo que cumplió y su peso semanal, reciba recordatorios, vea rachas y progreso, y que el plan **se recalibre cada semana**.
-5. El investigador pueda exportar datos anonimizados para calcular los indicadores X1.1–X2.2.
+5. El investigador pueda exportar datos anonimizados para calcular los indicadores F1.1–F2.2.
 
 ## 2. Usuarios
 
@@ -93,4 +93,4 @@ El detalle (roles, ciclo semanal, definición de terminado, puntos por sprint y 
 
 ## 7. Casos de prueba clave
 
-CP01 SCOFF ≥ 2 bloquea plan · CP02 mujer 35 a, 80 kg, 160 cm, sedentaria → TMR 1 464, GET ≈ 2 050, meta ≈ 1 550 · CP03 SISAP caído usa últimos precios y notifica · CP04 plan cumple energía ±10 %, macros y presupuesto · CP05 presupuesto infactible informa mínimo · CP06 mercado con menor S_k · CP07 A_s < 0,5 dos semanas simplifica · CP08 ingrediente +20 % propone sustituto · CP09 −1,3 kg/sem dos semanas alerta y ajusta meta. Además: generar planes para ≥ 100 perfiles sintéticos y reportar X1.1–X1.3.
+CP01 SCOFF ≥ 2 bloquea plan · CP02 mujer 35 a, 80 kg, 160 cm, sedentaria → TMR 1 464, GET ≈ 2 050, meta ≈ 1 550 · CP03 SISAP caído usa últimos precios y notifica · CP04 plan cumple energía ±10 %, macros y presupuesto · CP05 presupuesto infactible informa mínimo · CP06 mercado con menor S_k · CP07 A_s < 0,5 dos semanas simplifica · CP08 ingrediente +20 % propone sustituto · CP09 −1,3 kg/sem dos semanas alerta y ajusta meta. Además: generar planes para ≥ 100 perfiles sintéticos y reportar F1.1–F1.3.

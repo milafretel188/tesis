@@ -1,14 +1,14 @@
-"""HU19: datos de uso anonimizados para calcular los indicadores X1.1 a X2.2 (Anexo 3, sección 4.4; RF18, RNF07).
+"""HU19: datos de uso anonimizados para calcular los indicadores F1.1 a F2.2 (Anexo 3, sección 4.4; RF18, RNF07).
 
 Cada participante se identifica con un código (P0001, P0002…) que ve en «Mis datos» y que el equipo anota en
 la ficha antropométrica; la exportación no incluye correo, nombre, peso, distrito ni ningún otro dato
 personal. Una fila por participante y semana de intervención (contada desde su primer plan).
 
-  X1.1 = planes que cumplen la energía ±10 % y los macronutrientes cada día / planes generados × 100
-  X1.2 = planes con costo diario ≤ presupuesto todos los días / planes generados × 100
-  X1.3 = promedio del costo diario de los planes
-  X2.1 = comidas registradas como cumplidas / comidas planificadas × 100
-  X2.2 = participantes con al menos un registro en la semana 10 / participantes que iniciaron × 100
+  F1.1 = planes que cumplen la energía ±10 % y los macronutrientes cada día / planes generados × 100
+  F1.2 = planes con costo diario ≤ presupuesto todos los días / planes generados × 100
+  F1.3 = promedio del costo diario de los planes
+  F2.1 = comidas registradas como cumplidas / comidas planificadas × 100
+  F2.2 = participantes con al menos un registro en la semana 10 / participantes que iniciaron × 100
 """
 import csv
 import io

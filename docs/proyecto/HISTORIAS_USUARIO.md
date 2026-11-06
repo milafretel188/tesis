@@ -146,7 +146,7 @@ Cada historia es un issue en GitHub con su milestone de sprint.
 - **Historia:** Como investigador, quiero exportar los datos de uso anonimizados, para calcular los indicadores del estudio.
 - **Sprint:** 5 · **Prioridad:** Alta · **Puntos:** 3 · **Requisitos:** RF18, RNF07
 - **Criterios de aceptación:**
-  - Descargo un CSV con un código por participante, sin nombre ni correo, con los datos para X1.1–X2.2.
+  - Descargo un CSV con un código por participante, sin nombre ni correo, con los datos para F1.1–F2.2.
   - Solo el rol investigador puede exportar.
 
 ## HU20 — Instalar como aplicación

@@ -8,7 +8,7 @@ y `docs/contexto/MVP_ESPECIFICACION.md`.
 Que un adulto con exceso de peso de Lima Metropolitana, desde su celular, reciba un plan semanal de
 comidas peruanas que cumpla su meta energética y su presupuesto con precios vigentes del SISAP, sepa
 dónde le conviene comprar y sostenga el plan con registro de un toque, recordatorios y recalibración
-semanal; y que la investigación obtenga los datos para los indicadores X1.1 a X3.2.
+semanal; y que la investigación obtenga los datos para los indicadores F1.1 a F3.2.
 
 ## Usuarios
 
@@ -48,5 +48,5 @@ semanal; y que la investigación obtenga los datos para los indicadores X1.1 a X
 ## Criterio de éxito del MVP
 
 Pasa el plan de casos de prueba (CP01–CP09), genera planes válidos para al menos 100 perfiles
-sintéticos (X1.1–X1.3), cumple los RNF01–RNF07 y el grupo de validación lo usa una semana sin
+sintéticos (F1.1–F1.3), cumple los RNF01–RNF07 y el grupo de validación lo usa una semana sin
 errores bloqueantes.

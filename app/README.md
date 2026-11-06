@@ -39,7 +39,7 @@ el plan de quien terminó su semana, con su recalibración (HU16). Las notificac
 `localhost`) y desde la aplicación compilada, que registra el *service worker*:
 `npm run build && npm run preview`.
 
-`scripts/verificar_planes.py` genera planes para 100 perfiles sintéticos y calcula X1.1–X1.3 y el tiempo
+`scripts/verificar_planes.py` genera planes para 100 perfiles sintéticos y calcula F1.1–F1.3 y el tiempo
 de generación (Anexo 3, sección 5.3). `scripts/geocodificar.py` regenera las coordenadas de distritos y mercados (OpenStreetMap) y
 `scripts/demo_sintetica.py cargar|borrar` carga un catálogo de demostración sintético solo para revisar
 las pantallas en desarrollo.

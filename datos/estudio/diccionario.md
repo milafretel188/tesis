@@ -45,16 +45,16 @@ Para la validación de los cuestionarios (Capítulo III, «Validez y confiabilid
 | `dif_imc`, `dif_cintura`, `dif_grasa` | Post − pre (negativo = reducción) | kg/m², cm, puntos % | Calculado | H1, H2, H3 |
 | `cambio_peso_pct` | (peso post − peso pre) / peso pre × 100 | % | Calculado | Complementario |
 | `perdio_3pct`, `perdio_5pct` | Redujo al menos 3 % / 5 % de su peso | 0, 1 | Calculado | Complementario |
-| `habitos_pre`, `habitos_post` | Puntaje de hábitos alimentarios | 0–100 | Cuestionario 4.3 | **X2.4** |
-| `srbai_pre`, `srbai_post` | Automaticidad de la conducta objetivo | 1–7 | SRBAI 4.4 | **X2.3** |
-| `sus` | Usabilidad percibida (post-test) | 0–100 | SUS 4.5 | **X3.1** |
-| `planes_generados` | Planes generados en las semanas 1–10 | n | Registro | Base de X1 |
-| `x1_1_pct` | Planes que cumplen energía ±10 % y macronutrientes | % | Registro | **X1.1** |
-| `x1_2_pct` | Planes dentro del presupuesto | % | Registro | **X1.2** |
-| `x1_3_costo` | Costo diario medio de sus planes | S/ | Registro | **X1.3** |
-| `comidas_planificadas`, `comidas_cumplidas` | Comidas del plan y comidas registradas como cumplidas | n | Registro | Base de X2.1 |
-| `x2_1_pct` | Comidas cumplidas / planificadas | % | Registro | **X2.1** |
-| `activo_semana_10` | Registró al menos una comida en la semana 10 | 0, 1 | Registro | **X2.2** |
+| `habitos_pre`, `habitos_post` | Puntaje de hábitos alimentarios | 0–100 | Cuestionario 4.3 | **F2.4** |
+| `srbai_pre`, `srbai_post` | Automaticidad de la conducta objetivo | 1–7 | SRBAI 4.4 | **F2.3** |
+| `sus` | Usabilidad percibida (post-test) | 0–100 | SUS 4.5 | **F3.1** |
+| `planes_generados` | Planes generados en las semanas 1–10 | n | Registro | Base de F1 |
+| `x1_1_pct` | Planes que cumplen energía ±10 % y macronutrientes | % | Registro | **F1.1** |
+| `x1_2_pct` | Planes dentro del presupuesto | % | Registro | **F1.2** |
+| `x1_3_costo` | Costo diario medio de sus planes | S/ | Registro | **F1.3** |
+| `comidas_planificadas`, `comidas_cumplidas` | Comidas del plan y comidas registradas como cumplidas | n | Registro | Base de F2.1 |
+| `x2_1_pct` | Comidas cumplidas / planificadas | % | Registro | **F2.1** |
+| `activo_semana_10` | Registró al menos una comida en la semana 10 | 0, 1 | Registro | **F2.2** |
 | `semanas_con_registro` | Semanas con al menos un registro | 0–12 | Registro | Descriptivo |
 | `semanas_simplificadas` | Semanas con plan simplificado (HU16) | n | Registro | Descriptivo |
 | `cambios_de_plato` | Platos cambiados (HU11) | n | Registro | Descriptivo |

@@ -1,5 +1,5 @@
 """Construye la base de datos del estudio: una fila por participante (código), con el pre-test y el post-test
-de la variable dependiente (Y1–Y3), los indicadores de la variable independiente (X1.1–X3.2) y los datos
+de la variable dependiente (Y1–Y3), los indicadores de la variable independiente (F1.1–F3.2) y los datos
 descriptivos. Es el equivalente del «dataset» sobre el que se contrastan las hipótesis.
 
 Fuentes (en datos/estudio/privado/, que no se versiona; formatos en datos/estudio/plantillas/):
@@ -79,7 +79,7 @@ def cuestionarios(respuestas: pd.DataFrame) -> pd.DataFrame:
 
 
 def registro_sistema(registro: pd.DataFrame) -> pd.DataFrame:
-    """Indicadores X1.1–X2.2 de cada participante en las semanas 1 a 12."""
+    """Indicadores F1.1–F2.2 de cada participante en las semanas 1 a 12."""
     r = registro[registro["semana"].between(1, SEMANAS_INTERVENCION)]
     salida = pd.DataFrame(index=sorted(r["codigo"].unique()))
     g = r.groupby("codigo")

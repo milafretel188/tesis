@@ -181,7 +181,7 @@ def ficha_expertos() -> None:
         ws[f"G{fila}"].number_format = "0.00"
         celda(ws, f"H{fila}", None, relleno=RELLENO_ENTRADA)
 
-    seccion(4, "Cuestionario de hábitos alimentarios (indicador X2.4). Pregunta: ¿con qué frecuencia realizó cada "
+    seccion(4, "Cuestionario de hábitos alimentarios (indicador F2.4). Pregunta: ¿con qué frecuencia realizó cada "
                "conducta durante las últimas dos semanas? Respuesta: 1 = Nunca; 2 = Rara vez; 3 = A veces; "
                "4 = Frecuentemente; 5 = Siempre.")
     ws.row_dimensions[4].height = 42
@@ -189,7 +189,7 @@ def ficha_expertos() -> None:
     for n, (txt, sentido) in enumerate(HABITOS, 1):
         item(fila, "Hábitos", n, txt + (" (ítem inverso)" if sentido == "Inverso" else ""))
         fila += 1
-    seccion(fila, f"Índice de automaticidad SRBAI (indicador X2.3). Raíz: {SRBAI_RAIZ} Respuesta: 1 = Totalmente "
+    seccion(fila, f"Índice de automaticidad SRBAI (indicador F2.3). Raíz: {SRBAI_RAIZ} Respuesta: 1 = Totalmente "
                   "en desacuerdo … 7 = Totalmente de acuerdo.")
     ws.row_dimensions[fila].height = 30
     fila += 1

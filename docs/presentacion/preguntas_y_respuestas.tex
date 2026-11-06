@@ -209,7 +209,7 @@ Integra un optimizador individual con precios del SISAP, el mercado sugerido y l
 \section{Marco teórico y conceptual}
 
 \pr{¿Cómo está organizado el marco teórico?}
-Por variables y dimensiones: para la VD, la masa corporal (Y1), la adiposidad abdominal (Y2) y la composición corporal (Y3); para la VI, la personalización del plan (X1), la adopción de hábitos (X2) y la usabilidad (X3), además de los fundamentos de la construcción: la planificación de menús según precio y la metodología Scrum Solo.
+Por variables y dimensiones: para la VD, la masa corporal (Y1), la adiposidad abdominal (Y2) y la composición corporal (Y3); para la VI, la personalización del plan (F1), la adopción de hábitos (F2) y la usabilidad (F3), además de los fundamentos de la construcción: la planificación de menús según precio y la metodología Scrum Solo.
 
 \pr{¿Cómo define la OMS el exceso de peso?}
 Como una acumulación anormal o excesiva de grasa que puede ser perjudicial para la salud. En adultos se clasifica con el IMC: sobrepeso de 25,0 a 29,9 kg/m\textsuperscript{2} y obesidad desde 30 (grado I de 30 a 34,9, grado II de 35 a 39,9 y grado III desde 40).
@@ -286,8 +286,17 @@ Y1, masa corporal $\rightarrow$ Y1.1, índice de masa corporal (kg/m\textsupersc
 \pr{¿Por qué un solo indicador por dimensión?}
 Porque es la regla del asesor: de cada dimensión nace un indicador, y de cada indicador, un problema, un objetivo y una hipótesis.
 
-\pr{¿Cuáles son las dimensiones e indicadores de la VI?}
-X1, personalización del plan alimentario: X1.1 \% de planes que cumplen la meta energética $\pm$10\,\% y los macronutrientes; X1.2 \% de planes dentro del presupuesto; X1.3 costo diario medio (S/). X2, adopción de hábitos saludables: X2.1 \% de comidas cumplidas; X2.2 \% de usuarios activos en la semana 10; X2.3 automaticidad (SRBAI, 1--7); X2.4 puntaje de hábitos (0--100). X3, usabilidad: X3.1 SUS (0--100).
+\pr{¿Qué son X, F(x) e Y en la tabla de operacionalización?}
+La plataforma, la variable independiente, se operacionaliza como un sistema que transforma entradas en resultados, Y = F(X). X son las entradas que recibe: el perfil del usuario, su presupuesto y ubicación y los precios de mercado. F(x) es lo que la plataforma hace con ellas: personaliza el plan, acompaña la adopción de hábitos y debe ser fácil de usar. Y es el resultado: el exceso de peso. X y F(x) forman juntas la variable independiente.
+
+\pr{¿Por qué la plataforma sigue siendo la variable independiente si aparece como F(x)?}
+Porque F(x) no es otra variable: es la parte de la plataforma que procesa. La variable independiente completa es la plataforma, con sus entradas (X) y su procesamiento (F). El título, los problemas, los objetivos y las hipótesis no cambian.
+
+\pr{¿Cuáles son los indicadores de X?}
+X1, perfil del usuario: X1.1 requerimiento energético diario (kcal/día). X2, presupuesto y ubicación: X2.1 presupuesto diario declarado (S/) y X2.2 distritos de residencia. X3, precios de mercado: X3.1 \% de alimentos del catálogo con precio vigente. Resultados: 2\,199 kcal, S/ 15,14, 25 distritos y 100\,\% (79,6\,\% con precio minorista de Lima).
+
+\pr{¿Cuáles son las dimensiones e indicadores de F(x)?}
+F1, personalización del plan alimentario: F1.1 \% de planes que cumplen la meta energética $\pm$10\,\% y los macronutrientes; F1.2 \% de planes dentro del presupuesto; F1.3 costo diario medio (S/). F2, adopción de hábitos saludables: F2.1 \% de comidas cumplidas; F2.2 \% de usuarios activos en la semana 10; F2.3 automaticidad (SRBAI, 1--7); F2.4 puntaje de hábitos (0--100). F3, usabilidad: F3.1 SUS (0--100).
 
 \pr{¿Para qué sirven las dimensiones de la VI si la hipótesis es sobre la VD?}
 Para verificar que la intervención se entregó como fue diseñada (fidelidad): que los planes fueron adecuados y asequibles, que la gente usó la plataforma y formó hábitos, y que le resultó fácil de usar. Si no se usa, no puede tener efecto.
@@ -295,7 +304,7 @@ Para verificar que la intervención se entregó como fue diseñada (fidelidad): 
 \pr{¿Por qué la VI tiene varios indicadores por dimensión?}
 Porque cada dimensión de una plataforma tiene varios aspectos verificables; la teoría de la operacionalización lo permite. La regla de un indicador por dimensión se aplica a la VD, de la que nacen las hipótesis.
 
-\pr{¿Por qué el ±10\,\% en X1.1?}
+\pr{¿Por qué el ±10\,\% en F1.1?}
 Porque el modelo exige que la energía de cada día esté entre el 90\,\% y el 110\,\% de la meta; es un margen razonable porque las porciones se ajustan en pasos de un cuarto.
 
 \pr{¿Qué son los macronutrientes y qué rangos usa?}
@@ -323,7 +332,7 @@ Diez ítems de 1 a 5: SUS = 2,5 $\times$ [$\sum$(ítems impares $-$ 1) + $\sum$(
 Porque todos los indicadores deben salir de la base de datos del estudio, que tiene una fila por participante, y los casos de prueba no son un dato de los participantes. Se reportan en el Capítulo IV como verificación del software.
 
 \pr{¿Qué escala de medición tienen los indicadores?}
-Las Y y los porcentajes y costos de X1 y X2 son de razón; el SRBAI, el puntaje de hábitos y el SUS se tratan como de intervalo.
+Las Y y los porcentajes y costos de F1 y F2 son de razón; el SRBAI, el puntaje de hábitos y el SUS se tratan como de intervalo.
 
 % =====================================================================
 \section{Tipo, nivel y diseño}
@@ -365,7 +374,13 @@ Es poco para saber si la reducción se mantiene, y está declarado como limitant
 Los adultos de 18 a 59 años con exceso de peso (IMC entre 25,0 y 39,9 kg/m\textsuperscript{2}) que residen en Lima Metropolitana en 2026.
 
 \pr{¿Cuántas personas son?}
-Lima tenía 10\,432\,133 habitantes a mediados de 2025; el 63,6\,\% tenía de 15 a 59 años; con una prevalencia de 67,2\,\%, son alrededor de 4,5 millones de personas con exceso de peso (10,43 millones $\times$ 0,636 $\times$ 0,672). Por su tamaño, se considera infinita para el cálculo de la muestra.
+Aproximadamente 4\,150\,000. Lima tenía 10\,432\,133 habitantes a mediados de 2025; el 36,5\,\% tenía de 15 a 39 años y el 27,1\,\%, de 40 a 59 (INEI, 2025). Como la fuente no separa a los de 15 a 17 años, se supuso una distribución uniforme dentro del grupo de 15 a 39: el grupo de 18 a 59 es el 59,2\,\% (6\,177\,909 personas). Con la prevalencia de 67,2\,\% salen 4\,151\,555, que se redondean. Por su tamaño, se considera infinita para el cálculo de la muestra.
+
+\pr{¿Por qué cada indicador tiene su propia población y muestra?}
+Porque no todos se miden sobre las personas. Los indicadores de Y se miden en los adultos (43 inscritos, 35 en el contraste); F1.1 y F1.2 se calculan sobre los 384 planes generados y X3.1 sobre los 49 alimentos del catálogo, en ambos casos con un censo.
+
+\pr{¿Qué técnica corresponde a cada indicador?}
+Los tres de Y: medición antropométrica con la ficha antropométrica. X1.1, X3.1, F1.1 a F2.2: análisis de registros del sistema. X2.1 y X2.2: encuesta con la ficha de datos generales. F2.3, F2.4 y F3.1: encuesta con el SRBAI, el cuestionario de hábitos y el SUS.
 
 \pr{¿Por qué 18 a 59 años?}
 18 es la mayoría de edad y el inicio de la adultez. \nota{La tesis no justifica el límite de 59 años con una frase; el argumento es que desde los 60 años cambian los requerimientos nutricionales y es más frecuente tener enfermedades que requieren una dieta terapéutica, que son un criterio de exclusión.}
@@ -500,7 +515,7 @@ $\alpha$ = 0,05: se acepta la hipótesis si $p$ $<$ 0,05.
 Cuánto cambió, no solo si cambió. Para la t, la $d_z$ de Cohen (media de las diferencias dividida entre su desviación estándar); para Wilcoxon, $r$ = Z $\div$ $\sqrt{N}$ (Cohen, 1988).
 
 \pr{¿Qué análisis complementarios haces?}
-El porcentaje de participantes que bajó al menos el 3\,\% y el 5\,\% de su peso (umbrales de beneficio clínico de Jensen et al., 2014) y la correlación de Spearman entre la adherencia (X2.1) y el cambio del IMC.
+El porcentaje de participantes que bajó al menos el 3\,\% y el 5\,\% de su peso (umbrales de beneficio clínico de Jensen et al., 2014) y la correlación de Spearman entre la adherencia (F2.1) y el cambio del IMC.
 
 \pr{¿Por qué Spearman y no Pearson?}
 Porque Spearman trabaja con rangos y no exige normalidad ni una relación lineal; es más robusto con 35 participantes.
@@ -707,7 +722,7 @@ El peso, las respuestas del cribado, las alergias, el peso usado en la meta y lo
 Con un código (P0001, P0002\ldots) que ven en «Mis datos» y que se anota en la ficha antropométrica; el análisis nunca usa nombres ni correos.
 
 \pr{¿Qué exporta el investigador?}
-Un CSV anonimizado con una fila por participante y semana, con el código y los datos para calcular X1.1 a X2.2, sin correo, peso, edad ni distrito. Solo el rol investigador puede descargarlo.
+Un CSV anonimizado con una fila por participante y semana, con el código y los datos para calcular F1.1 a F2.2, sin correo, peso, edad ni distrito. Solo el rol investigador puede descargarlo.
 
 % =====================================================================
 \section{Diseño de la interfaz}
@@ -740,7 +755,7 @@ De tres formas: pruebas automatizadas en cada cambio, un plan de casos de prueba
 Un servicio (aquí, GitHub Actions) que ejecuta automáticamente todas las pruebas cada vez que se sube un cambio al repositorio, para detectar errores a tiempo.
 
 \pr{¿Qué resultados dio la verificación de 100 perfiles?}
-78 recibieron un plan, con metas de 1\,200 a 3\,324 kcal; todos esos planes cumplieron la energía, los macronutrientes y el presupuesto (X1.1 y X1.2 = 100\,\%), con un costo medio de S/ 10,01 al día. De los 22 sin plan, 21 tenían un presupuesto insuficiente y recibieron el mínimo, y uno tenía una meta de 3\,808 kcal que el catálogo no alcanza.
+78 recibieron un plan, con metas de 1\,200 a 3\,324 kcal; todos esos planes cumplieron la energía, los macronutrientes y el presupuesto (F1.1 y F1.2 = 100\,\%), con un costo medio de S/ 10,01 al día. De los 22 sin plan, 21 tenían un presupuesto insuficiente y recibieron el mínimo, y uno tenía una meta de 3\,808 kcal que el catálogo no alcanza.
 
 \pr{¿Cuánto tarda en generar un plan?}
 Mediana de 2,7 segundos y máximo de 5,7, por debajo de los 10 segundos del RNF02.
@@ -761,15 +776,15 @@ Porque esa base no contiene las mediciones del cuerpo (se toman en persona) y ti
 Se juntan por código cuatro fuentes: la ficha de datos generales, la ficha antropométrica, los cuestionarios y el registro exportado por la plataforma. Un programa (\texttt{construir\_matriz.py}) calcula el IMC con la talla del pre-test, el promedio de la cintura, los puntajes de los cuestionarios y los indicadores de uso.
 
 \pr{¿Qué significan sus columnas?}
-Código, sexo y grupo de edad; X1.1 a X1.3 (planes que cumplen la meta, planes dentro del presupuesto, costo diario); X2.1 y X2.2 (adherencia y activo en la semana 10); X2.3 y X2.4 antes y después (automaticidad y hábitos); X3.1 (SUS); e Y1.1, Y2.1 e Y3.1 antes y después (IMC, cintura y grasa).
+Código, sexo y grupo de edad; F1.1 a F1.3 (planes que cumplen la meta, planes dentro del presupuesto, costo diario); F2.1 y F2.2 (adherencia y activo en la semana 10); F2.3 y F2.4 antes y después (automaticidad y hábitos); F3.1 (SUS); e Y1.1, Y2.1 e Y3.1 antes y después (IMC, cintura y grasa).
 
 \pr{¿Qué significan las celdas vacías?}
-Son participantes que abandonaron: tienen pre-test pero no post-test, y su X2.2 es 0. No se borran porque informan cuántos se perdieron.
+Son participantes que abandonaron: tienen pre-test pero no post-test, y su F2.2 es 0. No se borran porque informan cuántos se perdieron.
 
 \pr{¿Los datos de la BD son reales?}
 No: son 43 participantes simulados con supuestos tomados de los antecedentes, para mostrar la estructura y comprobar que el análisis funciona. Los reales tendrán la misma estructura y se entregará la versión anonimizada.
 
-\pr{¿Por qué X1.1 y X1.2 son siempre 100?}
+\pr{¿Por qué F1.1 y F1.2 son siempre 100?}
 Porque la plataforma solo entrega un plan si cumple la meta, los nutrientes y el presupuesto; si no puede, informa el presupuesto mínimo.
 
 \pr{¿Dónde se guardan los datos reales?}
@@ -832,7 +847,7 @@ La integración que no existe en los antecedentes: planes con los precios reales
 No se puede afirmar con total certeza sin grupo control; por eso se declara la limitación, se compara la magnitud con los antecedentes que sí tienen control y se explora la relación entre adherencia y reducción, que tuvo el signo esperado aunque no fue significativa.
 
 \pr{¿El efecto podría deberse solo al déficit calórico y no a los precios?}
-Sí, el déficit es parte de cualquier plan para bajar de peso. El aporte del precio es que el plan sea asequible y sostenible, lo que se refleja en la adherencia y la permanencia (X2.1 y X2.2), y en que los planes respetan el presupuesto (X1.2).
+Sí, el déficit es parte de cualquier plan para bajar de peso. El aporte del precio es que el plan sea asequible y sostenible, lo que se refleja en la adherencia y la permanencia (F2.1 y F2.2), y en que los planes respetan el presupuesto (F1.2).
 
 \pr{¿Por qué confiar en la bioimpedancia?}
 Es una estimación, no una medición directa, y depende de la hidratación; por eso se estandarizan las condiciones y se usa el mismo equipo. Lo que interesa es el cambio dentro de la misma persona, no el valor absoluto.

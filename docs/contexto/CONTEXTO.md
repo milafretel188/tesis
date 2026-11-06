@@ -10,14 +10,25 @@ Este documento resume lo decidido en la conversación en la que se construyó la
 
 ## 2. Variables, dimensiones e indicadores (versión vigente)
 
-| Variable | Dimensión | Indicador |
-|---|---|---|
-| **VI (X):** plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables | X1. Personalización del plan alimentario | X1.1 % de planes que cumplen la meta energética ±10 % y los macronutrientes; X1.2 % de planes dentro del presupuesto; X1.3 costo diario medio del plan (S/) |
-| | X2. Adopción de hábitos saludables | X2.1 % de comidas registradas como cumplidas; X2.2 % de usuarios activos en la semana 10; X2.3 automaticidad SRBAI (1–7); X2.4 puntaje de hábitos alimentarios (0–100) |
-| | X3. Usabilidad | X3.1 Usabilidad percibida, SUS (0–100) |
-| **VD (Y):** exceso de peso | Y1. Masa corporal | Y1.1 IMC (kg/m²) |
-| | Y2. Adiposidad abdominal | Y2.1 Circunferencia de cintura (cm) |
-| | Y3. Composición corporal | Y3.1 Porcentaje de grasa corporal (bioimpedancia) |
+Observación del profesor (noviembre de 2026): diferenciar X, F(x) e Y. La plataforma **sigue siendo la variable
+independiente** en todo el documento; solo en la operacionalización se la presenta como un sistema, Y = F(X):
+X son las entradas que recibe y F(x) su procesamiento. Cada componente tiene tres dimensiones.
+
+| Variable | Componente | Dimensión | Indicador |
+|---|---|---|---|
+| **VI:** plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables | X. Entradas | X1. Perfil del usuario | X1.1 requerimiento energético diario (kcal/día) |
+| | | X2. Presupuesto y ubicación | X2.1 presupuesto diario declarado (S/); X2.2 distritos de residencia (número) |
+| | | X3. Precios de mercado | X3.1 % de alimentos del catálogo con precio vigente |
+| | F(x). Procesamiento | F1. Personalización del plan alimentario | F1.1 % de planes que cumplen la meta energética ±10 % y los macronutrientes; F1.2 % de planes dentro del presupuesto; F1.3 costo diario medio del plan (S/) |
+| | | F2. Adopción de hábitos saludables | F2.1 % de comidas registradas como cumplidas; F2.2 % de usuarios activos en la semana 10; F2.3 automaticidad SRBAI (1–7); F2.4 puntaje de hábitos alimentarios (0–100) |
+| | | F3. Usabilidad | F3.1 Usabilidad percibida, SUS (0–100) |
+| **VD (Y):** exceso de peso | Y = F(X). Resultado | Y1. Masa corporal | Y1.1 IMC (kg/m²) |
+| | | Y2. Adiposidad abdominal | Y2.1 Circunferencia de cintura (cm) |
+| | | Y3. Composición corporal | Y3.1 Porcentaje de grasa corporal (bioimpedancia) |
+
+En el código y en la base de datos las columnas conservan sus nombres internos (`x1_1_pct`, `x2_1_pct`…), que
+corresponden a F1.1, F2.1, etc. Cada indicador tiene su propia población, muestra, técnica e instrumento (Tablas
+«Población y muestra de cada indicador» y «Técnica e instrumento de cada indicador» del Capítulo III).
 
 Cada indicador es una columna de la base de datos del estudio (`datos/`). Los casos de prueba aprobados ya no son un
 indicador: se reportan como verificación del software en el Capítulo IV.
@@ -28,7 +39,7 @@ Problemas, objetivos e hipótesis siguen la regla del asesor descrita en `CLAUDE
 
 - Aplicada, cuantitativa, explicativa; **pre-experimental con pre-test y post-test** (G: O1 X O2).
 - **10 semanas** de intervención (19 de octubre al 27 de diciembre de 2026); pre-test el 16 y 17 de octubre y post-test del 28 al 30 de diciembre. Sprints del 4 de septiembre al 15 de octubre; implantación del 16 al 22 de octubre, en paralelo con el inicio.
-- Población: adultos de 18 a 59 años con IMC 25,0–39,9 de Lima Metropolitana. **Muestra: 43** (34 por t pareada, dz = 0,5, α = 0,05 bilateral, potencia 0,80, + 20 % de pérdida). Muestreo por conveniencia. Contraste unilateral.
+- Población: aproximadamente 4 150 000 adultos de 18 a 59 años con exceso de peso (IMC 25,0–39,9) de Lima Metropolitana en 2026 (proyección INEI 2025 × prevalencia ENDES 67,2 %; la fuente no separa 15–17 años, se supuso distribución uniforme en 15–39). La oración de la población va sin cita y con la cifra (pedido del profesor). **Muestra: 43** (34 por t pareada, dz = 0,5, α = 0,05 bilateral, potencia 0,80, + 20 % de pérdida). Muestreo por conveniencia. Contraste unilateral.
 - Exclusión: embarazo/lactancia, enfermedad con dieta terapéutica, marcapasos (bioimpedancia), SCOFF ≥ 2, otro programa de pérdida de peso.
 - Instrumentos: ficha antropométrica (balanza, tallímetro, cinta, analizador de bioimpedancia), cuestionario de hábitos alimentarios (16 ítems, propio, validar con V de Aiken y alfa), SRBAI, SUS, registros del sistema, SCOFF.
 - Análisis: Shapiro-Wilk → t pareada o Wilcoxon; tamaño del efecto; % que pierde ≥ 3 % y ≥ 5 %; Spearman adherencia–ΔIMC.

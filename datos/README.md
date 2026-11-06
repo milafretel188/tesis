@@ -16,7 +16,7 @@ Alrededor de ella hay otras dos bases, que no son el dataset del estudio pero co
 
 | Capa | Qué es | Analogía con ML | Estado | ¿Se versiona? |
 |---|---|---|---|---|
-| **1. Base de datos del estudio** (`estudio/`) | Matriz por participante: Y1–Y3 en el pre-test y el post-test, X1.1–X3.2 y datos descriptivos | El *dataset* de evaluación: de aquí salen las pruebas de hipótesis | Estructura, plantillas y diccionario listos; se llena en el trabajo de campo (semanas 0 y 13) | **Estructura sí; datos reales no** (datos de salud, Ley N.º 29733) |
+| **1. Base de datos del estudio** (`estudio/`) | Matriz por participante: Y1–Y3 en el pre-test y el post-test, F1.1–F3.2 y datos descriptivos | El *dataset* de evaluación: de aquí salen las pruebas de hipótesis | Estructura, plantillas y diccionario listos; se llena en el trabajo de campo (semanas 0 y 13) | **Estructura sí; datos reales no** (datos de salud, Ley N.º 29733) |
 | **2. Insumos del modelo** (`insumos/`) | Precios del SISAP, Tablas peruanas de composición y catálogo de preparaciones | Los datos de entrada del modelo (*features*) | Precios: corte real del 28/09 al 08/10/2026. Tablas y catálogo: pendientes | Sí: son datos públicos o del equipo, sin datos personales |
 | **3. Base de la plataforma** (`plataforma/`) | Base PostgreSQL del software: usuarios, planes, registros, alertas… | La base operativa; de ella se exporta el registro de uso (capa 1) | Esquema y diccionario generados | Solo la estructura, nunca su contenido |
 
@@ -75,7 +75,7 @@ script. No son de nadie, así que se pueden compartir; tampoco son resultados y 
 Sirven para mostrarle al asesor cómo es la base de datos y para comprobar que el análisis corre completo.
 
 `bd_milagros_fretel.zip` es lo que se entrega, y como el dataset de un modelo de *Machine Learning* lleva
-solo lo esencial: una fila por participante con los indicadores X1.1–X3.2 y Y1–Y3 (pre-test y post-test),
+solo lo esencial: una fila por participante con los indicadores F1.1–F3.2 y Y1–Y3 (pre-test y post-test),
 en `bd_milagros_fretel.csv` y en `bd_milagros_fretel.xlsx` (hojas «datos» y «diccionario»). Las fuentes por
 instrumento, la matriz de trabajo y los resultados se quedan en `estudio/simulado/`. Se regenera, siempre
 igual para la misma semilla, con:
