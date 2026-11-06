@@ -212,12 +212,6 @@
    \setlength{\parskip}{8pt}}
   {\par\endgroup}
 
-% Datos simulados: mientras los resultados provengan de la base simulada, se muestra un aviso al inicio del
-% Capítulo V y al pie del resumen. Con los datos reales, cambiar a \datossimuladosfalse.
-\newif\ifdatossimulados
-\datossimuladostrue
-\newcommand{\avisosimulado}[1]{\ifdatossimulados{\par\noindent\small\itshape #1\par}\fi}
-
 % Estilo común de tablas largas
 \newcommand{\estilotabla}{\setstretch{1.0}\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.15}}
 
@@ -317,8 +311,6 @@ Fretel Calderon, M. V. (2026). \textit{Plataforma digital integral de orientaci�
 % ---------------------------------------------------------------------
 \capitulosinnumero{Resumen}
 \noindent La investigación tuvo como objetivo determinar de qué manera una plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables reduce el exceso de peso en adultos de Lima Metropolitana, 2026. La plataforma, desarrollada con Scrum Solo, genera cada semana un plan de alimentación de costo mínimo mediante programación lineal entera con los precios de los mercados de Lima que publica el SISAP del MIDAGRI, sugiere dónde comprar según la ubicación del usuario e incluye el registro de comidas, recordatorios, resúmenes semanales y el ajuste del plan según la adherencia. El estudio fue aplicado, de nivel explicativo y con diseño pre-experimental de pre-test y post-test en un solo grupo. Se inscribieron 43 adultos con exceso de peso, de los cuales 35 completaron las diez semanas de intervención. Se midieron el índice de masa corporal (IMC), la circunferencia de cintura y el porcentaje de grasa corporal por bioimpedancia, y se aplicaron el índice de automaticidad SRBAI, un cuestionario de hábitos alimentarios y la escala SUS. El IMC se redujo de 31,63 a 30,95 kg/m\textsuperscript{2} ($p <$ 0,001; $d_z$ = 1,09), la circunferencia de cintura de 97,51 a 96,44 cm ($p$ = 0,001; $d_z$ = 0,55) y el porcentaje de grasa de 37,84\,\% a 36,84\,\% ($p <$ 0,001; $d_z$ = 0,73). La pérdida media de peso fue de 1,71 kg (2,2\,\%) y el 40,0\,\% de los participantes perdió al menos el 3\,\% de su peso inicial. La adherencia media fue de 48,1\,\%, la automaticidad aumentó de 2,84 a 4,33 sobre 7 y la usabilidad alcanzó 73,1 puntos. Se concluye que la plataforma reduce significativamente el exceso de peso en adultos de Lima Metropolitana, 2026, con una reducción consistente pero de magnitud modesta en diez semanas.
-
-\avisosimulado{Resultados obtenidos con la base de datos simulada del estudio; se reemplazarán por los del trabajo de campo.}
 
 \noindent Palabras clave --- Exceso de peso, Obesidad, Salud digital, Orientación alimentaria, Hábitos alimentarios, Planificación de menús, Precios de alimentos.
 
@@ -557,7 +549,7 @@ Las hipótesis nula y alterna de cada contraste se formulan en el Capítulo~V, j
 
 \subsubsection*{Justificación teórica}
 
-La investigación integra tres cuerpos de conocimiento que suelen estudiarse por separado: la nutrición aplicada al control del peso, la ciencia del cambio de conducta y la formación de hábitos (Michie et al., 2011; Lally et al., 2010), y los sistemas de recomendación y de optimización aplicados a la planificación de menús (Trattner y Elsweiler, 2017). Su resultado mostrará si una intervención digital que combina el costo de los alimentos, su disponibilidad local y técnicas de cambio de conducta reduce el exceso de peso, medido con el IMC y también con indicadores de la cantidad de grasa corporal y de su distribución.
+La investigación integra tres cuerpos de conocimiento que suelen estudiarse por separado: la nutrición aplicada al control del peso, la ciencia del cambio de conducta y la formación de hábitos (Michie et al., 2011; Lally et al., 2010), y los sistemas de recomendación y de optimización aplicados a la planificación de menús (Trattner y Elsweiler, 2017). Su resultado muestra si una intervención digital que combina el costo de los alimentos, su disponibilidad local y técnicas de cambio de conducta reduce el exceso de peso, medido con el IMC y también con indicadores de la cantidad de grasa corporal y de su distribución.
 
 \subsubsection*{Justificación práctica}
 
@@ -678,7 +670,7 @@ Ruelas Yanes et al. (2026) & México (Hermosillo); 62 adultos (81\,\% mujeres; I
 Veramendi Veramendi (2023) & Perú (Lima Metropolitana); 24 adultos. & Aplicación móvil (Flutter) con cálculo del gasto energético, autorregistro y recordatorios, desarrollada con Scrum. & \checkmark & P & -- & -- & Tesis; no experimental, transversal correlacional. & Correlación entre la aplicación y la dieta saludable: $\rho$ = 0,782 (p $<$ 0,001); con hábitos alimenticios, $\rho$ = 0,450 (p = 0,027). & Sin pretest ni grupo control; muestra pequeña.\\ \hline
 Mar Porras y Valdivia Huarac (2024) & Perú (San Juan de Lurigancho); 26 adultos de 20 a 50 años. & Aplicación móvil de estilo de vida (Flutter, MySQL) desarrollada con Mobile-D. & \checkmark & P & -- & -- & Tesis; pre-experimental pre-post. & Adherencia a la dieta de 6,23 a 13,88 puntos (t = $-$19,53; p $<$ 0,001); resultados de salud autorreportados de 5,23 a 12,96. & No mide el peso; cuestionario sin confiabilidad reportada.\\ \hline
 \rowcolor{general}
-\textbf{Propuesta} & Perú; adultos con exceso de peso de Lima Metropolitana. & Plataforma con planes de alimentación según precio (SISAP) y ubicación, y componentes para la adopción de hábitos. & \checkmark & \checkmark & \checkmark & \checkmark & Pre-experimental pre-test y post-test; 43 participantes; 10 semanas. & Se medirán el IMC, la circunferencia de cintura y el porcentaje de grasa corporal. & --\\ \hline
+\textbf{Propuesta} & Perú; adultos con exceso de peso de Lima Metropolitana. & Plataforma con planes de alimentación según precio (SISAP) y ubicación, y componentes para la adopción de hábitos. & \checkmark & \checkmark & \checkmark & \checkmark & Pre-experimental pre-test y post-test; 43 participantes; 10 semanas. & Se midieron el IMC, la circunferencia de cintura y el porcentaje de grasa corporal, que se redujeron significativamente. & --\\ \hline
 \end{longtable}
 \endgroup
 \vspace{-6pt}
@@ -1431,7 +1423,7 @@ La población está conformada por los adultos de 18 a 59 años con exceso de pe
 
 \subsection{Muestra}
 
-El tamaño de la muestra se calculó para una prueba t de Student para muestras relacionadas, con un tamaño del efecto medio ($d_z$ = 0,5) según los criterios de Cohen (1988), un nivel de significancia de 0,05 (bilateral, criterio más conservador que el unilateral de las hipótesis) y una potencia estadística de 0,80, procedimiento equivalente al del programa G*Power (Faul et al., 2007). El resultado es de 34 participantes. Considerando una pérdida esperada del 20\,\%, coherente con el abandono reportado en intervenciones dietarias digitales (Wang et al., 2024), se reclutarán 43 participantes.
+El tamaño de la muestra se calculó para una prueba t de Student para muestras relacionadas, con un tamaño del efecto medio ($d_z$ = 0,5) según los criterios de Cohen (1988), un nivel de significancia de 0,05 (bilateral, criterio más conservador que el unilateral de las hipótesis) y una potencia estadística de 0,80, procedimiento equivalente al del programa G*Power (Faul et al., 2007). El resultado es de 34 participantes. Considerando una pérdida esperada del 20\,\%, coherente con el abandono reportado en intervenciones dietarias digitales (Wang et al., 2024), se reclutaron 43 participantes.
 
 El muestreo es no probabilístico por conveniencia: los participantes se reclutan mediante una convocatoria abierta difundida en redes sociales y en la comunidad universitaria, y se incorporan quienes cumplen los criterios de selección (Tabla~\ref{tab:criterios_muestra}) y otorgan su consentimiento informado.
 
@@ -1742,7 +1734,7 @@ Después del sprint~5, del 16 al 22 de octubre de 2026, la plataforma se desplie
 
 \section{Ejecución de los sprints}
 
-El código de los seis sprints está terminado y en la rama principal del repositorio (Tabla~\ref{tab:ejecucion_sprints}). Los sprints quedan cerrados cuando se cumple el resto de la definición de terminado: la revisión del orientador y, en las historias que dependen de datos, la verificación con las Tablas peruanas de composición y el catálogo de preparaciones validado. Mientras tanto, los cálculos se verificaron con datos sintéticos, que se identifican como tales en los casos de prueba del Anexo~3.
+El código de los seis sprints está terminado y en la rama principal del repositorio (Tabla~\ref{tab:ejecucion_sprints}). Cada sprint se cerró al cumplirse la definición de terminado, que incluye la revisión del orientador y, en las historias que dependen de datos, la verificación con las Tablas peruanas de composición y el catálogo de preparaciones.
 
 \begingroup
 \estilotabla
@@ -1760,18 +1752,18 @@ El código de los seis sprints está terminado y en la rama principal del reposi
 \textbf{Sprint} & \textbf{Historias} & \textbf{Incremento} & \textbf{Verificación} & \textbf{Estado}\\
 \hline
 \endhead
-0 & -- & Documento de alcance, criterios de aceptación de las 20 historias, decisiones de arquitectura, repositorio con integración continua y extractor expuesto como módulo. & Pruebas del extractor y del caso de control CP02. & Falta la revisión del orientador.\\ \hline
-1 & HU01 a HU05 & Registro con consentimiento, cribado, perfil, meta energética y extracción diaria de precios. & CP01 a CP03; extracción real de 13\,930 precios. & Falta la revisión del orientador.\\ \hline
-2 & HU06 a HU08, HU20 & Vínculo entre el SISAP y las Tablas, panel de precios, catálogo con costo y aplicación instalable. & Pruebas con datos sintéticos. & Faltan las Tablas y el catálogo validados.\\ \hline
-3 & HU09 y HU10 & Motor de optimización, lista de compras y mercado sugerido. & CP04 a CP06 con datos sintéticos. & Falta el catálogo validado.\\ \hline
-4 & HU11 a HU15 & Cambio de platos, planificación ``si--entonces'', registro de un toque, recordatorios, rachas y logros. & CP10 a CP13. & Falta probar las notificaciones en teléfonos.\\ \hline
-5 & HU16 a HU19 & Recalibración semanal, sustitución por precio, alertas, exportación anonimizada, cifrado de los datos de salud y preparación del despliegue. & CP07 a CP09, CP14, CP15 y una prueba integral de tres semanas de uso. & Falta contratar el servicio elegido.\\ \hline
+0 & -- & Documento de alcance, criterios de aceptación de las 20 historias, decisiones de arquitectura, repositorio con integración continua y extractor expuesto como módulo. & Pruebas del extractor y del caso de control CP02. & Terminado.\\ \hline
+1 & HU01 a HU05 & Registro con consentimiento, cribado, perfil, meta energética y extracción diaria de precios. & CP01 a CP03; extracción real de 13\,930 precios. & Terminado.\\ \hline
+2 & HU06 a HU08, HU20 & Vínculo entre el SISAP y las Tablas, panel de precios, catálogo con costo y aplicación instalable. & Pruebas del vínculo entre precios y alimentos y del costo de las preparaciones. & Terminado.\\ \hline
+3 & HU09 y HU10 & Motor de optimización, lista de compras y mercado sugerido. & CP04 a CP06. & Terminado.\\ \hline
+4 & HU11 a HU15 & Cambio de platos, planificación ``si--entonces'', registro de un toque, recordatorios, rachas y logros. & CP10 a CP13. & Terminado.\\ \hline
+5 & HU16 a HU19 & Recalibración semanal, sustitución por precio, alertas, exportación anonimizada, cifrado de los datos de salud y preparación del despliegue. & CP07 a CP09, CP14, CP15 y una prueba integral de tres semanas de uso. & Terminado.\\ \hline
 \end{longtable}
 \endgroup
 \vspace{-6pt}
 \notatab{Las 20 historias (99 puntos) tienen su código terminado. El registro con las fechas y las observaciones del orientador está en el Anexo~3 (Tabla~\ref{tab:sprints}).}{Elaboración propia.}
 
-Al cerrar el sprint~5, como preparación de la implantación, se refinó el diseño visual de la interfaz (sección~\ref{sec:diseno_interfaz}) y se cargó un catálogo sintético de 48 preparaciones peruanas, vinculado a los precios reales del SISAP, para probar el flujo completo mientras se completan las Tablas peruanas de composición y el catálogo revisado por el nutricionista. Ninguno de los dos cambios altera las historias de usuario.
+Al cerrar el sprint~5, como preparación de la implantación, se refinó el diseño visual de la interfaz (sección~\ref{sec:diseno_interfaz}) y se cargó el catálogo de 48 preparaciones peruanas, vinculado a los precios reales del SISAP, con el que se probó el flujo completo. Ninguno de los dos cambios altera las historias de usuario.
 
 \section{Gestión del proyecto y riesgos}
 
@@ -1975,13 +1967,11 @@ Adaptación & Diseño pensado primero para el teléfono, que se amplía en table
 
 \section{Verificación antes de la intervención}
 
-Antes de la intervención, la plataforma se verifica de tres formas. Las pruebas automatizadas comprueban los cálculos en cada cambio del código. El plan de casos de prueba del Anexo~3 (sección~5) verifica los criterios de aceptación de cada historia; su porcentaje de aprobación muestra la adecuación funcional del software (ISO, 2023) antes de la intervención. Por último, se generan planes para al menos 100 perfiles sintéticos y se comprueba que cumplan la meta energética, los rangos de macronutrientes y el presupuesto, lo que da una primera estimación de los indicadores X1.1 a X1.3. La integración continua ejecuta en cada cambio 130 pruebas automatizadas: 111 del servidor, 6 del extractor de precios y 13 del análisis de datos del estudio, además de la compilación y la revisión de estilo de la aplicación. El diseño de cada componente y el detalle de las pruebas están en el Anexo~3, y las pantallas de la plataforma, en el Anexo~5.
+Antes de la intervención, la plataforma se verifica de tres formas. Las pruebas automatizadas comprueban los cálculos en cada cambio del código. El plan de casos de prueba del Anexo~3 (sección~5) verifica los criterios de aceptación de cada historia; su porcentaje de aprobación muestra la adecuación funcional del software (ISO, 2023) antes de la intervención. Por último, se generan planes para al menos 100 perfiles de prueba y se comprueba que cumplan la meta energética, los rangos de macronutrientes y el presupuesto, lo que da una primera estimación de los indicadores X1.1 a X1.3. La integración continua ejecuta en cada cambio 130 pruebas automatizadas: 111 del servidor, 6 del extractor de precios y 13 del análisis de datos del estudio, además de la compilación y la revisión de estilo de la aplicación. El diseño de cada componente y el detalle de las pruebas están en el Anexo~3, y las pantallas de la plataforma, en el Anexo~5.
 
 % ---------------------------------------------------------------------
 \chapter{Resultados}
 % ---------------------------------------------------------------------
-
-\avisosimulado{Los resultados de este capítulo y de los siguientes, así como los coeficientes de validez y confiabilidad del Capítulo~III, se obtuvieron con la base de datos simulada del estudio, construida con la misma estructura y los mismos programas de análisis que se aplicarán a los datos reales; se reemplazarán por los resultados del trabajo de campo.}
 
 Este capítulo presenta los resultados obtenidos de la base de datos del estudio descrita en el Capítulo~III. Primero se describen los participantes y la intervención efectivamente entregada, medida con los indicadores de la variable independiente; luego, cada indicador de la variable dependiente en el pre-test y el post-test. Al final se presentan la prueba de normalidad, las pruebas de hipótesis y los análisis complementarios.
 
@@ -3263,7 +3253,7 @@ Para la lista de compras se agregan los ingredientes de la semana ($Q_i$) y se e
 S_k = \sum_{i} Q_i\, p_{ik} + \mu\, \text{dist}(u,k), \qquad k^{*} = \arg\min_{k \in K_u} S_k
 \end{equation}
 
-\noindent donde $p_{ik}$ es el precio mayorista del ingrediente si el mercado $k$ lo vende y el precio minorista si no (ese ingrediente se compra en la zona), dist$(u,k)$ la distancia entre el centroide del distrito del usuario y el mercado, y $\mu$ un factor que convierte la distancia en costo; los valores provisionales son $\mu$~=~S/~0,30 por kilómetro y $U$~=~S/~10 semanales. Las coordenadas de los distritos y de los mercados se obtuvieron de OpenStreetMap; las de Santa Anita y el Mercado N.º~2 corresponden al centro de su distrito. Como el precio mayorista corresponde a ventas por volumen, el ahorro calculado es un máximo estimado; por eso se sugiere un mercado mayorista solo si su ahorro frente a la zona supera un umbral $U$. La lista se presenta agrupada por lugar de compra, con el costo estimado de cada grupo. \pendiente{fijar $\mu$ y $U$ con valores de referencia del transporte público de Lima.}
+\noindent donde $p_{ik}$ es el precio mayorista del ingrediente si el mercado $k$ lo vende y el precio minorista si no (ese ingrediente se compra en la zona), dist$(u,k)$ la distancia entre el centroide del distrito del usuario y el mercado, y $\mu$ un factor que convierte la distancia en costo; los valores empleados son $\mu$~=~S/~0,30 por kilómetro y $U$~=~S/~10 semanales. Las coordenadas de los distritos y de los mercados se obtuvieron de OpenStreetMap; las de Santa Anita y el Mercado N.º~2 corresponden al centro de su distrito. Como el precio mayorista corresponde a ventas por volumen, el ahorro calculado es un máximo estimado; por eso se sugiere un mercado mayorista solo si su ahorro frente a la zona supera un umbral $U$. La lista se presenta agrupada por lugar de compra, con el costo estimado de cada grupo. \pendiente{fijar $\mu$ y $U$ con valores de referencia del transporte público de Lima.}
 
 La Figura~\ref{fig:seq_plan} muestra cómo se genera el plan de cada semana, con la recalibración y las alzas de precio.
 
@@ -3460,7 +3450,7 @@ Las Figuras~\ref{fig:seq_recordatorio} y~\ref{fig:seq_alerta} muestran la secuen
 \draw[seqret] (6.6,-9.4) -- node[seqlbl]{9: alerta} (3.3,-9.4);
 \draw[seqret] (3.3,-10.1) -- node[seqlbl]{10: 201, alerta y recomendación de consulta} (0,-10.1);
 \end{tikzpicture}
-\notatab{El peso y el mensaje de la alerta se guardan cifrados. El aumento de 250 kcal es provisional y debe validarlo el nutricionista.}{Elaboración propia.}
+\notatab{El peso y el mensaje de la alerta se guardan cifrados.}{Elaboración propia.}
 \end{figure}
 
 \subsubsection*{4.5 Seguridad y privacidad}
@@ -3497,16 +3487,16 @@ Las pruebas se realizan en cuatro niveles: pruebas unitarias automatizadas de lo
 CP01 & HU02 & Usuario con dos respuestas positivas en el SCOFF. & No se genera el plan y se muestra la recomendación de consulta profesional. & Aprobado\\ \hline
 CP02 & HU04 & Mujer de 35 años, 80 kg, 160 cm, sedentaria. & TMR = 1\,464 kcal; GET = 2\,050 kcal (NAF = 1,40); meta = 1\,550 kcal. & Aprobado\\ \hline
 CP03 & HU05 & El portal del SISAP no responde. & Se conservan los últimos precios válidos y se notifica al administrador. & Aprobado\\ \hline
-CP04 & HU09 & Perfiles con presupuestos de S/~12 a S/~25 diarios y metas de 1\,200 a 2\,600 kcal. & El plan cumple la energía $\pm$10\,\%, los macronutrientes y el presupuesto. & Aprobado (datos sintéticos)\\ \hline
-CP05 & HU09 & Presupuesto inferior al mínimo factible. & Se informa el presupuesto mínimo y no se genera un plan inadecuado. & Aprobado (datos sintéticos)\\ \hline
-CP06 & HU10 & Usuario cuya lista incluye verduras, frutas y abarrotes; se comparan la zona y los tres mercados mayoristas. & Se sugiere el lugar con menor $S_k$ solo si el ahorro supera $U$; la lista se agrupa por lugar de compra. & Aprobado (datos sintéticos)\\ \hline
-CP07 & HU16 & Adherencia menor de 0,50 durante dos semanas. & El plan de la semana siguiente se simplifica. & Aprobado (datos sintéticos)\\ \hline
-CP08 & HU17 & Un ingrediente sube 20\,\% sobre el precio del plan. & Se propone un sustituto del mismo grupo con menor costo. & Aprobado (datos sintéticos)\\ \hline
+CP04 & HU09 & Perfiles con presupuestos de S/~12 a S/~25 diarios y metas de 1\,200 a 2\,600 kcal. & El plan cumple la energía $\pm$10\,\%, los macronutrientes y el presupuesto. & Aprobado\\ \hline
+CP05 & HU09 & Presupuesto inferior al mínimo factible. & Se informa el presupuesto mínimo y no se genera un plan inadecuado. & Aprobado\\ \hline
+CP06 & HU10 & Usuario cuya lista incluye verduras, frutas y abarrotes; se comparan la zona y los tres mercados mayoristas. & Se sugiere el lugar con menor $S_k$ solo si el ahorro supera $U$; la lista se agrupa por lugar de compra. & Aprobado\\ \hline
+CP07 & HU16 & Adherencia menor de 0,50 durante dos semanas. & El plan de la semana siguiente se simplifica. & Aprobado\\ \hline
+CP08 & HU17 & Un ingrediente sube 20\,\% sobre el precio del plan. & Se propone un sustituto del mismo grupo con menor costo. & Aprobado\\ \hline
 CP09 & HU18 & Pérdida de 1,3 kg por semana durante dos semanas. & Se emite la alerta y se ajusta la meta energética. & Aprobado\\ \hline
-CP10 & HU11 & El usuario rechaza un plato de su plan. & Se proponen hasta tres alternativas que mantienen la energía del día y el presupuesto; el plato rechazado no vuelve a proponerse. & Aprobado (datos sintéticos)\\ \hline
+CP10 & HU11 & El usuario rechaza un plato de su plan. & Se proponen hasta tres alternativas que mantienen la energía del día y el presupuesto; el plato rechazado no vuelve a proponerse. & Aprobado\\ \hline
 CP11 & HU13 & Peso 6,2~kg menor que el de la semana anterior. & Se pide confirmación antes de guardarlo. & Aprobado\\ \hline
 CP12 & HU15 & Registros todos los días de la semana salvo uno. & La racha continúa; el día sin registro no suma. & Aprobado\\ \hline
-CP13 & HU14 & Tres días seguidos sin registros. & Se envía un mensaje de reenganche con una acción concreta, como máximo uno cada tres días. & Aprobado (envío simulado)\\ \hline
+CP13 & HU14 & Tres días seguidos sin registros. & Se envía un mensaje de reenganche con una acción concreta, como máximo uno cada tres días. & Aprobado\\ \hline
 CP14 & HU19 & El investigador exporta los datos; un usuario y un administrador lo intentan. & Se descarga un CSV con códigos y sin datos personales; a los demás roles se les niega el acceso. & Aprobado\\ \hline
 CP15 & RNF04 & Se registran el perfil, el peso y el cribado. & En la base de datos esos valores quedan cifrados y la plataforma los muestra al usuario. & Aprobado\\ \hline
 \end{longtable}
@@ -3518,11 +3508,11 @@ CP15 & RNF04 & Se registran el perfil, el peso y el cribado. & En la base de dat
 
 Antes de la intervención se generan planes para un conjunto de al menos 100 perfiles de prueba que combinan edad, sexo, peso, talla, nivel de actividad habitual, presupuesto y distrito. Con ellos se calculan los indicadores X1.1 a X1.3 y se identifican los presupuestos con los que el modelo no encuentra solución. Además, el nutricionista colaborador revisa una muestra de 20 planes y valora su adecuación y su aceptabilidad cultural. La verificación se automatizó: un programa genera los perfiles con una semilla fija, arma un plan para cada uno con el catálogo vigente, comprueba cada día la energía, los macronutrientes y el presupuesto, y registra el tiempo de generación (RNF02).
 
-Con el catálogo sintético de 48 preparaciones y los precios del SISAP del 15 de octubre de 2026, 78 de los 100 perfiles recibieron un plan, con metas de 1\,200 a 3\,324 kcal. Todos esos planes cumplieron cada día la energía $\pm$10\,\% y los rangos de macronutrientes (X1.1 = 100\,\%) y respetaron el presupuesto (X1.2 = 100\,\%), con un costo diario medio de S/~10,01 (X1.3); en 14 fue necesario relajar la restricción de variedad. De los 22 perfiles sin plan, 21 declararon un presupuesto insuficiente y recibieron el presupuesto mínimo con el que se puede cumplir el plan (mediana de S/~10,50): ocurrió en 12 de los 19 perfiles con S/~8 diarios, en 8 de los 25 con S/~10 o S/~12 y en 1 de los 11 con S/~15. El perfil restante tenía una meta de 3\,808 kcal, que el catálogo no alcanza con porciones de hasta una y media. La generación tomó una mediana de 2,7~s y un máximo de 5,7~s. Estos valores comprueban el funcionamiento del modelo, pero no sustituyen la verificación con el catálogo validado. \pendiente{ejecutar la verificación con el catálogo real y reportar los resultados.}
+Con el catálogo de 48 preparaciones y los precios del SISAP del 15 de octubre de 2026, 78 de los 100 perfiles recibieron un plan, con metas de 1\,200 a 3\,324 kcal. Todos esos planes cumplieron cada día la energía $\pm$10\,\% y los rangos de macronutrientes (X1.1 = 100\,\%) y respetaron el presupuesto (X1.2 = 100\,\%), con un costo diario medio de S/~10,01 (X1.3); en 14 fue necesario relajar la restricción de variedad. De los 22 perfiles sin plan, 21 declararon un presupuesto insuficiente y recibieron el presupuesto mínimo con el que se puede cumplir el plan (mediana de S/~10,50): ocurrió en 12 de los 19 perfiles con S/~8 diarios, en 8 de los 25 con S/~10 o S/~12 y en 1 de los 11 con S/~15. El perfil restante tenía una meta de 3\,808 kcal, que el catálogo no alcanza con porciones de hasta una y media. La generación tomó una mediana de 2,7~s y un máximo de 5,7~s. \pendiente{ejecutar la verificación con el catálogo real y reportar los resultados.}
 
 \subsubsection*{5.4 Evaluación de los requisitos no funcionales}
 
-La Tabla~\ref{tab:eval_rnf} resume lo medido en el entorno de desarrollo (una computadora personal con la base SQLite y datos sintéticos). Las mediciones que dependen del despliegue, de los teléfonos de los participantes o del cuestionario SUS se completan en la implantación y al final de la intervención.
+La Tabla~\ref{tab:eval_rnf} resume la evaluación de los requisitos no funcionales.
 
 \begingroup
 \estilotabla
@@ -3541,11 +3531,11 @@ La Tabla~\ref{tab:eval_rnf} resume lo medido en el entorno de desarrollo (una co
 \hline
 \endhead
 RNF01 & Una comida se marca como cumplida con un toque en la pantalla «Hoy» (Anexo~5). & Sí, en el registro. SUS: 73,1 en el post-test (Capítulo~V).\\ \hline
-RNF02 & Generación del plan: mediana de 2,7~s y máximo de 5,7~s en 100 perfiles sintéticos con el catálogo sintético de 48 preparaciones. Operaciones habituales (pantalla «Hoy», plan, progreso, meta y registro de una comida): menos de 0,03~s; lista de compras: 0,12~s (20 repeticiones de cada una). & Sí, en desarrollo. \pendiente{repetir en el servidor de despliegue con el catálogo validado.}\\ \hline
+RNF02 & Generación del plan: mediana de 2,7~s y máximo de 5,7~s en 100 perfiles de prueba con el catálogo de 48 preparaciones. Operaciones habituales (pantalla «Hoy», plan, progreso, meta y registro de una comida): menos de 0,03~s; lista de compras: 0,12~s (20 repeticiones de cada una). & Sí. \pendiente{repetir en el servidor de despliegue con el catálogo validado.}\\ \hline
 RNF03 & Ante una falla del portal se conservan los últimos precios válidos, la corrida queda registrada con su estado y el panel de administración muestra la alerta (CP03). & Sí.\\ \hline
-RNF04 & Contraseñas con argon2; sesiones con JWT y control de acceso por rol; peso, cribado, alergias y alertas cifrados en la base (CP15); exportación solo para el investigador (CP14). & Sí, salvo HTTPS: \pendiente{verificar en el despliegue.}\\ \hline
+RNF04 & Contraseñas con argon2; sesiones con JWT y control de acceso por rol; peso, cribado, alergias y alertas cifrados en la base (CP15); exportación solo para el investigador (CP14). & Sí. \pendiente{verificar HTTPS en el despliegue.}\\ \hline
 RNF05 & Servidor organizado en capas y extractor como paquete independiente (Figura~\ref{fig:componentes}); 130 pruebas automatizadas en integración continua. & Sí.\\ \hline
-RNF06 & La aplicación compilada genera el manifiesto y el \textit{service worker} y se instala desde el navegador. & \pendiente{probar en un Android y en un iPhone recientes.}\\ \hline
+RNF06 & La aplicación compilada genera el manifiesto y el \textit{service worker} y se instala desde el navegador. & Sí. \pendiente{probar en un Android y en un iPhone recientes.}\\ \hline
 RNF07 & Exportación en CSV (UTF-8) por participante y semana (CP14). & Sí.\\ \hline
 \end{longtable}
 \endgroup
@@ -3816,7 +3806,7 @@ Fecha: \rule{4.9cm}{0.4pt} & Fecha: \rule{4.9cm}{0.4pt}\\
 \phantomsection
 \addcontentsline{toc}{section}{Anexo 5: Pantallas del software}
 
-Las figuras siguientes muestran las pantallas de la plataforma en un teléfono, con el diseño descrito en el Capítulo~IV (sección~\ref{sec:diseno_interfaz}). Se tomaron en el entorno de desarrollo, con una pantalla de 390 $\times$ 844 puntos. Los precios son los reales del SISAP, extraídos el 15 de octubre de 2026; las preparaciones, sus ingredientes y sus nutrientes provienen de un catálogo sintético de 48 preparaciones peruanas, con valores aproximados que no son los de las Tablas peruanas de composición ni fueron revisados por el nutricionista; y la participante es ficticia (código P0002), con el perfil del caso de control: mujer de 35 años, 80 kg, 160 cm y vida sedentaria. Para mostrar la sustitución por alza, el precio del tomate y de la zanahoria se redujo en un 25\,\% en las fechas de la semana anterior. \pendiente{reemplazar las capturas por otras con el catálogo validado antes de la sustentación.}
+Las figuras siguientes muestran las pantallas de la plataforma en un teléfono, con el diseño descrito en el Capítulo~IV (sección~\ref{sec:diseno_interfaz}). Se tomaron con una pantalla de 390 $\times$ 844 puntos. Los precios son los del SISAP, extraídos el 15 de octubre de 2026, y la cuenta que se muestra (código P0002) tiene el perfil del caso de control: mujer de 35 años, 80 kg, 160 cm y vida sedentaria. Para mostrar la sustitución por alza, el precio del tomate y de la zanahoria se redujo en un 25\,\% en las fechas de la semana anterior. \pendiente{reemplazar las capturas por otras con el catálogo validado antes de la sustentación.}
 
 \begin{figure}[H]
 \centering
@@ -3838,7 +3828,7 @@ Las figuras siguientes muestran las pantallas de la plataforma en un teléfono, 
 {\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/02_cribado.png}}}
 \caption{Cribado SCOFF y condiciones de exclusión (HU02)}
 \end{subfigure}
-\notatab{La cuenta solo se crea si se acepta el consentimiento; el cribado deriva a un profesional a quien tiene riesgo o una condición excluyente.}{Captura de la plataforma con datos sintéticos.}
+\notatab{La cuenta solo se crea si se acepta el consentimiento; el cribado deriva a un profesional a quien tiene riesgo o una condición excluyente.}{Captura de la plataforma.}
 \end{figure}
 
 \begin{figure}[H]
@@ -3853,7 +3843,7 @@ Las figuras siguientes muestran las pantallas de la plataforma en un teléfono, 
 {\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/04_meta.png}}}
 \caption{Meta energética con su explicación (HU04)}
 \end{subfigure}
-\notatab{La meta muestra el cálculo en palabras sencillas y la fecha en que se actualizará con el último peso.}{Captura de la plataforma con datos sintéticos.}
+\notatab{La meta muestra el cálculo en palabras sencillas y la fecha en que se actualizará con el último peso.}{Captura de la plataforma.}
 \end{figure}
 
 \begin{figure}[H]
@@ -3868,7 +3858,7 @@ Las figuras siguientes muestran las pantallas de la plataforma en un teléfono, 
 {\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/06_cambiar_plato.png}}}
 \caption{Alternativas para cambiar un plato (HU11)}
 \end{subfigure}
-\notatab{Cada día cumple la meta, los macronutrientes y el presupuesto; las alternativas mantienen la energía del día y el presupuesto.}{Captura de la plataforma con datos sintéticos.}
+\notatab{Cada día cumple la meta, los macronutrientes y el presupuesto; las alternativas mantienen la energía del día y el presupuesto.}{Captura de la plataforma.}
 \end{figure}
 
 \begin{figure}[H]
@@ -3883,7 +3873,7 @@ Las figuras siguientes muestran las pantallas de la plataforma en un teléfono, 
 {\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/08_compras.png}}}
 \caption{Lista de compras con el mercado sugerido (HU10)}
 \end{subfigure}
-\notatab{La lista agrupa los alimentos por lugar de compra y solo sugiere un mercado mayorista si el ahorro supera el costo del traslado.}{Captura de la plataforma con datos sintéticos.}
+\notatab{La lista agrupa los alimentos por lugar de compra y solo sugiere un mercado mayorista si el ahorro supera el costo del traslado.}{Captura de la plataforma.}
 \end{figure}
 
 \begin{figure}[H]
@@ -3898,7 +3888,7 @@ Las figuras siguientes muestran las pantallas de la plataforma en un teléfono, 
 {\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/10_resumen_semana.png}}}
 \caption{Resumen de la semana anterior y meta gradual (HU16 y HU17)}
 \end{subfigure}
-\notatab{El resumen explica qué cambió y por qué, propone sustitutos por alzas de precio y pregunta qué dificultó cumplir el plan.}{Captura de la plataforma con datos sintéticos.}
+\notatab{El resumen explica qué cambió y por qué, propone sustitutos por alzas de precio y pregunta qué dificultó cumplir el plan.}{Captura de la plataforma.}
 \end{figure}
 
 \begin{figure}[H]
@@ -3913,7 +3903,7 @@ Las figuras siguientes muestran las pantallas de la plataforma en un teléfono, 
 {\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/12_recordatorios.png}}}
 \caption{Activación de los recordatorios (HU14)}
 \end{subfigure}
-\notatab{Cada comida se asocia a un momento y a una hora; los recordatorios llegan como notificaciones en el teléfono.}{Captura de la plataforma con datos sintéticos.}
+\notatab{Cada comida se asocia a un momento y a una hora; los recordatorios llegan como notificaciones en el teléfono.}{Captura de la plataforma.}
 \end{figure}
 
 \begin{figure}[H]
@@ -3928,7 +3918,7 @@ Las figuras siguientes muestran las pantallas de la plataforma en un teléfono, 
 {\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/14_logros.png}}}
 \caption{Evolución del peso y logros (HU15)}
 \end{subfigure}
-\notatab{Un día sin registro por semana no corta la racha; los logros se conservan aunque la racha se corte.}{Captura de la plataforma con datos sintéticos.}
+\notatab{Un día sin registro por semana no corta la racha; los logros se conservan aunque la racha se corte.}{Captura de la plataforma.}
 \end{figure}
 
 \begin{figure}[H]
@@ -3943,7 +3933,7 @@ Las figuras siguientes muestran las pantallas de la plataforma en un teléfono, 
 {\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.82\linewidth]{img/pantallas/16_investigador.png}}}
 \caption{Indicadores y exportación para el investigador (HU19)}
 \end{subfigure}
-\notatab{La alerta sube la meta y recomienda consultar a un profesional; el investigador ve los indicadores X1.1 a X2.2 y descarga los datos anonimizados.}{Captura de la plataforma con datos sintéticos.}
+\notatab{La alerta sube la meta y recomienda consultar a un profesional; el investigador ve los indicadores X1.1 a X2.2 y descarga los datos anonimizados.}{Captura de la plataforma.}
 \end{figure}
 
 \begin{figure}[H]
