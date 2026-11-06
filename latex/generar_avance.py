@@ -63,14 +63,6 @@ if ENTREGABLE:
     comentar_bloque(indice("%  DEDICATORIA") - 1, indice("%  RESUMEN") - 2)
 else:
     comentar_bloque(indice("%  DEDICATORIA") - 1, indice("\\noindent Keywords"))
-# Comparación con las aplicaciones existentes: está por verificar
-reemplazar("limitaciones para el adulto limeño con exceso de peso, que se resumen en la Tabla~\\ref{tab:benchmark}:",
-           "limitaciones para el adulto limeño con exceso de peso:")
-reemplazar(" (Tabla~\\ref{tab:benchmark})", "")
-caption = indice("\\caption{Comparación preliminar de soluciones existentes")
-inicio = max(i for i in range(caption) if lineas[i] == "\\begingroup")
-comentar_bloque(inicio, indice("[v] = por verificar", caption))
-comentar_bloque(indice("\\textbf{Revisión ética.} \\pendiente"), indice("\\textbf{Revisión ética.} \\pendiente"))
 # Ficha antropométrica: casillas en blanco en lugar de «[ ]»
 for i, l in enumerate(lineas):
     if "[ ]" in l and not l.lstrip().startswith("%"):

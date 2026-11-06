@@ -1,0 +1,309 @@
+preparacion,alimento_codigo,cantidad_g
+Quinua con manzana,A54,35
+Quinua con manzana,C42,120
+Quinua con manzana,G11,150
+Quinua con manzana,K2,5
+Camote con huevo y palta,U3,140
+Camote con huevo y palta,J4,55
+Camote con huevo y palta,C55,30
+Camote con huevo y palta,B79,60
+Tortilla de espinaca con papa,J4,110
+Tortilla de espinaca con papa,B45,70
+Tortilla de espinaca con papa,U18,100
+Tortilla de espinaca con papa,D9,4
+Tortilla de espinaca con papa,B29,25
+Batido de plátano y papaya,C71,100
+Batido de plátano y papaya,C59,150
+Batido de plátano y papaya,G11,200
+Batido de plátano y papaya,A54,15
+Choclo con huevo y mandarina,A34,140
+Choclo con huevo y mandarina,J4,55
+Choclo con huevo y mandarina,C40,130
+Mazamorra de quinua con piña,A54,35
+Mazamorra de quinua con piña,C69,120
+Mazamorra de quinua con piña,G11,150
+Mazamorra de quinua con piña,K2,5
+Yuca con huevo revuelto y tomate,U36,100
+Yuca con huevo revuelto y tomate,J4,55
+Yuca con huevo revuelto y tomate,B79,90
+Yuca con huevo revuelto y tomate,B29,25
+Yuca con huevo revuelto y tomate,D9,3
+Ensalada de frutas con quinua,C59,120
+Ensalada de frutas con quinua,C71,70
+Ensalada de frutas con quinua,C42,80
+Ensalada de frutas con quinua,C20,50
+Ensalada de frutas con quinua,A54,20
+"Quinua con leche, plátano y huevo",A54,40
+"Quinua con leche, plátano y huevo",C71,100
+"Quinua con leche, plátano y huevo",G11,150
+"Quinua con leche, plátano y huevo",J4,55
+Tortilla de papa con palta,J4,110
+Tortilla de papa con palta,U18,150
+Tortilla de papa con palta,C55,40
+Tortilla de papa con palta,D9,4
+Tortilla de papa con palta,B79,60
+Camote con pollo y palta,U3,150
+Camote con pollo y palta,F26,70
+Camote con pollo y palta,C55,30
+Camote con pollo y palta,B79,60
+Camote con pollo y palta,B53,30
+Tacu tacu con bistec y salsa criolla,T15,50
+Tacu tacu con bistec y salsa criolla,A3,60
+Tacu tacu con bistec y salsa criolla,F35,100
+Tacu tacu con bistec y salsa criolla,D9,6
+Tacu tacu con bistec y salsa criolla,B29,50
+Tacu tacu con bistec y salsa criolla,B79,60
+Tacu tacu con bistec y salsa criolla,C34,5
+Arroz chaufa de pollo,A3,80
+Arroz chaufa de pollo,F26,100
+Arroz chaufa de pollo,J4,55
+Arroz chaufa de pollo,B69,40
+Arroz chaufa de pollo,B29,30
+Arroz chaufa de pollo,T2,30
+Arroz chaufa de pollo,B85,30
+Arroz chaufa de pollo,D9,7
+Tallarín saltado de res,A21,80
+Tallarín saltado de res,F35,90
+Tallarín saltado de res,B79,90
+Tallarín saltado de res,B29,60
+Tallarín saltado de res,B69,40
+Tallarín saltado de res,D9,7
+Lentejas con arroz y ensalada,T52,60
+Lentejas con arroz y ensalada,A3,60
+Lentejas con arroz y ensalada,B29,30
+Lentejas con arroz y ensalada,B79,80
+Lentejas con arroz y ensalada,B53,50
+Lentejas con arroz y ensalada,B85,30
+Lentejas con arroz y ensalada,D9,5
+Lentejas con arroz y ensalada,B13,3
+Lentejas con arroz y ensalada,C34,10
+Arroz con pollo,A3,70
+Arroz con pollo,F26,110
+Arroz con pollo,T2,40
+Arroz con pollo,B85,40
+Arroz con pollo,B39,10
+Arroz con pollo,B69,20
+Arroz con pollo,B29,20
+Arroz con pollo,D9,6
+Pescado sudado con yuca,E50,150
+Pescado sudado con yuca,U36,120
+Pescado sudado con yuca,B79,100
+Pescado sudado con yuca,B29,60
+Pescado sudado con yuca,B3,10
+Pescado sudado con yuca,B39,5
+Pescado sudado con yuca,D9,4
+Tallarines rojos con pollo,A21,80
+Tallarines rojos con pollo,F26,90
+Tallarines rojos con pollo,B79,150
+Tallarines rojos con pollo,B85,30
+Tallarines rojos con pollo,B29,30
+Tallarines rojos con pollo,D9,5
+Tallarines rojos con pollo,B13,3
+Frejoles con arroz y salsa criolla,T15,60
+Frejoles con arroz y salsa criolla,A3,60
+Frejoles con arroz y salsa criolla,B29,50
+Frejoles con arroz y salsa criolla,B79,60
+Frejoles con arroz y salsa criolla,C34,10
+Frejoles con arroz y salsa criolla,D9,5
+Seco de res con frejoles,F35,100
+Seco de res con frejoles,T15,40
+Seco de res con frejoles,A3,50
+Seco de res con frejoles,B39,10
+Seco de res con frejoles,T2,30
+Seco de res con frejoles,B85,30
+Seco de res con frejoles,B29,30
+Seco de res con frejoles,D9,6
+Saltado de vainitas con pollo,B84,120
+Saltado de vainitas con pollo,F26,90
+Saltado de vainitas con pollo,B79,60
+Saltado de vainitas con pollo,B29,50
+Saltado de vainitas con pollo,A3,60
+Saltado de vainitas con pollo,D9,6
+Lomo saltado con papa sancochada,F35,100
+Lomo saltado con papa sancochada,B79,100
+Lomo saltado con papa sancochada,B29,80
+Lomo saltado con papa sancochada,U18,130
+Lomo saltado con papa sancochada,A3,40
+Lomo saltado con papa sancochada,D9,7
+Estofado de pollo con papa,F26,110
+Estofado de pollo con papa,U18,130
+Estofado de pollo con papa,B85,50
+Estofado de pollo con papa,T2,40
+Estofado de pollo con papa,B79,60
+Estofado de pollo con papa,B29,30
+Estofado de pollo con papa,A3,40
+Estofado de pollo con papa,D9,5
+Ensalada de quinua con pollo,A54,50
+Ensalada de quinua con pollo,F26,80
+Ensalada de quinua con pollo,B79,90
+Ensalada de quinua con pollo,B53,60
+Ensalada de quinua con pollo,C55,30
+Ensalada de quinua con pollo,A34,40
+Ensalada de quinua con pollo,C34,10
+Ensalada de quinua con pollo,D9,4
+Bonito a la plancha con camote,E27,140
+Bonito a la plancha con camote,U3,150
+Bonito a la plancha con camote,B53,60
+Bonito a la plancha con camote,B79,80
+Bonito a la plancha con camote,U31,60
+Bonito a la plancha con camote,D9,5
+Bonito a la plancha con camote,C34,10
+Garbanzos guisados con espinaca,T44,55
+Garbanzos guisados con espinaca,A3,60
+Garbanzos guisados con espinaca,B89,80
+Garbanzos guisados con espinaca,B85,40
+Garbanzos guisados con espinaca,B29,30
+Garbanzos guisados con espinaca,B79,50
+Garbanzos guisados con espinaca,D9,5
+Garbanzos guisados con espinaca,B45,40
+Ceviche de bonito con camote y choclo,E27,150
+Ceviche de bonito con camote y choclo,C34,40
+Ceviche de bonito con camote y choclo,B29,60
+Ceviche de bonito con camote y choclo,B3,5
+Ceviche de bonito con camote y choclo,B39,5
+Ceviche de bonito con camote y choclo,U3,120
+Ceviche de bonito con camote y choclo,A34,60
+Ceviche de bonito con camote y choclo,B53,30
+Pallares guisados con ensalada,T56,55
+Pallares guisados con ensalada,A3,60
+Pallares guisados con ensalada,B29,30
+Pallares guisados con ensalada,B79,60
+Pallares guisados con ensalada,B85,30
+Pallares guisados con ensalada,D9,5
+Pallares guisados con ensalada,B53,40
+Pallares guisados con ensalada,C34,10
+Olluquito con pollo,U17,200
+Olluquito con pollo,F26,90
+Olluquito con pollo,B29,40
+Olluquito con pollo,B3,10
+Olluquito con pollo,B13,3
+Olluquito con pollo,A3,60
+Olluquito con pollo,D9,5
+Olluquito con pollo,B39,5
+"Frejoles con arroz, huevo y ensalada",T15,70
+"Frejoles con arroz, huevo y ensalada",A3,80
+"Frejoles con arroz, huevo y ensalada",J4,55
+"Frejoles con arroz, huevo y ensalada",D9,4
+"Frejoles con arroz, huevo y ensalada",B29,50
+"Frejoles con arroz, huevo y ensalada",B79,60
+"Frejoles con arroz, huevo y ensalada",C34,10
+"Frejoles con arroz, huevo y ensalada",B53,40
+Sopa de quinua con verduras,A54,35
+Sopa de quinua con verduras,U19,80
+Sopa de quinua con verduras,B85,50
+Sopa de quinua con verduras,B89,60
+Sopa de quinua con verduras,B84,40
+Sopa de quinua con verduras,T47,30
+Sopa de quinua con verduras,B29,20
+Sopa de quinua con verduras,F26,50
+Sopa de quinua con verduras,D9,3
+Tortilla de verduras con ensalada,J4,110
+Tortilla de verduras con ensalada,B87,80
+Tortilla de verduras con ensalada,B29,30
+Tortilla de verduras con ensalada,B79,60
+Tortilla de verduras con ensalada,B53,60
+Tortilla de verduras con ensalada,U19,100
+Tortilla de verduras con ensalada,D9,5
+Pollo a la plancha con puré de zapallo,F26,100
+Pollo a la plancha con puré de zapallo,B89,150
+Pollo a la plancha con puré de zapallo,U19,100
+Pollo a la plancha con puré de zapallo,B21,80
+Pollo a la plancha con puré de zapallo,D9,4
+Causa de pollo,U18,150
+Causa de pollo,F26,70
+Causa de pollo,C55,30
+Causa de pollo,C34,10
+Causa de pollo,B3,10
+Causa de pollo,D9,4
+Causa de pollo,B79,50
+Causa de pollo,B53,30
+Menestrón ligero,T15,30
+Menestrón ligero,B89,60
+Menestrón ligero,B84,40
+Menestrón ligero,B85,40
+Menestrón ligero,A34,50
+Menestrón ligero,U19,70
+Menestrón ligero,B45,40
+Menestrón ligero,A21,20
+Menestrón ligero,F35,40
+Chaufa de quinua,A54,50
+Chaufa de quinua,J4,55
+Chaufa de quinua,F26,40
+Chaufa de quinua,B69,40
+Chaufa de quinua,B29,30
+Chaufa de quinua,B85,40
+Chaufa de quinua,D9,5
+Jurel al vapor con verduras y yuca,E50,120
+Jurel al vapor con verduras y yuca,B21,80
+Jurel al vapor con verduras y yuca,B85,50
+Jurel al vapor con verduras y yuca,B84,50
+Jurel al vapor con verduras y yuca,U36,80
+Jurel al vapor con verduras y yuca,D9,4
+Jurel al vapor con verduras y yuca,C34,10
+Crema de zapallo con huevo,B89,200
+Crema de zapallo con huevo,U19,80
+Crema de zapallo con huevo,G11,100
+Crema de zapallo con huevo,B29,30
+Crema de zapallo con huevo,J4,55
+Crema de zapallo con huevo,B53,60
+Crema de zapallo con huevo,B79,60
+Crema de zapallo con huevo,D9,3
+Solterito de habas y choclo,T47,80
+Solterito de habas y choclo,A34,60
+Solterito de habas y choclo,B79,80
+Solterito de habas y choclo,B29,40
+Solterito de habas y choclo,J4,55
+Solterito de habas y choclo,C55,30
+Solterito de habas y choclo,D9,4
+Solterito de habas y choclo,C34,10
+Ají de pollo con papa,F26,100
+Ají de pollo con papa,U18,150
+Ají de pollo con papa,B3,30
+Ají de pollo con papa,G7,40
+Ají de pollo con papa,B29,30
+Ají de pollo con papa,A3,30
+Ají de pollo con papa,D9,6
+Ají de pollo con papa,B53,40
+Bistec con papa y ensalada,F35,110
+Bistec con papa y ensalada,U19,180
+Bistec con papa y ensalada,B53,60
+Bistec con papa y ensalada,B79,80
+Bistec con papa y ensalada,D9,6
+Bistec con papa y ensalada,C34,5
+Sopa de pescado con verduras,E50,120
+Sopa de pescado con verduras,B29,30
+Sopa de pescado con verduras,B39,5
+Sopa de pescado con verduras,C34,10
+Sopa de pescado con verduras,U19,80
+Sopa de pescado con verduras,B85,40
+Sopa de pescado con verduras,B87,60
+Camote con palta,U3,100
+Camote con palta,C55,40
+Batido de plátano,C71,120
+Batido de plátano,G11,200
+Choclo con huevo,A34,120
+Choclo con huevo,J4,55
+Plátano de seda,C71,150
+Mandarinas,C40,200
+Manzana,C42,180
+Papaya picada,C59,200
+Granadilla,C20,120
+Choclo con habas,A34,100
+Choclo con habas,T47,50
+Palta con tomate,C55,40
+Palta con tomate,B79,100
+Palta con tomate,C34,5
+Piña picada,C69,200
+Naranja,C48,200
+Mango,C41,180
+Quinua con leche y plátano,A54,40
+Quinua con leche y plátano,G11,200
+Quinua con leche y plátano,C71,100
+Camote con huevo,U3,150
+Camote con huevo,J4,55
+Ceviche de chocho,T37,80
+Ceviche de chocho,B29,30
+Ceviche de chocho,B79,50
+Ceviche de chocho,C34,15
+Ceviche de chocho,B39,3
+Ceviche de chocho,B3,3

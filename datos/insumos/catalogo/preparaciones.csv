@@ -1,0 +1,59 @@
+nombre,tipo_comida,porciones,pasos,revisada,tiempo_min
+Quinua con manzana,desayuno,1,"Lave bien la quinua y cocínela en agua durante 15 minutos | Agregue la manzana picada y la canela, y cocine 5 minutos más | Añada la leche y endulce con una cucharadita de azúcar",sí,25
+Camote con huevo y palta,desayuno,1,Sancoche el camote con cáscara hasta que esté suave | Cocine el huevo 9 minutos | Sirva con la palta y el tomate en rodajas,sí,20
+Tortilla de espinaca con papa,desayuno,1,"Sancoche la papa y córtela en cubos | Saltee la cebolla y la espinaca con una cucharadita de aceite | Agregue los huevos batidos y la papa, y cocine por ambos lados",sí,20
+Batido de plátano y papaya,desayuno,1,"Pele y trocee las frutas | Licúe las frutas con la leche y la quinua cocida, sin agregar azúcar | Sirva de inmediato",sí,5
+Choclo con huevo y mandarina,desayuno,1,Sancoche el choclo 15 minutos | Cocine el huevo 9 minutos | Acompañe con la mandarina,sí,20
+Mazamorra de quinua con piña,desayuno,1,Cocine la quinua lavada en agua 15 minutos | Agregue la piña picada y la leche | Endulce con una cucharadita de azúcar y sirva tibia,sí,25
+Yuca con huevo revuelto y tomate,desayuno,1,Sancoche la yuca hasta que esté suave | Saltee la cebolla y el tomate con poco aceite | Agregue el huevo batido y revuelva hasta que cuaje,sí,25
+Ensalada de frutas con quinua,desayuno,1,"Cocine la quinua y déjela enfriar | Pique la papaya, el plátano y la manzana | Mezcle con la pulpa de granadilla y la quinua",sí,20
+"Quinua con leche, plátano y huevo",desayuno,1,Cocine la quinua en agua 15 minutos y agregue la leche | Sancoche el huevo 9 minutos | Sirva la quinua con el plátano en rodajas y el huevo aparte,sí,25
+Tortilla de papa con palta,desayuno,1,Sancoche la papa y córtela en rodajas | Mezcle con los huevos batidos y cocine en sartén con poco aceite | Sirva con la palta y el tomate,sí,25
+Camote con pollo y palta,desayuno,1,"Sancoche el camote y el pollo | Deshilache el pollo | Sirva el camote con el pollo, la palta, la lechuga y el tomate",sí,25
+Tacu tacu con bistec y salsa criolla,almuerzo,1,"Cocine los frejoles y el arroz por separado | Mezcle y dore el tacu tacu en sartén con poco aceite | Cocine el bistec a la plancha | Sirva con salsa criolla de cebolla, tomate y limón",sí,40
+Arroz chaufa de pollo,almuerzo,1,"Cocine el arroz y deje enfriar | Saltee el pollo en trozos con una cucharada de aceite | Agregue las verduras, el huevo revuelto y el arroz | Mezcle a fuego alto 3 minutos",sí,30
+Tallarín saltado de res,almuerzo,1,"Sancoche los fideos | Saltee la carne en tiras con poco aceite | Agregue la cebolla, el tomate y el pimiento en tiras | Mezcle con los fideos",sí,30
+Lentejas con arroz y ensalada,almuerzo,1,"Cocine las lentejas con un aderezo de cebolla y ajo | Cocine el arroz | Sirva con ensalada de lechuga, tomate y zanahoria rallada | Exprima limón sobre las lentejas",sí,45
+Arroz con pollo,almuerzo,1,"Licúe el culantro con un poco de agua | Dore el pollo con poco aceite y retírelo | Prepare un aderezo con cebolla, pimiento y el culantro | Agregue el arroz, las verduras, el pollo y el agua, y cocine tapado",sí,50
+Pescado sudado con yuca,almuerzo,1,"Coloque cebolla, tomate y ají en una olla con poco aceite | Agregue el pescado y un poco de agua | Tape y cocine 10 minutos | Sirva con yuca sancochada y culantro",sí,35
+Tallarines rojos con pollo,almuerzo,1,"Licúe el tomate y la zanahoria | Prepare una salsa con cebolla, ajo y lo licuado | Agregue el pollo y cocine 15 minutos | Sirva con los fideos sancochados",sí,40
+Frejoles con arroz y salsa criolla,almuerzo,1,Remoje los frejoles desde la noche anterior | Cocínelos con un aderezo ligero | Sirva con arroz y salsa criolla con limón,sí,50
+Seco de res con frejoles,almuerzo,1,Dore la carne con poco aceite | Agregue un aderezo de cebolla y culantro licuado | Añada las arvejas y la zanahoria y cocine hasta que la carne esté suave | Sirva con frejoles y poco arroz,sí,60
+Saltado de vainitas con pollo,almuerzo,1,"Corte las vainitas y sancóchelas 3 minutos | Saltee el pollo con poco aceite | Agregue la cebolla, el tomate y las vainitas | Sirva con arroz",sí,30
+Lomo saltado con papa sancochada,almuerzo,1,Saltee la carne en tiras a fuego alto con poco aceite | Agregue la cebolla y el tomate en gajos | Sirva con papa sancochada en lugar de frita y poco arroz,sí,30
+Estofado de pollo con papa,almuerzo,1,"Dore el pollo con poco aceite | Agregue un aderezo de cebolla y tomate | Añada la papa, la zanahoria y las arvejas con agua y cocine 25 minutos | Sirva con poco arroz",sí,45
+Ensalada de quinua con pollo,almuerzo,1,"Cocine la quinua y déjela enfriar | Sancoche el pollo y córtelo en cubos | Mezcle con tomate, lechuga, choclo y palta | Aliñe con limón y una cucharadita de aceite",sí,30
+Bonito a la plancha con camote,almuerzo,1,"Sazone el pescado con ajo y limón | Cocínelo a la plancha con poco aceite | Sirva con camote sancochado y ensalada de lechuga, tomate y betarraga",sí,30
+Garbanzos guisados con espinaca,almuerzo,1,"Remoje los garbanzos desde la noche anterior | Cocínelos con zapallo, zanahoria y un aderezo ligero | Agregue la espinaca al final | Sirva con poco arroz",sí,50
+Ceviche de bonito con camote y choclo,almuerzo,1,"Use pescado fresco y bien refrigerado; córtelo en cubos | Agregue el jugo de limón, la cebolla, el ají y el culantro | Deje reposar 5 minutos y sirva de inmediato | Acompañe con camote, choclo y lechuga",sí,25
+Pallares guisados con ensalada,almuerzo,1,"Remoje los pallares desde la noche anterior | Cocínelos con un aderezo ligero de cebolla | Sirva con poco arroz y ensalada de lechuga, tomate y zanahoria con limón",sí,50
+Olluquito con pollo,almuerzo,1,"Corte el olluco en tiras finas | Prepare un aderezo de cebolla, ajo y ají amarillo con poco aceite | Agregue el pollo en trozos y el olluco, y cocine tapado 15 minutos | Sirva con culantro y poco arroz",sí,40
+"Frejoles con arroz, huevo y ensalada",almuerzo,1,Remoje los frejoles desde la noche anterior y cocínelos con un aderezo ligero | Cocine el arroz | Prepare el huevo sancochado o a la plancha con unas gotas de aceite | Sirva con salsa criolla con limón,sí,50
+Sopa de quinua con verduras,cena,1,"Cocine el pollo en agua 15 minutos | Agregue la quinua lavada, la papa y las verduras | Cocine 20 minutos más y sirva con culantro",sí,40
+Tortilla de verduras con ensalada,cena,1,Ralle el zapallito y pique la cebolla | Mezcle con los huevos batidos y cocine con poco aceite | Sirva con papa sancochada y ensalada de lechuga y tomate,sí,25
+Pollo a la plancha con puré de zapallo,cena,1,"Cocine el pollo a la plancha con poco aceite | Sancoche el zapallo y la papa, y aplástelos | Sirva con brócoli al vapor",sí,30
+Causa de pollo,cena,1,"Sancoche la papa, aplástela y sazone con limón y ají amarillo | Rellene con pollo deshilachado, palta y tomate, sin mayonesa | Mantenga refrigerada hasta servir",sí,40
+Menestrón ligero,cena,1,"Cocine los frejoles | Agregue la carne en trozos, la papa, el choclo y las verduras | Añada los fideos y la espinaca al final",sí,50
+Chaufa de quinua,cena,1,"Cocine la quinua y deje enfriar | Saltee el pollo y las verduras con poco aceite | Agregue el huevo revuelto y la quinua, y mezcle",sí,30
+Jurel al vapor con verduras y yuca,cena,1,"Sazone el pescado con limón y ajo | Cocínelo al vapor 10 minutos con el brócoli, la zanahoria y las vainitas | Sirva con yuca sancochada",sí,30
+Crema de zapallo con huevo,cena,1,"Cocine el zapallo, la papa y la cebolla en agua | Licúe con la leche | Sirva con huevo sancochado y ensalada de lechuga y tomate",sí,35
+Solterito de habas y choclo,cena,1,"Sancoche las habas y el choclo | Mezcle con tomate, cebolla y huevo sancochado en cubos | Aliñe con limón y una cucharadita de aceite, y agregue la palta",sí,25
+Ají de pollo con papa,cena,1,"Sancoche y deshilache el pollo | Prepare una crema con ají amarillo, cebolla y leche, con poco aceite y sin pan ni queso | Mezcle con el pollo | Sirva con papa, poco arroz y lechuga",sí,40
+Bistec con papa y ensalada,cena,1,Cocine el bistec a la plancha con poco aceite | Sancoche la papa | Sirva con ensalada de lechuga y tomate con limón,sí,25
+Sopa de pescado con verduras,cena,1,Hierva agua con cebolla y culantro | Agregue la papa y la zanahoria y cocine 10 minutos | Añada el pescado y el zapallito y cocine 8 minutos más | Sirva con unas gotas de limón,sí,35
+Camote con palta,refrigerio,1,Sancoche el camote | Sirva con la palta en rodajas,sí,20
+Batido de plátano,refrigerio,1,"Licúe el plátano con la leche, sin agregar azúcar | Sirva de inmediato",sí,5
+Choclo con huevo,refrigerio,1,Sancoche el choclo y el huevo | Sirva tibio,sí,20
+Plátano de seda,refrigerio,1,Consuma una unidad mediana,sí,1
+Mandarinas,refrigerio,1,Consuma dos unidades,sí,1
+Manzana,refrigerio,1,Lave bien y consuma con cáscara,sí,1
+Papaya picada,refrigerio,1,Pique la papaya y sirva,sí,5
+Granadilla,refrigerio,1,Consuma una unidad grande,sí,1
+Choclo con habas,refrigerio,1,Sancoche el choclo y las habas | Sirva tibio,sí,20
+Palta con tomate,refrigerio,1,Corte la palta y el tomate | Aliñe con unas gotas de limón,sí,5
+Piña picada,refrigerio,1,Pele y pique la piña,sí,5
+Naranja,refrigerio,1,"Consuma una unidad grande, en gajos y no en jugo",sí,1
+Mango,refrigerio,1,Pele el mango y córtelo en trozos,sí,5
+Quinua con leche y plátano,refrigerio,1,"Cocine la quinua en agua 15 minutos | Agregue la leche y caliente | Sirva con el plátano en rodajas, sin azúcar",sí,25
+Camote con huevo,refrigerio,1,Sancoche el camote y el huevo | Sirva tibio,sí,20
+Ceviche de chocho,refrigerio,1,"Enjuague el chocho desamargado | Mezcle con cebolla, tomate, culantro y ají | Aliñe con jugo de limón",sí,10

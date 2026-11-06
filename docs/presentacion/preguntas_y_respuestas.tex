@@ -734,7 +734,7 @@ En el Anexo 5; cumplen el papel del prototipo del software de Scrum Solo.
 De tres formas: pruebas automatizadas en cada cambio, un plan de casos de prueba por historia de usuario y la generación de planes para 100 perfiles sintéticos.
 
 \pr{¿Cuántas pruebas automatizadas hay?}
-131: 112 del servidor, 6 del extractor de precios y 13 del análisis de datos, que se ejecutan en cada cambio con GitHub Actions, además de la compilación y la revisión de estilo de la aplicación.
+132: 113 del servidor, 6 del extractor de precios y 13 del análisis de datos, que se ejecutan en cada cambio con GitHub Actions, además de la compilación y la revisión de estilo de la aplicación.
 
 \pr{¿Qué es la integración continua?}
 Un servicio (aquí, GitHub Actions) que ejecuta automáticamente todas las pruebas cada vez que se sube un cambio al repositorio, para detectar errores a tiempo.
@@ -841,10 +841,10 @@ Es una estimación, no una medición directa, y depende de la hidratación; por 
 Se rechaza la hipótesis y se discute por qué (duración, adherencia, abandono), lo que también es un resultado válido; los indicadores de la VI ayudan a explicar el resultado.
 
 \pr{¿El catálogo de recetas es real?}
-Por ahora es sintético (48 preparaciones con nutrientes aproximados), porque faltan las Tablas peruanas de composición del INS y el catálogo revisado por el nutricionista; se reemplaza con los mismos archivos de carga antes de la intervención. Los precios sí son reales.
+Sí: 58 preparaciones peruanas armadas con 49 alimentos cuyos nutrientes vienen de las Tablas peruanas de composición de alimentos del INS (2017), con su código, y los precios reales del SISAP. Las porciones están pensadas para adultos con exceso de peso: poco aceite, arroz moderado, papa sancochada en vez de frita y menestras con limón.
 
 \pr{¿Una persona sin conocimientos de nutrición puede diseñar planes?}
-La plataforma aplica reglas de guías reconocidas (Jensen, FAO, Institute of Medicine, Guías alimentarias del MINSA) y un nutricionista colaborador valida los parámetros, el catálogo y una muestra de planes.
+La plataforma no inventa reglas: aplica las de guías reconocidas (Jensen et al. para el déficit y los mínimos de ingesta, FAO para la actividad física, Institute of Medicine para los macronutrientes, Guías alimentarias del MINSA), y cada umbral está justificado en el Anexo 3 con estudios (por ejemplo, Wycherley et al., 2012, para el piso de proteínas) o con los propios datos del SISAP (el 15 % de alza es el percentil 90 de la variación semanal de precios).
 
 \pr{¿Qué harías distinto con más recursos?}
 Un ensayo con grupo control aleatorizado, un seguimiento más largo para evaluar si la reducción se mantiene, marcadores clínicos y la inclusión de la actividad física.

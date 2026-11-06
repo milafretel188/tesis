@@ -1,0 +1,50 @@
+codigo,nombre,grupo,energia_kcal,proteinas_g,grasas_g,carbohidratos_g,fibra_g,fraccion_comestible,fruta_o_verdura
+A3,Arroz blanco corriente,cereales,358,7.8,0.7,77.6,,1,no
+A21,Fideo crudo fortificado con hierro,cereales,337,9.4,0.2,74.5,3.2,1,no
+A54,Quinua,cereales,351,13.6,5.8,60.7,5.9,1,no
+A34,"Maíz, grano fresco (choclo)",cereales,104,3.3,0.8,25.1,2.7,0.45,no
+U18,Papa amarilla sin cáscara,tubérculos,101,2.0,0.4,22.9,0.4,0.8,no
+U19,Papa blanca,tubérculos,87,2.1,0.1,19.9,2.4,0.85,no
+U3,Camote amarillo sin cáscara,tubérculos,95,2.0,0.0,20.5,2.9,0.85,no
+U36,Yuca blanca fresca sin cáscara,tubérculos,115,0.7,0.5,28.3,3.5,0.75,no
+U17,Olluco sin cáscara,tubérculos,59,1.1,0.1,14.3,,0.9,no
+T52,Lentejas chicas,menestras,211,22.6,1.0,30.5,30.5,1,no
+T15,Frejol canario,menestras,236,21.9,2.1,35.0,25.1,1,no
+T44,Garbanzo,menestras,293,17.6,5.4,45.9,17.4,1,no
+T56,Pallar seco,menestras,253,20.4,1.2,42.4,19.0,1,no
+T37,Frejol tarhui o chocho cocido con cáscara,menestras,140,11.6,8.6,6.7,2.8,1,no
+T2,"Arveja, fresca sin vaina",verduras,85,7.1,0.6,13.7,5.1,0.45,sí
+T47,"Habas frescas, sin cáscara y sin vaina",verduras,134,11.3,0.8,21.7,4.2,0.4,sí
+B84,Vainitas,verduras,25,2.4,0.3,4.7,3.4,0.9,sí
+B85,Zanahoria,verduras,19,1.0,0.3,3.6,4.1,0.85,sí
+B79,Tomate,verduras,15,0.8,0.2,3.1,1.2,0.95,sí
+B29,Cebolla de cabeza,verduras,40,1.4,0.2,9.9,1.4,0.9,sí
+B89,Zapallo macre,verduras,26,0.7,0.2,6.4,,0.75,sí
+B21,Brócoli,verduras,32,3.9,1.3,3.3,0.7,0.6,sí
+B45,Espinaca negra sin tronco,verduras,24,2.8,0.9,2.7,2.2,0.7,sí
+B53,Lechuga americana,verduras,7,0.6,0.1,1.2,1.2,0.75,sí
+U31,Betarraga,verduras,18,2.0,0.3,2.7,2.7,0.8,sí
+B69,Pimiento rojo,verduras,27,1.2,1.3,3.7,0.9,0.85,sí
+B87,Zapallo italiano,verduras,14,0.9,0.2,2.9,,0.95,sí
+B3,Ají amarillo fresco,condimentos,39,0.9,0.7,8.8,,0.85,no
+B13,Ajo sin cáscara,condimentos,121,5.6,0.8,28.3,2.1,0.85,no
+B39,Culantro sin tallo,condimentos,34,3.3,1.3,4.2,2.8,0.8,no
+C34,"Limón, jugo de",frutas,28,0.5,0.2,9.3,0.4,0.45,no
+C55,Palta,frutas,130,1.7,12.5,5.6,,0.7,no
+C71,Plátano de seda,frutas,74,1.5,0.3,18.4,2.6,0.65,sí
+C42,Manzana nacional,frutas,50,0.3,0.1,13.3,1.3,0.9,sí
+C40,Mandarina,frutas,29,0.6,0.3,6.8,1.8,0.75,sí
+C59,Papaya,frutas,25,0.4,0.1,6.4,1.8,0.7,sí
+C69,Piña,frutas,33,0.4,0.2,8.4,1.4,0.55,sí
+C20,Granadilla,frutas,51,2.5,2.7,5.7,5.8,0.5,sí
+C48,Naranja,frutas,31,0.6,0.2,7.7,2.4,0.7,sí
+C41,Mango,frutas,54,0.4,0.2,14.1,1.8,0.65,sí
+F26,"Pollo, carne pulpa",carnes,119,21.4,3.1,0.0,0.0,0.65,no
+F35,"Res, carne pulpa de",carnes,105,21.3,1.6,0.0,0.0,0.9,no
+E27,Pescado bonito,pescados,138,23.4,4.2,0.0,,0.55,no
+E50,"Pescado jurel, fresco",pescados,120,19.7,4.0,0.0,,0.55,no
+J4,"Huevo de gallina entero, crudo",huevos,156,12.7,11.1,0.0,,0.88,no
+G7,Leche evaporada entera,lácteos,133,6.3,7.7,10.9,0.0,1,no
+G11,Leche fresca de vaca,lácteos,63,3.1,3.5,4.9,0.0,1,no
+D9,Aceite vegetal de soya,grasas,884,0.0,100.0,0.0,0.0,1,no
+K2,Azúcar rubia,azúcares,380,0.0,0.0,97.5,0.0,1,no

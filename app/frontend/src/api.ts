@@ -147,6 +147,7 @@ export type Hoy = {
   racha: number
   registro_hoy: boolean
   peso: EstadoPeso
+  consejo: { semana: number; texto: string; por_que: string }
 }
 export type Momento = { tipo_comida: string; momento: string | null; hora: string; recordatorio: boolean; definido: boolean }
 export type Semana = {

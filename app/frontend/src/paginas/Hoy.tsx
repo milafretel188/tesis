@@ -1,6 +1,6 @@
 // HU13: registro de un toque de las comidas y del peso semanal, con la frase «si-entonces» de HU12,
 // la racha (HU15) y el mensaje de reenganche (HU14).
-import { Award, Check, Flame, Scale, Sprout, Utensils } from 'lucide-react'
+import { Award, Check, Flame, Lightbulb, Scale, Sprout, Utensils } from 'lucide-react'
 import { useCallback, useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { api, COMIDAS, decimal, ErrorApi, fechaCorta, fechaLarga, type Alerta, type DiaHoy, type EstadoPeso, type Hoy as DatosHoy } from '../api'
@@ -99,6 +99,11 @@ export function Hoy() {
           </p>
         )}
         {hoy && <ListaComidas dia={hoy} ocupado={ocupado} marcar={marcar} />}
+      </section>
+      <section className="tarjeta consejo">
+        <h3 className="titulo-seccion"><Lightbulb size={20} />Consejo de la semana</h3>
+        <p>{datos.consejo.texto}</p>
+        <p className="nota">Por qué ayuda: {datos.consejo.por_que}</p>
       </section>
       <ResumenSemanal />
       {ayer && ayer.cumplidas < ayer.planificadas && (

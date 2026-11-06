@@ -11,6 +11,7 @@ from ..models import Alerta, Perfil, Recalibracion, Usuario
 from ..schemas import DificultadEntrada, MomentoEntrada, PesoSemanalEntrada, RegistroComidaEntrada
 from ..seguridad import usuario_actual
 from ..servicios import habitos as h
+from ..servicios.consejos import consejo_de_la_semana
 from ..servicios import recalibracion as rc
 from ..servicios.alertas import revisar_perdida
 from ..servicios.recordatorios import Mensaje, enviar, push_configurado
@@ -69,7 +70,8 @@ def hoy(usuario: Usuario = Depends(usuario_actual), db: Session = Depends(get_db
     return {"fecha": dia, "dias": dias, "rutina_definida": all(m["definido"] for m in rutina.values()),
             "reenganche": h.mensaje_reenganche(db, usuario.id, dia, f"{momento:%H:%M}"),
             "racha": h.racha(fechas, dia), "registro_hoy": dia in fechas,
-            "peso": h.estado_peso(db, usuario.id, dia)}
+            "peso": h.estado_peso(db, usuario.id, dia),
+            "consejo": consejo_de_la_semana(db, usuario.id, dia)}
 
 
 @router.post("/registros", status_code=status.HTTP_201_CREATED)

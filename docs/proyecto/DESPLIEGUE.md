@@ -82,7 +82,7 @@ repositorio ni pegarla en chats.
 
 ## Después del primer arranque
 
-1. Crear las cuentas del equipo (`crear-usuario … admin` y `… investigador`).
-2. Cargar las Tablas, las equivalencias y el catálogo (`docs/proyecto/FORMATOS_DATOS.md`).
-3. Verificar los planes: `python scripts/verificar_planes.py --n 100 --csv verificacion.csv` (Anexo 3, 5.3).
+1. ~~Crear la cuenta de administración~~ (hecho).
+2. ~~Cargar el catálogo de `datos/insumos/catalogo/`~~ (hecho: 49 alimentos, 90 equivalencias, 58 preparaciones).
+3. ~~Verificar los planes~~ (hecho: 78 de 100 perfiles con plan; mediana de 2,6 s por plan en el servidor).
 4. Probar las notificaciones en un Android y en un iPhone con la aplicación instalada.

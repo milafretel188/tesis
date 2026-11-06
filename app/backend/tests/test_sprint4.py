@@ -392,3 +392,18 @@ def test_api_sprint4(cliente, db, monkeypatch, con_catalogo):
     assert r.status_code == 409 and r.json()["detail"]["requiere_confirmacion"]
     r = cliente.post("/api/habitos/peso", headers=cab, json={"peso_kg": 70, "confirmar": True})
     assert r.status_code == 201 and r.json()["peso"]["toca_registrar"] is False
+
+
+def test_contenidos_breves_un_consejo_por_semana_de_uso(db):
+    """Contenidos breves (BCT 5.1): el consejo cambia cada semana desde el primer plan y se repite tras el último."""
+    from app.servicios.consejos import CONSEJOS, consejo_de_la_semana
+
+    db.add(Usuario(id=1, email="u1@example.com", hash_clave="x"))
+    db.commit()
+    assert consejo_de_la_semana(db, 1, LUNES)["semana"] == 1               # sin plan todavía
+    db.add(PlanAlimentario(usuario_id=1, inicio=LUNES, meta_kcal=1550, presupuesto_diario=15, costo_semanal=70))
+    db.commit()
+    primera = consejo_de_la_semana(db, 1, LUNES + timedelta(days=6))
+    assert primera["semana"] == 1 and primera["texto"] == CONSEJOS[0][0] and primera["por_que"]
+    assert consejo_de_la_semana(db, 1, LUNES + timedelta(days=7))["texto"] == CONSEJOS[1][0]
+    assert consejo_de_la_semana(db, 1, LUNES + timedelta(days=7 * len(CONSEJOS)))["texto"] == CONSEJOS[0][0]

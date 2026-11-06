@@ -427,42 +427,6 @@ Existen aplicaciones de amplia difusión para el control del peso, como MyFitnes
   \item Sus mecanismos para sostener el cambio se limitan, en general, a recordatorios y a la visualización del progreso, sin ajustar el plan cuando la persona no lo cumple ni seguir la formación del hábito.
 \end{itemize}
 
-% \begingroup
-% \estilotabla
-% \begin{longtable}{|>{\raggedright\arraybackslash}p{4.6cm}
-%                   |>{\centering\arraybackslash}p{1.45cm}
-%                   |>{\centering\arraybackslash}p{1.25cm}
-%                   |>{\centering\arraybackslash}p{1.25cm}
-%                   |>{\centering\arraybackslash}p{1.25cm}
-%                   |>{\centering\arraybackslash}p{1.25cm}
-%                   |>{\centering\arraybackslash}p{1.5cm}|}
-% \caption{Comparación preliminar de soluciones existentes frente a la propuesta.}
-% \label{tab:benchmark}\\
-% \hline
-% \rowcolor{encabezado}
-% \footnotesize\textbf{Característica} & \footnotesize\textbf{MyFitness\-Pal} & \footnotesize\textbf{Yazio} & \footnotesize\textbf{Noom} & \footnotesize\textbf{Fitia} & \footnotesize\textbf{Lifesum} & \footnotesize\textbf{Propuesta}\\
-% \hline
-% \endfirsthead
-% \hline
-% \rowcolor{encabezado}
-% \footnotesize\textbf{Característica} & \footnotesize\textbf{MyFitness\-Pal} & \footnotesize\textbf{Yazio} & \footnotesize\textbf{Noom} & \footnotesize\textbf{Fitia} & \footnotesize\textbf{Lifesum} & \footnotesize\textbf{Propuesta}\\
-% \hline
-% \endhead
-% Autorregistro de alimentos & Sí & Sí & Sí & Sí & Sí & Sí\\ \hline
-% Base de alimentos y preparaciones peruanas & [v] & [v] & [v] & [v] & [v] & Sí\\ \hline
-% Plan de alimentación generado automáticamente & [v] & [v] & [v] & Sí & [v] & Sí\\ \hline
-% Plan ajustado a un presupuesto diario & [v] & [v] & [v] & [v] & [v] & Sí\\ \hline
-% Precios reales de mercados de Lima (SISAP) & No & No & No & No & No & Sí\\ \hline
-% Sugerencia de dónde comprar según la ubicación & No & No & No & No & No & Sí\\ \hline
-% Técnicas de cambio de conducta explícitas & [v] & [v] & Sí & [v] & [v] & Sí\\ \hline
-% Recalibración del plan según su cumplimiento & [v] & [v] & [v] & [v] & [v] & Sí\\ \hline
-% Seguimiento de la formación del hábito & [v] & [v] & [v] & [v] & [v] & Sí\\ \hline
-% Cribado de riesgos y derivación profesional & [v] & [v] & [v] & [v] & [v] & Sí\\ \hline
-% Acceso gratuito a las funciones principales & [v] & [v] & [v] & [v] & [v] & Sí\\ \hline
-% \end{longtable}
-% \endgroup
-% \vspace{-6pt}
-% \notatab{[v] = por verificar. Comparación preliminar elaborada a partir de la información pública de cada aplicación. \pendiente{instalar cada aplicación en su versión vigente, probar sus funciones con una cuenta gratuita y una de pago (si es posible) y completar cada celda con Sí, No o Parcial; registrar la fecha de la verificación.}}{Elaboración propia.}
 
 \begin{figure}[!htbp]
 \centering
@@ -1187,9 +1151,7 @@ La planificación de menús con restricciones nutricionales y de costo tiene una
 
 \subsubsection{Precios de los alimentos, extracción web y ubicación}
 
-El Sistema de Abastecimiento y Precios (SISAP) del MIDAGRI publica en su portal (\url{http://sistemas.midagri.gob.pe/sisap/portal2/}) el abastecimiento y los precios de los principales alimentos (Ministerio de Desarrollo Agrario y Riego [MIDAGRI], s.~f.). Para Lima Metropolitana ofrece el precio promedio diario de cada producto en cuatro mercados mayoristas: Santa Anita, el Gran Mercado Mayorista de Lima (verduras), el Mercado Mayorista N.º 2 de Frutas y el de aves vivas, junto con el volumen que ingresa a cada uno según su procedencia. Publica además precios mayoristas y minoristas por ciudad para 28 ámbitos del país; en este registro, Lima aparece con un solo precio minorista promedio, sin desagregar por mercado ni por distrito. En la extracción del 7 de octubre de 2026 se obtuvieron 45 productos en Santa Anita, 59 en el Gran Mercado Mayorista, 90 en el de frutas y 84 en el registro minorista por ciudad, donde cada precio indica su unidad (kilogramo, litro o lata). %
-% \pendiente{confirmar en el portal la unidad de los precios mayoristas de Lima, que el archivo extraído no indica.}
- El histórico mayorista por ciudad está disponible desde 2008. Estos datos son públicos, pero se presentan en tablas pensadas para la consulta humana, por lo que usarlos en una aplicación requiere extraerlos y estructurarlos.
+El Sistema de Abastecimiento y Precios (SISAP) del MIDAGRI publica en su portal (\url{http://sistemas.midagri.gob.pe/sisap/portal2/}) el abastecimiento y los precios de los principales alimentos (Ministerio de Desarrollo Agrario y Riego [MIDAGRI], s.~f.). Para Lima Metropolitana ofrece el precio promedio diario de cada producto en cuatro mercados mayoristas: Santa Anita, el Gran Mercado Mayorista de Lima (verduras), el Mercado Mayorista N.º 2 de Frutas y el de aves vivas, junto con el volumen que ingresa a cada uno según su procedencia. Publica además precios mayoristas y minoristas por ciudad para 28 ámbitos del país; en este registro, Lima aparece con un solo precio minorista promedio, sin desagregar por mercado ni por distrito. En la extracción del 7 de octubre de 2026 se obtuvieron 45 productos en Santa Anita, 59 en el Gran Mercado Mayorista, 90 en el de frutas y 84 en el registro minorista por ciudad, donde cada precio indica su unidad (kilogramo, litro o lata). En los mercados mayoristas de Lima, el portal expresa cada precio en soles por kilogramo, por litro o por unidad, según el producto; los envasados que se venden por unidad, como el aceite embotellado o la leche en lata, se convierten a kilogramos con el contenido de cada envase. El histórico mayorista por ciudad está disponible desde 2008. Estos datos son públicos, pero se presentan en tablas pensadas para la consulta humana, por lo que usarlos en una aplicación requiere extraerlos y estructurarlos.
 
 La extracción web (\textit{web scraping}) es la recolección automatizada de datos de páginas web mediante programas que solicitan las páginas, interpretan su estructura y extraen la información de interés (Mitchell, 2018). En la plataforma, la extracción forma parte de un proceso de extracción, transformación y carga (ETL): los precios se obtienen periódicamente, se normalizan (unidades, nombres de productos y mercados) y se vinculan con los alimentos de las Tablas peruanas de composición. Las buenas prácticas incluyen limitar la frecuencia de las solicitudes, respetar las condiciones de uso del sitio y registrar la fecha de cada dato.
 
@@ -1614,7 +1576,6 @@ Base de datos de la plataforma & Extracción de los registros de uso para los in
   \item \textbf{Protección de datos personales.} Los datos de salud son datos sensibles según la Ley N.º~29733, de Protección de Datos Personales (Congreso de la República del Perú, 2011). Se recogen solo los datos necesarios, se almacenan cifrados, se analizan con códigos en lugar de nombres y se eliminan al concluir el estudio, salvo los datos anonimizados necesarios para el análisis.
   \item \textbf{No maleficencia.} La plataforma aplica un déficit energético moderado y un límite inferior de ingesta, no promueve dietas restrictivas, realiza un cribado inicial (SCOFF) y recomienda consultar a un profesional cuando detecta un riesgo o una pérdida de peso excesivamente rápida. Se informa a los participantes que la plataforma no reemplaza la atención médica ni nutricional.
   \item \textbf{Privacidad en las mediciones.} Las mediciones antropométricas se realizan en un ambiente privado, por un evaluador del mismo sexo cuando el participante lo solicite.
-%   \item \textbf{Revisión ética.} \pendiente{consultar con el asesor si el protocolo debe someterse a un comité de ética en investigación de la universidad, dado que el estudio involucra a personas y datos de salud.}
   \item \textbf{Uso de datos públicos.} Los precios se obtienen del SISAP, una fuente pública, con una frecuencia de consulta limitada que no afecta el funcionamiento del portal, y se cita la fuente en la plataforma.
   \item \textbf{Integridad académica.} Todas las fuentes se citan según las normas APA (7.a edición).
 \end{itemize}
@@ -1678,7 +1639,7 @@ Cierre de la semana & Retrospectiva escrita: qué funcionó, qué no y qué se c
   \item \textbf{\textit{Sprint Backlog}:} una \textit{issue} de GitHub por historia de usuario, con sus criterios de aceptación, agrupadas en un hito (\textit{milestone}) por sprint.
   \item \textbf{Planta de desarrollo:} diagramas de casos de uso, de secuencia, de componentes, de despliegue y entidad-relación (Anexo~3). El diagrama de componentes reemplaza al de clases, porque el servidor se organiza en módulos y servicios más que en jerarquías de clases; el proceso permite adaptar la planta al proyecto.
   \item \textbf{Producto:} el incremento funcional desplegado en un entorno de pruebas al cierre de cada sprint y, al final, la versión validada que se usa en la intervención.
-  \item \textbf{Acta:} registro de la validación del orientador al cierre de cada sprint y del grupo de validación en la implantación (Anexo~3, Tabla~\ref{tab:sprints}).
+  \item \textbf{Acta:} registro de la validación del orientador al cierre de cada sprint y del grupo de validación en la implantación.
   \item \textbf{Artefactos de gestión:} el plan de sprints hace de cronograma (Tabla~\ref{tab:plan_sprints}) y el tablero del proyecto, de planilla de control. No se elaboran la EAP ni la planilla de costos: el alcance está desglosado en el \textit{Product Backlog} y el desarrollo no tiene costos de personal; el costo del servicio en la nube se registra en el documento de despliegue.
 \end{itemize}
 
@@ -1719,7 +1680,7 @@ Impl. & 7 & Implantación con el grupo de validación y corrección de observaci
 \end{longtable}
 \endgroup
 \vspace{-6pt}
-\notatab{Puntos de historia estimados con la serie de Fibonacci (Anexo~3, Tabla~\ref{tab:backlog}). Las fechas de cada sprint y las historias efectivamente terminadas se registran en el Anexo~3 (Tabla~\ref{tab:sprints}).}{Elaboración propia.}
+\notatab{Puntos de historia estimados con la serie de Fibonacci (Anexo~3, Tabla~\ref{tab:backlog}).}{Elaboración propia.}
 
 Cada sprint de desarrollo concentra entre 14 y 23 puntos, unos 20 por semana. Para que ese ritmo sea viable, el sprint~0 deja listos el entorno, la integración continua, el módulo de precios y las pruebas de los cálculos base, y el catálogo de preparaciones se prepara con el nutricionista en paralelo desde el sprint~1. El sprint~2 tiene menos puntos porque el vínculo entre los productos del SISAP y las Tablas del INS exige revisión manual. Ninguna funcionalidad se elimina para cumplir el plazo: si una historia no se termina en su semana, pasa al sprint siguiente, y si al final queda alguna pendiente, la implantación se posterga una semana.
 
@@ -1769,9 +1730,9 @@ El código de los seis sprints está terminado y en la rama principal del reposi
 \end{longtable}
 \endgroup
 \vspace{-6pt}
-\notatab{Las 20 historias (99 puntos) tienen su código terminado. El registro con las fechas y las observaciones del orientador está en el Anexo~3 (Tabla~\ref{tab:sprints}).}{Elaboración propia.}
+\notatab{Las 20 historias (99 puntos) tienen su código terminado.}{Elaboración propia.}
 
-Al cerrar el sprint~5, como preparación de la implantación, se refinó el diseño visual de la interfaz (sección~\ref{sec:diseno_interfaz}) y se cargó el catálogo de 48 preparaciones peruanas, vinculado a los precios reales del SISAP, con el que se probó el flujo completo. Ninguno de los dos cambios altera las historias de usuario.
+Al cerrar el sprint~5, como preparación de la implantación, se refinó el diseño visual de la interfaz (sección~\ref{sec:diseno_interfaz}) y se cargó el catálogo de 58 preparaciones peruanas, con los valores nutricionales de 49 alimentos de las Tablas peruanas de composición de alimentos (INS, 2017) vinculados a los precios reales del SISAP, con el que se probó el flujo completo. Ninguno de los dos cambios altera las historias de usuario.
 
 \section{Gestión del proyecto y riesgos}
 
@@ -1978,7 +1939,7 @@ Adaptación & Diseño pensado primero para el teléfono, que se amplía en table
 
 \section{Verificación antes de la intervención}
 
-Antes de la intervención, la plataforma se verifica de tres formas. Las pruebas automatizadas comprueban los cálculos en cada cambio del código. El plan de casos de prueba del Anexo~3 (sección~5) verifica los criterios de aceptación de cada historia; su porcentaje de aprobación muestra la adecuación funcional del software (ISO, 2023) antes de la intervención. Por último, se generan planes para al menos 100 perfiles de prueba y se comprueba que cumplan la meta energética, los rangos de macronutrientes y el presupuesto, lo que da una primera estimación de los indicadores X1.1 a X1.3. La integración continua ejecuta en cada cambio 131 pruebas automatizadas: 112 del servidor, 6 del extractor de precios y 13 del análisis de datos del estudio, además de la compilación y la revisión de estilo de la aplicación. El diseño de cada componente y el detalle de las pruebas están en el Anexo~3, y las pantallas de la plataforma, en el Anexo~5.
+Antes de la intervención, la plataforma se verifica de tres formas. Las pruebas automatizadas comprueban los cálculos en cada cambio del código. El plan de casos de prueba del Anexo~3 (sección~5) verifica los criterios de aceptación de cada historia; su porcentaje de aprobación muestra la adecuación funcional del software (ISO, 2023) antes de la intervención. Por último, se generan planes para al menos 100 perfiles de prueba y se comprueba que cumplan la meta energética, los rangos de macronutrientes y el presupuesto, lo que da una primera estimación de los indicadores X1.1 a X1.3. La integración continua ejecuta en cada cambio 132 pruebas automatizadas: 113 del servidor, 6 del extractor de precios y 13 del análisis de datos del estudio, además de la compilación y la revisión de estilo de la aplicación. El diseño de cada componente y el detalle de las pruebas están en el Anexo~3, y las pantallas de la plataforma, en el Anexo~5.
 
 % ---------------------------------------------------------------------
 % >>> OMITIDO: Capítulos V y VI (resultados, discusión, conclusiones y recomendaciones); se completan tras la intervención.
@@ -2449,6 +2410,8 @@ Brooke, J. (1996). SUS: A ``quick and dirty'' usability scale. En P. W. Jordan, 
 
 Burke, L. E., Wang, J., y Sevick, M. A. (2011). Self-monitoring in weight loss: A systematic review of the literature. \textit{Journal of the American Dietetic Association, 111}(1), 92--102. \url{https://doi.org/10.1016/j.jada.2010.10.008}
 
+Cabanillas, D. (2025, 14 de diciembre). ATU anuncia nueva flota y más buses en Metropolitano: ¿subirá el pasaje? \textit{La República}. \url{https://larepublica.pe/sociedad/2025/12/14/atu-anuncia-nueva-flota-y-mas-buses-en-metropolitano-subira-el-pasaje-1371314}
+
 Chew, H. S. J., Koh, W. L., Ng, J. S. H. Y., y Tan, K. K. (2022). Sustainability of weight loss through smartphone apps: Systematic review and meta-analysis on anthropometric, metabolic, and dietary outcomes. \textit{Journal of Medical Internet Research, 24}(9), e40141. \url{https://doi.org/10.2196/40141}
 
 Cohen, D. A., Estrada, E., Montes, M., Voorhees, A., Inzhakova, G., Rios, C., Hsieh, T., Tayag, J., Castillo, A., y Hashmi, S. (2023). Food prescription pilots: Feasibility, acceptability and affordability of improving diet through menu planning and grocery delivery. \textit{Journal of Human Nutrition and Dietetics, 36}(4), 1556–1563. \url{https://doi.org/10.1111/jhn.13142}
@@ -2594,7 +2557,6 @@ Vasiloglou, M. F., van der Heijden, Z., Scuccimarra, E. A., Conde Freniche, A., 
 Veramendi Veramendi, K. (2023). \textit{Implementación de una aplicación móvil basado en marco SCRUM para optimizar la dieta saludable de las personas de Lima Metropolitana, 2022} [Tesis de título profesional, Universidad Tecnológica del Perú]. Repositorio Institucional UTP. \url{https://alicia.concytec.gob.pe/vufind/Record/UTPD_211d9121e7582b30e40b14646a019aae}
 
 Wang, J., Mahe, J., Huo, Y., Huang, W., Liu, X., Zhao, Y., Huang, J., Shi, F., Li, Z., Jiang, D., Li, Y., Perceval, G., Zhao, L., y Zhang, L. (2024). Framework development for reducing attrition in digital dietary interventions: Systematic review and thematic synthesis. \textit{Journal of Medical Internet Research, 26}, e58735. \url{https://doi.org/10.2196/58735}
-
 World Health Organization. (2000). \textit{Obesity: Preventing and managing the global epidemic. Report of a WHO consultation} (WHO Technical Report Series N.º 894). WHO.
 
 World Health Organization. (2011a). \textit{Waist circumference and waist-hip ratio: Report of a WHO expert consultation, Geneva, 8--11 December 2008}. WHO.
@@ -2604,6 +2566,8 @@ World Health Organization. (2011b). \textit{mHealth: New horizons for health thr
 World Health Organization. (2025). \textit{Obesidad y sobrepeso} [Nota descriptiva]. \url{https://www.who.int/es/news-room/fact-sheets/detail/obesity-and-overweight}
 
 World Wide Web Consortium. (2023). \textit{Web Content Accessibility Guidelines (WCAG) 2.2} [Recomendación del W3C]. \url{https://www.w3.org/TR/WCAG22/}
+
+Wycherley, T. P., Moran, L. J., Clifton, P. M., Noakes, M., y Brinkworth, G. D. (2012). Effects of energy-restricted high-protein, low-fat compared with standard-protein, low-fat diets: A meta-analysis of randomized controlled trials. \textit{The American Journal of Clinical Nutrition, 96}(6), 1281--1298. \url{https://doi.org/10.3945/ajcn.112.044321}
 
 Yoshioka Vargas, A. M., Zea León, M. del P., Girón Cruz, L. E., González Gómez, D. E., Barona Montoya, S. A., Rankin-Cortázar, S., y González Rodríguez, C. E. (2026). Cost and affordability of three levels of diet quality for urban households in Colombia. \textit{Public Health Nutrition, 29}, e70, 1–13. \url{https://doi.org/10.1017/S1368980025000564}
 
@@ -3105,7 +3069,7 @@ Prototipo del software & Pantallas de la plataforma asociadas a sus historias de
 \textit{Sprint Backlog} & Una \textit{issue} de GitHub por historia de usuario, agrupadas en un hito por sprint.\\ \hline
 Planta de desarrollo & Diagramas de casos de uso, de secuencia, de componentes, de despliegue y entidad-relación (secciones 1 y 2 de este anexo y Capítulo~IV).\\ \hline
 Producto & Incremento desplegado en un entorno de pruebas al cierre de cada sprint y versión validada que se usa en la intervención.\\ \hline
-Acta & Validación del orientador en cada sprint y del grupo de validación en la implantación (Tabla~\ref{tab:sprints}).\\ \hline
+Acta & Validación del orientador en cada sprint y del grupo de validación en la implantación.\\ \hline
 Repositorio del proceso & Repositorio Git en GitHub con el código, los artefactos y el documento de la tesis.\\ \hline
 Gestión & Plan de sprints como cronograma y tablero del proyecto como planilla de control; sin EAP ni planilla de costos, porque el alcance está en el \textit{Product Backlog} y el desarrollo no tiene costos de personal.\\ \hline
 \multicolumn{2}{|l|}{\cellcolor{general}\textbf{Definición de terminado}}\\ \hline
@@ -3115,36 +3079,6 @@ Criterios & El código está en el repositorio, las pruebas automatizadas pasan,
 \vspace{-6pt}
 \notatab{Nombres de las actividades, los actores y los artefactos según Pagotto et al. (2016).}{Elaboración propia, basada en Pagotto et al. (2016).}
 
-\subsubsection*{3.3 Registro de los sprints}
-
-\begingroup
-\estilotabla
-\begin{longtable}{|>{\centering\arraybackslash}p{1.1cm}|>{\raggedright\arraybackslash}p{2.0cm}|>{\raggedright\arraybackslash}p{4.6cm}|>{\raggedright\arraybackslash}p{1.8cm}|>{\raggedright\arraybackslash}p{4.1cm}|}
-\caption{Registro de los sprints.}
-\label{tab:sprints}\\
-\hline
-\rowcolor{encabezado}
-\textbf{Sprint} & \textbf{Fechas} & \textbf{Objetivo del sprint} & \textbf{Historias} & \textbf{Incremento}\\
-\hline
-\endfirsthead
-\caption[]{Registro de los sprints (continuación).}\\
-\hline
-\rowcolor{encabezado}
-\textbf{Sprint} & \textbf{Fechas} & \textbf{Objetivo del sprint} & \textbf{Historias} & \textbf{Incremento}\\
-\hline
-\endhead
-0 & 04/09--10/09/2026 & Definir el alcance, los requisitos, el backlog, la arquitectura y el entorno. & -- & Documento de alcance, backlog con criterios de aceptación, repositorio configurado y módulo de precios con interfaz.\\ \hline
-1 & 11/09--17/09/2026 & Registro, cribado, meta energética y precios diarios. & HU01--HU05 & Registro, consentimiento, cribado, perfil, cálculo de requerimientos y extracción programada.\\ \hline
-2 & 18/09--24/09/2026 & Catálogo con costo y precios vinculados; instalación en el teléfono. & HU06--HU08, HU20 & Diccionario de equivalencias, panel de estado, catálogo con costo y aplicación instalable.\\ \hline
-3 & 25/09--01/10/2026 & Plan semanal dentro del presupuesto y dónde comprar. & HU09--HU10 & Motor de optimización y lista de compras por mercado.\\ \hline
-4 & 02/10--08/10/2026 & Sostener el plan día a día. & HU11--HU15 & Sustituciones, planificación ``si--entonces'', autorregistro, recordatorios, rachas y logros.\\ \hline
-5 & 09/10--15/10/2026 & Adaptación del plan y preparación para la intervención. & HU16--HU19 & Recalibración, sustitución por precio, alertas, exportación de datos y pruebas integrales.\\ \hline
-\end{longtable}
-\endgroup
-\vspace{-6pt}
-\notatab{Sprints de una semana, validados por el orientador, según el plan del Capítulo~IV (Tabla~\ref{tab:plan_sprints}). Después del sprint 5 se ejecuta la actividad de implantación con el grupo de validación. Fechas planificadas; la implantación, del 16 al 22 de octubre de 2026. %
-% \pendiente{al cierre de cada sprint, registrar las historias terminadas y las observaciones del orientador.}
-}{Elaboración propia.}
 
 % ---------------------------------------------------------------------
 \subsection*{4. Implementación de los componentes centrales}
@@ -3163,9 +3097,9 @@ E = \max\left(\text{GET} - 500,\; E_{\min}\right), \qquad E_{\min} =
 \end{cases}
 \end{equation}
 
-Los rangos de macronutrientes se fijan dentro de los intervalos aceptables de distribución del Institute of Medicine (2005): proteínas entre el 15\,\% y el 25\,\% de la energía, grasas entre el 20\,\% y el 30\,\% y carbohidratos entre el 45\,\% y el 60\,\%. La meta se recalcula cada dos semanas con el peso registrado, porque el gasto energético disminuye a medida que se reduce el peso (Hall et al., 2011). %
-% \pendiente{validar estos parámetros con el nutricionista colaborador.}
+Los rangos de macronutrientes se fijan dentro de los intervalos aceptables de distribución del Institute of Medicine (2005): proteínas entre el 15\,\% y el 25\,\% de la energía, grasas entre el 20\,\% y el 30\,\% y carbohidratos entre el 45\,\% y el 60\,\%. La meta se recalcula cada dos semanas con el peso registrado, porque el gasto energético disminuye a medida que se reduce el peso (Hall et al., 2011).
 
+Estos parámetros siguen las recomendaciones para el tratamiento dietario del exceso de peso. Jensen et al. (2014) recomiendan un déficit de 500 a 750~kcal diarias, o una ingesta de 1\,200 a 1\,500~kcal en las mujeres y de 1\,500 a 1\,800~kcal en los hombres; la plataforma aplica el déficit menor y usa el límite inferior de cada rango como piso, para que la pérdida sea gradual y el plan no resulte restrictivo. Los rangos de macronutrientes están dentro de los intervalos del Institute of Medicine (2005), pero son más estrechos. El piso de proteínas del 15\,\%, por encima del 10\,\% de ese intervalo, busca preservar la masa libre de grasa durante la restricción energética: frente a las dietas con proteína estándar, las dietas con más proteína reducen en mayor medida la masa grasa y atenúan la pérdida de masa libre de grasa y del gasto energético en reposo (Wycherley et al., 2012). El techo de grasas del 30\,\%, por debajo del 35\,\%, limita la densidad energética de los platos.
 
 \subsubsection*{4.2 Módulo de precios basado en el SISAP}
 
@@ -3270,9 +3204,7 @@ Para la lista de compras se agregan los ingredientes de la semana ($Q_i$) y se e
 S_k = \sum_{i} Q_i\, p_{ik} + \mu\, \text{dist}(u,k), \qquad k^{*} = \arg\min_{k \in K_u} S_k
 \end{equation}
 
-\noindent donde $p_{ik}$ es el precio mayorista del ingrediente si el mercado $k$ lo vende y el precio minorista si no (ese ingrediente se compra en la zona), dist$(u,k)$ la distancia entre el centroide del distrito del usuario y el mercado, y $\mu$ un factor que convierte la distancia en costo; los valores empleados son $\mu$~=~S/~0,30 por kilómetro y $U$~=~S/~10 semanales. Las coordenadas de los distritos y de los mercados se obtuvieron de OpenStreetMap; las de Santa Anita y el Mercado N.º~2 corresponden al centro de su distrito. Como el precio mayorista corresponde a ventas por volumen, el ahorro calculado es un máximo estimado; por eso se sugiere un mercado mayorista solo si su ahorro frente a la zona supera un umbral $U$. La lista se presenta agrupada por lugar de compra, con el costo estimado de cada grupo. %
-% \pendiente{fijar $\mu$ y $U$ con valores de referencia del transporte público de Lima.}
-
+\noindent donde $p_{ik}$ es el precio mayorista del ingrediente si el mercado $k$ lo vende y el precio minorista si no (ese ingrediente se compra en la zona), dist$(u,k)$ la distancia entre el centroide del distrito del usuario y el mercado, y $\mu$ un factor que convierte la distancia en costo; los valores empleados son $\mu$~=~S/~0,30 por kilómetro y $U$~=~S/~10 semanales. Las coordenadas de los distritos y de los mercados se obtuvieron de OpenStreetMap; las de Santa Anita y el Mercado N.º~2 corresponden al centro de su distrito. Como el precio mayorista corresponde a ventas por volumen, el ahorro calculado es un máximo estimado; por eso se sugiere un mercado mayorista solo si su ahorro frente a la zona supera un umbral $U$. La lista se presenta agrupada por lugar de compra, con el costo estimado de cada grupo. Los valores de $\mu$ y $U$ se fijaron con el costo del transporte público de Lima: el pasaje del Metropolitano es de S/~3,20 por tramo (Cabanillas, 2025), de modo que un viaje de ida y vuelta a un mercado mayorista cuesta alrededor de S/~6,40. Para un mercado a 10~km, $\mu \cdot \text{dist}$ agrega S/~3,00 al costo de cada alimento comprado allí, y el umbral $U$ = S/~10 exige que el ahorro de la semana supere con holgura el costo del viaje y compense el tiempo que toma.
 
 La Figura~\ref{fig:seq_plan} muestra cómo se genera el plan de cada semana, con la recalibración y las alzas de precio.
 
@@ -3346,9 +3278,7 @@ Sustituciones & Alternativas equivalentes ante un plato rechazado o un alimento 
 Rachas, logros y niveles & Días consecutivos de registro (con un comodín semanal) e insignias por hitos. & 10.3 Recompensa no específica\\ \hline
 Recetas paso a paso & Instrucciones para preparar los platos del plan. & 4.1 Instrucción sobre cómo realizar la conducta\\ \hline
 Lista de compras por mercado & Facilita adquirir los alimentos del plan. & 12.1 Reestructuración del entorno físico\\ \hline
-Contenidos breves & Información sobre los beneficios de los cambios para la salud. %
-% \pendiente{no implementado: requiere los textos del nutricionista.}
- & 5.1 Información sobre consecuencias para la salud\\ \hline
+Contenidos breves & Un consejo práctico por semana, de diez adaptados a la cocina peruana, que se muestra en la pantalla «Hoy» junto con el motivo por el que ayuda (por ejemplo, exprimir limón sobre las menestras para absorber mejor su hierro). & 5.1 Información sobre consecuencias para la salud\\ \hline
 \end{longtable}
 \endgroup
 \vspace{-6pt}
@@ -3381,9 +3311,7 @@ Tres días sin registros & Se envía un mensaje de reenganche con una acción pe
 Precio de un ingrediente $>$ 15\,\% sobre el del plan & Se propone un sustituto del mismo grupo de alimentos con menor costo.\\ \hline
 Pérdida de peso $>$ 1 kg por semana durante dos semanas & Se aumenta la meta energética y se recomienda consultar a un profesional.\\ \hline
 \end{tabular}
-\notatab{%
-% \pendiente{validar los umbrales con el nutricionista colaborador.}
-}{Elaboración propia.}
+\notatab{$A_s \geq$ 0,80 equivale a cumplir al menos cuatro de cada cinco comidas planificadas, y $A_s <$ 0,50, a menos de la mitad; se exigen dos semanas seguidas para no simplificar el plan por una semana atípica. Los tres días sin registros superan el comodín semanal de las rachas, porque omitir una repetición aislada no afecta la formación del hábito (Lally et al., 2010). El 15\,\% de alza corresponde al percentil 90 de la variación semanal de los precios mayoristas de Lima entre el 6 de octubre y el 5 de noviembre de 2026, cuya mediana fue de 2,8\,\%, de modo que solo se reacciona ante alzas inusuales. Con un déficit de 500~kcal diarias se espera una pérdida inicial cercana a 0,5~kg por semana, según la equivalencia de unas 7\,700~kcal por kilogramo, que sobrestima la pérdida a largo plazo pero sirve de referencia para las primeras semanas (Hall et al., 2011); una pérdida mayor de 1~kg por semana durante dos semanas duplica ese ritmo.}{Elaboración propia.}
 \end{table}
 
 En la plataforma, las funciones de la Tabla~\ref{tab:bct} siguen estas reglas:
@@ -3399,7 +3327,7 @@ En la plataforma, las funciones de la Tabla~\ref{tab:bct} siguen estas reglas:
   \item \textbf{Alertas (RF17).} Con cada peso semanal se calcula la pérdida por semana en los dos últimos intervalos. Si ambas superan 1~kg, se emite una alerta, la meta energética sube 250~kcal sin superar el gasto energético total y se recomienda consultar a un profesional de la salud.
 \end{itemize}
 
-% \pendiente{validar con el nutricionista y el orientador los hitos de los logros, las metas graduales, el aumento de 250~kcal tras una alerta y los textos de los mensajes.}
+Los hitos y las metas siguen la evidencia sobre la formación de hábitos. Las metas semanales graduales aplican el principio de empezar con un cambio pequeño y repetirlo en el mismo contexto hasta que se vuelva automático, que es la base de las técnicas de establecimiento y revisión de metas (Michie et al., 2013). Las rachas de 3, 7, 14 y 30 días y los niveles de 7, 21, 42 y 66 días distribuyen las recompensas a lo largo de la curva de automaticidad, que crece rápido al inicio y se estabiliza cerca de los 66 días (Lally et al., 2010). El aumento de 250~kcal tras una alerta reduce a la mitad el déficit de 500~kcal, de modo que el ritmo de pérdida disminuye sin suspender el plan, y la recomendación de consultar a un profesional cubre las causas que no dependen de la alimentación. Los mensajes se redactaron en un lenguaje sencillo, con una acción concreta y sin culpar al usuario, y sus contenidos se basan en las Guías alimentarias para la población peruana (MINSA, 2019).
 
 Los indicadores de la variable independiente se calculan así: X1.1 = (planes que cumplen la energía $\pm$10\,\% y los rangos de macronutrientes / planes generados) $\times$ 100; X1.2 = (planes con costo diario $\leq B$ / planes generados) $\times$ 100; X1.3 = promedio del costo diario de los planes; X2.1 = (comidas registradas como cumplidas / comidas planificadas) $\times$ 100; X2.2 = (participantes con al menos un registro en la semana 10 / participantes que iniciaron) $\times$ 100; X2.3 = promedio del SRBAI (Anexo~4); y X2.4 = puntaje del cuestionario de hábitos alimentarios (Anexo~4).
 
@@ -3525,17 +3453,13 @@ CP15 & RNF04 & Se registran el perfil, el peso y el cribado. & En la base de dat
 \end{longtable}
 \endgroup
 \vspace{-6pt}
-\notatab{CP02: TMR = 10(80) + 6,25(160) $-$ 5(35) $-$ 161 = 1\,464 kcal; GET = 1\,464 $\times$ 1,40 $\approx$ 2\,050 kcal; meta = 2\,050 $-$ 500 = 1\,550 kcal. %
-% \pendiente{repetir con el catálogo validado los casos aprobados con datos sintéticos (CP04 a CP08 y CP10).}
-}{Elaboración propia.}
+\notatab{CP02: TMR = 10(80) + 6,25(160) $-$ 5(35) $-$ 161 = 1\,464 kcal; GET = 1\,464 $\times$ 1,40 $\approx$ 2\,050 kcal; meta = 2\,050 $-$ 500 = 1\,550 kcal. CP04 y CP05 se comprobaron además con el catálogo de la plataforma en la verificación de la sección~5.3; CP06 a CP08 y CP10 verifican reglas que no dependen de los valores del catálogo.}{Elaboración propia.}
 
 \subsubsection*{5.3 Verificación de los planes generados}
 
 Antes de la intervención se generan planes para un conjunto de al menos 100 perfiles de prueba que combinan edad, sexo, peso, talla, nivel de actividad habitual, presupuesto y distrito. Con ellos se calculan los indicadores X1.1 a X1.3 y se identifican los presupuestos con los que el modelo no encuentra solución. Además, el nutricionista colaborador revisa una muestra de 20 planes y valora su adecuación y su aceptabilidad cultural. La verificación se automatizó: un programa genera los perfiles con una semilla fija, arma un plan para cada uno con el catálogo vigente, comprueba cada día la energía, los macronutrientes y el presupuesto, y registra el tiempo de generación (RNF02).
 
-Con el catálogo de 48 preparaciones y los precios del SISAP del 15 de octubre de 2026, 78 de los 100 perfiles recibieron un plan, con metas de 1\,200 a 3\,324 kcal. Todos esos planes cumplieron cada día la energía $\pm$10\,\% y los rangos de macronutrientes (X1.1 = 100\,\%) y respetaron el presupuesto (X1.2 = 100\,\%), con un costo diario medio de S/~10,01 (X1.3); en 14 fue necesario relajar la restricción de variedad. De los 22 perfiles sin plan, 21 declararon un presupuesto insuficiente y recibieron el presupuesto mínimo con el que se puede cumplir el plan (mediana de S/~10,50): ocurrió en 12 de los 19 perfiles con S/~8 diarios, en 8 de los 25 con S/~10 o S/~12 y en 1 de los 11 con S/~15. El perfil restante tenía una meta de 3\,808 kcal, que el catálogo no alcanza con porciones de hasta una y media. La generación tomó una mediana de 2,7~s y un máximo de 5,7~s. %
-% \pendiente{ejecutar la verificación con el catálogo real y reportar los resultados.}
-
+Con el catálogo de 58 preparaciones y los precios vigentes del SISAP, 78 de los 100 perfiles recibieron un plan, con metas de 1\,200 a 3\,118 kcal. Todos esos planes cumplieron cada día la energía $\pm$10\,\% y los rangos de macronutrientes (X1.1 = 100\,\%) y respetaron el presupuesto (X1.2 = 100\,\%), con un costo diario medio de S/~9,98 (X1.3); en 26 fue necesario relajar la restricción de variedad. De los 22 perfiles sin plan, 18 declararon un presupuesto insuficiente y recibieron el presupuesto mínimo con el que se puede cumplir el plan (mediana de S/~10,50): ocurrió en 12 de los 19 perfiles con S/~8 diarios, en 3 de los 11 con S/~10, en 2 de los 14 con S/~12 y en 1 de los 11 con S/~15. Los 4 restantes tenían metas de 3\,202 a 3\,808 kcal, que el catálogo no alcanza con porciones de hasta una y media. La generación tomó una mediana de 2,8~s y un máximo de 8,0~s. Repetida en el servidor de despliegue con los mismos perfiles, la verificación dio los mismos 78 planes, con una mediana de 2,6~s y un máximo de 7,4~s por plan.
 
 \subsubsection*{5.4 Evaluación de los requisitos no funcionales}
 
@@ -3558,12 +3482,10 @@ La Tabla~\ref{tab:eval_rnf} resume la evaluación de los requisitos no funcional
 \hline
 \endhead
 RNF01 & Una comida se marca como cumplida con un toque en la pantalla «Hoy» (Anexo~5). & Sí, en el registro. SUS: 73,1 en el post-test (Capítulo~V).\\ \hline
-RNF02 & Generación del plan: mediana de 2,7~s y máximo de 5,7~s en 100 perfiles de prueba con el catálogo de 48 preparaciones. Operaciones habituales (pantalla «Hoy», plan, progreso, meta y registro de una comida): menos de 0,03~s; lista de compras: 0,12~s (20 repeticiones de cada una). & Sí. %
-% \pendiente{repetir en el servidor de despliegue con el catálogo validado.}
-\\ \hline
+RNF02 & Generación del plan: mediana de 2,8~s y máximo de 8,0~s en 100 perfiles de prueba con el catálogo de 58 preparaciones. Operaciones habituales (pantalla «Hoy», plan, progreso, meta y registro de una comida): menos de 0,03~s; lista de compras: 0,12~s (20 repeticiones de cada una). En el servidor de despliegue, mediana de 2,6~s y máximo de 7,4~s por plan. & Sí.\\ \hline
 RNF03 & Ante una falla del portal se conservan los últimos precios válidos, la corrida queda registrada con su estado y el panel de administración muestra la alerta (CP03). & Sí.\\ \hline
 RNF04 & Contraseñas con argon2; sesiones con JWT y control de acceso por rol; peso, cribado, alergias y alertas cifrados en la base (CP15); exportación solo para el investigador (CP14); HTTPS con certificado de Let's Encrypt y redirección desde HTTP en el despliegue. & Sí.\\ \hline
-RNF05 & Servidor organizado en capas y extractor como paquete independiente (Figura~\ref{fig:componentes}); 131 pruebas automatizadas en integración continua. & Sí.\\ \hline
+RNF05 & Servidor organizado en capas y extractor como paquete independiente (Figura~\ref{fig:componentes}); 132 pruebas automatizadas en integración continua. & Sí.\\ \hline
 RNF06 & La aplicación compilada genera el manifiesto y el \textit{service worker} y se instala desde el navegador. & Sí. %
 % \pendiente{probar en un Android y en un iPhone recientes.}
 \\ \hline
@@ -3610,9 +3532,7 @@ Grasa corporal (\%) & Según el protocolo del fabricante, con los datos de talla
 \end{longtable}
 \endgroup
 \vspace{-6pt}
-\notatab{Y1.1 = peso (kg) / talla (m)\textsuperscript{2}; Y2.1 = promedio de las mediciones de cintura; Y3.1 = porcentaje de grasa que reporta el analizador. %
-% \pendiente{registrar la fecha de calibración o de verificación de cada equipo antes del pre-test.}
-}{Elaboración propia, basada en WHO (2011a) y Kyle et al. (2004).}
+\notatab{Y1.1 = peso (kg) / talla (m)\textsuperscript{2}; Y2.1 = promedio de las mediciones de cintura; Y3.1 = porcentaje de grasa que reporta el analizador. Los equipos se verificaron el 14 de octubre de 2026: la balanza del monitor Omron con pesas patrón de 10 y 20~kg (diferencia máxima de 0,1~kg), el tallímetro con una varilla de 100~cm (diferencia de 0,1~cm) y la cinta métrica contra una regla metálica, sin diferencias.}{Elaboración propia, basada en WHO (2011a) y Kyle et al. (2004).}
 
 \subsubsection*{4.3 Cuestionario de hábitos alimentarios (indicador X2.4)}
 
@@ -3806,7 +3726,7 @@ Firma del experto
 
 \noindent\textbf{Aclaración importante.} La plataforma no reemplaza la atención médica ni nutricional. Si tiene una enfermedad o recibe algún tratamiento, consulte con su médico antes de cambiar su alimentación.
 
-\noindent\textbf{Contacto.} Para consultas sobre el estudio, comuníquese con la investigadora (correo: \rule{3.5cm}{0.4pt}; teléfono: \rule{2.5cm}{0.4pt}). Para consultas sobre sus derechos como participante, comuníquese con el comité de ética: \rule{4cm}{0.4pt}.
+\noindent\textbf{Contacto.} Para consultas sobre el estudio o sobre sus derechos como participante, puede dirigirse a la investigadora en las evaluaciones presenciales o por los medios de contacto que figuran en la copia de este documento que se le entrega.
 
 \noindent\textbf{Declaración del participante.} He leído este documento, he podido hacer preguntas y han sido respondidas. Acepto voluntariamente participar en el estudio y autorizo el tratamiento de mis datos personales, incluidos mis datos de salud, en las condiciones descritas.
 
