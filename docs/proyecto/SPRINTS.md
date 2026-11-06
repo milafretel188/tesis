@@ -131,7 +131,7 @@ Sin historias nuevas (ADR-006):
   al pasar el puntero y contraste de texto ≥ 4,5:1 (WCAG 2.2 AA). Capturas nuevas en el Anexo 5.
 - **Catálogo sintético** en `datos/insumos/sintetico` (43 alimentos, 48 preparaciones) con precios reales
   del SISAP: 100 perfiles verificados (Anexo 3, 5.3).
-- **Proveedor elegido:** Render, región Virginia; consentimiento `borrador-0.2` con el flujo transfronterizo.
+- **Proveedor elegido:** Render, región Virginia; consentimiento `borrador-0.2` con el flujo transfronterizo. *(Reemplazado en noviembre de 2026 por un VPS de Contabo con relevo de precios: ADR-007.)*
 - **Correcciones:** hora de las extracciones en UTC en la API, gramos en la lista de compras y tiempo de
   preparación en las recetas.
 - Pruebas: 111 del servidor, 6 del extractor y 13 del análisis (130).

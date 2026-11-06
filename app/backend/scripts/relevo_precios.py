@@ -21,6 +21,10 @@ from datetime import timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+# Con pythonw (tarea programada sin ventana) no hay consola: la salida se descarta y queda el registro
+for _flujo in ("stdout", "stderr"):
+    if getattr(sys, _flujo) is None:
+        setattr(sys, _flujo, open(os.devnull, "w", encoding="utf-8"))
 
 from app.servicios.precios import DIAS_VENTANA  # noqa: E402
 from app.tiempo import hoy as hoy_lima  # noqa: E402
@@ -31,7 +35,7 @@ ARCHIVO_REMOTO = "/tmp/relevo_precios.csv"
 
 
 def ssh_base(args) -> list[str]:
-    return ["-F", "NUL" if os.name == "nt" else "/dev/null", "-i", str(Path(args.llave).expanduser()),
+    return ["-i", str(Path(args.llave).expanduser()), "-o", "IdentitiesOnly=yes",
             "-o", "BatchMode=yes", "-o", "StrictHostKeyChecking=yes", "-o", "ConnectTimeout=20"]
 
 
@@ -44,6 +48,7 @@ def main() -> int:
     args = p.parse_args()
     logging.basicConfig(filename=args.registro, level=logging.INFO, encoding="utf-8",
                         format="%(asctime)s %(levelname)s %(message)s")
+    logging.getLogger("httpx").setLevel(logging.WARNING)
 
     hasta = hoy_lima()
     try:

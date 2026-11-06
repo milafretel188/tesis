@@ -1,79 +1,88 @@
-# Despliegue de la plataforma (sprint 5)
+# Despliegue de la plataforma
 
-La plataforma se despliega como **un solo servicio web de Python, sin contenedores** (ADR-002), más una
-base de datos **PostgreSQL** administrada. El mismo proceso:
+La plataforma corre en un **servidor virtual privado (VPS) de Contabo**, centro de datos de Alemania, con
+Ubuntu 24.04 (4 núcleos, 8 GB de memoria), **sin contenedores** (ADR-002). Dirección pública:
+`https://planalimentario.duckdns.org`. Decisión y motivos: [ADR-007](../decisiones/ADR-007-vps-y-relevo-de-precios.md).
 
-- entrega la aplicación compilada (`app/frontend/dist`) y la API (`/api`), en el mismo dominio y con HTTPS
-  del proveedor;
-- ejecuta las tareas programadas con APScheduler: extracción diaria del SISAP, recordatorios cada minuto y
-  planes semanales de madrugada.
+En el mismo servidor:
 
-Por eso debe correr **con un solo proceso de uvicorn** (sin `--workers`), siempre encendido: si el servicio
-se duerme por inactividad, las tareas programadas no corren.
+- **nginx** publica la plataforma con HTTPS (certificado de Let's Encrypt, renovación automática con
+  `certbot.timer`) y redirige HTTP a HTTPS;
+- **un solo proceso de uvicorn** (servicio `tesis` de systemd, usuario `tesis` sin acceso interactivo) entrega
+  la aplicación compilada y la API, y ejecuta con APScheduler los recordatorios (cada minuto) y los planes
+  semanales (05:00);
+- **PostgreSQL 16** local, con autenticación por usuario del sistema (no hay contraseña de base de datos);
+  respaldo diario en `/var/backups/tesis` (14 días).
 
-## Requisitos del servicio
+Seguridad del servidor: acceso solo por SSH con llave (contraseñas desactivadas), cortafuegos `ufw` con
+los puertos 22, 80 y 443, `fail2ban` y actualizaciones de seguridad automáticas.
 
-| Requisito | Por qué |
-|---|---|
-| Python 3.12 y Node 20 en la compilación, sin Docker | ADR-002 |
-| Proceso siempre encendido (sin suspensión por inactividad) | Tareas programadas (HU05, HU14, HU16) |
-| HTTPS con certificado del proveedor | RNF04; el Web Push solo funciona con HTTPS |
-| PostgreSQL administrado con copias de seguridad y cifrado del disco | RNF04, Ley N.º 29733 |
-| Variables de entorno secretas | Claves de sesión, de cifrado y VAPID |
-| Al menos 1 GB de memoria | pandas (extractor) y el solver CBC |
-| Salida a internet hacia el portal del SISAP | Extracción diaria; **verificar que el portal responda desde la región del servidor** |
+## Relevo de precios del SISAP
 
-## Pasos
+El portal del SISAP **no acepta conexiones desde el servidor** (fuera del Perú; la conexión TCP ni siquiera
+se establece). Por eso la extracción diaria corre en una computadora en Lima:
 
-**Compilación** (desde la raíz del repositorio):
+1. `app/backend/scripts/relevo_precios.py` extrae con `sisap.api.obtener_precios` (los últimos 10 días);
+2. copia el CSV al servidor por SSH, con llave;
+3. el servidor lo registra con `python -m app.cli importar-precios`, como una corrida más: sin duplicados,
+   corrigiendo los valores que cambiaron y quedando en la bitácora de extracciones (CP03, RNF03).
 
-```bash
-cd app/frontend && npm ci && npm run build && cd ../backend && pip install -r requirements.txt
+En el servidor `PROGRAMAR_EXTRACCION=false`. La tarea de Windows se crea una vez con:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File app\despliegue\programar_relevo.ps1 -Servidor root@5.183.32.93
 ```
 
-**Arranque** (desde `app/backend`):
+Corre a las 07:00 o apenas se encienda la computadora si estaba apagada. Registro:
+`%USERPROFILE%\relevo_precios.log`. Si un día no llegan precios, la plataforma usa los últimos válidos.
+
+## Instalación inicial (una sola vez, ya hecha)
 
 ```bash
-python -m alembic upgrade head && python -m uvicorn app.main:app --host 0.0.0.0 --port $PORT
+ssh tesis-vps 'bash -s planalimentario.duckdns.org' < app/despliegue/instalar_servidor.sh
 ```
 
-**Variables de entorno:**
+Crea el usuario de servicio, la base, el `.env` con claves aleatorias **generadas en el servidor** (nunca
+salen de él), el servicio systemd, nginx con HTTPS y el respaldo diario. Es idempotente.
 
-| Variable | Valor |
-|---|---|
-| `ENTORNO` | `produccion` (el servidor no arranca si falta alguna clave o si la base es SQLite) |
-| `DATABASE_URL` | `postgresql+psycopg://usuario:clave@servidor:5432/base` |
-| `CLAVE_SECRETA` | 32 caracteres aleatorios o más (firma de las sesiones) |
-| `CLAVE_CIFRADO` | `python -m app.cli generar-clave-cifrado`. **Guardar un respaldo fuera del servicio**: sin ella, los datos de salud no se pueden leer |
-| `VAPID_CLAVE_PUBLICA`, `VAPID_CLAVE_PRIVADA` | `python -m app.cli generar-claves-push` (las agrega a `.env`; copiarlas al servicio) |
-| `VAPID_CONTACTO` | `mailto:` del equipo |
-| `PROGRAMAR_EXTRACCION`, `PROGRAMAR_RECORDATORIOS`, `PROGRAMAR_PLANES` | `true` |
-| `CORS_ORIGENES` | No hace falta: la aplicación y la API comparten dominio |
+## Publicar una nueva versión
 
-**Después del primer arranque:**
+Desde Git Bash, en la raíz del repositorio, después de hacer commit:
 
-1. Crear las cuentas del equipo: `python -m app.cli crear-usuario correo admin` y `… investigador`.
+```bash
+bash app/despliegue/desplegar.sh
+```
+
+Compila la aplicación a partir del último commit, sube el código del servidor y del módulo `sisap`,
+instala las dependencias, aplica las migraciones (al arrancar el servicio) y reinicia. El `.env` y el
+entorno de Python del servidor se conservan.
+
+## Acceso desde la computadora del equipo
+
+`~/.ssh/config` define el alias `tesis-vps` con la llave `~/.ssh/contabo_tesis` (exclusiva para este
+servidor). Comandos útiles:
+
+```bash
+ssh tesis-vps 'systemctl status tesis --no-pager'          # estado del servicio
+ssh tesis-vps 'journalctl -u tesis -n 100 --no-pager'      # registro reciente
+ssh tesis-vps 'ls -lh /var/backups/tesis'                  # respaldos
+```
+
+Comandos de administración en el servidor (como el usuario `tesis`):
+
+```bash
+ssh -t tesis-vps 'cd /opt/tesis/app/backend && runuser -u tesis -- .venv/bin/python -m app.cli crear-usuario correo@ejemplo.com admin'
+```
+
+## Respaldo de la clave de cifrado
+
+`CLAVE_CIFRADO` (en `/opt/tesis/app/backend/.env`) descifra los datos de salud: **sin ella, los respaldos no
+sirven**. Guardar una copia fuera del servidor, por ejemplo en un gestor de contraseñas. No subirla al
+repositorio ni pegarla en chats.
+
+## Después del primer arranque
+
+1. Crear las cuentas del equipo (`crear-usuario … admin` y `… investigador`).
 2. Cargar las Tablas, las equivalencias y el catálogo (`docs/proyecto/FORMATOS_DATOS.md`).
-3. Ejecutar `python -m app.cli actualizar-precios` y revisar el panel de Administración.
-4. Verificar los planes: `python scripts/verificar_planes.py --n 100 --csv verificacion.csv` (Anexo 3, 5.3).
-5. Probar las notificaciones en un Android y en un iPhone con la aplicación instalada.
-
-## Proveedor
-
-**Render**, región Virginia (Estados Unidos), elegido para cerrar el diseño del despliegue (octubre de 2026):
-
-| Componente | Servicio |
-|---|---|
-| Aplicación y API | *Web Service* con entorno nativo de Python (sin Docker), plan de pago con al menos 1 GB de memoria y sin suspensión por inactividad |
-| Base de datos | PostgreSQL administrado del mismo proveedor y región, con copias de seguridad |
-| Dominio y HTTPS | Subdominio del proveedor con certificado automático (o dominio propio) |
-
-Motivos: ejecuta Python sin contenedores (ADR-002), mantiene el proceso encendido para las tareas
-programadas, ofrece PostgreSQL administrado en la misma región y HTTPS automático. Virginia es una de las
-regiones del proveedor más cercanas a Lima.
-
-Como el servidor queda fuera del Perú, el consentimiento informado (versión `borrador-0.3` en
-`app/referencia.py`) menciona el flujo transfronterizo de los datos personales (Ley N.º 29733). Antes de
-contratar, verificar el precio vigente y que el portal del SISAP responda desde la región elegida. Si se
-cambia de proveedor, basta con repetir los pasos anteriores: la plataforma no depende de servicios propios
-de Render.
+3. Verificar los planes: `python scripts/verificar_planes.py --n 100 --csv verificacion.csv` (Anexo 3, 5.3).
+4. Probar las notificaciones en un Android y en un iPhone con la aplicación instalada.

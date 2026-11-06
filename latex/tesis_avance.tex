@@ -1899,7 +1899,9 @@ El servidor se organiza en capas (Figura~\ref{fig:componentes}): la API recibe l
 \notatab{Las flechas indican dependencia (``usa''). El código de cada componente está en app/frontend, app/backend y SISAP del repositorio del proyecto.}{Elaboración propia.}
 \end{figure}
 
-La plataforma se despliega como un solo servicio web de Python, sin contenedores, más una base de datos PostgreSQL administrada (Figura~\ref{fig:despliegue}). Se eligió el proveedor Render, en su región de Virginia (Estados Unidos), porque ejecuta Python sin contenedores, mantiene el proceso siempre encendido, ofrece PostgreSQL administrado en la misma región y certificados HTTPS automáticos; como el servidor queda fuera del Perú, el consentimiento informado menciona el flujo transfronterizo de los datos. El mismo proceso entrega la aplicación compilada y la API en un único dominio con HTTPS, y ejecuta las tareas programadas: la extracción diaria de precios, la revisión de los recordatorios cada minuto y la generación de los planes semanales de madrugada. Por esas tareas, el servicio corre con un solo proceso y siempre encendido.
+La plataforma se despliega en un servidor virtual privado (VPS) con Ubuntu 24.04, alquilado al proveedor Contabo en su centro de datos de Alemania (Figura~\ref{fig:despliegue}). En el mismo servidor funcionan un solo proceso de Python, sin contenedores, que entrega la aplicación compilada y la API; la base de datos PostgreSQL; y el servidor web nginx, que publica la plataforma en un único dominio con HTTPS mediante un certificado de Let's Encrypt que se renueva automáticamente. Se eligió un VPS en lugar de un servicio administrado porque ofrece, a un costo fijo, recursos suficientes para el modelo de optimización (cuatro núcleos y 8~GB de memoria), mantiene el proceso siempre encendido y permite configurar el servidor sin restricciones. El acceso de administración solo se permite por SSH con llave, un cortafuegos abre únicamente los puertos web y de SSH, y la base de datos se respalda cada día. El proceso de Python ejecuta las tareas programadas, la revisión de los recordatorios cada minuto y la generación de los planes semanales de madrugada, por lo que corre con un solo proceso y siempre encendido.
+
+El portal del SISAP no acepta conexiones desde servidores ubicados fuera del Perú. Por eso, la extracción diaria de precios se ejecuta en una computadora del equipo en Lima, con una tarea programada que usa el mismo módulo de extracción y envía los precios al servidor por SSH; el servidor los registra como una corrida más, con las mismas reglas de la extracción directa, y si un día no llegan, la plataforma sigue usando los últimos precios válidos (RNF03). A este mecanismo se le denomina relevo de precios. Como el servidor se ubica fuera del Perú, el consentimiento informado menciona el flujo transfronterizo de los datos personales.
 
 \begin{figure}[!htbp]
 \centering
@@ -1916,29 +1918,30 @@ La plataforma se despliega como un solo servicio web de Python, sin contenedores
 \node[nodo, text width=30mm] (tel) at (0,0) {\textit{«dispositivo»}\\\textbf{Teléfono del participante}\\(Android o iPhone)\\[2pt]
   \artefacto{27mm}{\textit{«artefacto»} Aplicación web progresiva instalada}\\[1pt]
   \artefacto{27mm}{\textit{«artefacto»} Service worker}};
-\node[nodo, text width=30mm, below=12mm of tel] (pc) {\textit{«dispositivo»}\\\textbf{Computadora del equipo}\\[2pt]
-  \artefacto{27mm}{\textit{«artefacto»} Navegador: Administración y Datos del estudio}};
-\node[nodo, text width=42mm, right=15mm of tel.north east, anchor=north west] (srv) {\textit{«nodo»}\\\textbf{Servicio web en Render}\\(región Virginia, EE.~UU.)\\\textit{«entorno»} Python 3.12, sin contenedores\\[2pt]
+\node[nodo, text width=30mm, below=12mm of tel] (pc) {\textit{«dispositivo»}\\\textbf{Computadora del equipo}\\(Lima)\\[2pt]
+  \artefacto{27mm}{\textit{«artefacto»} Navegador: Administración y Datos del estudio}\\[1pt]
+  \artefacto{27mm}{\textit{«artefacto»} Relevo de precios: paquete sisap, tarea diaria 07:00}};
+\node[nodo, text width=42mm, right=15mm of tel.north east, anchor=north west] (srv) {\textit{«nodo»}\\\textbf{Servidor virtual (VPS)}\\(Contabo, Alemania)\\\textit{«entorno»} Ubuntu 24.04, Python 3.12, sin contenedores\\[2pt]
+  \artefacto{39mm}{\textit{«artefacto»} nginx: HTTPS (Let's Encrypt)}\\[1pt]
   \artefacto{39mm}{\textit{«artefacto»} uvicorn y FastAPI (app.main)}\\[1pt]
   \artefacto{39mm}{\textit{«artefacto»} Aplicación compilada (frontend/dist)}\\[1pt]
-  \artefacto{39mm}{\textit{«artefacto»} APScheduler: precios 06:00, recordatorios cada minuto, planes 05:00}\\[1pt]
-  \artefacto{39mm}{\textit{«artefacto»} Paquete sisap}};
-\node[nodo, text width=29mm, right=21mm of srv.north east, anchor=north west] (portal) {\textit{«nodo externo»}\\\textbf{Portal SISAP}\\(MIDAGRI)};
-\node[nodo, text width=29mm, below=10mm of portal] (db) {\textit{«nodo»}\\\textbf{PostgreSQL}\\administrado\\[2pt]
-  \artefacto{26mm}{\textit{«artefacto»} Base de la plataforma (22 tablas; datos de salud cifrados)}};
+  \artefacto{39mm}{\textit{«artefacto»} APScheduler: recordatorios cada minuto, planes 05:00}};
+\node[nodo, text width=29mm, below=10mm of pc] (portal) {\textit{«nodo externo»}\\\textbf{Portal SISAP}\\(MIDAGRI)};
+\node[nodo, text width=29mm, right=21mm of srv.north east, anchor=north west] (db) {\textit{«entorno»}\\\textbf{PostgreSQL 16}\\(en el mismo servidor)\\[2pt]
+  \artefacto{26mm}{\textit{«artefacto»} Base de la plataforma (22 tablas; datos de salud cifrados; respaldo diario)}};
 \node[nodo, text width=46mm, above=9mm of srv] (push) {\textit{«nodo externo»} \textbf{Servicio push del navegador}\\(FCM, APNs u otro, según el navegador)};
 \foreach \n in {tel,pc,srv,portal,push,db} {
   \draw[line width=0.55pt, black!75] (\n.north west) -- ++(2mm,2mm) -- ($(\n.north east)+(2mm,2mm)$) -- ($(\n.south east)+(2mm,2mm)$) -- (\n.south east);
   \draw[line width=0.55pt, black!75] (\n.north east) -- ++(2mm,2mm);
 }
 \draw[con] (tel.east) -- node[et, above]{HTTPS} (tel.east -| srv.west);
-\draw[con] (pc.east) -- node[et, above, sloped]{HTTPS} (srv.south west);
-\draw[con] (portal.west -| srv.east) -- node[et, above]{HTTPS, diario} (portal.west);
-\draw[con] (db.west -| srv.east) -- node[et, above]{TLS (5432)} (db.west);
+\draw[con] (pc.east) -- node[et, pos=0.4, below, sloped]{HTTPS y SSH} (srv.south west);
+\draw[con] (pc.south) -- node[et, right]{HTTP, diario} (portal.north);
+\draw[con] (db.west -| srv.east) -- node[et, above]{socket local} (db.west);
 \draw[con] (srv.north) -- node[et, right]{Web Push (VAPID)} (push.south);
 \draw[con, dashed] (push.west) -| node[et, pos=0.25, above]{notificación} (tel.north);
 \end{tikzpicture}
-\notatab{El servicio web y la base de datos se contratan en Render, región Virginia (Estados Unidos); los pasos y las variables de entorno están en el documento de despliegue del repositorio.}{Elaboración propia.}
+\notatab{El portal del SISAP no acepta conexiones desde el servidor, por lo que los precios llegan por relevo desde la computadora del equipo en Lima. Los pasos de instalación y despliegue están en el documento de despliegue del repositorio.}{Elaboración propia.}
 \end{figure}
 
 \section{Diseño de la interfaz}
@@ -1975,7 +1978,7 @@ Adaptación & Diseño pensado primero para el teléfono, que se amplía en table
 
 \section{Verificación antes de la intervención}
 
-Antes de la intervención, la plataforma se verifica de tres formas. Las pruebas automatizadas comprueban los cálculos en cada cambio del código. El plan de casos de prueba del Anexo~3 (sección~5) verifica los criterios de aceptación de cada historia; su porcentaje de aprobación muestra la adecuación funcional del software (ISO, 2023) antes de la intervención. Por último, se generan planes para al menos 100 perfiles de prueba y se comprueba que cumplan la meta energética, los rangos de macronutrientes y el presupuesto, lo que da una primera estimación de los indicadores X1.1 a X1.3. La integración continua ejecuta en cada cambio 130 pruebas automatizadas: 111 del servidor, 6 del extractor de precios y 13 del análisis de datos del estudio, además de la compilación y la revisión de estilo de la aplicación. El diseño de cada componente y el detalle de las pruebas están en el Anexo~3, y las pantallas de la plataforma, en el Anexo~5.
+Antes de la intervención, la plataforma se verifica de tres formas. Las pruebas automatizadas comprueban los cálculos en cada cambio del código. El plan de casos de prueba del Anexo~3 (sección~5) verifica los criterios de aceptación de cada historia; su porcentaje de aprobación muestra la adecuación funcional del software (ISO, 2023) antes de la intervención. Por último, se generan planes para al menos 100 perfiles de prueba y se comprueba que cumplan la meta energética, los rangos de macronutrientes y el presupuesto, lo que da una primera estimación de los indicadores X1.1 a X1.3. La integración continua ejecuta en cada cambio 131 pruebas automatizadas: 112 del servidor, 6 del extractor de precios y 13 del análisis de datos del estudio, además de la compilación y la revisión de estilo de la aplicación. El diseño de cada componente y el detalle de las pruebas están en el Anexo~3, y las pantallas de la plataforma, en el Anexo~5.
 
 % ---------------------------------------------------------------------
 % >>> OMITIDO: Capítulos V y VI (resultados, discusión, conclusiones y recomendaciones); se completan tras la intervención.
@@ -2989,10 +2992,10 @@ Servidor (API) & Python 3.12 con FastAPI & Mismo lenguaje que el extractor y el 
 Extracción de precios & Extractor propio del SISAP (httpx, requests, BeautifulSoup y pandas), instalado como paquete & Ya desarrollado; el backend lo usa mediante una interfaz que entrega los precios normalizados.\\ \hline
 Optimización & PuLP con el solver CBC & Modelado de problemas de programación lineal entera con solvers libres.\\ \hline
 Base de datos & SQLAlchemy y Alembic; SQLite en desarrollo y PostgreSQL en el despliegue & Datos relacionales; el mismo código funciona con ambos motores. Con cuatro mercados candidatos, las distancias se calculan sin extensiones geográficas.\\ \hline
-Tareas programadas & APScheduler, dentro del servidor & Ejecución periódica de la extracción diaria, de los recordatorios y de la recalibración semanal.\\ \hline
+Tareas programadas & APScheduler, dentro del servidor; tarea programada de Windows para el relevo de precios & Ejecución periódica de los recordatorios y de la recalibración semanal en el servidor, y de la extracción diaria de precios en la computadora del equipo en Lima.\\ \hline
 Notificaciones & Web Push con claves VAPID (pywebpush) y el \textit{service worker} de la aplicación & Recordatorios y mensajes de reenganche sin servicios de mensajería pagados. En iPhone requieren la aplicación instalada (iOS 16.4 o posterior); por eso los mensajes también se muestran dentro de la aplicación.\\ \hline
 Seguridad & argon2 (contraseñas), JWT (sesiones) y Fernet de la biblioteca cryptography (cifrado de los datos de salud) & Bibliotecas estándar y auditadas para cumplir RNF04.\\ \hline
-Despliegue & Render (región Virginia, Estados Unidos): un solo servicio web de Python que entrega la aplicación compilada y la API, con PostgreSQL administrado y HTTPS, sin contenedores & Un solo proceso ejecuta también las tareas programadas; el servidor no arranca en producción sin las claves de sesión y de cifrado.\\ \hline
+Despliegue & Servidor virtual privado (Contabo, Alemania) con Ubuntu 24.04: nginx con HTTPS de Let's Encrypt, un solo proceso de Python que entrega la aplicación compilada y la API, y PostgreSQL en el mismo servidor, sin contenedores & Un solo proceso ejecuta también las tareas programadas; el servidor no arranca en producción sin las claves de sesión y de cifrado.\\ \hline
 Gestión del proyecto & GitHub: repositorio, issues por historia, milestones por sprint e integración continua con GitHub Actions & Tablero del \textit{Product Backlog} y del \textit{Sprint Backlog}, y trazabilidad entre historias y código.\\ \hline
 \end{longtable}
 \endgroup
@@ -3202,7 +3205,7 @@ Precios mayoristas por ciudad & Igual, indicador mayorista & Los mismos campos, 
 \vspace{-6pt}
 \notatab{Las salidas se guardan con la fecha de la corrida. La consulta de Santa Anita llega hasta el día anterior. El histórico mayorista por ciudad está disponible desde 2008. En la extracción del 7 de octubre de 2026 se obtuvieron 45, 59 y 90 productos en los tres primeros mercados mayoristas y 84 en el registro minorista por ciudad.}{Elaboración propia, a partir del código del extractor (carpeta \texttt{SISAP/} del repositorio del proyecto).}
 
-La Figura~\ref{fig:seq_precios} muestra la secuencia de la extracción diaria.
+La Figura~\ref{fig:seq_precios} muestra la secuencia de la extracción diaria. En el despliegue, como el portal no acepta conexiones desde el servidor, la extracción se ejecuta en la computadora del equipo en Lima y su resultado se envía al servidor por SSH, donde se registra con las mismas reglas (relevo de precios, Capítulo~IV).
 
 \begin{figure}[H]
 \centering
@@ -3475,7 +3478,7 @@ Las Figuras~\ref{fig:seq_recordatorio} y~\ref{fig:seq_alerta} muestran la secuen
 
 \subsubsection*{4.5 Seguridad y privacidad}
 
-Los datos de salud se tratan como datos sensibles (Congreso de la República del Perú, 2011): se solicita el consentimiento dentro de la plataforma, se recogen solo los datos necesarios, las contraseñas se almacenan con la función de \textit{hash} argon2 y la comunicación se cifra con HTTPS. El peso, las respuestas del cribado, las alergias y los mensajes de alerta se guardan cifrados en la base de datos con una clave que se mantiene fuera de ella; el resto de la información queda protegida por el cifrado del disco del servicio de base de datos y por el control de acceso por rol. Cada participante tiene un código (por ejemplo, P0001) que ve en la plataforma y que se anota en la ficha antropométrica. Solo el rol investigador puede exportar los datos de uso, en un archivo CSV con una fila por participante y semana que contiene el código y los datos para calcular los indicadores X1.1 a X2.2, sin correo, peso, edad, distrito ni otros datos personales. Como el servidor se ubica en los Estados Unidos, el consentimiento informa del flujo transfronterizo de los datos personales.
+Los datos de salud se tratan como datos sensibles (Congreso de la República del Perú, 2011): se solicita el consentimiento dentro de la plataforma, se recogen solo los datos necesarios, las contraseñas se almacenan con la función de \textit{hash} argon2 y la comunicación se cifra con HTTPS. El peso, las respuestas del cribado, las alergias y los mensajes de alerta se guardan cifrados en la base de datos con una clave que se mantiene fuera de ella; el resto de la información queda protegida por el control de acceso por rol, por un servidor al que solo se accede por SSH con llave y por un cortafuegos que abre únicamente los puertos web y de SSH. Cada participante tiene un código (por ejemplo, P0001) que ve en la plataforma y que se anota en la ficha antropométrica. Solo el rol investigador puede exportar los datos de uso, en un archivo CSV con una fila por participante y semana que contiene el código y los datos para calcular los indicadores X1.1 a X2.2, sin correo, peso, edad, distrito ni otros datos personales. Como el servidor se ubica en Alemania, el consentimiento informa del flujo transfronterizo de los datos personales.
 
 % ---------------------------------------------------------------------
 \subsection*{5. Pruebas y validación}
@@ -3562,7 +3565,7 @@ RNF03 & Ante una falla del portal se conservan los últimos precios válidos, la
 RNF04 & Contraseñas con argon2; sesiones con JWT y control de acceso por rol; peso, cribado, alergias y alertas cifrados en la base (CP15); exportación solo para el investigador (CP14). & Sí. %
 % \pendiente{verificar HTTPS en el despliegue.}
 \\ \hline
-RNF05 & Servidor organizado en capas y extractor como paquete independiente (Figura~\ref{fig:componentes}); 130 pruebas automatizadas en integración continua. & Sí.\\ \hline
+RNF05 & Servidor organizado en capas y extractor como paquete independiente (Figura~\ref{fig:componentes}); 131 pruebas automatizadas en integración continua. & Sí.\\ \hline
 RNF06 & La aplicación compilada genera el manifiesto y el \textit{service worker} y se instala desde el navegador. & Sí. %
 % \pendiente{probar en un Android y en un iPhone recientes.}
 \\ \hline
@@ -3799,7 +3802,7 @@ Firma del experto
 
 \noindent\textbf{Costos y compensación.} La participación es gratuita y no recibirá pago por participar. El uso de la plataforma requiere conexión a internet desde su teléfono.
 
-\noindent\textbf{Confidencialidad y tratamiento de sus datos.} Sus datos de salud son datos sensibles y se tratarán conforme a la Ley N.º~29733, Ley de Protección de Datos Personales, y su reglamento. En el análisis se le identificará con un código y no con su nombre. Sus datos se guardarán cifrados en un servicio en la nube con servidores ubicados en los Estados Unidos, lo que constituye un flujo transfronterizo de datos personales, y solo la investigadora tendrá acceso a ellos. Los resultados se publicarán de forma agrupada, sin información que permita identificarlo. Sus datos se conservarán solo durante el tiempo necesario para completar la investigación. Usted puede ejercer en cualquier momento sus derechos de acceso, rectificación, cancelación y oposición escribiendo a la investigadora.
+\noindent\textbf{Confidencialidad y tratamiento de sus datos.} Sus datos de salud son datos sensibles y se tratarán conforme a la Ley N.º~29733, Ley de Protección de Datos Personales, y su reglamento. En el análisis se le identificará con un código y no con su nombre. Sus datos se guardarán en un servidor ubicado en Alemania, con los datos de salud cifrados, lo que constituye un flujo transfronterizo de datos personales, y solo la investigadora tendrá acceso a ellos. Los resultados se publicarán de forma agrupada, sin información que permita identificarlo. Sus datos se conservarán solo durante el tiempo necesario para completar la investigación. Usted puede ejercer en cualquier momento sus derechos de acceso, rectificación, cancelación y oposición escribiendo a la investigadora.
 
 \noindent\textbf{Participación voluntaria y retiro.} Su participación es voluntaria. Puede retirarse del estudio en cualquier momento, sin dar explicaciones y sin ninguna consecuencia, y solicitar que se eliminen sus datos.
 
