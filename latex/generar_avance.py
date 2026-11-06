@@ -25,7 +25,7 @@ def comentar(inicio, fin, motivo):
 
 # El Capítulo IV va completo (incluida la ejecución de los sprints y las pruebas del Anexo 3); solo se omiten
 # los Capítulos V y VI, que dependen del trabajo de campo.
-cap5 = indice(r"\chapter{Análisis y discusión de resultados}")
+cap5 = indice(r"\chapter{Resultados}")
 refs = indice(r"\capitulosinnumero{Referencias bibliográficas}")
 comentar(cap5, refs, "Capítulos V y VI (resultados, discusión, conclusiones y recomendaciones); se completan tras la intervención.")
 texto = "\n".join(lineas)

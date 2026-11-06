@@ -48,6 +48,7 @@
 \usepackage{booktabs}
 \usepackage{array}
 \usepackage{longtable}
+\usepackage{needspace}
 \usepackage{float}
 \usepackage{afterpage}
 \usepackage{enumitem}
@@ -331,18 +332,6 @@ Fretel Calderon, M. V. (2026). \textit{Plataforma digital integral de orientaci�
 \listoffigures
 \endgroup
 
-% ---------------------------------------------------------------------
-%  INTRODUCCIÓN
-% ---------------------------------------------------------------------
-\capitulosinnumero{Introducción}
-
-El exceso de peso es uno de los problemas de salud pública más extendidos en el Perú. En 2025, el 63,8\,\% de las personas de 15 años a más tenía sobrepeso u obesidad (Instituto Nacional de Estadística e Informática [INEI], 2026b), una proporción que expone a la mayoría de la población adulta a diabetes, hipertensión y enfermedades cardiovasculares. La alimentación es el principal factor modificable de este problema, pero cambiarla de forma sostenida es difícil: los planes disponibles no siempre se ajustan al presupuesto de las personas ni a los alimentos que encuentran en los mercados cercanos, y la motivación inicial suele agotarse antes de que las nuevas conductas se conviertan en hábitos.
-
-Esta investigación desarrolla una plataforma digital de orientación alimentaria personalizada, enfocada en la adopción de hábitos saludables, y evalúa en qué medida reduce el exceso de peso de adultos de Lima Metropolitana. La evaluación se realiza con un diseño pre-experimental de pre-test y post-test, mediante tres indicadores antropométricos: el índice de masa corporal, la circunferencia de cintura y el porcentaje de grasa corporal. La plataforma se construye con la metodología ágil Scrum Solo, una adaptación de Scrum para proyectos desarrollados por una sola persona.
-
-El documento se organiza en cinco capítulos. El Capítulo I presenta el problema, los objetivos, las hipótesis y los antecedentes. El Capítulo II expone los marcos teórico y conceptual de las variables. El Capítulo III describe el método de la investigación. El Capítulo IV resume el desarrollo de la plataforma, cuyo detalle se presenta en el Anexo 3, y el Capítulo V analiza y discute los resultados. Al final se presentan las conclusiones y las recomendaciones.
-
-
 % =====================================================================
 %  CUERPO DEL TRABAJO - numeración arábiga desde el Capítulo I
 % =====================================================================
@@ -350,8 +339,15 @@ El documento se organiza en cinco capítulos. El Capítulo I presenta el problem
 \pagenumbering{arabic}
 
 % ---------------------------------------------------------------------
-\chapter{Parte introductoria del trabajo}
+\chapter{Introducción}
 % ---------------------------------------------------------------------
+
+El exceso de peso es uno de los problemas de salud pública más extendidos en el Perú. En 2025, el 63,8\,\% de las personas de 15 años a más tenía sobrepeso u obesidad (Instituto Nacional de Estadística e Informática [INEI], 2026b), una proporción que expone a la mayoría de la población adulta a diabetes, hipertensión y enfermedades cardiovasculares. La alimentación es el principal factor modificable de este problema, pero cambiarla de forma sostenida es difícil: los planes disponibles no siempre se ajustan al presupuesto de las personas ni a los alimentos que encuentran en los mercados cercanos, y la motivación inicial suele agotarse antes de que las nuevas conductas se conviertan en hábitos.
+
+Esta investigación desarrolla una plataforma digital de orientación alimentaria personalizada, enfocada en la adopción de hábitos saludables, y evalúa en qué medida reduce el exceso de peso de adultos de Lima Metropolitana. La evaluación se realiza con un diseño pre-experimental de pre-test y post-test, mediante tres indicadores antropométricos: el índice de masa corporal, la circunferencia de cintura y el porcentaje de grasa corporal. La plataforma se construye con la metodología ágil Scrum Solo, una adaptación de Scrum para proyectos desarrollados por una sola persona.
+
+El documento se organiza en seis capítulos. El Capítulo I, Introducción, presenta el problema, su formulación, los objetivos, las hipótesis, la justificación y los limitantes. El Capítulo II, Marco teórico, reúne los antecedentes, las bases teóricas de las variables, las bases de datos que sustentan el estudio y el marco conceptual. El Capítulo III describe el método de la investigación. El Capítulo IV presenta el desarrollo de la solución: su metodología, su arquitectura, su diseño y su verificación, con el detalle técnico en el Anexo 3. El Capítulo V presenta los resultados y el Capítulo VI los discute. Al final se presentan las conclusiones, las recomendaciones, las referencias y los anexos.
+
 \section{Generalidades}
 
 La Organización Mundial de la Salud (OMS) define el sobrepeso y la obesidad como una acumulación anormal o excesiva de grasa que puede ser perjudicial para la salud. En adultos, se clasifican a partir del índice de masa corporal (IMC): hay sobrepeso cuando el IMC es igual o superior a 25 kg/m\textsuperscript{2} y obesidad cuando es igual o superior a 30 kg/m\textsuperscript{2}. Según las estimaciones más recientes de la OMS, en 2022 había en el mundo 2\,500 millones de adultos con sobrepeso, de los cuales 890 millones vivían con obesidad; es decir, el 43\,\% de los adultos tenía exceso de peso y el 16\,\% era obeso (World Health Organization [WHO], 2025). El exceso de peso eleva el riesgo de diabetes tipo 2, enfermedad cardiovascular, hipertensión y varios tipos de cáncer, y la OMS estima que, sin medidas efectivas, sus costos mundiales alcanzarán los 3 billones de dólares anuales hacia 2030 (WHO, 2025).
@@ -533,20 +529,6 @@ Determinar de qué manera la plataforma digital integral de orientación aliment
   \item Determinar de qué manera la plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables reduce el porcentaje de grasa corporal en adultos de Lima Metropolitana, 2026.
 \end{enumerate}
 
-\section{Justificación del estudio}
-
-\subsubsection*{Justificación teórica}
-
-La investigación integra tres cuerpos de conocimiento que suelen estudiarse por separado: la nutrición aplicada al control del peso, la ciencia del cambio de conducta y la formación de hábitos (Michie et al., 2011; Lally et al., 2010), y los sistemas de recomendación y de optimización aplicados a la planificación de menús (Trattner y Elsweiler, 2017). Su resultado mostrará si una intervención digital que combina el costo de los alimentos, su disponibilidad local y técnicas de cambio de conducta reduce el exceso de peso, medido con el IMC y también con indicadores de la cantidad de grasa corporal y de su distribución.
-
-\subsubsection*{Justificación práctica}
-
-La plataforma responde a tres barreras concretas del adulto limeño: el costo de los alimentos, el desconocimiento de dónde comprarlos a mejor precio y la dificultad de sostener los cambios. Utiliza datos públicos de precios que el Estado ya publica, los del Sistema de Abastecimiento y Precios (SISAP) del Ministerio de Desarrollo Agrario y Riego (MIDAGRI), y los convierte en planes de alimentación accionables, con una lista de compras por mercado. Para los profesionales de la salud, puede servir como herramienta de seguimiento complementaria a la consulta.
-
-\subsubsection*{Justificación social y económica}
-
-El exceso de peso afecta a más de seis de cada diez peruanos de 15 años a más y a dos de cada tres en Lima Metropolitana (INEI, 2026b), y el sobrepeso y la obesidad le costaron al país 4\,022 millones de dólares en 2019 (PMA et al., 2022). Una herramienta de bajo costo, que funciona desde el teléfono móvil, al que accede casi toda la población de Lima Metropolitana (INEI, 2026a), y que orienta a comer mejor sin gastar más, contribuye a la prevención en una población que con frecuencia no accede a una consulta nutricional periódica.
-
 \section{Hipótesis (General y específicas)}
 
 \subsubsection*{Hipótesis general}
@@ -562,6 +544,20 @@ La plataforma digital integral de orientación alimentaria personalizada enfocad
 \end{enumerate}
 
 Las hipótesis nula y alterna de cada contraste se formulan en el Capítulo~V, junto con la prueba estadística correspondiente.
+
+\section{Justificación del estudio}
+
+\subsubsection*{Justificación teórica}
+
+La investigación integra tres cuerpos de conocimiento que suelen estudiarse por separado: la nutrición aplicada al control del peso, la ciencia del cambio de conducta y la formación de hábitos (Michie et al., 2011; Lally et al., 2010), y los sistemas de recomendación y de optimización aplicados a la planificación de menús (Trattner y Elsweiler, 2017). Su resultado mostrará si una intervención digital que combina el costo de los alimentos, su disponibilidad local y técnicas de cambio de conducta reduce el exceso de peso, medido con el IMC y también con indicadores de la cantidad de grasa corporal y de su distribución.
+
+\subsubsection*{Justificación práctica}
+
+La plataforma responde a tres barreras concretas del adulto limeño: el costo de los alimentos, el desconocimiento de dónde comprarlos a mejor precio y la dificultad de sostener los cambios. Utiliza datos públicos de precios que el Estado ya publica, los del Sistema de Abastecimiento y Precios (SISAP) del Ministerio de Desarrollo Agrario y Riego (MIDAGRI), y los convierte en planes de alimentación accionables, con una lista de compras por mercado. Para los profesionales de la salud, puede servir como herramienta de seguimiento complementaria a la consulta.
+
+\subsubsection*{Justificación social y económica}
+
+El exceso de peso afecta a más de seis de cada diez peruanos de 15 años a más y a dos de cada tres en Lima Metropolitana (INEI, 2026b), y el sobrepeso y la obesidad le costaron al país 4\,022 millones de dólares en 2019 (PMA et al., 2022). Una herramienta de bajo costo, que funciona desde el teléfono móvil, al que accede casi toda la población de Lima Metropolitana (INEI, 2026a), y que orienta a comer mejor sin gastar más, contribuye a la prevención en una población que con frecuencia no accede a una consulta nutricional periódica.
 
 \section{Limitantes de la investigación (teóricas, temporales, espaciales)}
 
@@ -587,6 +583,12 @@ Las hipótesis nula y alterna de cada contraste se formulan en el Capítulo~V, j
   \item El estudio se circunscribe a adultos que residen en Lima Metropolitana. Para este ámbito, el SISAP publica precios diarios de los mercados mayoristas de Santa Anita, Gran Mercado Mayorista de Lima, Mercado Mayorista N.º 2 de Frutas y aves vivas, y un precio minorista promedio para la ciudad. Los resultados no se generalizan a otras ciudades, donde la disponibilidad de datos de precios y los patrones de consumo pueden ser distintos.
   \item La sugerencia de dónde comprar se limita a los mercados con precios publicados por el SISAP; los supermercados y bodegas no se incluyen. Como el precio minorista se publica para Lima en su conjunto y no por mercado ni por distrito, la comparación entre mercados se apoya sobre todo en los precios mayoristas.
 \end{itemize}
+
+% ---------------------------------------------------------------------
+\chapter{Marco teórico}
+% ---------------------------------------------------------------------
+
+Este capítulo presenta los conocimientos en los que se apoya la investigación. Primero se exponen los antecedentes, obtenidos mediante una búsqueda bibliográfica reproducible, y la brecha que la propuesta busca cubrir. Luego se desarrollan las bases teóricas, organizadas según las dos variables del estudio: la variable dependiente, el exceso de peso, con cada una de sus dimensiones (la masa corporal, la adiposidad abdominal y la composición corporal), sus determinantes y los beneficios de reducirlo; y la variable independiente, la plataforma digital de orientación alimentaria, con cada una de sus dimensiones (la personalización del plan alimentario, la adopción de hábitos saludables y la usabilidad) y los fundamentos con que se construye: la planificación de menús según precio y ubicación y la ingeniería de software. Después se describen las bases de datos que sustentan el estudio y, al final, se definen los principales conceptos empleados.
 
 % ---------------------------------------------------------------------
 \section{Antecedentes investigativos}
@@ -1053,14 +1055,8 @@ Metodológica & El abandono medio es del 38\,\% (Wang et al., 2024), el efecto c
 \vspace{-6pt}
 \notatab{Brecha elaborada a partir de los 33 estudios incluidos en la matriz de comparación.}{Elaboración propia.}
 
-
 % ---------------------------------------------------------------------
-\chapter{Marcos teórico y conceptual}
-% ---------------------------------------------------------------------
-
-Este capítulo presenta los conocimientos en los que se apoya la investigación. El marco teórico se organiza según las dos variables del estudio. Primero se aborda la variable dependiente, el exceso de peso, con cada una de sus dimensiones: la masa corporal, la adiposidad abdominal y la composición corporal, además de sus determinantes y de los beneficios de reducirlo. Después se aborda la variable independiente, la plataforma digital de orientación alimentaria, con cada una de sus dimensiones: la personalización del plan alimentario, la adopción de hábitos saludables y la usabilidad, además de los fundamentos con que se construye: la planificación de menús según precio y ubicación y la ingeniería de software. Al final se definen los principales conceptos empleados.
-
-\section{Marco teórico}
+\section{Bases teóricas}
 
 \subsection{Bases teóricas de la variable dependiente: exceso de peso}
 
@@ -1291,6 +1287,44 @@ Varias estrategias de diseño buscan sostener ese compromiso:
 
 La norma ISO/IEC 25010 define el modelo de calidad del producto de software, con características como la adecuación funcional, la eficiencia de desempeño, la compatibilidad, la capacidad de interacción (usabilidad), la fiabilidad, la seguridad, la mantenibilidad y la flexibilidad (International Organization for Standardization [ISO], 2023). Para evaluar la usabilidad percibida se emplea con frecuencia la escala SUS (\textit{System Usability Scale}), un cuestionario de diez ítems con puntuación de 0 a 100 (Brooke, 1996), cuyo valor de 68 se toma como promedio de referencia (Sauro y Lewis, 2016).
 
+\section{Bases de datos}
+\label{sec:bases_datos}
+
+El estudio se apoya en varias bases de datos, que cumplen funciones distintas (Tabla~\ref{tab:bases_datos}). Las bases bibliográficas y las estadísticas oficiales sustentan el problema y los antecedentes; los precios del SISAP, las Tablas peruanas de composición, el catálogo de preparaciones y las coordenadas de los mercados alimentan la plataforma; la base de la plataforma registra su funcionamiento; y la base de datos del estudio reúne las mediciones de los participantes, de la que se obtienen los indicadores y los resultados.
+
+\needspace{12\baselineskip}
+\begingroup
+\estilotabla
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.0cm}|>{\raggedright\arraybackslash}p{6.0cm}|>{\raggedright\arraybackslash}p{4.7cm}|}
+\caption{Bases de datos del estudio.}
+\label{tab:bases_datos}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Base de datos} & \textbf{Contenido y fuente} & \textbf{Uso en la tesis}\\
+\hline
+\endfirsthead
+\caption[]{Bases de datos del estudio (continuación).}\\
+\hline
+\rowcolor{encabezado}
+\textbf{Base de datos} & \textbf{Contenido y fuente} & \textbf{Uso en la tesis}\\
+\hline
+\endhead
+\multicolumn{3}{|l|}{\cellcolor{general}\textbf{Bases que sustentan el problema y los antecedentes}}\\ \hline
+Bases bibliográficas & Scopus, Web of Science, PubMed/MEDLINE, IEEE Xplore, SciELO, LILACS y ALICIA (CONCYTEC); 10\,607 registros exportados y 5\,841 únicos. & Búsqueda y selección de los 33 antecedentes (sección~\ref{sec:antecedentes}).\\ \hline
+Estadísticas oficiales & ENDES 2025 (INEI, 2026b), informe técnico del INS (2026), estadísticas de las tecnologías de información y comunicación en los hogares (INEI, 2026a), proyecciones de población (INEI, 2025) y Panorama de la FAO (FAO et al., 2026). & Magnitud del problema, población del estudio y justificación.\\ \hline
+\multicolumn{3}{|l|}{\cellcolor{general}\textbf{Bases que alimentan la plataforma}}\\ \hline
+Precios del SISAP (MIDAGRI) & Precio diario de cada producto en los mercados mayoristas de Lima, volumen de ingreso y precios minoristas y mayoristas de 28 ciudades. La plataforma guardó 22\,358 registros de precios entre el 28 de septiembre y el 15 de octubre de 2026. & Costo de cada preparación y de cada plan, presupuesto mínimo, sustitución por alzas y mercado sugerido (indicadores X1.2 y X1.3).\\ \hline
+Tablas peruanas de composición de alimentos (INS, 2017) & Energía y nutrientes por cada 100 g de los alimentos de consumo habitual en el país. & Aporte de energía y nutrientes de cada preparación y cumplimiento de la meta (indicador X1.1).\\ \hline
+Catálogo de preparaciones & Recetas peruanas con sus ingredientes en gramos, pasos y tiempo de preparación, revisadas por el nutricionista colaborador. & Opciones entre las que el modelo de optimización arma el plan semanal.\\ \hline
+Coordenadas de OpenStreetMap & Ubicación del centro de cada distrito de Lima Metropolitana y de los mercados mayoristas. & Distancia entre el distrito del usuario y cada mercado para sugerir dónde comprar.\\ \hline
+\multicolumn{3}{|l|}{\cellcolor{general}\textbf{Bases que genera el estudio}}\\ \hline
+Base de datos de la plataforma & Base relacional (PostgreSQL) de 22 tablas con los usuarios, perfiles, planes, comidas registradas, pesos, recalibraciones y alertas; los datos de salud se guardan cifrados (Anexo~3, Figura~\ref{fig:er}). & Funcionamiento de la plataforma y registro del sistema, del que se exportan, sin datos personales, los indicadores X1.1 a X2.2.\\ \hline
+Base de datos del estudio & Una fila por participante, identificado por su código, con una columna por indicador: X1.1 a X3.1 de la variable independiente e Y1.1 a Y3.1 de la variable dependiente, en el pre-test y el post-test cuando corresponde. Reúne la ficha de datos generales, la ficha antropométrica, los cuestionarios y el registro del sistema. & Fuente de todos los indicadores y de los resultados del Capítulo~V; se entrega en una versión anonimizada.\\ \hline
+\end{longtable}
+\endgroup
+\vspace{-6pt}
+\notatab{La base de datos del estudio es el equivalente del conjunto de datos de una investigación con modelos predictivos: de ella se obtienen todos los resultados que contrastan las hipótesis. Su estructura y su diccionario de variables se describen en el Capítulo~III (secciones de operacionalización y de análisis de datos).}{Elaboración propia.}
+
 \section{Marco conceptual}
 
 A continuación se definen los principales conceptos, en el sentido con que se usan en esta investigación, agrupados por variable.
@@ -1335,15 +1369,15 @@ A continuación se definen los principales conceptos, en el sentido con que se u
 \chapter{Método de la investigación}
 % ---------------------------------------------------------------------
 
-\section{Tipo, nivel y diseño de investigación}
-
-\subsection{Tipo de investigación}
-
-La investigación es de tipo aplicada, porque utiliza conocimientos de la nutrición, la ciencia del cambio de conducta y la ingeniería de software para resolver un problema concreto: el exceso de peso de los adultos de Lima Metropolitana. Su enfoque es cuantitativo, ya que mide las variables con instrumentos estandarizados y contrasta las hipótesis mediante pruebas estadísticas (Hernández-Sampieri y Mendoza, 2018).
+\section{Nivel, tipo y diseño de investigación}
 
 \subsection{Nivel de investigación}
 
 El nivel es explicativo, porque busca determinar el efecto de una variable independiente, la plataforma digital integral de orientación alimentaria personalizada enfocada en la adopción de hábitos saludables, sobre una variable dependiente, el exceso de peso (Hernández-Sampieri y Mendoza, 2018).
+
+\subsection{Tipo de investigación}
+
+La investigación es de tipo aplicada, porque utiliza conocimientos de la nutrición, la ciencia del cambio de conducta y la ingeniería de software para resolver un problema concreto: el exceso de peso de los adultos de Lima Metropolitana. Su enfoque es cuantitativo, ya que mide las variables con instrumentos estandarizados y contrasta las hipótesis mediante pruebas estadísticas (Hernández-Sampieri y Mendoza, 2018).
 
 \subsection{Diseño de investigación}
 
@@ -1608,12 +1642,12 @@ Base de datos de la plataforma & Extracción de los registros de uso para los in
 \end{itemize}
 
 % ---------------------------------------------------------------------
-\chapter{Desarrollo del trabajo de investigación}
+\chapter{Desarrollo de la solución}
 % ---------------------------------------------------------------------
 
 Este capítulo describe cómo se construye la plataforma que se evalúa en la investigación: la metodología de trabajo, la planificación de los sprints, la gestión de los riesgos, la arquitectura y la verificación previa a la intervención. El detalle de los requisitos y de cada componente está en el Anexo~3, y las pantallas, en el Anexo~5.
 
-\section{Metodología de trabajo: Scrum Solo}
+\section{Metodología de desarrollo: Scrum Solo}
 
 La plataforma se desarrolla con Scrum Solo (Pagotto et al., 2016), la adaptación de Scrum para proyectos en los que una sola persona construye el software. Es el caso de esta tesis: no hay un equipo que justifique los roles separados ni las reuniones diarias de Scrum, pero sí hace falta lo que Scrum aporta a un proyecto cuyos requisitos se precisan sobre la marcha: una lista de trabajo priorizada, iteraciones cortas y un incremento que alguien externo revisa al final de cada una. En Scrum Solo esa revisión la hace un orientador, papel que en una tesis corresponde al asesor. Las razones de la elección se amplían en el Anexo~3 (sección~3.1).
 
@@ -1966,7 +2000,7 @@ Adaptación & Diseño pensado primero para el teléfono, que se amplía en table
 Antes de la intervención, la plataforma se verifica de tres formas. Las pruebas automatizadas comprueban los cálculos en cada cambio del código. El plan de casos de prueba del Anexo~3 (sección~5) verifica los criterios de aceptación de cada historia; su porcentaje de aprobación muestra la adecuación funcional del software (ISO, 2023) antes de la intervención. Por último, se generan planes para al menos 100 perfiles sintéticos y se comprueba que cumplan la meta energética, los rangos de macronutrientes y el presupuesto, lo que da una primera estimación de los indicadores X1.1 a X1.3. La integración continua ejecuta en cada cambio 130 pruebas automatizadas: 111 del servidor, 6 del extractor de precios y 13 del análisis de datos del estudio, además de la compilación y la revisión de estilo de la aplicación. El diseño de cada componente y el detalle de las pruebas están en el Anexo~3, y las pantallas de la plataforma, en el Anexo~5.
 
 % ---------------------------------------------------------------------
-\chapter{Análisis y discusión de resultados}
+\chapter{Resultados}
 % ---------------------------------------------------------------------
 
 \pendiente{este capítulo se completa con los datos del pre-test, el post-test y los registros de uso. Las tablas muestran la estructura prevista.}
@@ -2119,17 +2153,19 @@ HE3 & Y3.1 & [ ] & [ ] & [ ] & [ ] & [ ] & [ ]\\
 
 \noindent Se acepta H\textsubscript{1} si se rechaza la hipótesis nula en las tres hipótesis específicas, es decir, si los tres indicadores del exceso de peso (Y1.1, Y2.1 e Y3.1) se reducen significativamente. \pendiente{redactar la decisión.}
 
-\section{Discusión}
+% ---------------------------------------------------------------------
+\chapter{Discusión}
+% ---------------------------------------------------------------------
 
-\subsection{Interpretación de los hallazgos principales}
+\section{Interpretación de los hallazgos principales}
 
 \pendiente{interpretar la magnitud de los cambios (no solo su significancia), compararla con los umbrales de beneficio clínico del 3\,\% y el 5\,\% de pérdida de peso, y relacionarla con la adherencia, la automaticidad y los componentes de la plataforma que más se usaron.}
 
-\subsection{Relación con los antecedentes investigativos}
+\section{Relación con los antecedentes investigativos}
 
 \pendiente{contrastar los resultados con Antoun et al. (2022), Bernabe-Ortiz et al. (2020), Germino et al. (2023), Wang et al. (2024) y los demás estudios incluidos en la matriz de comparación; contrastar la automaticidad alcanzada con Lally et al. (2010).}
 
-\subsection{Implicaciones prácticas y teóricas}
+\section{Implicaciones prácticas y teóricas}
 
 \pendiente{implicaciones para el uso de datos públicos de precios en salud, para el diseño de herramientas que favorezcan la adopción de hábitos y para la práctica nutricional.}
 
@@ -2489,9 +2525,9 @@ Y3. Composición corporal. &
 
 % =====================================================================
 \clearpage
-\section*{Anexo 3: Desarrollo del trabajo de investigación}
+\section*{Anexo 3: Desarrollo de la solución}
 \phantomsection
-\addcontentsline{toc}{section}{Anexo 3: Desarrollo del trabajo de investigación}
+\addcontentsline{toc}{section}{Anexo 3: Desarrollo de la solución}
 
 Este anexo documenta el desarrollo de la plataforma: el análisis de requisitos, con el diagrama de casos de uso; la arquitectura, las tecnologías y el modelo de datos; la aplicación de Scrum Solo; el diseño de los componentes centrales, con diagramas de secuencia de los procesos principales; y las pruebas. Los diagramas de componentes y de despliegue están en el Capítulo~IV.
 
