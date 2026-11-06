@@ -3560,9 +3560,7 @@ RNF02 & Generación del plan: mediana de 2,7~s y máximo de 5,7~s en 100 perfile
 % \pendiente{repetir en el servidor de despliegue con el catálogo validado.}
 \\ \hline
 RNF03 & Ante una falla del portal se conservan los últimos precios válidos, la corrida queda registrada con su estado y el panel de administración muestra la alerta (CP03). & Sí.\\ \hline
-RNF04 & Contraseñas con argon2; sesiones con JWT y control de acceso por rol; peso, cribado, alergias y alertas cifrados en la base (CP15); exportación solo para el investigador (CP14). & Sí. %
-% \pendiente{verificar HTTPS en el despliegue.}
-\\ \hline
+RNF04 & Contraseñas con argon2; sesiones con JWT y control de acceso por rol; peso, cribado, alergias y alertas cifrados en la base (CP15); exportación solo para el investigador (CP14); HTTPS con certificado de Let's Encrypt y redirección desde HTTP en el despliegue. & Sí.\\ \hline
 RNF05 & Servidor organizado en capas y extractor como paquete independiente (Figura~\ref{fig:componentes}); 131 pruebas automatizadas en integración continua. & Sí.\\ \hline
 RNF06 & La aplicación compilada genera el manifiesto y el \textit{service worker} y se instala desde el navegador. & Sí. %
 % \pendiente{probar en un Android y en un iPhone recientes.}
