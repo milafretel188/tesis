@@ -55,9 +55,10 @@ def reemplazar(viejo, nuevo):
     lineas = t.replace(viejo, nuevo).split("\n")
 
 
-# Portada: sin los datos que faltan (ORCID y asesores)
+# Portada: se conserva el ORCID de la autora; se ocultan los datos que faltan (asesores y sus ORCID)
 autor = indice("  Milagros Valeria Fretel Calderon\\par")
-comentar_bloque(autor + 1, indice("  \\vfill", autor) - 1)
+assert "orcid.org" in lineas[autor + 1], "falta el ORCID de la autora en la portada"
+comentar_bloque(autor + 2, indice("  \\vfill", autor) - 1)
 # Dedicatoria y agradecimientos (vacíos); en el avance, también el resumen y el abstract
 if ENTREGABLE:
     comentar_bloque(indice("%  DEDICATORIA") - 1, indice("%  RESUMEN") - 2)
