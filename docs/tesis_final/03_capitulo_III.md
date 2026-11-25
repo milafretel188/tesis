@@ -116,6 +116,8 @@ Se emplean dos técnicas. Para los indicadores de Y, la **encuesta**: el partici
 *Nota.* Las fichas técnicas de los instrumentos están en el Anexo 4. Elaboración propia.
 :::
 
+La escala SUS (*System Usability Scale*) es un instrumento estandarizado de diez ítems que produce un puntaje de 0 a 100 (Brooke, 1996); un puntaje de 68 corresponde al promedio de los sistemas evaluados con esta escala (Sauro y Lewis, 2016). Se aplica solo como información complementaria sobre la plataforma.
+
 El cuestionario de hábitos alimentarios es de elaboración propia, a partir de las *Guías alimentarias para la población peruana* (MINSA, 2019). Se eligió construirlo porque los cuestionarios validados en universitarios de la región incluyen dimensiones que la plataforma no aborda, como la actividad física o la alimentación emocional; por ejemplo, el cuestionario ECHAES, validado en 405 universitarios chilenos, tiene 35 preguntas en 10 dimensiones (Díaz et al., 2019).
 
 ### 3.4.3 Procedimiento de aplicación

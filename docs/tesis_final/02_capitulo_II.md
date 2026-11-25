@@ -4,7 +4,7 @@
 
 ### 2.1.1 Bases teóricas
 
-#### Hábitos alimentarios (variable Y)
+#### Bases teóricas de la variable dependiente: hábitos alimentarios
 
 Los hábitos alimentarios son conductas recurrentes de selección, preparación y consumo de alimentos (MINSA, 2019). Desde la psicología, un hábito es una conducta que se activa de forma automática ante una señal del contexto porque se repitió muchas veces en esa misma situación. Lally et al. (2010) siguieron a 96 personas que repetían a diario una conducta de alimentación, bebida o actividad en un mismo momento del día, y encontraron que la automaticidad crece rápido al inicio y se estabiliza después, con una mediana de 66 días para alcanzar su meseta. De ahí se desprenden dos ideas que guían la plataforma: la conducta debe repetirse en un contexto estable, como un momento fijo de la rutina, y los primeros días de repetición son los que más cambian la conducta.
 
@@ -16,7 +16,9 @@ Las *Guías alimentarias para la población peruana* (MINSA, 2019) traducen las 
 
 Para explicar por qué un estudiante no sigue estas recomendaciones aunque las conozca, se emplea el modelo COM-B (Michie et al., 2011), según el cual una conducta ocurre cuando la persona tiene la capacidad, la oportunidad y la motivación para realizarla. En el estudiante universitario, la limitación principal no suele ser el conocimiento, sino la oportunidad (tiempo, dinero, acceso a alimentos frescos) y la motivación automática, es decir, los hábitos ya formados. La plataforma actúa sobre ambas: reduce el costo y el esfuerzo de decidir qué comer y ayuda a repetir la conducta nueva hasta que se vuelva automática.
 
-#### Componentes de la plataforma (variable X)
+#### Bases teóricas de la variable independiente: plataforma web de planificación de menús con optimización de costos
+
+La plataforma es un sistema de información con tres componentes, que corresponden a las dimensiones de la variable independiente: la planificación de menús (X1), la optimización de costos (X2) y el seguimiento (X3). Se construyó con la metodología Scrum Solo.
 
 **X1. Planificación de menús.** El plan parte de los requerimientos de energía y nutrientes de cada usuario. La tasa metabólica en reposo (TMR) se estima con la ecuación de Mifflin et al. (1990):
 
@@ -28,15 +30,9 @@ donde *P* es el peso en kilogramos, *T* la talla en centímetros, *E* la edad en
 
 **X3. Seguimiento.** El seguimiento reúne las técnicas de cambio de conducta que ayudan a repetir la conducta. Según la taxonomía de Michie et al. (2013), la plataforma aplica el establecimiento y la revisión de metas, la planificación de la acción, el automonitoreo de la conducta, la retroalimentación y las señales o recordatorios. En los programas de alimentación para el control del peso, el autorregistro de lo que se come se asocia de forma consistente con mejores resultados (Burke et al., 2011). La planificación «si–entonces» vincula cada conducta con una situación concreta («si es la una de la tarde, entonces almuerzo lo planificado») y facilita que la conducta ocurra sin depender de la voluntad del momento (Gollwitzer, 1999). Los recordatorios en el momento elegido por el usuario aplican la lógica de las intervenciones justo a tiempo, que entregan el apoyo cuando la persona lo necesita (Nahum-Shani et al., 2018).
 
-#### Relación entre la plataforma y los hábitos: F(x)
+**Relación entre el uso de la plataforma y los hábitos.** La plataforma solo puede cambiar los hábitos si el estudiante la usa. El compromiso con una intervención digital tiene una dimensión de conducta, la frecuencia y la cantidad de uso, y una dimensión de experiencia, el interés y la atención que despierta (Perski et al., 2017). Por eso, la relación entre la plataforma y los hábitos, F(x), se expresa en el cambio de cada dimensión de los hábitos entre el pre-test y el post-test y en su relación con la adherencia al plan registrada por la plataforma.
 
-La plataforma solo puede cambiar los hábitos si el estudiante la usa. El compromiso con una intervención digital tiene una dimensión de conducta, la frecuencia y la cantidad de uso, y una dimensión de experiencia, el interés y la atención que despierta (Perski et al., 2017). Por eso, en esta investigación la relación entre la plataforma y los hábitos, F(x), se expresa en dos niveles: el cambio de cada dimensión de los hábitos entre el pre-test y el post-test, y su relación con la adherencia al plan registrada por la plataforma. Si la plataforma mejora los hábitos, se espera que los puntajes aumenten y que aumenten más en quienes más cumplieron el plan.
-
-#### Ingeniería de software: Scrum Solo y usabilidad
-
-Scrum Solo es una adaptación de Scrum para proyectos desarrollados por una sola persona (Pagotto et al., 2016). Conserva lo esencial de Scrum, una lista priorizada de requisitos (*Product Backlog*), iteraciones cortas (*sprints*) que entregan un incremento utilizable y la revisión de cada incremento, y elimina lo que solo tiene sentido en equipo, como la reunión diaria. El proceso tiene cuatro actividades: requisitos, *sprint*, implantación y gestión del proyecto. El *Product Owner* es el usuario o grupo de usuarios, y un orientador valida los incrementos.
-
-La usabilidad, que la norma ISO/IEC 25010 denomina capacidad de interacción (International Organization for Standardization [ISO], 2023), expresa qué tan fácil le resulta al usuario lograr sus objetivos con el sistema. Se mide con la escala SUS (*System Usability Scale*), de diez ítems, que produce un puntaje de 0 a 100 (Brooke, 1996); un puntaje de 68 corresponde al promedio de los sistemas evaluados con esta escala (Sauro y Lewis, 2016).
+**Metodología de desarrollo: Scrum Solo.** Scrum Solo es una adaptación de Scrum para proyectos desarrollados por una sola persona (Pagotto et al., 2016). Conserva lo esencial de Scrum, una lista priorizada de requisitos (*Product Backlog*), iteraciones cortas (*sprints*) que entregan un incremento utilizable y la revisión de cada incremento, y elimina lo que solo tiene sentido en equipo, como la reunión diaria. El proceso tiene cuatro actividades: requisitos, *sprint*, implantación y gestión del proyecto. El *Product Owner* es el usuario o grupo de usuarios, y un orientador valida los incrementos. Su aplicación en este proyecto se describe en el Capítulo IV.
 
 ## 2.2 Marco conceptual
 
