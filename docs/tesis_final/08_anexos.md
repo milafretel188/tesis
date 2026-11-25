@@ -319,11 +319,35 @@ Figura {{F:p_ingreso}}. Pantalla de ingreso
 :::
 
 ::: {custom-style="Image Caption"}
+Figura {{F:p_registro}}. Registro con el consentimiento informado 2.0 (HU01)
+:::
+
+::: {custom-style="Centrado"}
+![](img/01_registro.png){width=6.5cm}
+:::
+
+::: {custom-style="Image Caption"}
 Figura {{F:p_cribado}}. Cribado SCOFF y condiciones de exclusión (HU02)
 :::
 
 ::: {custom-style="Centrado"}
 ![](img/02_cribado.png){width=6.5cm}
+:::
+
+::: {custom-style="Image Caption"}
+Figura {{F:p_perfil}}. Mis datos, con el código de participante (HU03)
+:::
+
+::: {custom-style="Centrado"}
+![](img/03_perfil.png){width=6.5cm}
+:::
+
+::: {custom-style="Image Caption"}
+Figura {{F:p_meta}}. Meta energética sin déficit, con su explicación (HU04)
+:::
+
+::: {custom-style="Centrado"}
+![](img/04_meta.png){width=6.5cm}
 :::
 
 ::: {custom-style="Image Caption"}
@@ -399,6 +423,22 @@ Figura {{F:p_progreso}}. Racha, nivel y comidas cumplidas por semana (HU15)
 :::
 
 ::: {custom-style="Image Caption"}
+Figura {{F:p_logros}}. Logros de la formación del hábito (HU15)
+:::
+
+::: {custom-style="Centrado"}
+![](img/14_logros.png){width=6.5cm}
+:::
+
+::: {custom-style="Image Caption"}
+Figura {{F:p_investigador}}. Indicadores X1.1, X2.1 y X3.1 y exportación para la investigadora (HU19)
+:::
+
+::: {custom-style="Centrado"}
+![](img/16_investigador.png){width=6.5cm}
+:::
+
+::: {custom-style="Image Caption"}
 Figura {{F:p_admin}}. Panel de administración: estado de la extracción de precios (HU06 y HU07)
 :::
 
@@ -410,4 +450,3 @@ Figura {{F:p_admin}}. Panel de administración: estado de la extracción de prec
 *Nota.* Las pantallas muestran un usuario de prueba con datos ficticios. Elaboración propia.
 :::
 
-[Agregar las capturas actualizadas, con la versión del estudio de hábitos, del registro con el consentimiento 2.0 (HU01), de «Mis datos» (HU03), de la meta energética sin déficit (HU04), de los logros (HU15) y del panel del investigador (HU19).]{custom-style="Pendiente"}
