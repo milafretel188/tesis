@@ -1,0 +1,17 @@
+{
+  "id": "zhou2026",
+  "cita_apa_completa": "Zhou, Q., Jiang, J., Yin, Z., & Fan, R. (2026). Effect of digital health interventions on college students' lifestyle behaviors: Systematic review. Journal of Medical Internet Research, 28, e82192. https://doi.org/10.2196/82192",
+  "pais_contexto": "Revisión internacional de estudios en estudiantes de educación superior",
+  "objetivo": "Evaluar la efectividad y aplicabilidad de las intervenciones digitales de salud sobre conductas de estilo de vida en estudiantes universitarios (resumen).",
+  "tipo_estudio": "Revisión sistemática sin metaanálisis (PROSPERO CRD420251119078); 10 bases de datos; estudios de enero de 2010 a 2025 (métodos).",
+  "muestra": "46 publicaciones; 26 (57 %) sobre alimentación, 30 (65 %) sobre actividad física, 10 (22 %) sedentarismo, 6 (13 %) sueño (resumen); 30 ECA (resultados).",
+  "duracion": "Las intervenciones de 8 a 16 semanas se asociaron con resultados más favorables (resumen).",
+  "resultados_clave": [
+    "De los 46 estudios, 31 (67 %) informaron efectos positivos (resumen).",
+    "Las intervenciones digitales fueron más efectivas para mejorar la actividad física y la alimentación; la evidencia sobre sedentarismo y sueño es limitada (resumen).",
+    "No se hizo metaanálisis por la heterogeneidad (resultados)."
+  ],
+  "limitaciones": "Representatividad de las muestras, refinamiento de las intervenciones y rigor metodológico; evidencia limitada de efectividad a largo plazo (resumen).",
+  "aporte_a_la_tesis": "Evidencia específica de estudiantes universitarios: las intervenciones digitales mejoran la alimentación, aunque falta evidencia a largo plazo.",
+  "verificacion": "Extraído el 25/11/2026 de la versión de acceso abierto (CC BY 4.0). Solo se usan cifras leídas literalmente del texto (resumen y métodos); lo que la herramienta devolvió como resumen automático no se usa. La distribución por país y la asociación de funciones concretas con la efectividad no se verificaron."
+}

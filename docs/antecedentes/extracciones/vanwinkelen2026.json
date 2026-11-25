@@ -1,0 +1,17 @@
+{
+  "id": "vanwinkelen2026",
+  "cita_apa_completa": "Vanwinkelen, K., Spruyt, B., & Smits, T. (2026). Digital interventions targeting healthy and sustainable eating behavior: Systematic review and meta-analysis. Journal of Medical Internet Research, 28, e80821. https://doi.org/10.2196/80821",
+  "pais_contexto": "Revisión internacional; poblaciones no clínicas",
+  "objetivo": "Evaluar la efectividad de las intervenciones digitales para mejorar el consumo de alimentos saludables y sostenibles e identificar las características asociadas con mayor efectividad (resumen).",
+  "tipo_estudio": "Revisión sistemática y metaanálisis (PROSPERO CRD42023487955); Web of Science, Embase y Scopus; búsqueda del 19/01/2024 actualizada el 23/09/2025 (métodos).",
+  "muestra": "51 estudios únicos (38 ECA) con 24 652 participantes al inicio; 16 con adultos jóvenes; metaanálisis con 41 artículos, 57 intervenciones y 82 tamaños del efecto (métodos y resultados).",
+  "duracion": "No verificada.",
+  "resultados_clave": [
+    "Efecto global sobre el consumo de alimentos: d = 0,33 (IC 95 %: 0,25 a 0,42; P < 0,001; I² = 86 %) (resumen).",
+    "Adultos jóvenes: d = 0,46 (IC 95 %: 0,30 a 0,61) (resumen).",
+    "Intervenciones con indicaciones o recordatorios: d = 0,58 frente a 0,30 sin ellos (P = 0,04) (resumen)."
+  ],
+  "limitaciones": "Se necesitan más estudios de alta calidad (resumen).",
+  "aporte_a_la_tesis": "Cuantifica el efecto de las intervenciones digitales sobre el consumo de alimentos, mayor en adultos jóvenes y con recordatorios, como los de la plataforma.",
+  "verificacion": "Extraído el 25/11/2026 de la versión de acceso abierto (CC BY 4.0). Solo se usan cifras leídas literalmente del texto (resumen y métodos); lo que la herramienta devolvió como resumen automático no se usa. Incluye estudios orientados a alimentación basada en plantas; no se limita a universitarios."
+}

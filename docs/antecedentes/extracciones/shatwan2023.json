@@ -1,0 +1,17 @@
+{
+  "id": "shatwan2023",
+  "cita_apa_completa": "Shatwan, I. M., Alhefani, R. S., Bukhari, M. F., Hanbazazah, D. A., Srour, J. K., Surendran, S., Aljefree, N. M., & Almoraie, N. M. (2023). Effects of a smartphone app on fruit and vegetable consumption among Saudi adolescents: Randomized controlled trial. JMIR Pediatrics and Parenting, 6, e43160. https://doi.org/10.2196/43160",
+  "pais_contexto": "Arabia Saudita (Yeda); escolares de 13 a 18 años, no universitarios",
+  "objetivo": "Evaluar el efecto de una aplicación móvil sobre el consumo de frutas y verduras de adolescentes.",
+  "tipo_estudio": "Ensayo controlado aleatorizado (NCT05692765).",
+  "muestra": "120 aleatorizados; 104 completaron (control n = 49; intervención n = 55); edad media de 15,1 años.",
+  "duracion": "6 semanas.",
+  "resultados_clave": [
+    "Aplicación MyPlate (metas diarias por grupo de alimentos y seguimiento) con recordatorios semanales por WhatsApp.",
+    "Fruta, intervención: 1,48 antes y 1,70 después (P = 0,31); verduras, intervención: 1,50 y 1,43 (P = 0,30); sin diferencias entre grupos después de la intervención (fruta P = 0,52; verduras P = 0,35).",
+    "Conclusión: la aplicación no mejoró significativamente el consumo de frutas y verduras."
+  ],
+  "limitaciones": "Duración limitada y uso de cuestionarios de autorreporte; posible efecto Hawthorne en el grupo control; clases a distancia por la COVID-19.",
+  "aporte_a_la_tesis": "Contraejemplo: una aplicación que solo fija metas, sin plan concreto ni acompañamiento, no cambió el consumo en 6 semanas.",
+  "verificacion": "Extraído el 25/11/2026 de la versión de acceso abierto (CC BY 4.0). Solo se usan cifras leídas literalmente del texto (resumen y métodos); lo que la herramienta devolvió como resumen automático no se usa."
+}
