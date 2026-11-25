@@ -151,11 +151,11 @@ function DatosEstudio() {
             {ind.participantes} {ind.participantes === 1 ? 'participante' : 'participantes'} con plan de {ind.usuarios_registrados} {ind.usuarios_registrados === 1 ? 'registrado' : 'registrados'} · {ind.planes_generados} {ind.planes_generados === 1 ? 'plan' : 'planes'} · hasta la semana {ind.semana_maxima}
           </p>
           <dl className="cifras indicadores">
-            <div><dt>F1.1 Planes que cumplen energía y macronutrientes</dt><dd>{porcentaje(ind.x1_1)}</dd></div>
-            <div><dt>F1.2 Planes dentro del presupuesto</dt><dd>{porcentaje(ind.x1_2)}</dd></div>
-            <div><dt>F1.3 Costo diario promedio</dt><dd>{ind.x1_3 === null ? '—' : soles(ind.x1_3)}</dd></div>
-            <div><dt>F2.1 Comidas cumplidas</dt><dd>{porcentaje(ind.x2_1)}</dd></div>
-            <div><dt>F2.2 Activos en la semana 10</dt><dd>{ind.x2_2 === null ? 'Aún nadie llega' : porcentaje(ind.x2_2)}</dd></div>
+            <div><dt>X1.1 Planes que cumplen los requerimientos</dt><dd>{porcentaje(ind.x1_1)}</dd></div>
+            <div><dt>X2.1 Planes dentro del presupuesto</dt><dd>{porcentaje(ind.x1_2)}</dd></div>
+            <div><dt>Costo diario promedio de los planes</dt><dd>{ind.x1_3 === null ? '—' : soles(ind.x1_3)}</dd></div>
+            <div><dt>X3.1 Adherencia al plan (comidas cumplidas)</dt><dd>{porcentaje(ind.x2_1)}</dd></div>
+            <div><dt>Activos en la semana 2 (final)</dt><dd>{ind.x2_2 === null ? 'Aún nadie llega' : porcentaje(ind.x2_2)}</dd></div>
           </dl>
           {ind.alertas.length > 0 && (
             <>

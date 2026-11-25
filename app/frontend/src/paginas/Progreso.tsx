@@ -92,7 +92,6 @@ function GraficoPeso({ pesos }: { pesos: { fecha: string; peso_kg: number }[] })
   if (pesos.length === 0) return <p className="nota">Aún no hay registros de peso.</p>
   const primero = pesos[0]
   const ultimo = pesos[pesos.length - 1]
-  const cambio = ultimo.peso_kg - primero.peso_kg
   if (pesos.length < 2) {
     return <p className="nota">Peso inicial: {decimal(primero.peso_kg)} kg ({fechaCorta(primero.fecha)}). Registre su peso cada semana para ver su evolución.</p>
   }
@@ -128,7 +127,7 @@ function GraficoPeso({ pesos }: { pesos: { fecha: string; peso_kg: number }[] })
         <text x={ancho - m} y={alto - 4} fontSize="10" fill="var(--gris)" textAnchor="end">{fechaCorta(ultimo.fecha)}</text>
       </svg>
       <p className="nota">
-        {cambio < 0 ? `Ha bajado ${decimal(-cambio)} kg` : cambio > 0 ? `Ha subido ${decimal(cambio)} kg` : 'Su peso se mantiene'} desde el {fechaCorta(primero.fecha)}.
+        Pesos registrados del {fechaCorta(primero.fecha)} al {fechaCorta(ultimo.fecha)}. Su plan cubre su gasto diario: no busca que baje de peso.
       </p>
     </>
   )

@@ -1,14 +1,15 @@
-"""HU19: datos de uso anonimizados para calcular los indicadores F1.1 a F2.2 (Anexo 3, sección 4.4; RF18, RNF07).
+"""HU19: datos de uso anonimizados para calcular los indicadores X1.1, X2.1 y X3.1 (Anexo 4.3; RF18, RNF07).
 
-Cada participante se identifica con un código (P0001, P0002…) que ve en «Mis datos» y que el equipo anota en
-la ficha antropométrica; la exportación no incluye correo, nombre, peso, distrito ni ningún otro dato
+Cada participante se identifica con un código (P0001, P0002…) que ve en «Mis datos» y que anota en el
+cuestionario del estudio; la exportación no incluye correo, nombre, peso, distrito ni ningún otro dato
 personal. Una fila por participante y semana de intervención (contada desde su primer plan).
 
-  F1.1 = planes que cumplen la energía ±10 % y los macronutrientes cada día / planes generados × 100
-  F1.2 = planes con costo diario ≤ presupuesto todos los días / planes generados × 100
-  F1.3 = promedio del costo diario de los planes
-  F2.1 = comidas registradas como cumplidas / comidas planificadas × 100
-  F2.2 = participantes con al menos un registro en la semana 10 / participantes que iniciaron × 100
+  X1.1 = planes que cumplen la energía ±10 % y los macronutrientes cada día / planes generados × 100   (x1_1)
+  X2.1 = planes con costo diario ≤ presupuesto todos los días / planes generados × 100              (x1_2)
+  costo diario promedio de los planes (descriptivo)                                                   (x1_3)
+  X3.1 = comidas registradas como cumplidas / comidas planificadas × 100                             (x2_1)
+  activos en la semana final = participantes con registro en la semana 2 / que iniciaron × 100      (x2_2)
+Las claves internas (x1_1…) se conservan para no cambiar la API.
 """
 import csv
 import io
@@ -23,7 +24,7 @@ from ..models import Alerta, ComidaPlanificada, PlanAlimentario, PlatoRechazado,
 from ..tiempo import ZONA_LIMA
 from .habitos import adherencia_semanal
 
-SEMANA_FINAL = 10
+SEMANA_FINAL = 2  # la intervención del estudio de hábitos dura dos semanas
 COLUMNAS = ["codigo", "semana", "desde", "hasta", "planes_generados", "planes_cumplen_energia_macros",
             "planes_dentro_presupuesto", "costo_diario_promedio", "comidas_planificadas", "comidas_cumplidas",
             "adherencia", "activo", "plan_simplificado", "cambios_de_plato", "alertas_perdida_rapida"]
@@ -122,7 +123,7 @@ def indicadores(db: Session, hoy: date) -> dict:
         "x1_2": pct(sum(f["planes_dentro_presupuesto"] for f in datos), planes),
         "x1_3": round(statistics.mean(costos), 2) if costos else None,
         "x2_1": pct(sum(f["comidas_cumplidas"] for f in datos), planificadas),
-        # Solo se calcula cuando alguien llegó a la semana 10
+        # Solo se calcula cuando alguien llegó a la semana final
         "x2_2": pct(sum(f["activo"] for f in en_final), len(iniciaron)) if en_final else None,
         "semana_maxima": max((f["semana"] for f in datos), default=0),
         "alertas": [{"codigo": codigo(u), "fecha": f} for u, f in alertas],

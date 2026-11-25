@@ -110,5 +110,5 @@ function CodigoParticipante() {
     api<{ codigo: string }>('/auth/yo').then((u) => setCodigo(u.codigo)).catch(() => {})
   }, [])
   if (!codigo) return null
-  return <p className="sugerencia">Su código de participante es <strong>{codigo}</strong>. Muéstrelo en sus mediciones.</p>
+  return <p className="sugerencia">Su código de participante es <strong>{codigo}</strong>. Anótelo: lo usará en el cuestionario del estudio.</p>
 }
