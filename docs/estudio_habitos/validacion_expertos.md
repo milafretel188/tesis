@@ -120,16 +120,16 @@ P = pertinencia; R = relevancia; C = claridad. Escriba en cada casilla un valor 
 
 ## 4. Constancia de validación
 
-Yo, ................................................................................................, con DNI N.º ........................, de profesión ......................................................, con el grado de ......................................................, que laboro en ............................................................................, hago constar que he revisado el cuestionario de hábitos alimentarios de la investigación *«Plataforma web de planificación de menús con optimización de costos para mejorar los hábitos alimentarios de estudiantes de la FIIS-UNI, 2026»*, de la estudiante Milagros Valeria Fretel Calderon, y que, a mi criterio, el instrumento es:
+Yo, ................................................................................................, de profesión ......................................................, con el grado de ......................................................, que laboro en ............................................................................, hago constar que he revisado el cuestionario de hábitos alimentarios de la investigación *«Plataforma web de planificación de menús con optimización de costos para mejorar los hábitos alimentarios de estudiantes de la FIIS-UNI, 2026»*, de la estudiante Milagros Valeria Fretel Calderon, y que, a mi criterio, el instrumento es:
 
 ☐ Aplicable          ☐ Aplicable después de corregir          ☐ No aplicable
 
 | Dato | |
 |:----------------------------|:------------------------------------------------|
 | Años de experiencia profesional | |
-| Correo electrónico | |
-| Teléfono | |
 | Fecha | |
+
+Se informa al experto que esta constancia, con su nombre, grado y firma, formará parte de los anexos de la tesis, que la universidad publica en su repositorio institucional.
 
 \
 
