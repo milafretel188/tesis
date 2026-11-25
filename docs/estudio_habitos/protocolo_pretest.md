@@ -6,7 +6,7 @@ menos 34 al post-test (34 = t para muestras relacionadas, efecto medio dz = 0,5,
 
 | Momento | Fecha | Qué se hace |
 |---|---|---|
-| Juicio de expertos | 24–25/11 | 3 a 5 expertos califican los 16 ítems (`datos/estudio/plantillas/excel/ficha_validacion_expertos.xlsx`) |
+| Juicio de expertos | 24–25/11 | 3 a 5 expertos califican los 16 ítems y firman la constancia (`docs/estudio_habitos/validacion_expertos.docx`, o en digital `datos/estudio/plantillas/excel/ficha_validacion_expertos.xlsx`); la V de Aiken se calcula en `consolidado_v_aiken.xlsx` |
 | **Pre-test** | **Jueves 26/11** | Consentimiento, cuestionario, instalación de la app y primer plan |
 | Uso | 27/11 – 9/12 | Plan semanal, registro de comidas, recordatorios (sin sesiones presenciales) |
 | **Post-test** | **Jueves 10/12** | Mismo cuestionario + escala SUS |
@@ -90,4 +90,5 @@ Los ítems 7 a 12 se recodifican antes como 6 − respuesta.
   por ítem y se conserva el ítem si V ≥ 0,80 (Escurra, 1988), el mismo criterio de la tesis. Con 5 expertos el
   coeficiente es más estable que con 3. Guardar las fichas firmadas.
 - **Confiabilidad:** alfa de Cronbach por dimensión con las respuestas del pre-test.
+- **Base de datos:** las respuestas del formulario se copian en una copia de `datos/estudio/plantillas/excel/respuestas_pre_post.xlsx` guardada en `datos/estudio/privado/` (no se sube al repositorio). La hoja calcula Y1, Y2, Y3, el alfa por dimensión, la t para muestras relacionadas y el SUS.
 - Si un ítem se reformula por los expertos, se usa la versión reformulada en el pre-test y en el post-test.
