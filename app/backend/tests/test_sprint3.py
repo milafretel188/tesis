@@ -167,7 +167,7 @@ def test_api_genera_y_muestra_el_plan(cliente, db, monkeypatch):
     r = cliente.post("/api/planes", headers=cab)
     assert r.status_code == 201, r.text
     plan = r.json()
-    assert plan["meta_kcal"] == 1550
+    assert plan["meta_kcal"] == 2050
     assert len(plan["dias"]) == 7 and all(len(d["comidas"]) == 4 for d in plan["dias"])
     assert all(d["costo"] <= 15 for d in plan["dias"])
     assert cliente.get("/api/planes/actual", headers=cab).json()["id"] == plan["id"]

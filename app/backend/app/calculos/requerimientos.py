@@ -2,7 +2,9 @@
 
 - TMR: ecuación de Mifflin et al. (1990).
 - GET = TMR × NAF, con el límite inferior de cada rango de FAO et al. (2004).
-- Meta: E = max(GET − 500, Emin), Emin = 1 500 kcal hombres / 1 200 kcal mujeres (Jensen et al., 2014).
+- Meta: E = max(GET, Emin), Emin = 1 500 kcal hombres / 1 200 kcal mujeres. La plataforma busca hábitos
+  alimentarios saludables, no bajar de peso: el plan cubre el gasto estimado (sin déficit), para que nadie
+  coma de menos.
 - Macronutrientes: rangos del Institute of Medicine (2005).
 
 Parámetros pendientes de validación con el nutricionista colaborador.
@@ -19,7 +21,7 @@ NAF = {
     "vigoroso": 2.00,
 }
 
-DEFICIT_KCAL = 500.0
+DEFICIT_KCAL = 0.0  # sin déficit: el objetivo es la alimentación suficiente y variada
 ENERGIA_MINIMA = {"M": 1500.0, "F": 1200.0}
 
 # (fracción mínima de la energía, fracción máxima, kcal por gramo)
@@ -52,7 +54,7 @@ def gasto_energetico_total(tmr: float, nivel_actividad: str) -> float:
 
 
 def meta_energetica(get_kcal: float, sexo: str, deficit: float = DEFICIT_KCAL) -> float:
-    """Meta diaria con déficit moderado, sin bajar del mínimo de ingesta."""
+    """Meta diaria: el gasto estimado menos el déficit (cero por defecto), sin bajar del mínimo de ingesta."""
     _validar_sexo(sexo)
     return max(get_kcal - deficit, ENERGIA_MINIMA[sexo])
 

@@ -60,11 +60,13 @@ def test_perfil_fuera_de_rango(cliente, cambio):
     assert r.status_code == 422
 
 
-def test_aviso_imc_fuera_del_rango_del_estudio(cliente):
+def test_aviso_imc_bajo_peso(cliente):
     cab = registrar(cliente)
+    r = cliente.put("/api/perfil", headers=cab, json={**PERFIL_CP02, "peso_kg": 45})
+    assert r.json()["imc"] < 18.5
+    assert "profesional" in r.json()["aviso_imc"]
     r = cliente.put("/api/perfil", headers=cab, json={**PERFIL_CP02, "peso_kg": 55})
-    assert r.json()["imc"] < 25
-    assert "exceso de peso" in r.json()["aviso_imc"]
+    assert r.json()["aviso_imc"] is None                       # peso normal: sin aviso
 
 
 # --- HU04 ---------------------------------------------------------------------------------------
@@ -75,16 +77,16 @@ def test_cp02_meta_calorica(cliente):
     r = cliente.get("/api/requerimientos", headers=cab).json()
     assert r["tmr_kcal"] == 1464
     assert r["get_kcal"] == 2050
-    assert r["meta_kcal"] == 1550
-    assert r["macronutrientes"]["proteinas"] == {"minimo_g": 58, "maximo_g": 97}
-    assert "500" in r["explicacion"]
+    assert r["meta_kcal"] == 2050
+    assert r["macronutrientes"]["proteinas"] == {"minimo_g": 77, "maximo_g": 128}
+    assert "no que baje de peso" in r["explicacion"]
 
 
 def test_meta_minima_de_ingesta(cliente):
     cab = registrar(cliente)
     cliente.post("/api/cribado", headers=cab, json=CRIBADO_APTO)
     cliente.put("/api/perfil", headers=cab,
-                json={**PERFIL_CP02, "edad": 55, "peso_kg": 66, "talla_cm": 150})
+                json={**PERFIL_CP02, "edad": 59, "peso_kg": 38, "talla_cm": 145})
     r = cliente.get("/api/requerimientos", headers=cab).json()
     assert r["meta_kcal"] == 1200
     assert "mínimo" in r["explicacion"]

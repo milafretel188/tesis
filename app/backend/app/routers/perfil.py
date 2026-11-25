@@ -15,7 +15,7 @@ from ..tiempo import hoy as hoy_lima
 
 router = APIRouter(prefix="/api", tags=["HU03 perfil"])
 
-IMC_MIN, IMC_MAX = 25.0, 39.9
+IMC_BAJO_PESO, IMC_MAX = 18.5, 39.9
 
 
 def imc(peso_kg: float, talla_cm: float) -> float:
@@ -23,8 +23,9 @@ def imc(peso_kg: float, talla_cm: float) -> float:
 
 
 def aviso_imc(valor: float) -> str | None:
-    if valor < IMC_MIN:
-        return "Su IMC es menor que 25: la plataforma está dirigida a adultos con exceso de peso."
+    if valor < IMC_BAJO_PESO:
+        return ("Su IMC es menor que 18,5 (bajo peso): le recomendamos consultar a un profesional de la salud "
+                "antes de seguir un plan de alimentación.")
     if valor > IMC_MAX:
         return ("Su IMC es de 40 o más: le recomendamos un acompañamiento profesional; la plataforma no "
                 "está diseñada para ese caso.")

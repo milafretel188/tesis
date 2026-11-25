@@ -36,12 +36,12 @@ def test_meta_se_recalcula_cada_dos_semanas_con_el_ultimo_peso(db):
     perfil, _ = plan_sintetico(db)
     con_peso(db, peso=80)
     m = metas.meta_vigente(db, perfil, LUNES)
-    assert m.registro.motivo == "inicial" and round(m.registro.meta_kcal) == 1550   # CP02
+    assert m.registro.motivo == "inicial" and round(m.registro.meta_kcal) == 2050   # CP02, sin déficit
     con_peso(db, peso=76, fecha=LUNES + timedelta(days=7))
     assert metas.meta_vigente(db, perfil, LUNES + timedelta(days=13)).registro.id == m.registro.id
     nueva = metas.meta_vigente(db, perfil, LUNES + timedelta(days=14)).registro
     assert nueva.motivo == "recalculo" and nueva.peso_kg == 76
-    assert nueva.meta_kcal == pytest.approx(1550 - 40 * 1.4, abs=1)  # 4 kg menos: TMR −40 kcal, GET −56
+    assert nueva.meta_kcal == pytest.approx(2050 - 40 * 1.4, abs=1)  # 4 kg menos: TMR −40 kcal, GET −56
 
 
 def test_ajuste_por_alerta_no_supera_el_gasto_total(db):
@@ -49,7 +49,7 @@ def test_ajuste_por_alerta_no_supera_el_gasto_total(db):
     con_peso(db, peso=80)
     metas.meta_vigente(db, perfil, LUNES)
     m = metas.nueva_meta(db, perfil, LUNES, "alerta", ajuste=250)
-    assert round(m.meta_kcal) == 1800
+    assert m.meta_kcal == pytest.approx(m.get_kcal)             # sin déficit, la meta ya es el gasto total
     m = metas.nueva_meta(db, perfil, LUNES, "alerta", ajuste=1000)
     assert m.meta_kcal == pytest.approx(m.get_kcal)
     # el ajuste se conserva en el recálculo siguiente
@@ -114,7 +114,7 @@ def test_recalibracion_informa_el_cambio_de_meta(db, con_catalogo):
     rc.siguiente_plan(db, perfil, LUNES + timedelta(days=7))
     con_peso(db, peso=76, fecha=LUNES + timedelta(days=13))
     r = rc.siguiente_plan(db, perfil, LUNES + timedelta(days=14)).recalibracion
-    assert r.meta_kcal_despues < r.meta_kcal_antes and "pasó de 1 550 a" in r.mensaje
+    assert r.meta_kcal_despues < r.meta_kcal_antes and "pasó de 2 050 a" in r.mensaje
 
 
 def test_dificultad_tiempo_prefiere_recetas_rapidas(db, monkeypatch, con_catalogo):
@@ -175,7 +175,8 @@ def test_cp09_perdida_de_13_kg_por_semana_dos_semanas(db):
     alerta = revisar_perdida(db, perfil, hoy)
     assert alerta is not None and "1,3 y 1,3 kg por semana" in alerta.mensaje
     assert "profesional" in alerta.mensaje
-    assert alerta.meta_kcal_despues == pytest.approx(alerta.meta_kcal_antes + 250)
+    assert alerta.meta_kcal_despues == pytest.approx(alerta.meta_kcal_antes)   # ya cubre el gasto total
+    assert "se mantiene" in alerta.mensaje
     assert metas.meta_vigente(db, perfil, hoy).registro.motivo == "alerta"
     assert revisar_perdida(db, perfil, hoy) is None                              # una sola vez por día
     # el mensaje queda cifrado en la base
@@ -317,7 +318,7 @@ def test_integral_tres_semanas(cliente, db, monkeypatch, con_catalogo):
     cab = registrar(cliente)
     cliente.post("/api/cribado", headers=cab, json=CRIBADO_APTO)
     cliente.put("/api/perfil", headers=cab, json=PERFIL_CP02)
-    assert cliente.get("/api/requerimientos", headers=cab).json()["meta_kcal"] == 1550
+    assert cliente.get("/api/requerimientos", headers=cab).json()["meta_kcal"] == 2050
     plan = cliente.post("/api/planes", headers=cab).json()
     assert plan["recalibracion"] is None and plan["simplificado"] is False
 
@@ -336,11 +337,11 @@ def test_integral_tres_semanas(cliente, db, monkeypatch, con_catalogo):
         plan = cliente.post("/api/planes", headers=cab).json()
         assert f"semana {semana + 1} cumplió 28 de 28" in plan["recalibracion"]
 
-    # la segunda semana con −1,3 kg activó la alerta (CP09) y subió la meta
+    # la segunda semana con −1,3 kg activó la alerta (CP09); sin déficit, la meta ya es el gasto total
     assert r.json()["alerta"] is not None
     alertas = cliente.get("/api/habitos/alertas", headers=cab).json()
-    # la meta se recalculó con 77,4 kg (14 días) y la alerta le sumó 250 kcal
-    assert len(alertas) == 1 and alertas[0]["meta_kcal_despues"] == alertas[0]["meta_kcal_antes"] + 250
+    # la meta se recalculó con 77,4 kg (14 días) y la alerta la mantiene en el gasto total
+    assert len(alertas) == 1 and alertas[0]["meta_kcal_despues"] == alertas[0]["meta_kcal_antes"]
     assert plan["meta_kcal"] == alertas[0]["meta_kcal_despues"]
     assert cliente.post(f"/api/habitos/alertas/{alertas[0]['id']}/leida", headers=cab).status_code == 204
     assert cliente.get("/api/habitos/alertas", headers=cab).json() == []
@@ -349,7 +350,7 @@ def test_integral_tres_semanas(cliente, db, monkeypatch, con_catalogo):
     r = cliente.put(f"/api/habitos/recalibraciones/{semana['recalibracion']['id']}/dificultad", headers=cab,
                     json={"dificultad": "gusto"})
     assert "Cambiar" in r.json()["consejo"]
-    assert "Se aumentó en 250 kcal" in cliente.get("/api/requerimientos", headers=cab).json()["explicacion"]
+    assert "no se reduce" in cliente.get("/api/requerimientos", headers=cab).json()["explicacion"]
 
     # el investigador ve dos semanas completas con 100 % de adherencia
     db.add(Usuario(email="equipo@example.com", hash_clave="x", rol="investigador"))

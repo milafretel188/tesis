@@ -1,5 +1,5 @@
 """Pruebas de los cálculos base. Caso de control CP02 del Anexo 3:
-mujer, 35 años, 80 kg, 160 cm, sedentaria -> TMR 1 464 kcal; GET ≈ 2 050 kcal; meta ≈ 1 550 kcal.
+mujer, 35 años, 80 kg, 160 cm, sedentaria -> TMR 1 464 kcal; GET ≈ 2 050 kcal; meta = GET (sin déficit) ≈ 2 050 kcal.
 """
 import pytest
 
@@ -11,20 +11,20 @@ def test_caso_de_control_cp02():
     assert req.tmr == pytest.approx(1464)
     assert req.get == pytest.approx(2049.6)
     assert round(req.get, -1) == 2050
-    assert req.meta == pytest.approx(1549.6)
-    assert round(req.meta, -1) == 1550
+    assert req.meta == pytest.approx(2049.6)
+    assert round(req.meta, -1) == 2050
 
 
 def test_hombre_activo():
     req = r.calcular_requerimientos("M", 95, 175, 40, "activo")
     assert req.tmr == pytest.approx(1848.75)
     assert req.get == pytest.approx(1848.75 * 1.70)
-    assert req.meta == pytest.approx(1848.75 * 1.70 - 500)
+    assert req.meta == pytest.approx(1848.75 * 1.70)
 
 
 @pytest.mark.parametrize("sexo, minimo", [("F", 1200), ("M", 1500)])
 def test_la_meta_no_baja_del_minimo(sexo, minimo):
-    assert r.meta_energetica(1300, sexo) == minimo
+    assert r.meta_energetica(1100, sexo) == minimo
 
 
 def test_rangos_de_macronutrientes():

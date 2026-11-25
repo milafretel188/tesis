@@ -51,8 +51,9 @@ def requerimientos(usuario: Usuario = Depends(usuario_actual), db: Session = Dep
         f"{_kcal(r.get)} kcal. "
         + (f"Su meta es el mínimo de ingesta recomendado ({_kcal(r.meta)} kcal), para no comer de menos."
            if aplica_minimo else
-           f"Su meta resta {_kcal(DEFICIT_KCAL)} kcal a ese gasto para bajar de peso de forma moderada.")
-        + (f" Se aumentó en {_kcal(ajuste)} kcal porque bajó de peso más rápido de lo recomendado." if ajuste else "")
+           "Su meta cubre ese gasto: el plan busca que coma lo suficiente y de forma variada, no que baje de peso.")
+        + (" Como bajó de peso más rápido de lo recomendado, su meta no se reduce aunque baje su peso."
+           if ajuste else "")
         + f" Se calculó con su peso de {vigente.registro.peso_kg:.1f} kg".replace(".", ",")
         + f" y se actualizará el {vigente.proximo_recalculo:%d/%m} con su último peso registrado."
     )

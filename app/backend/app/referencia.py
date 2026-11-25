@@ -17,17 +17,18 @@ DISTRITOS = DISTRITOS_LIMA + DISTRITOS_CALLAO
 
 # Resumen del consentimiento informado del Anexo 4.7 de la tesis (el documento completo se firma en el pre-test).
 # Cambiar la versión obliga a aceptar de nuevo el texto al registrarse.
-CONSENTIMIENTO_VERSION = "1.0"
+CONSENTIMIENTO_VERSION = "2.0"
 CONSENTIMIENTO_TEXTO = (
     "Esta plataforma forma parte de una investigación de la Universidad Nacional de Ingeniería que evalúa si "
-    "una plataforma de orientación alimentaria reduce el exceso de peso en adultos de Lima Metropolitana. "
-    "Si acepta, usará la plataforma durante diez semanas y asistirá a dos evaluaciones presenciales, al inicio "
-    "y al final, en las que se medirán su peso, su talla, su cintura y su porcentaje de grasa. "
-    "Sus datos de salud son datos sensibles y se tratan conforme a la Ley N.° 29733: se analizan con un código "
-    "en lugar de su nombre, solo la investigadora tiene acceso a ellos y los resultados se publican de forma "
-    "agrupada. Se guardan en un servidor ubicado en Alemania, con los datos de salud cifrados, lo que "
-    "constituye un flujo transfronterizo de datos personales. Puede ejercer sus derechos de acceso, "
-    "rectificación, cancelación y oposición escribiendo a la investigadora. "
-    "La plataforma no reemplaza la atención médica ni nutricional. Su participación es voluntaria y gratuita, "
-    "y puede retirarse en cualquier momento, sin consecuencias, y pedir que se eliminen sus datos."
+    "una plataforma web de planificación de menús mejora los hábitos alimentarios de estudiantes universitarios. "
+    "Si acepta, responderá un cuestionario sobre sus hábitos de alimentación al inicio, usará la plataforma "
+    "durante dos semanas y responderá el mismo cuestionario y una encuesta sobre la plataforma al final. "
+    "No se realizan mediciones corporales. El plan cubre su gasto energético estimado: no busca que baje de peso. "
+    "Sus respuestas y sus datos se analizan con un código en lugar de su nombre, solo la investigadora tiene "
+    "acceso a ellos y los resultados se publican de forma agrupada, conforme a la Ley N.° 29733. Se guardan en un "
+    "servidor ubicado en Alemania, lo que constituye un flujo transfronterizo de datos personales; su peso y "
+    "las respuestas del cribado se guardan cifrados. Puede ejercer sus derechos de acceso, rectificación, "
+    "cancelación y oposición escribiendo a la investigadora. La plataforma no reemplaza la atención médica ni "
+    "nutricional. Su participación es voluntaria y gratuita, no afecta sus notas, y puede retirarse en "
+    "cualquier momento, sin consecuencias, y pedir que se eliminen sus datos."
 )

@@ -45,4 +45,4 @@ docs/
 - **Mantener sincronizados software y tesis:** si cambia el stack, la arquitectura, los requisitos o los parámetros (déficit, mínimos de ingesta, reglas de recalibración), actualizar el Capítulo IV y el Anexo 3 de `latex/tesis.tex`.
 - `SISAP/` es un módulo independiente: el backend lo consume por una interfaz clara (función o servicio que devuelve precios normalizados con fecha y mercado). No mezclar su código con el de `app/`.
 - Datos de salud = datos sensibles (Ley N.º 29733): no subir datos reales de participantes al repositorio; usar datos sintéticos en pruebas.
-- Pruebas automatizadas para los cálculos (TMR Mifflin, GET, meta energética, costo de preparaciones, índice de adherencia). Caso de control: mujer, 35 años, 80 kg, 160 cm, sedentaria → TMR 1 464 kcal; GET ≈ 2 050 kcal; meta ≈ 1 550 kcal.
+- Pruebas automatizadas para los cálculos (TMR Mifflin, GET, meta energética, costo de preparaciones, índice de adherencia). Caso de control: mujer, 35 años, 80 kg, 160 cm, sedentaria → TMR 1 464 kcal; GET ≈ 2 050 kcal; meta = GET ≈ 2 050 kcal (desde el 24/11/2026 la tesis trata de hábitos alimentarios, no de bajar de peso: sin déficit).
