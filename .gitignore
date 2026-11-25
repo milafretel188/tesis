@@ -67,3 +67,7 @@ SISAP/build_hist_mayorista_ciudades/hist_mayorista_2008_2024.csv
 # --- Datos del estudio: datos reales de participantes, NUNCA al repositorio (Ley N.º 29733) ---
 datos/estudio/privado/
 datos/analisis/.venv/
+
+# Intermedio del armado de la tesis en Word
+docs/tesis_final/_tesis_completa.md
+entregas/version_final/generado/

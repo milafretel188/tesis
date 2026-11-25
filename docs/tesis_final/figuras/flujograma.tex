@@ -1,0 +1,51 @@
+\begin{tikzpicture}[
+  font=\sffamily\scriptsize,
+  paso/.style={draw=black!70, rounded corners=2pt, text width=58mm, minimum height=10mm, align=center, inner sep=3pt, line width=0.5pt, fill=black!4},
+  inicio/.style={draw=black!80, rounded corners=5mm, text width=40mm, minimum height=8mm, align=center, fill=black!12, font=\sffamily\scriptsize\bfseries},
+  decision/.style={draw=black!70, diamond, aspect=2.6, text width=30mm, align=center, inner sep=1pt, fill=white},
+  fin/.style={draw=black!80, rounded corners=2pt, text width=58mm, minimum height=10mm, align=center, fill=black!15, font=\sffamily\scriptsize\bfseries},
+  flecha/.style={-{Stealth[length=2mm]}, line width=0.5pt, black!75},
+  titulo/.style={font=\sffamily\footnotesize\bfseries}
+]
+% --- Secuencia manual
+\node[titulo] (tm) at (0,0) {a) Secuencia actual (manual)};
+\node[inicio, below=4mm of tm] (m0) {Inicio de la semana};
+\node[paso, below=5mm of m0] (m1) {Decide qué comer cada día, sin un plan semanal};
+\node[paso, below=5mm of m1] (m2) {Busca recetas genéricas en internet o repite lo de siempre};
+\node[paso, below=5mm of m2] (m3) {Calcula el costo de memoria, sin precios actualizados de los mercados};
+\node[paso, below=5mm of m3] (m4) {Compra sin lista, donde le queda más cerca};
+\node[decision, below=5mm of m4] (m5) {¿Le alcanzó el tiempo o el dinero?};
+\node[paso, below=6mm of m5] (m6) {Recurre a comida rápida, snacks o salta comidas};
+\node[paso, below=5mm of m6] (m7) {No registra ni revisa lo que comió};
+\node[fin, below=5mm of m7] (m8) {Los hábitos no cambian};
+\draw[flecha] (m0) -- (m1);
+\draw[flecha] (m1) -- (m2);
+\draw[flecha] (m2) -- (m3);
+\draw[flecha] (m3) -- (m4);
+\draw[flecha] (m4) -- (m5);
+\draw[flecha] (m5) -- node[right, font=\sffamily\tiny]{No} (m6);
+\draw[flecha] (m6) -- (m7);
+\draw[flecha] (m7) -- (m8);
+\draw[flecha] (m5.east) -- ++(6mm,0) |- node[pos=0.25, right, font=\sffamily\tiny]{Sí} (m7.east);
+% --- Secuencia con la plataforma
+\node[titulo] (tp) at (78mm,0) {b) Secuencia con la plataforma};
+\node[inicio, below=4mm of tp] (p0) {Inicio de la semana};
+\node[paso, below=5mm of p0] (p1) {Registra su perfil, su presupuesto diario y su ubicación};
+\node[paso, below=5mm of p1] (p2) {Recibe un plan semanal que cumple sus requerimientos al menor costo, con precios del SISAP (X1 y X2)};
+\node[paso, below=5mm of p2] (p3) {Recibe la lista de compras con el mercado sugerido (X2)};
+\node[paso, below=5mm of p3] (p4) {Recibe recordatorios y registra cada comida con un toque (X3)};
+\node[decision, below=5mm of p4] (p5) {¿Cumplió el plan de la semana?};
+\node[paso, below=6mm of p5] (p6) {La plataforma simplifica el plan y fija una meta gradual (X3)};
+\node[paso, below=5mm of p6] (p7) {Revisa su resumen semanal, rachas y logros (X3)};
+\node[fin, below=5mm of p7] (p8) {Repite la conducta en el mismo contexto: el hábito se fortalece (Y1, Y2, Y3)};
+\draw[flecha] (p0) -- (p1);
+\draw[flecha] (p1) -- (p2);
+\draw[flecha] (p2) -- (p3);
+\draw[flecha] (p3) -- (p4);
+\draw[flecha] (p4) -- (p5);
+\draw[flecha] (p5) -- node[right, font=\sffamily\tiny]{No} (p6);
+\draw[flecha] (p6) -- (p7);
+\draw[flecha] (p7) -- (p8);
+\draw[flecha] (p5.east) -- ++(6mm,0) |- node[pos=0.25, right, font=\sffamily\tiny]{Sí} (p7.east);
+\draw[flecha, dashed] (p8.east) -- ++(9mm,0) |- node[pos=0.25, right, font=\sffamily\tiny, align=left]{Semana\\siguiente} (p2.east);
+\end{tikzpicture}

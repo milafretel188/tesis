@@ -1,0 +1,24 @@
+\begin{tikzpicture}[
+  font=\sffamily\scriptsize,
+  caja/.style={draw=black!70, rounded corners=2pt, text width=27mm, minimum height=13mm, align=center, inner sep=2pt, line width=0.5pt, fill=black!5},
+  central/.style={draw=black!80, fill=black!15, rounded corners=3pt, text width=140mm, minimum height=12mm, align=center, font=\sffamily\footnotesize\bfseries, line width=0.7pt},
+  flecha/.style={-{Stealth[length=2mm]}, line width=0.5pt, black!70}
+]
+\node[central] (p) {Hábitos alimentarios inadecuados en estudiantes de la FIIS-UNI};
+\node[caja, above=11mm of p, xshift=-44mm] (e1) {Bajo consumo de verduras, frutas, menestras y pescado};
+\node[caja, above=11mm of p] (e2) {Consumo frecuente de bebidas azucaradas, ultraprocesados y comida rápida};
+\node[caja, above=11mm of p, xshift=44mm] (e3) {Comidas omitidas y horarios irregulares};
+\node[caja, above=8mm of e2, text width=70mm] (e0) {Mayor riesgo de exceso de peso y de enfermedades no transmisibles en la adultez; menor bienestar durante los estudios};
+\node[caja, below=11mm of p, xshift=-57mm, text width=25mm] (c1) {No se planifica qué comer en la semana};
+\node[caja, below=11mm of p, xshift=-28.5mm, text width=25mm] (c2) {Presupuesto limitado y desconocimiento del costo de comer saludable};
+\node[caja, below=11mm of p, text width=25mm] (c3) {No se sabe dónde comprar alimentos frescos a mejor precio};
+\node[caja, below=11mm of p, xshift=28.5mm, text width=25mm] (c4) {Horarios de clases que desordenan las comidas};
+\node[caja, below=11mm of p, xshift=57mm, text width=25mm] (c5) {Herramientas sin seguimiento ni recordatorios adaptados al estudiante};
+\foreach \c in {c1,c2,c3,c4,c5} \draw[flecha] (\c.north) -- (\c.north |- p.south);
+\foreach \e in {e1,e2,e3} \draw[flecha] (\e.south |- p.north) -- (\e.south);
+\draw[flecha] (e2.north) -- (e0.south);
+\draw[flecha] (e1.north) |- (e0.west);
+\draw[flecha] (e3.north) |- (e0.east);
+\node[font=\sffamily\scriptsize\bfseries, anchor=east] at ([xshift=-2mm]e1.west) {Efectos};
+\node[font=\sffamily\scriptsize\bfseries, anchor=south] at ([yshift=1mm]c1.north west) {Causas};
+\end{tikzpicture}

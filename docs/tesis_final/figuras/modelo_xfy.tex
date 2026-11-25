@@ -1,0 +1,20 @@
+\begin{tikzpicture}[
+  font=\sffamily\scriptsize,
+  caja/.style={draw=black!70, rounded corners=2pt, text width=40mm, minimum height=12mm, align=center, inner sep=3pt, line width=0.5pt, fill=black!5},
+  funcion/.style={draw=black!80, rounded corners=3pt, text width=38mm, minimum height=48mm, align=center, fill=black!12, line width=0.7pt},
+  flecha/.style={-{Stealth[length=2mm]}, line width=0.6pt, black!75},
+  titulo/.style={font=\sffamily\footnotesize\bfseries, align=center}
+]
+\node[caja] (x2) at (0,0) {\textbf{X2. Optimización de costos}\\Plan dentro del presupuesto con precios del SISAP y lista de compras};
+\node[caja, above=6mm of x2] (x1) {\textbf{X1. Planificación de menús}\\Plan semanal que cumple los requerimientos};
+\node[caja, below=6mm of x2] (x3) {\textbf{X3. Seguimiento}\\Recordatorios, registro de comidas y metas graduales};
+\node[funcion, right=14mm of x2] (f) {\textbf{F(x)}\\[2mm] Relación entre la adopción de la plataforma y el cambio de los hábitos\\[2mm] Uso de los componentes durante dos semanas (adherencia al plan)};
+\node[caja, right=14mm of f] (y2) {\textbf{Y2. Moderación de alimentos no recomendados}};
+\node[caja, above=6mm of y2] (y1) {\textbf{Y1. Consumo de alimentos recomendados}};
+\node[caja, below=6mm of y2] (y3) {\textbf{Y3. Prácticas de alimentación}};
+\foreach \x in {x1,x2,x3} \draw[flecha] (\x.east) -- (\x.east -| f.west);
+\foreach \y in {y1,y2,y3} \draw[flecha] (\y.west -| f.east) -- (\y.west);
+\node[titulo, above=4mm of x1] {Entradas: componentes\\de la plataforma (X)};
+\node[titulo, above=4mm of f.north] {Procesamiento};
+\node[titulo, above=4mm of y1] {Resultado: hábitos\\alimentarios (Y)};
+\end{tikzpicture}
