@@ -190,7 +190,7 @@ def paginar(docx: Path) -> None:
 def main() -> None:
     texto = "\n\n".join((AQUI / c).read_text(encoding="utf-8") for c in CAPITULOS)
     texto = numerar(texto)
-    cuerpo = texto.split("<!-- REFERENCIAS -->")[0]
+    cuerpo = texto.replace("<!-- REFERENCIAS -->", "")  # también cuenta las citas de los anexos
     texto = texto.replace("<!-- REFERENCIAS -->", bloque_referencias(cuerpo))
     pendientes = len(re.findall(r'custom-style="Pendiente"', texto))
     print("marcas de pendiente:", pendientes)
