@@ -4,7 +4,7 @@
 
 ### 5.1.1 Participantes
 
-[Número de estudiantes convocados, que asistieron al pre-test, que fueron excluidos por el cribado, que completaron el post-test y que abandonaron, con sus motivos si se conocen.]{custom-style="Pendiente"}
+Los 40 estudiantes convocados respondieron el cuestionario del pre-test el 26 de noviembre de 2026, cada uno identificado con su código de participante. [Agregar cuántos completaron el post-test y cuántos abandonaron, con sus motivos si se conocen.]{custom-style="Pendiente"}
 
 : Tabla {{T:participantes}}. Características de los participantes en el pre-test
 
@@ -41,12 +41,12 @@
 
 | Dimensión | Pre-test, media (DE) | Post-test, media (DE) | Diferencia, media (DE) |
 |:------------------------------------|:-------------:|:-------------:|:-------------:|
-| Y1.1 Consumo de alimentos recomendados | [ ]{custom-style="Pendiente"} | [ ]{custom-style="Pendiente"} | [ ]{custom-style="Pendiente"} |
-| Y2.1 Moderación de alimentos no recomendados | [ ]{custom-style="Pendiente"} | [ ]{custom-style="Pendiente"} | [ ]{custom-style="Pendiente"} |
-| Y3.1 Prácticas de alimentación | [ ]{custom-style="Pendiente"} | [ ]{custom-style="Pendiente"} | [ ]{custom-style="Pendiente"} |
+| Y1.1 Consumo de alimentos recomendados | 39,2 (15,3) | [ ]{custom-style="Pendiente"} | [ ]{custom-style="Pendiente"} |
+| Y2.1 Moderación de alimentos no recomendados | 37,0 (16,4) | [ ]{custom-style="Pendiente"} | [ ]{custom-style="Pendiente"} |
+| Y3.1 Prácticas de alimentación | 44,7 (15,1) | [ ]{custom-style="Pendiente"} | [ ]{custom-style="Pendiente"} |
 
 ::: {custom-style="Nota"}
-*Nota.* Puntajes de 0 a 100; un puntaje mayor indica hábitos más saludables. Solo participantes con pre-test y post-test. Elaboración propia.
+*Nota.* Pre-test con los 40 participantes; se recalculará solo con quienes completen el post-test. Puntajes de 0 a 100; un puntaje mayor indica hábitos más saludables. Solo participantes con pre-test y post-test. Elaboración propia.
 :::
 
 [Describir los ítems que más cambiaron en cada dimensión y la usabilidad (media del puntaje SUS).]{custom-style="Pendiente"}

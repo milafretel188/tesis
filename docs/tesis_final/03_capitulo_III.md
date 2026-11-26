@@ -147,7 +147,7 @@ donde *S* es la suma de las diferencias entre la valoración de cada experto y e
 
 **Resultados de la validación.** De los 48 coeficientes (16 ítems por tres criterios), 39 fueron iguales a 1,00 y 9 iguales a 0,67; el promedio fue de 1,00 en pertinencia, 0,96 en relevancia y 0,85 en claridad. Los ítems 1, 5, 6, 9, 10, 13, 14, 15 y 16 tuvieron un coeficiente menor que 0,80 en algún criterio y se reformularon según sus observaciones: se precisó la redacción de los ítems 1 y 5; se indicó una cantidad de agua de referencia (ítem 6); se acotaron los snacks a los de bajo valor nutricional (ítem 9); el ítem 10 se centró en una sola conducta, el consumo de alimentos fritos, porque las frituras y la comida rápida pueden tener frecuencias distintas; se admitió que la hora del desayuno varíe según las clases (ítem 13); se definió qué es comer en horarios regulares (ítem 14); se agregó una imagen del plato saludable (ítem 15); y se incluyeron las preparaciones caseras hechas por familiares o en menús (ítem 16). La experta consideró el instrumento aplicable después de incorporar estas correcciones. La versión aplicada en el pre-test y en el post-test es la del Anexo 4.
 
-**Confiabilidad del cuestionario.** La consistencia interna se estima con el coeficiente alfa de Cronbach (Cronbach, 1951) para cada dimensión, con las respuestas del pre-test. Se considera aceptable un valor igual o superior a 0,70.
+**Confiabilidad del cuestionario.** La consistencia interna se estima con el coeficiente alfa de Cronbach (Cronbach, 1951) para cada dimensión, con las respuestas del pre-test. Se considera aceptable un valor igual o superior a 0,70. Con las 40 respuestas del pre-test, el alfa fue de 0,751 en Y1, 0,774 en Y2, 0,588 en Y3 y 0,830 en el cuestionario completo. La consistencia de Y3 es inferior a 0,70, lo que se atribuye a que la dimensión tiene solo cuatro ítems que describen prácticas distintas; sus resultados se interpretan con esa reserva.
 
 **Validez del registro del sistema.** Los indicadores de X se calculan con el mismo código que genera los planes, y ese cálculo está cubierto por pruebas automatizadas que comprueban, con casos conocidos, el cumplimiento de la energía y los macronutrientes, el costo y la adherencia (Anexo 3).
 
@@ -168,6 +168,7 @@ Los cálculos se realizan en una hoja de cálculo preparada para el estudio, que
 - El muestreo por conveniencia no garantiza que la muestra represente a todos los estudiantes de la FIIS; es probable que participen quienes ya tienen interés en mejorar su alimentación.
 - Sin grupo control, el cambio entre el pre-test y el post-test puede deberse en parte a otros factores, como el efecto de responder dos veces el mismo cuestionario o el cambio de rutina por los exámenes de fin de semestre.
 - El autorreporte puede sobrestimar las conductas saludables, en especial en el post-test, cuando el participante sabe que usó una herramienta para mejorarlas.
+- La dimensión Y3 (prácticas de alimentación) tuvo una consistencia interna menor que 0,70 (alfa = 0,588).
 - La validez de contenido del cuestionario se evaluó con una sola experta, por lo que no se pudo estimar el acuerdo entre jueces.
 - Los participantes que abandonan antes del post-test no se incluyen en la prueba de hipótesis; se informa su número y se comparan sus puntajes del pre-test con los de quienes completaron el estudio.
 

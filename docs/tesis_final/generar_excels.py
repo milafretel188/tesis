@@ -376,8 +376,8 @@ def libro_portafolio(destino: Path) -> None:
         ("22 de noviembre de 2026", "Revisión del profesor: replanteo a hábitos alimentarios", "Terminado", "—"),
         ("24 de noviembre de 2026", "Plataforma sin déficit calórico y consentimiento 2.0", "Terminado",
          "Historial de git"),
-        ("24 y 25 de noviembre de 2026", "Juicio de expertos del cuestionario", "[Por registrar]", "Constancias firmadas"),
-        ("26 de noviembre de 2026", "Pre-test", "[Por registrar]", "Formulario y lista de asistencia"),
+        ("24 y 25 de noviembre de 2026", "Juicio de experta y cuestionario versión 2", "Terminado", "Constancias firmadas"),
+        ("26 de noviembre de 2026", "Pre-test (40 participantes)", "Terminado", "Formulario y lista de asistencia"),
         ("27 de noviembre al 9 de diciembre de 2026", "Uso de la plataforma (intervención)", "[Por registrar]",
          "Registro del sistema"),
         ("10 de diciembre de 2026", "Post-test y escala SUS; exportación del registro", "[Por registrar]",
@@ -429,7 +429,7 @@ def libro_portafolio(destino: Path) -> None:
         ("Cuestionario de hábitos alimentarios (16 ítems)", "Y1.1, Y2.1, Y3.1",
          "docs/estudio_habitos/protocolo_pretest.md (sección 4); Anexo 4 de la tesis", "Formulario en línea"),
         ("Documento de validación por expertos", "Validez del cuestionario", "docs/estudio_habitos/validacion_expertos.docx",
-         "Firmado por 3 expertos"),
+         "Firmado por la experta"),
         ("Consolidado de la V de Aiken", "Validez", "datos/estudio/plantillas/excel/consolidado_v_aiken.xlsx", ""),
         ("Base de respuestas pre/post", "Y, alfa, prueba t, SUS", "datos/estudio/plantillas/excel/respuestas_pre_post.xlsx",
          "La copia con datos reales va en datos/estudio/privado/"),
@@ -467,7 +467,7 @@ def libro_portafolio(destino: Path) -> None:
     titulo(ws, "Pendientes de la versión final", "C")
     filas = [
         ("Confirmar la población (1 500 matriculados) y citar la fuente", "Autora", "Capítulo III"),
-        ("Registrar el juicio de expertos (V de Aiken) y anexar las constancias", "Autora", "Capítulo III y Anexo 4"),
+        ("Anexar la constancia firmada por la experta", "Autora", "Capítulo III y Anexo 4"),
         ("Aplicar el pre-test (26/11) y el post-test (10/12)", "Autora", "Capítulo V"),
         ("Completar los resultados, la discusión y las conclusiones 1 a 4", "Autora (con apoyo)", "Capítulo V y conclusiones"),
         ("Cifra de hábitos en universitarios de Lima con fuente verificada", "Autora (con apoyo)", "Capítulo I"),

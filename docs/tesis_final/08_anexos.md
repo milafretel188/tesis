@@ -219,7 +219,7 @@ Las pruebas automatizadas del servidor se ejecutan con pytest y cubren cada spri
 | Escala | 1 = Nunca; 2 = Rara vez (una vez por semana o menos); 3 = A veces (dos o tres veces por semana); 4 = Frecuentemente (cuatro a seis veces por semana); 5 = Siempre (todos los días) |
 | Calificación | Ítems 7 a 12 recodificados como 6 − respuesta; puntaje de cada dimensión = (suma − n.º de ítems) ÷ (4 × n.º de ítems) × 100 |
 | Validez | Juicio de una experta: V de Aiken promedio de 0,94; nueve ítems reformulados según sus observaciones (versión 2) |
-| Confiabilidad | Alfa de Cronbach por dimensión con el pre-test [resultado]{custom-style="Pendiente"} |
+| Confiabilidad | Alfa de Cronbach con el pre-test (n = 40): 0,751 (Y1), 0,774 (Y2), 0,588 (Y3) y 0,830 (total) |
 
 ::: {custom-style="Nota"}
 *Nota.* Elaboración propia.
