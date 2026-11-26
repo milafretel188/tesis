@@ -16,7 +16,11 @@ en las fuentes y regenere el Word y el PDF.
     alimentación (S/, número).
   - Sección final «Tu opinión sobre la plataforma»: cuadrícula con columnas 1 = Totalmente en desacuerdo a
     5 = Totalmente de acuerdo y las 10 preguntas SUS del Anexo 4.4 de la tesis.
-- [ ] **1.3 Uso de la plataforma.** Recordar a los participantes que usen la plataforma (plan, compras,
+- [ ] **1.3 Cuenta de investigadora.** Es la única que ve los datos del estudio y su exportación (la cuenta de
+      administradora no los ve). Crearla con otro correo (por ejemplo, `tucorreo+investigacion@gmail.com`) y una
+      contraseña propia:
+      `ssh -t tesis-vps "cd /opt/tesis/app/backend && runuser -u tesis -- .venv/bin/python -m app.cli crear-usuario CORREO investigador"`
+- [ ] **1.4 Uso de la plataforma.** Recordar a los participantes que usen la plataforma (plan, compras,
       recordatorios y registro de comidas) hasta el día anterior al post-test.
 
 ## 2. Lo que hace la autora el día del post-test
