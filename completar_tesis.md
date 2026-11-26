@@ -63,6 +63,9 @@ tal como se descargó.
 
 ## 3. Lo que hace Claude cuando recibe los dos CSV
 
+Si este paso lo hace otra IA, basta con que lea `INSTRUCCIONES_IA_CIERRE.md` (instrucciones exactas de carpetas,
+archivos y comandos) y reciba los dos CSV.
+
 - [ ] **3.1 Guardar los datos** en `datos/estudio/privado/` como `postest.csv` y `exportacion.csv` (carpeta que
       no se sube a GitHub).
 - [ ] **3.2 Calcular los resultados** con `python datos/analisis/habitos_pre_post.py`: participantes emparejados,

@@ -151,8 +151,6 @@ donde *S* es la suma de las diferencias entre la valoración de cada experto y e
 
 **Validez del registro del sistema.** Los indicadores de X se calculan con el mismo código que genera los planes, y ese cálculo está cubierto por pruebas automatizadas que comprueban, con casos conocidos, el cumplimiento de la energía y los macronutrientes, el costo y la adherencia (Anexo 3).
 
-[Resultado del alfa de Cronbach por dimensión con las respuestas del pre-test.]{custom-style="Pendiente"}
-
 ## 3.6 Método de análisis de datos
 
 1. **Análisis descriptivo.** Para cada dimensión se calculan la media, la desviación estándar, la mediana y el rango en el pre-test y en el post-test, y la diferencia (post-test − pre-test). Para los indicadores de X se calculan la media y la desviación estándar por participante.
