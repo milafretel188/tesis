@@ -9,3 +9,5 @@ Shatwan, I. M., Alhefani, R. S., Bukhari, M. F., Hanbazazah, D. A., Srour, J. K.
 Vanwinkelen, K., Spruyt, B., y Smits, T. (2026). Digital interventions targeting healthy and sustainable eating behavior: Systematic review and meta-analysis. *Journal of Medical Internet Research, 28*, e80821. https://doi.org/10.2196/80821
 
 Zhou, Q., Jiang, J., Yin, Z., y Fan, R. (2026). Effect of digital health interventions on college students' lifestyle behaviors: Systematic review. *Journal of Medical Internet Research, 28*, e82192. https://doi.org/10.2196/82192
+
+Dirección de Registro Central y Estadística de la Universidad Nacional de Ingeniería. (2026). *Estadística de alumnos*. https://dirce.uni.edu.pe/estadistica/alumnos

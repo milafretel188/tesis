@@ -60,7 +60,7 @@ Figura {{F:modelo}}. Relación entre los componentes de la plataforma (X), su pr
 
 ### 3.3.1 Población
 
-La población está conformada por [1 500]{custom-style="Pendiente"} estudiantes de pregrado matriculados en la Facultad de Ingeniería Industrial y de Sistemas de la UNI en el semestre 2026-II. [Confirmar la cifra con la oficina de estadística o de matrícula de la facultad y citar la fuente.]{custom-style="Pendiente"}
+La población está conformada por 1 949 estudiantes de pregrado matriculados en la Facultad de Ingeniería Industrial y de Sistemas de la UNI en 2026, según la estadística de alumnos de la universidad (Dirección de Registro Central y Estadística de la Universidad Nacional de Ingeniería [DIRCE], 2026).
 
 ### 3.3.2 Muestra
 
@@ -90,7 +90,7 @@ La población y la muestra difieren según el indicador, porque los de X se calc
 |:------------------|:----------------------------|:----------------------------|
 | X1.1 y X2.1 | Planes semanales generados por los participantes durante la intervención | Todos los planes (censo) |
 | X3.1 | Comidas planificadas para los participantes durante la intervención | Todas las comidas planificadas (censo) |
-| Y1.1, Y2.1 e Y3.1 | [1 500]{custom-style="Pendiente"} estudiantes de la FIIS-UNI | Participantes con pre-test y post-test (mínimo 34) |
+| Y1.1, Y2.1 e Y3.1 | 1 949 estudiantes de la FIIS-UNI | Participantes con pre-test y post-test (mínimo 34) |
 
 ::: {custom-style="Nota"}
 *Nota.* Elaboración propia.
@@ -139,7 +139,7 @@ En el pre-test, cada participante crea su cuenta, acepta el consentimiento y ano
 
 ## 3.5 Validez y confiabilidad
 
-**Validez del cuestionario.** La validez de contenido se evaluó por juicio de experto. Una especialista, [nombre, profesión y grado académico de la experta]{custom-style="Pendiente"}, valoró cada ítem según su pertinencia, relevancia y claridad, en una escala de 1 a 4, con la ficha del Anexo 4. Para cada ítem y criterio se calculó el coeficiente V de Aiken (Aiken, 1985):
+**Validez del cuestionario.** La validez de contenido se evaluó por juicio de experto. Una especialista, Alicia Olga Calderon Paulino, nutricionista con grado de bachiller que labora en el Hospital PNP, valoró cada ítem según su pertinencia, relevancia y claridad, en una escala de 1 a 4, con la ficha del Anexo 4. Para cada ítem y criterio se calculó el coeficiente V de Aiken (Aiken, 1985):
 
 $$V = \frac{S}{n\,(c - 1)}$$
 
@@ -178,4 +178,3 @@ Los cálculos se realizan en una hoja de cálculo preparada para el estudio, que
 - **Protección de datos personales.** Los datos se tratan conforme a la Ley N.º 29733 (Congreso de la República del Perú, 2011). Las respuestas se analizan con un código en lugar del nombre; la lista de asistencia con los nombres se guarda por separado; solo la investigadora accede a los datos y los resultados se publican de forma agrupada. Los datos se guardan en un servidor ubicado en Alemania, lo que constituye un flujo transfronterizo de datos personales que se informa en el consentimiento.
 - **Seguridad del participante.** El plan cubre el gasto energético estimado, sin déficit; no se busca que el participante baje de peso. El cribado inicial impide generar un plan a quienes tienen riesgo de trastorno de la conducta alimentaria o una condición que requiere atención profesional, y les recomienda consultar a un profesional.
 - **Juicio de experto.** La experta firmó una constancia en la que se le informó que su nombre, grado y firma formarán parte de los anexos de la tesis.
-- [Indicar la autorización de la facultad para aplicar el estudio a sus estudiantes, si se obtuvo.]{custom-style="Pendiente"}

@@ -140,17 +140,17 @@ OPERACIONALIZACION = [
      "Y1. Consumo de alimentos recomendados", "Puntaje de consumo de alimentos recomendados",
      "(Suma de los ítems 1 a 6 − 6) ÷ 24 × 100", "Intervalo (0 a 100)", "Encuesta",
      "Cuestionario de hábitos alimentarios", "Ítems 1–6 (respuestas_pre_post.xlsx, hojas Pre-test y Post-test)",
-     "Pre-test (26/11) y post-test (10/12)", "[1 500] estudiantes de la FIIS-UNI (por confirmar)",
+     "Pre-test (26/11) y post-test (10/12)", "1 949 estudiantes de la FIIS-UNI (DIRCE, 2026)",
      "Mínimo 34 con pre-test y post-test (40 convocados)", "HE1"),
     ("Y2.1", "", "VD (resultado)", "", "", "Y2. Moderación de alimentos no recomendados",
      "Puntaje de moderación de alimentos no recomendados", "(Suma de (6 − respuesta) en los ítems 7 a 12 − 6) ÷ 24 × 100",
      "Intervalo (0 a 100)", "Encuesta", "Cuestionario de hábitos alimentarios",
      "Ítems 7–12, inversos (respuestas_pre_post.xlsx)", "Pre-test (26/11) y post-test (10/12)",
-     "[1 500] estudiantes de la FIIS-UNI (por confirmar)", "Mínimo 34 con pre-test y post-test (40 convocados)", "HE2"),
+     "1 949 estudiantes de la FIIS-UNI (DIRCE, 2026)", "Mínimo 34 con pre-test y post-test (40 convocados)", "HE2"),
     ("Y3.1", "", "VD (resultado)", "", "", "Y3. Prácticas de alimentación", "Puntaje de prácticas de alimentación",
      "(Suma de los ítems 13 a 16 − 4) ÷ 16 × 100", "Intervalo (0 a 100)", "Encuesta",
      "Cuestionario de hábitos alimentarios", "Ítems 13–16 (respuestas_pre_post.xlsx)",
-     "Pre-test (26/11) y post-test (10/12)", "[1 500] estudiantes de la FIIS-UNI (por confirmar)",
+     "Pre-test (26/11) y post-test (10/12)", "1 949 estudiantes de la FIIS-UNI (DIRCE, 2026)",
      "Mínimo 34 con pre-test y post-test (40 convocados)", "HE3"),
 ]
 
@@ -356,7 +356,7 @@ def libro_portafolio(destino: Path) -> None:
         ("Variable independiente", "Plataforma web de planificación de menús con optimización de costos"),
         ("Variable dependiente", "Hábitos alimentarios"),
         ("Diseño", "Pre-experimental con pre-test y post-test en un solo grupo"),
-        ("Población", "[1 500] estudiantes de la FIIS-UNI (cifra por confirmar)"),
+        ("Población", "1 949 estudiantes de la FIIS-UNI (DIRCE, 2026)"),
         ("Muestra", "Mínimo 34 participantes con pre-test y post-test; 40 convocados"),
         ("Plataforma", "https://planalimentario.duckdns.org"),
         ("Repositorio del código", "https://github.com/milafretel188/tesis (privado; acceso a cargo de la autora)"),
@@ -466,7 +466,6 @@ def libro_portafolio(destino: Path) -> None:
     ws = wb.create_sheet("Pendientes")
     titulo(ws, "Pendientes de la versión final", "C")
     filas = [
-        ("Confirmar la población (1 500 matriculados) y citar la fuente", "Autora", "Capítulo III"),
         ("Anexar la constancia firmada por la experta", "Autora", "Capítulo III y Anexo 4"),
         ("Aplicar el pre-test (26/11) y el post-test (10/12)", "Autora", "Capítulo V"),
         ("Completar los resultados, la discusión y las conclusiones 1 a 4", "Autora (con apoyo)", "Capítulo V y conclusiones"),

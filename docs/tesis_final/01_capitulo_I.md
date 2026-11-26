@@ -20,7 +20,7 @@ La investigación se ubica en la línea de los sistemas de información aplicado
 
 ## 1.2 Descripción del problema de investigación
 
-**Situación actual.** La Tabla {{ref T:cifras}} reúne los indicadores que dimensionan el problema. La mayoría de la población no consume la cantidad recomendada de frutas y verduras, una de cada tres personas no puede costear una dieta saludable y dos de cada tres limeños de 15 años a más tienen exceso de peso. [Agregar una cifra de hábitos alimentarios en estudiantes universitarios de Lima, verificada en el texto completo de su fuente.]{custom-style="Pendiente"}
+**Situación actual.** La Tabla {{ref T:cifras}} reúne los indicadores que dimensionan el problema. La mayoría de la población no consume la cantidad recomendada de frutas y verduras, una de cada tres personas no puede costear una dieta saludable y dos de cada tres limeños de 15 años a más tienen exceso de peso. En la FIIS, el pre-test de esta investigación confirmó el problema: en los 40 estudiantes evaluados, el puntaje medio fue de 39,2 sobre 100 en el consumo de alimentos recomendados, de 37,0 en la moderación de alimentos no recomendados y de 44,7 en las prácticas de alimentación (Capítulo V).
 
 : Tabla {{T:cifras}}. Indicadores cuantitativos del problema
 

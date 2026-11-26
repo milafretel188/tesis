@@ -53,7 +53,7 @@ LIMA – PERÚ
 ::: {custom-style="Derecha"}
 ***Dedicatoria***
 
-[Texto de la dedicatoria (sección opcional).]{custom-style="Pendiente"}
+A mis padres, Eva y Alcides, por su amor incondicional, por enseñarme a nunca rendirme y por ser mi mayor ejemplo de esfuerzo y perseverancia, y a quienes estuvieron a mi lado, creyeron en mí y me brindaron su cariño y compañía durante este proceso.
 :::
 
 ```{=openxml}
@@ -63,7 +63,15 @@ LIMA – PERÚ
 ::: {custom-style="Derecha"}
 ***Agradecimientos***
 
-[Texto de los agradecimientos (sección opcional).]{custom-style="Pendiente"}
+En primer lugar, agradezco a Dios por brindarme la fortaleza, la sabiduría y la oportunidad de alcanzar esta importante etapa de mi vida.
+
+A mis padres, por su esfuerzo, sacrificio y constante respaldo a lo largo de mi formación académica.
+
+A la Universidad Nacional de Ingeniería, especialmente a la Facultad de Ingeniería Industrial y de Sistemas, por brindarme los conocimientos, las herramientas y las oportunidades necesarias para mi desarrollo personal y profesional.
+
+A mis docentes, por compartir sus conocimientos y experiencias, y por contribuir significativamente a mi formación como profesional.
+
+Finalmente, a todas aquellas personas que, de manera directa o indirecta, contribuyeron a la realización de este trabajo de investigación.
 :::
 
 # Resumen
