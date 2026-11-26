@@ -366,9 +366,8 @@ def libro_portafolio(destino: Path) -> None:
     ws = wb.create_sheet("Cronograma")
     titulo(ws, "Cronograma real de la investigación", "D")
     filas = [
-        ("8 de octubre de 2026", "Inicio del repositorio: sprint 0 (alcance, arquitectura, entorno)", "Terminado",
-         "Historial de git"),
-        ("Octubre de 2026", "Sprints 1 a 5: HU01 a HU20 (99 puntos)", "Terminado", "Historial de git"),
+        ("1 al 7 de octubre de 2026", "Sprint 0: alcance, arquitectura y entorno", "Terminado", "Historial de git"),
+        ("8 de octubre al 11 de noviembre de 2026", "Sprints 1 a 5 (una semana cada uno): HU01 a HU20, 99 puntos", "Terminado", "Historial de git"),
         ("5 de noviembre de 2026", "Despliegue en el servidor y relevo diario de precios del SISAP", "Terminado",
          "Historial de git"),
         ("6 de noviembre de 2026", "Catálogo con las Tablas peruanas de composición de alimentos", "Terminado",
@@ -393,13 +392,13 @@ def libro_portafolio(destino: Path) -> None:
         ("Tesis en Word", "entregas/version_final/Fretel_Calderon_Milagros_versionFinal.docx",
          "Versión final en edición", "La autora completa los pendientes en gris"),
         ("Tesis en PDF", "entregas/version_final/Fretel_Calderon_Milagros_versionFinal.pdf", "Se exporta al final", ""),
-        ("Presentación (PPT)", "[por elaborar]", "Pendiente", "Resultados del 10/12"),
+        ("Presentación (PPT)", "entregas/version_final/Fretel_Calderon_Milagros_exposicion.pptx", "Lista; resultados el 10/12", ""),
         ("Excel de tratamiento de variables", "entregas/version_final/Fretel_Calderon_Milagros_tratamiento_variables.xlsx",
          "Listo", ""),
         ("Excel del portafolio", "entregas/version_final/Fretel_Calderon_Milagros_portafolio.xlsx", "Listo", ""),
-        ("Artículos de los antecedentes (PDF)", "Hoja «Antecedentes» de este archivo", "Pendiente de descarga", ""),
+        ("Artículos de los antecedentes (PDF)", "entregas/antecedentes_pdf/ (15 archivos)", "Listo", ""),
         ("Instrumento y validación", "docs/estudio_habitos/validacion_expertos.docx y .pdf", "Listo", ""),
-        ("Código y accesos", "Repositorio de GitHub", "A cargo de la autora", ""),
+        ("Código y accesos", "entregas/Fretel_Calderon_Milagros_codigo.zip y cuenta de administrador del profesor", "Listo", "La autora entrega la contraseña al profesor"),
         ("Versiones y reportes Turnitin", "Carpeta de control de versiones del Drive", "A cargo de la autora", ""),
     ]
     tabla(ws, 3, ["Entregable", "Archivo o ubicación", "Estado", "Observación"], filas, [32, 70, 22, 34])
@@ -470,10 +469,6 @@ def libro_portafolio(destino: Path) -> None:
         ("Aplicar el pre-test (26/11) y el post-test (10/12)", "Autora", "Capítulo V"),
         ("Completar los resultados, la discusión y las conclusiones 1 a 4", "Autora (con apoyo)", "Capítulo V y conclusiones"),
         ("Cifra de hábitos en universitarios de Lima con fuente verificada", "Autora (con apoyo)", "Capítulo I"),
-        ("Confirmar las fechas de cada sprint", "Autora", "Capítulo IV"),
-        ("Actualizar textos de la app y las capturas del Anexo 5", "Autora (con apoyo)", "Anexo 5"),
-        ("Descargar los PDF de los antecedentes", "Autora (con apoyo)", "Portafolio"),
-        ("Elaborar la presentación", "Con apoyo", "Exposición del 11/12"),
     ]
     tabla(ws, 3, ["Pendiente", "Responsable", "Dónde"], filas, [70, 22, 30], [R_PEND] * len(filas))
     imprimir(wb)

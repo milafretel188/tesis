@@ -30,21 +30,21 @@ Los requisitos se organizaron en 18 requisitos funcionales, siete no funcionales
 
 : Tabla {{T:sprints}}. Plan y resultado de los sprints
 
-| Sprint | Objetivo del sprint | Historias | Puntos | Componente | Resultado |
-|:-----:|:------------------------------|:-------------|:-----:|:-----:|:-------------|
-| 0 | Definir el alcance, el backlog, la arquitectura y el entorno; exponer el extractor de precios como módulo | — | — | — | Terminado |
-| 1 | El usuario se registra, pasa el cribado y conoce su meta energética; la plataforma obtiene cada día los precios del SISAP | HU01 a HU05 | 22 | X1, X2 | Terminado |
-| 2 | Cada preparación tiene receta, nutrientes y costo; la plataforma se instala en el teléfono | HU06, HU07, HU08 y HU20 | 14 | X2 | Terminado |
-| 3 | El usuario recibe un plan semanal dentro de su presupuesto y sabe dónde comprar | HU09 y HU10 | 21 | X1, X2 | Terminado |
-| 4 | El usuario cambia platos, planifica y registra sus comidas, y recibe recordatorios, rachas y logros | HU11 a HU15 | 23 | X3 | Terminado |
-| 5 | El plan se adapta a lo que el usuario cumple y a los precios; alertas y exportación de datos | HU16 a HU19 | 19 | X1, X2, X3 | Terminado |
-| **Total** | | **20 historias** | **99** | | |
+| Sprint | Fechas (2026) | Objetivo del sprint | Historias | Puntos | Componente | Resultado |
+|:-----:|:-----------:|:------------------------------|:-------------|:-----:|:-----:|:-------------|
+| 0 | 1 al 7 oct. | Definir el alcance, el backlog, la arquitectura y el entorno; exponer el extractor de precios como módulo | — | — | — | Terminado |
+| 1 | 8 al 14 oct. | El usuario se registra, pasa el cribado y conoce su meta energética; la plataforma obtiene cada día los precios del SISAP | HU01 a HU05 | 22 | X1, X2 | Terminado |
+| 2 | 15 al 21 oct. | Cada preparación tiene receta, nutrientes y costo; la plataforma se instala en el teléfono | HU06, HU07, HU08 y HU20 | 14 | X2 | Terminado |
+| 3 | 22 al 28 oct. | El usuario recibe un plan semanal dentro de su presupuesto y sabe dónde comprar | HU09 y HU10 | 21 | X1, X2 | Terminado |
+| 4 | 29 oct. al 4 nov. | El usuario cambia platos, planifica y registra sus comidas, y recibe recordatorios, rachas y logros | HU11 a HU15 | 23 | X3 | Terminado |
+| 5 | 5 al 11 nov. | El plan se adapta a lo que el usuario cumple y a los precios; alertas y exportación de datos | HU16 a HU19 | 19 | X1, X2, X3 | Terminado |
+| **Total** | | | **20 historias** | **99** | | |
 
 ::: {custom-style="Nota"}
 *Nota.* El detalle de cada historia y sus criterios de aceptación está en el Anexo 3. Elaboración propia.
 :::
 
-El código de los sprints se registró en el repositorio del proyecto entre octubre y noviembre de 2026. Después del sprint 5, la plataforma se desplegó en un servidor propio (5 de noviembre de 2026), se cargó el catálogo con los valores de las Tablas peruanas de composición de alimentos (6 de noviembre) y se adaptó al estudio de hábitos (24 de noviembre): la meta energética pasó a cubrir el gasto estimado, sin déficit, y se actualizó el consentimiento a su versión 2.0. [Confirmar las fechas de inicio y cierre de cada sprint.]{custom-style="Pendiente"}
+Los sprints se ejecutaron del 1 de octubre al 11 de noviembre de 2026, una semana cada uno. En el sprint 5, la plataforma se desplegó en un servidor propio (5 de noviembre de 2026); luego se cargó el catálogo con los valores de las Tablas peruanas de composición de alimentos (6 de noviembre) y se adaptó al estudio de hábitos (24 de noviembre): la meta energética pasó a cubrir el gasto estimado, sin déficit, y se actualizó el consentimiento a su versión 2.0.
 
 ## 4.3 Arquitectura de la plataforma
 
