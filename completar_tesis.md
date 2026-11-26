@@ -32,6 +32,35 @@ en las fuentes y regenere el Word y el PDF.
       usar «Descargar datos anonimizados (CSV)».
 - [ ] **2.4 Pasarle a Claude los dos CSV** (2.2 y 2.3).
 
+### Qué se ve en la exportación del panel (paso 2.3)
+
+Al ingresar con la cuenta de investigadora, el menú muestra el panel «Datos del estudio» con:
+
+- Un resumen: cuántos participantes tienen plan, cuántos planes se generaron y hasta qué semana llegan.
+- Cinco tarjetas: X1.1 Planes que cumplen los requerimientos, X2.1 Planes dentro del presupuesto, Costo diario
+  promedio de los planes, X3.1 Adherencia al plan y Activos en la semana 2 (final).
+- El botón **«Descargar datos anonimizados (CSV)»**, que baja un archivo llamado `datos_estudio_AAAA-MM-DD.csv`
+  (se abre con Excel).
+
+El archivo tiene **una fila por participante y por semana** (con 40 participantes y dos semanas, unas 80 filas) y
+estas columnas, sin nombres, correos ni pesos:
+
+| Columna | Qué significa |
+|---|---|
+| `codigo` | Código del participante (P0002 a P0041), el mismo del formulario |
+| `semana`, `desde`, `hasta` | Número de semana de uso (1 o 2) y sus fechas |
+| `planes_generados` | Planes semanales que generó en esa semana |
+| `planes_cumplen_energia_macros` | De esos planes, cuántos cumplen la energía y los macronutrientes (base de X1.1) |
+| `planes_dentro_presupuesto` | Cuántos no superan su presupuesto diario (base de X2.1) |
+| `costo_diario_promedio` | Costo diario promedio de sus planes, en soles |
+| `comidas_planificadas`, `comidas_cumplidas` | Comidas del plan y comidas que marcó como cumplidas (base de X3.1) |
+| `adherencia` | Comidas cumplidas ÷ comidas planificadas de esa semana |
+| `activo` | 1 si registró al menos una comida en esa semana; 0 si no |
+| `plan_simplificado`, `cambios_de_plato`, `alertas_perdida_rapida` | Datos complementarios de uso |
+
+Si un participante no generó ningún plan, no aparece en el archivo. No hay que editar nada: se le pasa a Claude
+tal como se descargó.
+
 ## 3. Lo que hace Claude cuando recibe los dos CSV
 
 - [ ] **3.1 Guardar los datos** en `datos/estudio/privado/` como `postest.csv` y `exportacion.csv` (carpeta que
