@@ -53,31 +53,33 @@ Escala: 1 = Nunca; 2 = Rara vez (una vez por semana o menos); 3 = A veces (dos o
 4 = Frecuentemente (cuatro a seis veces por semana); 5 = Siempre (todos los días).
 
 **Y1. Consumo de alimentos recomendados (ítems 1 a 6)**
-1. Incluyo verduras en el almuerzo y en la cena.
+
+1. Incluyo verduras (crudas o cocidas) en el almuerzo y en la cena.
 2. Como fruta entera (no en jugo).
 3. Consumo menestras, como frejol, lentejas, garbanzos o pallares.
 4. Como pescado, fresco o en conserva, en el almuerzo o en la cena.
-5. En lugar de pan blanco, fideos o galletas, como cereales integrales (avena, quinua, arroz integral) o tubérculos
-   (papa, camote, yuca).
-6. Tomo agua natural durante el día.
+5. Elijo cereales integrales (avena, quinua, arroz integral) o tubérculos (papa, camote, yuca) en lugar de pan blanco, fideos o galletas.
+6. Tomo de 6 a 8 vasos de agua natural al día.
 
 **Y2. Moderación de alimentos no recomendados (ítems 7 a 12; se califican al revés: 6 − respuesta)**
 
 7. Tomo gaseosas, jugos envasados u otras bebidas azucaradas.
-8. Consumo alimentos o bebidas envasados que llevan octógonos de advertencia, como «Alto en azúcar», «Alto en sodio»
-   o «Alto en grasas saturadas».
-9. Consumo galletas, golosinas o snacks envasados.
-10. Consumo frituras o comida rápida.
+8. Consumo alimentos o bebidas envasados que llevan octógonos de advertencia, como «Alto en azúcar», «Alto en sodio» o «Alto en grasas saturadas».
+9. Consumo golosinas, galletas dulces o snacks salados de bolsa (por ejemplo, papitas fritas o chizitos).
+10. Consumo alimentos fritos, como pollo broaster, salchipapas o papas fritas.
 11. Agrego azúcar a mis bebidas, como café, té, infusiones o jugos.
 12. Agrego sal a la comida ya servida.
 
 **Y3. Prácticas de alimentación (ítems 13 a 16)**
 
-13. Tomo desayuno antes de iniciar mis actividades.
-14. Como en horarios regulares.
-15. Sirvo mis platos con la mitad de verduras, un cuarto de cereales o tubérculos y un cuarto de carnes, huevos o
-    menestras.
-16. Preparo mis comidas en casa con ingredientes frescos.
+13. Tomo desayuno, aunque la hora varíe según mis clases.
+14. Hago mis comidas principales (desayuno, almuerzo y cena) a horas parecidas cada día, con una diferencia de una hora como máximo.
+15. Sirvo mis platos como en la imagen: la mitad de verduras, un cuarto de cereales o tubérculos y un cuarto de carnes, huevos o menestras.
+16. Como preparaciones caseras hechas con ingredientes frescos (preparadas por mí, por mi familia o en un menú casero).
+
+El ítem 15 se acompaña de la imagen del plato saludable (`docs/tesis_final/img/plato_saludable.png`).
+
+**Versión 2 (25/11/2026):** los ítems 1, 5, 6, 9, 10, 13, 14, 15 y 16 se reformularon según las observaciones de la experta (V de Aiken < 0,80 en algún criterio); los ítems 2, 3, 4, 7, 8, 11 y 12 se mantienen.
 
 **Puntaje por dimensión (0 a 100):** (suma de los ítems de la dimensión − n.º de ítems) ÷ (4 × n.º de ítems) × 100.
 Los ítems 7 a 12 se recodifican antes como 6 − respuesta.

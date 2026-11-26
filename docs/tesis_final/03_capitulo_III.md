@@ -126,7 +126,7 @@ El cuestionario de hábitos alimentarios es de elaboración propia, a partir de 
 
 | Fecha | Actividad | Responsable |
 |:-------------|:------------------------------------|:-------------|
-| 24 y 25 de noviembre de 2026 | Juicio de expertos sobre el cuestionario | Investigadora y expertos |
+| 24 y 25 de noviembre de 2026 | Juicio de experto sobre el cuestionario y reformulación de los ítems | Investigadora y experta |
 | 26 de noviembre de 2026 | Pre-test: consentimiento, registro en la plataforma, cuestionario de hábitos y primer plan | Investigadora y participantes |
 | 27 de noviembre al 9 de diciembre de 2026 | Uso de la plataforma: plan semanal, lista de compras, recordatorios y registro de comidas | Participantes |
 | 10 de diciembre de 2026 | Post-test: cuestionario de hábitos y escala SUS; exportación del registro del sistema | Investigadora y participantes |
@@ -139,17 +139,19 @@ En el pre-test, cada participante crea su cuenta, acepta el consentimiento y ano
 
 ## 3.5 Validez y confiabilidad
 
-**Validez del cuestionario.** La validez de contenido se evalúa por juicio de expertos. Tres especialistas valoran cada ítem según su pertinencia, relevancia y claridad, en una escala de 1 a 4, con la ficha del Anexo 4. Para cada ítem y criterio se calcula el coeficiente V de Aiken (Aiken, 1985):
+**Validez del cuestionario.** La validez de contenido se evaluó por juicio de experto. Una especialista, [nombre, profesión y grado académico de la experta]{custom-style="Pendiente"}, valoró cada ítem según su pertinencia, relevancia y claridad, en una escala de 1 a 4, con la ficha del Anexo 4. Para cada ítem y criterio se calculó el coeficiente V de Aiken (Aiken, 1985):
 
 $$V = \frac{S}{n\,(c - 1)}$$
 
-donde *S* es la suma de las diferencias entre la valoración de cada experto y el valor mínimo de la escala, *n* el número de expertos y *c* el número de valores de la escala. Se conservan los ítems con *V* ≥ 0,80 (Escurra, 1988); los demás se reformulan según las observaciones de los expertos antes del pre-test.
+donde *S* es la suma de las diferencias entre la valoración de cada experto y el valor mínimo de la escala, *n* el número de expertos y *c* el número de valores de la escala. Se conservan los ítems con *V* ≥ 0,80 (Escurra, 1988) y los demás se reformulan según las observaciones de la experta. Con una sola jueza, el coeficiente solo puede valer 1,00 (valoración de 4) o 0,67 (valoración de 3), por lo que expresa su juicio y no el acuerdo entre varios jueces.
+
+**Resultados de la validación.** De los 48 coeficientes (16 ítems por tres criterios), 39 fueron iguales a 1,00 y 9 iguales a 0,67; el promedio fue de 1,00 en pertinencia, 0,96 en relevancia y 0,85 en claridad. Los ítems 1, 5, 6, 9, 10, 13, 14, 15 y 16 tuvieron un coeficiente menor que 0,80 en algún criterio y se reformularon según sus observaciones: se precisó la redacción de los ítems 1 y 5; se indicó una cantidad de agua de referencia (ítem 6); se acotaron los snacks a los de bajo valor nutricional (ítem 9); el ítem 10 se centró en una sola conducta, el consumo de alimentos fritos, porque las frituras y la comida rápida pueden tener frecuencias distintas; se admitió que la hora del desayuno varíe según las clases (ítem 13); se definió qué es comer en horarios regulares (ítem 14); se agregó una imagen del plato saludable (ítem 15); y se incluyeron las preparaciones caseras hechas por familiares o en menús (ítem 16). La experta consideró el instrumento aplicable después de incorporar estas correcciones. La versión aplicada en el pre-test y en el post-test es la del Anexo 4.
 
 **Confiabilidad del cuestionario.** La consistencia interna se estima con el coeficiente alfa de Cronbach (Cronbach, 1951) para cada dimensión, con las respuestas del pre-test. Se considera aceptable un valor igual o superior a 0,70.
 
 **Validez del registro del sistema.** Los indicadores de X se calculan con el mismo código que genera los planes, y ese cálculo está cubierto por pruebas automatizadas que comprueban, con casos conocidos, el cumplimiento de la energía y los macronutrientes, el costo y la adherencia (Anexo 3).
 
-[Resultados del juicio de expertos (V de Aiken por ítem y criterio) y del alfa de Cronbach por dimensión.]{custom-style="Pendiente"}
+[Resultado del alfa de Cronbach por dimensión con las respuestas del pre-test.]{custom-style="Pendiente"}
 
 ## 3.6 Método de análisis de datos
 
@@ -166,6 +168,7 @@ Los cálculos se realizan en una hoja de cálculo preparada para el estudio, que
 - El muestreo por conveniencia no garantiza que la muestra represente a todos los estudiantes de la FIIS; es probable que participen quienes ya tienen interés en mejorar su alimentación.
 - Sin grupo control, el cambio entre el pre-test y el post-test puede deberse en parte a otros factores, como el efecto de responder dos veces el mismo cuestionario o el cambio de rutina por los exámenes de fin de semestre.
 - El autorreporte puede sobrestimar las conductas saludables, en especial en el post-test, cuando el participante sabe que usó una herramienta para mejorarlas.
+- La validez de contenido del cuestionario se evaluó con una sola experta, por lo que no se pudo estimar el acuerdo entre jueces.
 - Los participantes que abandonan antes del post-test no se incluyen en la prueba de hipótesis; se informa su número y se comparan sus puntajes del pre-test con los de quienes completaron el estudio.
 
 ## 3.8 Aspectos éticos
@@ -173,5 +176,5 @@ Los cálculos se realizan en una hoja de cálculo preparada para el estudio, que
 - **Consentimiento informado.** Cada participante lee y acepta en la plataforma el consentimiento (versión 2.0), que explica el objetivo del estudio, lo que implica, que la participación es voluntaria y gratuita, que no afecta sus notas y que puede retirarse en cualquier momento y pedir que se eliminen sus datos (Anexo 4).
 - **Protección de datos personales.** Los datos se tratan conforme a la Ley N.º 29733 (Congreso de la República del Perú, 2011). Las respuestas se analizan con un código en lugar del nombre; la lista de asistencia con los nombres se guarda por separado; solo la investigadora accede a los datos y los resultados se publican de forma agrupada. Los datos se guardan en un servidor ubicado en Alemania, lo que constituye un flujo transfronterizo de datos personales que se informa en el consentimiento.
 - **Seguridad del participante.** El plan cubre el gasto energético estimado, sin déficit; no se busca que el participante baje de peso. El cribado inicial impide generar un plan a quienes tienen riesgo de trastorno de la conducta alimentaria o una condición que requiere atención profesional, y les recomienda consultar a un profesional.
-- **Juicio de expertos.** Los expertos firman una constancia en la que se les informa que su nombre, grado y firma formarán parte de los anexos de la tesis.
+- **Juicio de experto.** La experta firmó una constancia en la que se le informó que su nombre, grado y firma formarán parte de los anexos de la tesis.
 - [Indicar la autorización de la facultad para aplicar el estudio a sus estudiantes, si se obtuvo.]{custom-style="Pendiente"}

@@ -154,22 +154,23 @@ OPERACIONALIZACION = [
      "Mínimo 34 con pre-test y post-test (40 convocados)", "HE3"),
 ]
 
-ITEMS = [
-    ("Y1", "Incluyo verduras en el almuerzo y en la cena."), ("Y1", "Como fruta entera (no en jugo)."),
-    ("Y1", "Consumo menestras, como frejol, lentejas, garbanzos o pallares."),
-    ("Y1", "Como pescado, fresco o en conserva, en el almuerzo o en la cena."),
-    ("Y1", "En lugar de pan blanco, fideos o galletas, como cereales integrales (avena, quinua, arroz integral) o "
-           "tubérculos (papa, camote, yuca)."),
-    ("Y1", "Tomo agua natural durante el día."),
-    ("Y2", "Tomo gaseosas, jugos envasados u otras bebidas azucaradas."),
-    ("Y2", "Consumo alimentos o bebidas envasados que llevan octógonos de advertencia, como «Alto en azúcar», «Alto en "
-           "sodio» o «Alto en grasas saturadas»."),
-    ("Y2", "Consumo galletas, golosinas o snacks envasados."), ("Y2", "Consumo frituras o comida rápida."),
-    ("Y2", "Agrego azúcar a mis bebidas, como café, té, infusiones o jugos."), ("Y2", "Agrego sal a la comida ya servida."),
-    ("Y3", "Tomo desayuno antes de iniciar mis actividades."), ("Y3", "Como en horarios regulares."),
-    ("Y3", "Sirvo mis platos con la mitad de verduras, un cuarto de cereales o tubérculos y un cuarto de carnes, huevos "
-           "o menestras."),
-    ("Y3", "Preparo mis comidas en casa con ingredientes frescos."),
+ITEMS = [  # versión 2: reformulada según el juicio de la experta (25/11/2026)
+    ('Y1', 'Incluyo verduras (crudas o cocidas) en el almuerzo y en la cena.'),
+    ('Y1', 'Como fruta entera (no en jugo).'),
+    ('Y1', 'Consumo menestras, como frejol, lentejas, garbanzos o pallares.'),
+    ('Y1', 'Como pescado, fresco o en conserva, en el almuerzo o en la cena.'),
+    ('Y1', 'Elijo cereales integrales (avena, quinua, arroz integral) o tubérculos (papa, camote, yuca) en lugar de pan blanco, fideos o galletas.'),
+    ('Y1', 'Tomo de 6 a 8 vasos de agua natural al día.'),
+    ('Y2', 'Tomo gaseosas, jugos envasados u otras bebidas azucaradas.'),
+    ('Y2', 'Consumo alimentos o bebidas envasados que llevan octógonos de advertencia, como «Alto en azúcar», «Alto en sodio» o «Alto en grasas saturadas».'),
+    ('Y2', 'Consumo golosinas, galletas dulces o snacks salados de bolsa (por ejemplo, papitas fritas o chizitos).'),
+    ('Y2', 'Consumo alimentos fritos, como pollo broaster, salchipapas o papas fritas.'),
+    ('Y2', 'Agrego azúcar a mis bebidas, como café, té, infusiones o jugos.'),
+    ('Y2', 'Agrego sal a la comida ya servida.'),
+    ('Y3', 'Tomo desayuno, aunque la hora varíe según mis clases.'),
+    ('Y3', 'Hago mis comidas principales (desayuno, almuerzo y cena) a horas parecidas cada día, con una diferencia de una hora como máximo.'),
+    ('Y3', 'Sirvo mis platos como en la imagen: la mitad de verduras, un cuarto de cereales o tubérculos y un cuarto de carnes, huevos o menestras.'),
+    ('Y3', 'Como preparaciones caseras hechas con ingredientes frescos (preparadas por mí, por mi familia o en un menú casero).'),
 ]
 
 

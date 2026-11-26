@@ -218,7 +218,7 @@ Las pruebas automatizadas del servidor se ejecutan con pytest y cubren cada spri
 | Duración | Ocho minutos |
 | Escala | 1 = Nunca; 2 = Rara vez (una vez por semana o menos); 3 = A veces (dos o tres veces por semana); 4 = Frecuentemente (cuatro a seis veces por semana); 5 = Siempre (todos los días) |
 | Calificación | Ítems 7 a 12 recodificados como 6 − respuesta; puntaje de cada dimensión = (suma − n.º de ítems) ÷ (4 × n.º de ítems) × 100 |
-| Validez | Juicio de expertos, V de Aiken ≥ 0,80 [resultado]{custom-style="Pendiente"} |
+| Validez | Juicio de una experta: V de Aiken promedio de 0,94; nueve ítems reformulados según sus observaciones (versión 2) |
 | Confiabilidad | Alfa de Cronbach por dimensión con el pre-test [resultado]{custom-style="Pendiente"} |
 
 ::: {custom-style="Nota"}
@@ -231,32 +231,44 @@ Las pruebas automatizadas del servidor se ejecutan con pytest y cubren cada spri
 
 | N.º | Dimensión | Ítem |
 |:-----:|:-----:|:------------------------------------------------------------|
-| 1 | Y1 | Incluyo verduras en el almuerzo y en la cena. |
+| 1 | Y1 | Incluyo verduras (crudas o cocidas) en el almuerzo y en la cena. |
 | 2 | Y1 | Como fruta entera (no en jugo). |
 | 3 | Y1 | Consumo menestras, como frejol, lentejas, garbanzos o pallares. |
 | 4 | Y1 | Como pescado, fresco o en conserva, en el almuerzo o en la cena. |
-| 5 | Y1 | En lugar de pan blanco, fideos o galletas, como cereales integrales (avena, quinua, arroz integral) o tubérculos (papa, camote, yuca). |
-| 6 | Y1 | Tomo agua natural durante el día. |
+| 5 | Y1 | Elijo cereales integrales (avena, quinua, arroz integral) o tubérculos (papa, camote, yuca) en lugar de pan blanco, fideos o galletas. |
+| 6 | Y1 | Tomo de 6 a 8 vasos de agua natural al día. |
 | 7 | Y2 | Tomo gaseosas, jugos envasados u otras bebidas azucaradas. |
 | 8 | Y2 | Consumo alimentos o bebidas envasados que llevan octógonos de advertencia, como «Alto en azúcar», «Alto en sodio» o «Alto en grasas saturadas». |
-| 9 | Y2 | Consumo galletas, golosinas o snacks envasados. |
-| 10 | Y2 | Consumo frituras o comida rápida. |
+| 9 | Y2 | Consumo golosinas, galletas dulces o snacks salados de bolsa (por ejemplo, papitas fritas o chizitos). |
+| 10 | Y2 | Consumo alimentos fritos, como pollo broaster, salchipapas o papas fritas. |
 | 11 | Y2 | Agrego azúcar a mis bebidas, como café, té, infusiones o jugos. |
 | 12 | Y2 | Agrego sal a la comida ya servida. |
-| 13 | Y3 | Tomo desayuno antes de iniciar mis actividades. |
-| 14 | Y3 | Como en horarios regulares. |
-| 15 | Y3 | Sirvo mis platos con la mitad de verduras, un cuarto de cereales o tubérculos y un cuarto de carnes, huevos o menestras. |
-| 16 | Y3 | Preparo mis comidas en casa con ingredientes frescos. |
+| 13 | Y3 | Tomo desayuno, aunque la hora varíe según mis clases. |
+| 14 | Y3 | Hago mis comidas principales (desayuno, almuerzo y cena) a horas parecidas cada día, con una diferencia de una hora como máximo. |
+| 15 | Y3 | Sirvo mis platos como en la imagen: la mitad de verduras, un cuarto de cereales o tubérculos y un cuarto de carnes, huevos o menestras. |
+| 16 | Y3 | Como preparaciones caseras hechas con ingredientes frescos (preparadas por mí, por mi familia o en un menú casero). |
 
 ::: {custom-style="Nota"}
-*Nota.* Los ítems 7 a 12 son inversos. Elaboración propia.
+*Nota.* Versión 2, reformulada según el juicio de la experta. Los ítems 7 a 12 son inversos. Elaboración propia.
+:::
+
+::: {custom-style="Image Caption"}
+Figura {{F:plato}}. Imagen de referencia del ítem 15: plato saludable
+:::
+
+::: {custom-style="Centrado"}
+![](img/plato_saludable.png){width=7cm}
+:::
+
+::: {custom-style="Nota"}
+*Nota.* Elaboración propia.
 :::
 
 ### 4.2 Validación por juicio de expertos
 
-Cada experto recibió la carta de presentación, la ficha técnica, la matriz de operacionalización y la ficha de valoración de los 16 ítems (pertinencia, relevancia y claridad, de 1 a 4), y firmó una constancia con su opinión de aplicabilidad.
+La experta recibió la carta de presentación, la ficha técnica, la matriz de operacionalización y la ficha de valoración de los 16 ítems (pertinencia, relevancia y claridad, de 1 a 4), y firmó una constancia con su opinión de aplicabilidad: «aplicable después de corregir».
 
-[Insertar aquí las constancias firmadas de los expertos y la tabla con la V de Aiken de cada ítem y criterio.]{custom-style="Pendiente"}
+[Insertar aquí la ficha de valoración y la constancia firmadas por la experta.]{custom-style="Pendiente"}
 
 ### 4.3 Registro del sistema (indicadores X1.1, X2.1 y X3.1)
 
