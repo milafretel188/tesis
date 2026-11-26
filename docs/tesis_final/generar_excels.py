@@ -377,22 +377,22 @@ def libro_portafolio(destino: Path) -> None:
          "Historial de git"),
         ("24 y 25 de noviembre de 2026", "Juicio de experta y cuestionario versión 2", "Terminado", "Constancias firmadas"),
         ("26 de noviembre de 2026", "Pre-test (40 participantes)", "Terminado", "Formulario y lista de asistencia"),
-        ("27 de noviembre al 9 de diciembre de 2026", "Uso de la plataforma (intervención)", "[Por registrar]",
+        ("27 de noviembre al 9 de diciembre de 2026", "Uso de la plataforma (intervención)", "Terminado",
          "Registro del sistema"),
-        ("10 de diciembre de 2026", "Post-test y escala SUS; exportación del registro", "[Por registrar]",
+        ("10 de diciembre de 2026", "Post-test y escala SUS; exportación del registro", "Terminado",
          "Formulario y CSV"),
         ("11 de diciembre de 2026", "Exposición", "[Por registrar]", "—"),
     ]
     tabla(ws, 3, ["Fecha", "Actividad", "Estado", "Evidencia"], filas, [30, 60, 16, 30],
-          [None] * 6 + [R_PEND] * 5)
+          [None] * 10 + [R_PEND])
 
     ws = wb.create_sheet("Entregables")
     titulo(ws, "Entregables solicitados", "D")
     filas = [
         ("Tesis en Word", "entregas/version_final/Fretel_Calderon_Milagros_versionFinal.docx",
-         "Versión final en edición", "La autora completa los pendientes en gris"),
-        ("Tesis en PDF", "entregas/version_final/Fretel_Calderon_Milagros_versionFinal.pdf", "Se exporta al final", ""),
-        ("Presentación (PPT)", "entregas/version_final/Fretel_Calderon_Milagros_exposicion.pptx", "Lista; resultados el 10/12", ""),
+         "Versión final lista", "Solo falta constancia de la experta en Anexo 4.2"),
+        ("Tesis en PDF", "entregas/version_final/Fretel_Calderon_Milagros_versionFinal.pdf", "Listo", ""),
+        ("Presentación (PPT)", "entregas/version_final/Fretel_Calderon_Milagros_exposicion.pptx", "Lista con resultados", ""),
         ("Excel de tratamiento de variables", "entregas/version_final/Fretel_Calderon_Milagros_tratamiento_variables.xlsx",
          "Listo", ""),
         ("Excel del portafolio", "entregas/version_final/Fretel_Calderon_Milagros_portafolio.xlsx", "Listo", ""),
@@ -465,10 +465,9 @@ def libro_portafolio(destino: Path) -> None:
     ws = wb.create_sheet("Pendientes")
     titulo(ws, "Pendientes de la versión final", "C")
     filas = [
-        ("Anexar la constancia firmada por la experta", "Autora", "Capítulo III y Anexo 4"),
-        ("Aplicar el pre-test (26/11) y el post-test (10/12)", "Autora", "Capítulo V"),
-        ("Completar los resultados, la discusión y las conclusiones 1 a 4", "Autora (con apoyo)", "Capítulo V y conclusiones"),
-        ("Cifra de hábitos en universitarios de Lima con fuente verificada", "Autora (con apoyo)", "Capítulo I"),
+        ("Anexar la constancia firmada por la experta", "Autora", "Anexo 4.2"),
+        ("Pasar reporte de Turnitin (similitud ≤ 12 %; IA 0–19 %)", "Autora", "Control de versiones"),
+        ("Realizar la exposición final", "Autora", "11 de diciembre de 2026"),
     ]
     tabla(ws, 3, ["Pendiente", "Responsable", "Dónde"], filas, [70, 22, 30], [R_PEND] * len(filas))
     imprimir(wb)

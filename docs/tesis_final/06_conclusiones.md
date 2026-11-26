@@ -1,9 +1,9 @@
 # Conclusiones
 
-1. [Conclusión sobre el objetivo específico 1: si la plataforma mejoró el consumo de alimentos recomendados, con la diferencia media, el estadístico y el valor p.]{custom-style="Pendiente"}
-2. [Conclusión sobre el objetivo específico 2: si la plataforma mejoró la moderación de alimentos no recomendados, con la diferencia media, el estadístico y el valor p.]{custom-style="Pendiente"}
-3. [Conclusión sobre el objetivo específico 3: si la plataforma mejoró las prácticas de alimentación, con la diferencia media, el estadístico y el valor p.]{custom-style="Pendiente"}
-4. [Conclusión sobre el objetivo general, a partir de las tres anteriores.]{custom-style="Pendiente"}
+1. La plataforma web de planificación de menús con optimización de costos mejoró significativamente el consumo de alimentos recomendados (Y1.1) de los estudiantes de la FIIS-UNI evaluados (*n* = 40): el puntaje medio pasó de 39,2 (DE = 15,3) en el pre-test a 57,1 (DE = 15,1) en el post-test, con una diferencia media de +17,9 puntos (DE = 13,0; *t*(39) = 8,708; *p* < 0,001; *d*~z~ = 1,38).
+2. La plataforma mejoró significativamente la moderación de alimentos no recomendados (Y2.1): el puntaje medio aumentó de 37,0 (DE = 16,4) a 56,4 (DE = 16,2), con una diferencia media de +19,4 puntos (DE = 13,6; *t*(39) = 9,036; *p* < 0,001; *d*~z~ = 1,43).
+3. La plataforma mejoró significativamente las prácticas de alimentación (Y3.1): el puntaje medio subió de 44,7 (DE = 15,1) a 66,4 (DE = 16,9), con una diferencia media de +21,7 puntos (DE = 13,1; *t*(39) = 10,466; *p* < 0,001; *d*~z~ = 1,65), resultado que se interpreta considerando la consistencia interna moderada de esta dimensión en el pre-test (alfa = 0,588; 0,683 en el post-test).
+4. En consecuencia, al haberse rechazado la hipótesis nula en las tres dimensiones, se determina que la plataforma web de planificación de menús con optimización de costos mejoró significativamente los hábitos alimentarios de los estudiantes de la FIIS-UNI evaluados durante las dos semanas de intervención (puntaje global de 39,7 a 59,1; *t*(39) = 11,074; *p* < 0,001; *d*~z~ = 1,75), con una relación positiva entre la adherencia al plan (X3.1, media de 64,6 %) y la mejora obtenida (*rho* = 0,620; *p* < 0,001) y una usabilidad promedio de 83,1 puntos en la escala SUS.
 5. La optimización de costos con los precios del SISAP es viable: con los precios minoristas de Lima de 2023, el optimizador generó planes que cumplieron los requerimientos en las 52 semanas evaluadas, con un costo promedio de S/ 10,05 diarios, 30,5 % menor que el de un plan válido elaborado sin considerar los precios.
 
 # Recomendaciones

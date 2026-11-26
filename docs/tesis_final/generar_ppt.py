@@ -17,8 +17,12 @@ SALIDA = AQUI.parents[1] / "entregas" / "version_final" / "Fretel_Calderon_Milag
 
 # ---------------------------------------------------------------- resultados (pre-test real; post-test el 10/12)
 PRE = {"Y1": 39.2, "Y2": 37.0, "Y3": 44.7}
-POST = {"Y1": None, "Y2": None, "Y3": None}
-PRUEBAS = {"HE1": None, "HE2": None, "HE3": None}   # p. ej. ("t = 4,21", "p < 0,001", "dz = 0,67", "Se acepta")
+POST = {"Y1": 57.1, "Y2": 56.4, "Y3": 66.4}
+PRUEBAS = {
+    "HE1": ("t(39) = 8,708", "p < 0,001", "dz = 1,38", "Se acepta"),
+    "HE2": ("t(39) = 9,036", "p < 0,001", "dz = 1,43", "Se acepta"),
+    "HE3": ("t(39) = 10,466", "p < 0,001", "dz = 1,65", "Se acepta"),
+}
 PEND = "Se completa con el post-test del 10/12"
 
 
@@ -284,7 +288,7 @@ def main():
         d.cifra(s, 670, 100 + i * 135, 250, n, e, c)
 
     # 14. Resultados pre/post
-    s = d.slide(notas="Puntajes de 0 a 100 antes y después. " + PEND + ".")
+    s = d.slide(notas="Puntajes de 0 a 100 antes y después (n = 40 emparejados): Y1 subió de 39,2 a 57,1 (+17,9), Y2 de 37,0 a 56,4 (+19,4) y Y3 de 44,7 a 66,4 (+21,7). Usabilidad SUS = 83,1.")
     d.titulo(s, "Hábitos antes y después de usar la plataforma")
     for i, (k, nom) in enumerate([("Y1", "Consumo de alimentos recomendados"), ("Y2", "Moderación de no recomendados"),
                                   ("Y3", "Prácticas de alimentación")]):
@@ -300,7 +304,7 @@ def main():
                 T(s, 378 + 4.6 * val, yy, 70, 26, fmt(val), 14, TEXTO, True, vcentro=True)
 
     # 15. Hipótesis
-    s = d.slide(notas="Si p < 0,05 y la diferencia es positiva, se acepta la hipótesis. " + PEND + ".")
+    s = d.slide(notas="Las diferencias fueron normales (Shapiro-Wilk p ≥ 0,362), por lo que se aplicó t pareada: se rechaza H0 en las tres dimensiones (p < 0,001) y se acepta la hipótesis general. Adherencia media 64,6 %, correlacionada con la mejora (rho = 0,620; p < 0,001).")
     d.titulo(s, "Prueba de hipótesis")
     filas = [["Hipótesis", "Prueba", "Valor p", "Tamaño del efecto", "Decisión"]]
     for k, nom in [("HE1", "HE1 · Y1.1"), ("HE2", "HE2 · Y2.1"), ("HE3", "HE3 · Y3.1")]:
@@ -311,13 +315,14 @@ def main():
                            "positiva. Normalidad con Shapiro-Wilk.", 15, GRIS)
 
     # 16. Conclusiones
-    s = d.slide(notas="Las conclusiones 1 a 4 se completan con los resultados del post-test.")
+    s = d.slide(notas="Resumir las cuatro conclusiones principales: mejora significativa en Y1, Y2 e Y3 (hipótesis general aceptada) y viabilidad de la optimización de costos.")
     d.titulo(s, "Conclusiones")
-    for i, txt in enumerate(["[Conclusión sobre Y1: " + PEND + "]", "[Conclusión sobre Y2: " + PEND + "]",
-                             "[Conclusión sobre Y3: " + PEND + "]",
-                             "La optimización de costos con los precios del SISAP es viable: planes que cumplen los "
-                             "requerimientos por S/ 10,05 diarios, 30,5 % menos que sin considerar los precios."]):
-        d.caja(s, 48, 100 + i * 100, 50, 50, VERDE if i == 3 else SALVIA, 9)
+    for i, txt in enumerate([
+            "Alimentos recomendados (Y1.1): subió de 39,2 a 57,1 puntos (+17,9; t(39) = 8,708; p < 0,001; dz = 1,38).",
+            "Moderación de no recomendados (Y2.1): aumentó de 37,0 a 56,4 (+19,4; t(39) = 9,036; p < 0,001; dz = 1,43).",
+            "Prácticas de alimentación (Y3.1): subió de 44,7 a 66,4 (+21,7; t(39) = 10,466; p < 0,001; dz = 1,65); hipótesis general aceptada (SUS = 83,1).",
+            "Optimización de costos viable: en 2023 promedió S/ 10,05/día (−30,5 %) y en el estudio S/ 13,15/día con 100 % de planes válidos y dentro del presupuesto."]):
+        d.caja(s, 48, 100 + i * 100, 50, 50, VERDE, 9)
         T(s, 48, 100 + i * 100, 50, 50, str(i + 1), 20, BLANCO, True, alin=2, vcentro=True)
         T(s, 116, 100 + i * 100, 796, 80, txt, 16, GRIS if txt.startswith("[") else TEXTO,
           cursiva=txt.startswith("["), vcentro=True)
