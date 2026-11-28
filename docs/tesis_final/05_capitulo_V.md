@@ -4,7 +4,7 @@
 
 ### 5.1.1 Participantes
 
-Los 40 estudiantes convocados respondieron el cuestionario del pre-test el 12 de noviembre de 2026, cada uno identificado con su código de participante. Tras las dos semanas de intervención (del 13 al 26 de noviembre de 2026), los 40 completaron también el post-test el 26 de noviembre de 2026 y se emparejaron en su totalidad (*n* = 40; sin abandonos en la medición final), con lo que se superó el tamaño mínimo de muestra planificado (34 participantes). En cuanto al uso efectivo de la plataforma, los 40 participantes generaron sus planes semanales y registraron comidas en la primera semana, y 36 de ellos (90,0 %) permanecieron activos durante la segunda semana; los cuatro participantes restantes no registraron comidas en la segunda semana, aunque completaron el cuestionario del post-test. La Tabla {{ref T:participantes}} resume sus características generales.
+Los 40 estudiantes convocados respondieron el formulario en línea del pre-test el 12 de noviembre de 2026, cada uno identificado con su código anónimo de participante (P0002 a P0041). Tras las dos semanas de intervención (semana 1 del 13 al 19 de noviembre y semana 2 del 20 al 26 de noviembre de 2026), los 40 completaron también el formulario del post-test el 26 de noviembre de 2026 y se emparejaron en su totalidad (*n* = 40; sin abandonos en la medición final), con lo que se superó el tamaño mínimo de muestra planificado (34 participantes). Los registros crudos de ambos formularios y su procesamiento estadístico verificable se consolidaron en el libro de tratamiento de variables del portafolio, conservándose los archivos originales bajo reserva de la investigadora conforme a la Ley N.° 29733. En cuanto al uso efectivo de la plataforma, los 40 participantes generaron sus planes semanales y registraron comidas en la primera semana, y 36 de ellos (90,0 %) permanecieron activos durante la segunda semana; los cuatro participantes restantes no registraron comidas en la segunda semana, aunque completaron el cuestionario del post-test. La Tabla {{ref T:participantes}} resume sus características generales.
 
 : Tabla {{T:participantes}}. Características de los participantes del estudio
 
@@ -22,7 +22,7 @@ Los 40 estudiantes convocados respondieron el cuestionario del pre-test el 12 de
 
 ### 5.1.2 Componentes de la plataforma (X)
 
-Durante las dos semanas de intervención se generaron 80 planes semanales (dos por participante) y se registraron 19 cambios de plato; no se activó ninguna alerta por pérdida rápida de peso. La Tabla {{ref T:resultados_x}} presenta los resultados de los indicadores de la plataforma por participante.
+Los indicadores de la plataforma se obtuvieron directamente de la exportación anonimizada del panel de investigadora (HU19, archivo `datos_estudio_2026-11-26.csv`, 80 registros correspondientes a los 40 participantes en las semanas del 13 al 19 y del 20 al 26 de noviembre de 2026). Durante las dos semanas de intervención se generaron 80 planes semanales (dos por participante) y se registraron 19 cambios de plato; no se activó ninguna alerta por pérdida rápida de peso. La Tabla {{ref T:resultados_x}} presenta los resultados de los indicadores de la plataforma por participante.
 
 : Tabla {{T:resultados_x}}. Resultados de los indicadores de los componentes de la plataforma
 

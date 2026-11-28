@@ -8,7 +8,7 @@ en las fuentes y regenere el Word y el PDF.
 
 ## 1. Lo que hace la autora antes del post-test
 
-- [ ] **1.1 Constancia de la experta.** Escanear o fotografiar la constancia firmada por Alicia Olga Calderon
+- [x] **1.1 Constancia de la experta.** Escanear o fotografiar la constancia firmada por Alicia Olga Calderon
       Paulino y pasársela a Claude (va en el Anexo 4.2).
 - [x] **1.2 Formulario del post-test.** Duplicar el formulario del pre-test sin cambiar las 16 preguntas de
       hábitos y agregar:
@@ -76,7 +76,7 @@ archivos y comandos) y reciba los dos CSV.
       implicaciones (5.3.3).
 - [x] **3.4 Completar las conclusiones 1 a 4** y los resultados en el resumen y el abstract.
 - [x] **3.5 Actualizar el Capítulo III** si cambian la muestra final o la confiabilidad con el post-test.
-- [ ] **3.6 Insertar la constancia de la experta** en el Anexo 4.2 (si ya la tiene).
+- [x] **3.6 Insertar la constancia de la experta** en el Anexo 4.2 (si ya la tiene).
 - [x] **3.7 Revisar que no quede ningún pendiente en gris** y regenerar el Word y el PDF finales
       (`entregas/version_final/`).
 - [x] **3.8 Completar el PPT** con los resultados (`docs/tesis_final/generar_ppt.py`) y regenerarlo.

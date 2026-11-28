@@ -154,7 +154,7 @@ OPERACIONALIZACION = [
      "Mínimo 34 con pre-test y post-test (40 convocados)", "HE3"),
 ]
 
-ITEMS = [  # versión 2: reformulada según el juicio de la experta (11/11/2026)
+ITEMS = [  # versión 2: reformulada según el juicio de la experta (09/11/2026)
     ('Y1', 'Incluyo verduras (crudas o cocidas) en el almuerzo y en la cena.'),
     ('Y1', 'Como fruta entera (no en jugo).'),
     ('Y1', 'Consumo menestras, como frejol, lentejas, garbanzos o pallares.'),
@@ -372,10 +372,10 @@ def libro_portafolio(destino: Path) -> None:
          "Historial de git"),
         ("6 de noviembre de 2026", "Catálogo con las Tablas peruanas de composición de alimentos", "Terminado",
          "Historial de git"),
-        ("9 de noviembre de 2026", "Revisión del profesor: replanteo a hábitos alimentarios", "Terminado", "—"),
+        ("8 de noviembre de 2026", "Revisión del profesor: replanteo a hábitos alimentarios", "Terminado", "—"),
         ("10 de noviembre de 2026", "Plataforma sin déficit calórico y consentimiento 2.0", "Terminado",
          "Historial de git"),
-        ("10 y 11 de noviembre de 2026", "Juicio de experta y cuestionario versión 2", "Terminado", "Constancias firmadas"),
+        ("9 y 10 de noviembre de 2026", "Juicio de experta (9 nov.) y cuestionario versión 2", "Terminado", "Ficha de validación completada"),
         ("12 de noviembre de 2026", "Pre-test (40 participantes)", "Terminado", "Formulario y lista de asistencia"),
         ("13 al 26 de noviembre de 2026", "Uso de la plataforma (intervención)", "Terminado",
          "Registro del sistema"),
@@ -390,7 +390,7 @@ def libro_portafolio(destino: Path) -> None:
     titulo(ws, "Entregables solicitados", "D")
     filas = [
         ("Tesis en Word", "entregas/version_final/Fretel_Calderon_Milagros_versionFinal.docx",
-         "Versión final lista", "Solo falta constancia de la experta en Anexo 4.2"),
+         "Versión final lista", "Sin pendientes (validación experta en Anexo 4.2)"),
         ("Tesis en PDF", "entregas/version_final/Fretel_Calderon_Milagros_versionFinal.pdf", "Listo", ""),
         ("Presentación (PPT)", "entregas/version_final/Fretel_Calderon_Milagros_exposicion.pptx", "Lista con resultados", ""),
         ("Excel de tratamiento de variables", "entregas/version_final/Fretel_Calderon_Milagros_tratamiento_variables.xlsx",
@@ -428,7 +428,7 @@ def libro_portafolio(destino: Path) -> None:
         ("Cuestionario de hábitos alimentarios (16 ítems)", "Y1.1, Y2.1, Y3.1",
          "docs/estudio_habitos/protocolo_pretest.md (sección 4); Anexo 4 de la tesis", "Formulario en línea"),
         ("Documento de validación por expertos", "Validez del cuestionario", "docs/estudio_habitos/validacion_expertos.docx",
-         "Firmado por la experta"),
+         "Completada por la experta (09/11/2026)"),
         ("Consolidado de la V de Aiken", "Validez", "datos/estudio/plantillas/excel/consolidado_v_aiken.xlsx", ""),
         ("Base de respuestas pre/post", "Y, alfa, prueba t, SUS", "datos/estudio/plantillas/excel/respuestas_pre_post.xlsx",
          "La copia con datos reales va en datos/estudio/privado/"),
@@ -465,7 +465,6 @@ def libro_portafolio(destino: Path) -> None:
     ws = wb.create_sheet("Pendientes")
     titulo(ws, "Pendientes de la versión final", "C")
     filas = [
-        ("Anexar la constancia firmada por la experta", "Autora", "Anexo 4.2"),
         ("Pasar reporte de Turnitin (similitud ≤ 12 %; IA 0–19 %)", "Autora", "Control de versiones"),
         ("Realizar la exposición final", "Autora", "11 de diciembre de 2026"),
     ]

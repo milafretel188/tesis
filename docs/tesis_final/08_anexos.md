@@ -266,9 +266,50 @@ Figura {{F:plato}}. Imagen de referencia del ítem 15: plato saludable
 
 ### 4.2 Validación por juicio de expertos
 
-La experta recibió la carta de presentación, la ficha técnica, la matriz de operacionalización y la ficha de valoración de los 16 ítems (pertinencia, relevancia y claridad, de 1 a 4), y firmó una constancia con su opinión de aplicabilidad: «aplicable después de corregir».
+La experta evaluó el cuestionario mediante la ficha de validación electrónica de 16 ítems (pertinencia, relevancia y claridad en escala de 1 a 4) y emitió su dictamen de aplicabilidad: «Aplicable después de corregir». Las Tablas {{ref T:datos_experta}} y {{ref T:valoracion_experta}} reproducen íntegramente los datos consignados, las puntuaciones por ítem, los coeficientes V de Aiken y las observaciones formuladas.
 
-[Insertar aquí la ficha de valoración y la constancia firmadas por la experta.]{custom-style="Pendiente"}
+: Tabla {{T:datos_experta}}. Datos de la experta y resultado global de la validación
+
+| Campo | Valor |
+|:------------------------------|:----------------------------------------------------------|
+| Nombres y apellidos | Alicia Olga Calderon Paulino |
+| Profesión y especialidad | Nutricionista |
+| Grado académico | Bachiller |
+| Institución donde labora | Hospital PNP |
+| Fecha de la validación | 9 de noviembre de 2026 |
+| Opinión de aplicabilidad | Aplicable después de corregir |
+| V de Aiken promedio | Pertinencia: 1,00; Relevancia: 0,96; Claridad: 0,85; Global: 0,94 |
+
+::: {custom-style="Nota"}
+*Nota.* Elaboración propia a partir de la ficha de validación completada por la experta.
+:::
+
+: Tabla {{T:valoracion_experta}}. Valoración por ítem y observaciones de la experta (versión 1 del cuestionario)
+
+| N.º | Dim. | Ítem evaluado | P | R | C | Prom. | Observaciones de la experta |
+|:---:|:---:|:---------------------------------------------|:---:|:---:|:---:|:---:|:---------------------------------------------|
+| 1 | Y1 | Incluyo verduras en el almuerzo y en la cena. | 4 | 4 | 3 | 3,67 | — |
+| 2 | Y1 | Como fruta entera (no en jugo). | 4 | 4 | 4 | 4,00 | — |
+| 3 | Y1 | Consumo menestras, como frejol, lentejas, garbanzos o pallares. | 4 | 4 | 4 | 4,00 | Buenos ejemplos. |
+| 4 | Y1 | Como pescado, fresco o en conserva, en el almuerzo o en la cena. | 4 | 4 | 4 | 4,00 | — |
+| 5 | Y1 | En lugar de pan blanco, fideos o galletas, como cereales integrales (avena, quinua, arroz integral) o tubérculos (papa, camote, yuca). | 4 | 4 | 3 | 3,67 | — |
+| 6 | Y1 | Tomo agua natural durante el día. | 4 | 4 | 3 | 3,67 | Precisar una cantidad de agua de referencia. |
+| 7 | Y2 | Tomo gaseosas, jugos envasados u otras bebidas azucaradas. *(inverso)* | 4 | 4 | 4 | 4,00 | — |
+| 8 | Y2 | Consumo alimentos o bebidas envasados que llevan octógonos de advertencia, como «Alto en azúcar», «Alto en sodio» o «Alto en grasas saturadas». *(inverso)* | 4 | 4 | 4 | 4,00 | Bien con la precisión de octógonos. |
+| 9 | Y2 | Consumo galletas, golosinas o snacks envasados. *(inverso)* | 4 | 4 | 3 | 3,67 | Precisar que se refiere a snacks de bajo valor nutricional, pues no todos los alimentos envasados son necesariamente poco saludables. |
+| 10 | Y2 | Consumo frituras o comida rápida. *(inverso)* | 4 | 4 | 3 | 3,67 | Considerar que las frituras y la comida rápida representan conductas que pueden tener frecuencias diferentes. |
+| 11 | Y2 | Agrego azúcar a mis bebidas, como café, té, infusiones o jugos. *(inverso)* | 4 | 4 | 4 | 4,00 | — |
+| 12 | Y2 | Agrego sal a la comida ya servida. *(inverso)* | 4 | 4 | 4 | 4,00 | — |
+| 13 | Y3 | Tomo desayuno antes de iniciar mis actividades. | 4 | 3 | 4 | 3,67 | El horario del desayuno puede variar según las actividades académicas del estudiante. |
+| 14 | Y3 | Como en horarios regulares. | 4 | 4 | 3 | 3,67 | Precisar qué se entiende por horarios regulares. |
+| 15 | Y3 | Sirvo mis platos con la mitad de verduras, un cuarto de cereales o tubérculos y un cuarto de carnes, huevos o menestras. | 4 | 4 | 3 | 3,67 | Se recomienda incorporar una referencia visual del plato saludable para facilitar su comprensión. |
+| 16 | Y3 | Preparo mis comidas en casa con ingredientes frescos. | 4 | 3 | 4 | 3,67 | Considerar que los estudiantes pueden consumir preparaciones saludables fuera del hogar o preparadas por familiares. |
+
+::: {custom-style="Nota"}
+*Nota.* P = pertinencia; R = relevancia; C = claridad (escala de 1 a 4; con una jueza, 4 equivale a *V* = 1,00 y 3 a *V* = 0,67). Los nueve ítems con alguna calificación de 3 (1, 5, 6, 9, 10, 13, 14, 15 y 16) fueron reformulados para conformar la versión 2 de la Tabla {{ref T:items}}. Elaboración propia.
+:::
+
+**Observaciones generales de la experta:** «El instrumento presenta una adecuada correspondencia entre los ítems, las dimensiones y los indicadores establecidos para evaluar los hábitos alimentarios. Los enunciados abordan aspectos relevantes de una alimentación saludable y se ajustan, en términos generales, al contexto de la población universitaria. Se recomienda realizar ajustes menores en la redacción de determinados ítems, a fin de reducir posibles ambigüedades y facilitar la interpretación de las conductas evaluadas. En términos generales, el instrumento se considera aplicable previa incorporación de las observaciones señaladas.»
 
 ### 4.3 Registro del sistema (indicadores X1.1, X2.1 y X3.1)
 

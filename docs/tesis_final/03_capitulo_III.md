@@ -126,7 +126,7 @@ El cuestionario de hábitos alimentarios es de elaboración propia, a partir de 
 
 | Fecha | Actividad | Responsable |
 |:-------------|:------------------------------------|:-------------|
-| 10 y 11 de noviembre de 2026 | Juicio de experto sobre el cuestionario y reformulación de los ítems | Investigadora y experta |
+| 9 y 10 de noviembre de 2026 | Juicio de experto sobre el cuestionario (9 de noviembre) y reformulación de los ítems (versión 2) | Investigadora y experta |
 | 12 de noviembre de 2026 | Pre-test: consentimiento, registro en la plataforma, cuestionario de hábitos y primer plan | Investigadora y participantes |
 | 13 al 26 de noviembre de 2026 | Uso de la plataforma: plan semanal, lista de compras, recordatorios y registro de comidas | Participantes |
 | 26 de noviembre de 2026 | Post-test: cuestionario de hábitos y escala SUS; exportación del registro del sistema | Investigadora y participantes |
@@ -175,4 +175,4 @@ Los cálculos se realizan en una hoja de cálculo preparada para el estudio, que
 - **Consentimiento informado.** Cada participante lee y acepta en la plataforma el consentimiento (versión 2.0), que explica el objetivo del estudio, lo que implica, que la participación es voluntaria y gratuita, que no afecta sus notas y que puede retirarse en cualquier momento y pedir que se eliminen sus datos (Anexo 4).
 - **Protección de datos personales.** Los datos se tratan conforme a la Ley N.º 29733 (Congreso de la República del Perú, 2011). Las respuestas se analizan con un código en lugar del nombre; la lista de asistencia con los nombres se guarda por separado; solo la investigadora accede a los datos y los resultados se publican de forma agrupada. Los datos se guardan en un servidor ubicado en Alemania, lo que constituye un flujo transfronterizo de datos personales que se informa en el consentimiento.
 - **Seguridad del participante.** El plan cubre el gasto energético estimado, sin déficit; no se busca que el participante baje de peso. El cribado inicial impide generar un plan a quienes tienen riesgo de trastorno de la conducta alimentaria o una condición que requiere atención profesional, y les recomienda consultar a un profesional.
-- **Juicio de experto.** La experta firmó una constancia en la que se le informó que su nombre, grado y firma formarán parte de los anexos de la tesis.
+- **Juicio de experto.** La experta completó la ficha de valoración el 9 de noviembre de 2026, consignando su nombre, profesión, grado académico, institución y dictamen de aplicabilidad, los cuales se incluyen en el Anexo 4.2.

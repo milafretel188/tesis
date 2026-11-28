@@ -144,12 +144,12 @@ Las hipótesis nula y alterna de cada contraste se formulan en el Capítulo V, j
 
 **Limitantes temporales.**
 
-- La intervención dura dos semanas, del 13 al 26 de noviembre de 2026. Es un plazo suficiente para observar cambios en la frecuencia de las conductas, pero no para afirmar que se convirtieron en hábitos estables, lo que en promedio toma alrededor de 66 días (Lally et al., 2010).
+- La intervención tuvo una duración de dos semanas, del 13 al 26 de noviembre de 2026. Es un plazo suficiente para observar cambios en la frecuencia de las conductas, pero no para afirmar que se convirtieron en hábitos estables, lo que en promedio toma alrededor de 66 días (Lally et al., 2010).
 - Los precios de los planes corresponden a los publicados por el SISAP durante el estudio.
 
 **Limitantes espaciales.**
 
-- El estudio se realiza con estudiantes de la FIIS de la UNI, por lo que sus resultados no se generalizan a otras facultades o universidades.
+- El estudio se realizó con estudiantes de la FIIS de la UNI, por lo que sus resultados no se generalizan a otras facultades o universidades.
 - La sugerencia de dónde comprar se limita a los mercados con precios publicados por el SISAP para Lima; los supermercados, las bodegas y los comedores universitarios no se incluyen.
 
 ## 1.8 Antecedentes investigativos

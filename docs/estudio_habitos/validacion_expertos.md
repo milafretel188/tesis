@@ -47,7 +47,7 @@ Estudiante de Ingeniería de Sistemas, FIIS-UNI
 | Dimensiones | Y1. Consumo de alimentos recomendados (ítems 1 a 6); Y2. Moderación de alimentos no recomendados (ítems 7 a 12); Y3. Prácticas de alimentación (ítems 13 a 16) |
 | Población | Estudiantes de la Facultad de Ingeniería Industrial y de Sistemas de la UNI, de 18 años o más |
 | Administración | Individual y autoadministrada, mediante un formulario en línea |
-| Momentos | Pre-test (26 de noviembre de 2026) y post-test (10 de diciembre de 2026) |
+| Momentos | Pre-test (12 de noviembre de 2026) y post-test (26 de noviembre de 2026) |
 | Periodo de referencia | Las últimas dos semanas |
 | Duración | Ocho minutos, aproximadamente |
 | Número de ítems | 16: 10 directos (1 a 6 y 13 a 16) y 6 inversos (7 a 12) |
