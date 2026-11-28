@@ -1,14 +1,14 @@
 # Capítulo IV. Desarrollo del trabajo de investigación
 
-Este capítulo describe cómo se construyó la plataforma que se evalúa: la metodología de desarrollo, los requisitos, los sprints, la arquitectura, el funcionamiento de cada componente y su verificación. El detalle técnico está en el Anexo 3 y las pantallas, en el Anexo 5.
+En este capítulo se expone cómo se construyó y verificó la plataforma evaluada, desde la organización del desarrollo en sprints hasta la implementación de sus tres componentes y las pruebas con precios reales. Las especificaciones técnicas completas se encuentran en el Anexo 3 y las pantallas del sistema, en el Anexo 5.
 
 ## 4.1 Metodología de desarrollo: Scrum Solo
 
-La plataforma se desarrolló con Scrum Solo (Pagotto et al., 2016), porque la construyó una sola persona y sus requisitos se precisaron a medida que avanzaba el trabajo. La Figura {{ref F:scrum}} muestra el proceso. Los roles se asignaron así:
+Se empleó Scrum Solo (Pagotto et al., 2016) porque el software estuvo a cargo de una sola persona y los requisitos se fueron precisando conforme avanzaba el desarrollo. El flujo de trabajo se muestra en la Figura {{ref F:scrum}}, con los roles distribuidos de la siguiente manera:
 
-- ***Product Owner*:** los estudiantes que usarán la plataforma, como grupo de usuarios. Como no participan en el desarrollo, sus necesidades las representa la investigadora, que define y prioriza las historias de usuario a partir de los antecedentes.
-- **Desarrolladora:** la investigadora, que realiza el diseño, la programación, las pruebas y el despliegue.
-- **Orientador:** el asesor de la tesis, a quien corresponde validar los incrementos.
+- ***Product Owner*:** los estudiantes destinatarios de la plataforma. Al no participar directamente en el desarrollo, sus necesidades fueron representadas por la investigadora, encargada de definir y priorizar las historias de usuario a partir de los antecedentes.
+- **Desarrolladora:** la investigadora, responsable del diseño, la programación, las pruebas y el despliegue.
+- **Orientador:** el asesor de tesis, encargado de validar los incrementos.
 
 ::: {custom-style="Image Caption"}
 Figura {{F:scrum}}. Proceso de Scrum Solo
@@ -22,11 +22,11 @@ Figura {{F:scrum}}. Proceso de Scrum Solo
 *Nota.* Adaptado de Pagotto et al. (2016).
 :::
 
-Cada sprint duró una semana y siguió el mismo ciclo: al inicio se eligieron las historias del *Product Backlog* y se dividieron en tareas; durante la semana se programaron con sus pruebas automatizadas; y al cierre se revisó el incremento y se actualizó el backlog. Una historia se consideró terminada cuando su código estaba en la rama principal del repositorio, sus pruebas automatizadas pasaban y cumplía sus criterios de aceptación.
+Cada sprint duró una semana. Al arrancar se escogían las historias del *Product Backlog* y se desglosaban en tareas; durante los días siguientes se programaban junto con sus pruebas automatizadas, y al cerrar se revisaba el incremento y se ajustaba el backlog. Una historia se daba por terminada cuando su código ingresaba a la rama principal del repositorio, sus pruebas pasaban sin fallos y cumplía todos los criterios de aceptación.
 
 ## 4.2 Requisitos y Product Backlog
 
-Los requisitos se organizaron en 18 requisitos funcionales, siete no funcionales y 20 historias de usuario, estimadas con puntos de historia en la serie de Fibonacci (Anexo 3). La Tabla {{ref T:sprints}} agrupa las historias por sprint.
+El alcance se estructuró en 18 requisitos funcionales, siete no funcionales y 20 historias de usuario estimadas con la serie de Fibonacci (Anexo 3). La Tabla {{ref T:sprints}} resume la planificación y el cierre de cada sprint.
 
 : Tabla {{T:sprints}}. Plan y resultado de los sprints
 
@@ -44,11 +44,11 @@ Los requisitos se organizaron en 18 requisitos funcionales, siete no funcionales
 *Nota.* El detalle de cada historia y sus criterios de aceptación está en el Anexo 3. Elaboración propia.
 :::
 
-Los sprints se ejecutaron del 1 de octubre al 11 de noviembre de 2026, una semana cada uno. En el sprint 5, la plataforma se desplegó en un servidor propio (5 de noviembre de 2026); luego se cargó el catálogo con los valores de las Tablas peruanas de composición de alimentos (6 de noviembre) y se adaptó al estudio de hábitos (10 de noviembre): la meta energética pasó a cubrir el gasto estimado, sin déficit, y se actualizó el consentimiento a su versión 2.0.
+Los sprints abarcaron del 1 de octubre al 11 de noviembre de 2026, a razón de una semana por iteración. Durante el sprint 5 la aplicación se desplegó en un servidor propio el 5 de noviembre de 2026, y el 6 de noviembre se cargó el catálogo con los datos de las Tablas peruanas de composición de alimentos. El 10 de noviembre se completó la adaptación al estudio de hábitos, de modo que la meta energética cubriera el gasto estimado sin déficit y el consentimiento informado pasara a su versión 2.0.
 
 ## 4.3 Arquitectura de la plataforma
 
-La plataforma sigue una arquitectura cliente-servidor (Figura {{ref F:arquitectura}}). El cliente es una aplicación web progresiva, hecha en React y TypeScript, que se usa desde el navegador del teléfono y puede instalarse en la pantalla de inicio. El servidor es una API en Python con FastAPI, que organiza la lógica en módulos: perfil y requerimientos, precios, planes y hábitos. Los datos se guardan en PostgreSQL. El modelo de optimización se resuelve con la librería PuLP y el solver CBC.
+El sistema utiliza una arquitectura cliente-servidor (Figura {{ref F:arquitectura}}). En el lado del cliente funciona una aplicación web progresiva escrita en React y TypeScript, accesible desde el navegador móvil e instalable en la pantalla de inicio. El servidor corre una API en Python con FastAPI que separa la lógica en módulos de perfil y requerimientos, precios, planes y hábitos. Los datos se almacenan en PostgreSQL y la optimización se resuelve con la librería PuLP y el solver CBC.
 
 ::: {custom-style="Image Caption"}
 Figura {{F:arquitectura}}. Arquitectura general de la plataforma
@@ -62,7 +62,7 @@ Figura {{F:arquitectura}}. Arquitectura general de la plataforma
 *Nota.* Elaboración propia.
 :::
 
-El servidor se organiza en capas (Figura {{ref F:componentes}}): la API recibe las solicitudes y comprueba la sesión; los servicios implementan las reglas de cada historia de usuario; los cálculos (requerimientos y optimizador) no dependen de la base de datos y se prueban por separado; y la capa de datos cifra los datos de salud.
+El servidor está dividido en cuatro capas (Figura {{ref F:componentes}}). La API gestiona las solicitudes y valida la sesión, mientras que los servicios concentran las reglas de cada historia de usuario. Los módulos de cálculo (requerimientos y optimizador) operan desacoplados de la base de datos para facilitar sus pruebas unitarias, y la capa de persistencia cifra los datos sensibles de salud.
 
 ::: {custom-style="Image Caption"}
 Figura {{F:componentes}}. Diagrama de componentes de la plataforma
@@ -76,7 +76,7 @@ Figura {{F:componentes}}. Diagrama de componentes de la plataforma
 *Nota.* Las flechas indican dependencia. Elaboración propia.
 :::
 
-La plataforma funciona en un servidor virtual privado con Ubuntu, ubicado en Alemania, con el dominio https://planalimentario.duckdns.org (Figura {{ref F:despliegue}}). El portal del SISAP no acepta conexiones desde servidores ubicados fuera del Perú; por eso, la extracción diaria de precios se ejecuta a las 7:00 en una computadora en Lima, que envía los precios al servidor por una conexión segura (SSH).
+La aplicación opera en un servidor virtual privado con Ubuntu ubicado en Alemania, bajo el dominio https://planalimentario.duckdns.org (Figura {{ref F:despliegue}}). Debido a que el portal del SISAP rechaza conexiones originadas fuera del Perú, la extracción diaria de precios corre a las 7:00 en un equipo localizado en Lima que transfiere los archivos al servidor mediante SSH.
 
 ::: {custom-style="Image Caption"}
 Figura {{F:despliegue}}. Diagrama de despliegue de la plataforma
@@ -94,35 +94,35 @@ Figura {{F:despliegue}}. Diagrama de despliegue de la plataforma
 
 ### X1. Planificación de menús
 
-Tras el registro y el cribado, el usuario ingresa su edad, sexo, peso, talla, nivel de actividad, distrito y presupuesto diario. La plataforma calcula su TMR con la ecuación de Mifflin et al. (1990) y su GET con un nivel de actividad de 1,40 para un estilo de vida sedentario o ligero, 1,70 para uno activo y 2,00 para uno vigoroso (FAO et al., 2004). La meta energética diaria es el GET, con un mínimo de 1 500 kcal en hombres y 1 200 kcal en mujeres. Por ejemplo, para una mujer de 35 años, 80 kg, 160 cm y vida sedentaria, la TMR es de 1 464 kcal y la meta de unos 2 050 kcal diarios.
+Luego del registro y el cribado, el usuario ingresa edad, sexo, peso, talla, nivel de actividad, distrito y presupuesto diario. El sistema calcula la TMR mediante la ecuación de Mifflin et al. (1990) y obtiene el GET multiplicándola por 1,40 para un estilo de vida sedentario o ligero, 1,70 para uno activo y 2,00 para uno vigoroso (FAO et al., 2004). La meta diaria coincide con el GET, respetando un piso de 1 500 kcal en hombres y 1 200 kcal en mujeres. A modo de ejemplo, una mujer de 35 años, 80 kg, 160 cm y actividad sedentaria tiene una TMR de 1 464 kcal y una meta aproximada de 2 050 kcal diarias.
 
-El catálogo tiene 58 preparaciones peruanas de desayuno, almuerzo, cena y refrigerio, elaboradas con 49 alimentos cuyos nutrientes provienen de las Tablas peruanas de composición de alimentos (INS, 2017). El plan asigna una preparación a cada comida de la semana, en uno de cuatro tamaños de porción (0,75; 1; 1,25 o 1,5 veces la receta), de modo que la energía de cada día esté entre el 90 % y el 110 % de la meta, las proteínas, grasas y carbohidratos estén dentro de sus rangos, haya al menos cinco porciones diarias de frutas y verduras (de 80 g cada una) y ninguna preparación se repita más de dos veces en la semana. El usuario puede cambiar un plato que no le gusta por otro equivalente en energía y costo.
+El catálogo reúne 58 preparaciones peruanas de desayuno, almuerzo, cena y refrigerio, elaboradas con 49 alimentos cuyos nutrientes proceden de las Tablas peruanas de composición de alimentos (INS, 2017). Para cada comida de la semana, el plan asigna una preparación en uno de cuatro tamaños de porción (0,75; 1; 1,25 o 1,5 veces la receta base). Esta asignación garantiza que la energía diaria permanezca entre el 90 % y el 110 % de la meta, que los macronutrientes respeten sus rangos, que se incluyan al menos cinco porciones diarias de frutas y verduras (de 80 g cada una) y que ningún plato se repita más de dos veces por semana. Si una preparación no es del agrado del usuario, puede sustituirla por otra equivalente en energía y costo.
 
 ### X2. Optimización de costos
 
-El costo de cada preparación *r* se calcula con los precios vigentes:
+El costo de cada preparación *r* se calcula a partir de los precios vigentes:
 
 $$c_r = \sum_{i \in I_r} q_{ri}\,\frac{p_i}{f_i}$$
 
-donde *q*~ri~ es la cantidad del ingrediente *i*, *p*~i~ su precio por kilogramo y *f*~i~ su fracción comestible. El precio de cada alimento es la mediana del último precio minorista publicado por el SISAP para sus productos, con una antigüedad máxima de 14 días; si no lo hay, se estima a partir del precio mayorista.
+donde *q*~ri~ representa la cantidad del ingrediente *i*, *p*~i~ su precio por kilogramo y *f*~i~ su fracción comestible. Como precio de cada alimento se toma la mediana del último precio minorista publicado por el SISAP para los productos asociados, con hasta 14 días de antigüedad; si falta el dato minorista, se estima desde el precio mayorista.
 
-El plan semanal se obtiene resolviendo un modelo de programación lineal entera. La variable *y*~dmrs~ vale 1 si la preparación *r* se asigna, en el tamaño *s*, a la comida *m* del día *d*. La función objetivo minimiza el costo de la semana, con un descuento por las preparaciones que el usuario valoró mejor:
+El menú semanal se genera resolviendo un modelo de programación lineal entera en el que la variable *y*~dmrs~ vale 1 cuando la preparación *r*, en tamaño *s*, se asigna a la comida *m* del día *d*. La función objetivo minimiza el gasto semanal aplicando un ajuste a favor de las preparaciones mejor valoradas por el usuario:
 
 $$\min \sum_{d,m,r,s} \left(s\,c_r - \lambda\,g_r\right) y_{dmrs}$$
 
-sujeto a las restricciones de energía, macronutrientes, frutas y verduras y variedad descritas en X1, y a que el costo de cada día no supere el presupuesto del usuario. En la función objetivo, *g*~r~ es la valoración que el usuario da a la preparación y λ = S/ 0,50 por punto. El modelo se resuelve con un límite de 2,5 segundos por resolución, y el solver se detiene antes si encuentra un plan a menos del 1 % del costo óptimo. En las pruebas con precios reales, el solver alcanzó primero el límite de tiempo, con planes entre un 4 % y un 7 % más caros que la cota inferior del costo; es decir, el plan es de bajo costo, pero no necesariamente el de costo mínimo. Si el presupuesto no alcanza para cumplir los requerimientos, la plataforma informa el presupuesto mínimo necesario en lugar de ofrecer un plan inadecuado.
+El modelo queda sujeto a las restricciones de energía, macronutrientes, frutas y verduras y variedad definidas en X1, además de exigir que ningún día exceda el presupuesto diario del usuario. En la expresión, *g*~r~ corresponde a la valoración asignada a la preparación y λ = S/ 0,50 por punto. Cada resolución tiene un tope de 2,5 segundos y concluye antes si encuentra una solución a menos del 1 % del valor óptimo. En las pruebas con precios reales el solver alcanzó primero el límite de tiempo, con planes entre 4 % y 7 % por encima de la cota inferior; por tanto, obtiene menús de bajo costo aunque no siempre el mínimo exacto. Cuando el presupuesto declarado no basta para cubrir los requerimientos, el sistema indica el monto mínimo necesario sin generar un plan deficiente.
 
-La lista de compras suma los ingredientes de la semana y compara el costo de comprarlos en el mercado de la zona, con precios minoristas, con el de comprarlos en uno de los tres mercados mayoristas de Lima, más el costo del traslado (S/ 0,30 por kilómetro desde el distrito del usuario). Se sugiere el mercado mayorista solo si el ahorro semanal supera los S/ 10.
+La lista de compras agrupa los ingredientes de toda la semana y compara el costo de adquirirlos en el mercado minorista de la zona frente a uno de los tres mercados mayoristas de Lima, sumando el traslado a razón de S/ 0,30 por kilómetro desde el distrito del usuario. Solo recomienda acudir al mercado mayorista si el ahorro semanal supera los S/ 10.
 
 ### X3. Seguimiento
 
-La Tabla {{ref T:seguimiento}} relaciona las funciones de seguimiento con las técnicas de cambio de conducta que aplican.
+La Tabla {{ref T:seguimiento}} vincula las funciones implementadas en este componente con las técnicas de cambio de conducta correspondientes.
 
 : Tabla {{T:seguimiento}}. Funciones de seguimiento y técnicas de cambio de conducta
 
 | Función | Descripción | Técnica de cambio de conducta (Michie et al., 2013) |
 |:------------------|:------------------------------------|:-------------------------|
-| Planificación «si–entonces» | El usuario vincula cada comida con un momento de su rutina | Planificación de la acción |
+| Planificación «si-entonces» | El usuario vincula cada comida con un momento de su rutina | Planificación de la acción |
 | Recordatorios | Notificaciones en los momentos que eligió el usuario | Indicaciones o señales |
 | Registro de un toque | El usuario marca cada comida como cumplida | Automonitoreo de la conducta |
 | Resumen semanal | Comparación entre lo planificado y lo cumplido | Retroalimentación sobre la conducta |
@@ -134,13 +134,13 @@ La Tabla {{ref T:seguimiento}} relaciona las funciones de seguimiento con las t�
 *Nota.* Elaboración propia.
 :::
 
-La adherencia de cada semana es el porcentaje de comidas planificadas que el usuario registró como cumplidas. Ese mismo dato alimenta el resumen semanal del usuario y el indicador X3.1 del estudio.
+La adherencia semanal equivale al porcentaje de comidas planificadas que el usuario marca como cumplidas. Ese dato alimenta tanto el resumen semanal de la pantalla del usuario como el indicador X3.1 del estudio.
 
 ## 4.5 Verificación de la plataforma
 
-**Pruebas automatizadas.** El servidor tiene 113 pruebas automatizadas que verifican, entre otros, el cálculo de los requerimientos con el caso de control, el costo de las preparaciones, el cumplimiento de las restricciones del plan, la lista de compras, la adherencia, la recalibración y la exportación de los datos del estudio. Todas pasan en la versión desplegada.
+**Pruebas automatizadas.** El servidor dispone de 113 pruebas automatizadas que validan el cálculo de requerimientos con el caso de control, el costo de las preparaciones, el cumplimiento de restricciones, la lista de compras, la adherencia, la recalibración y la exportación de datos del estudio. Todas las pruebas pasan en la versión desplegada.
 
-**Experimento con precios reales.** Para comprobar que la optimización de costos funciona con precios del mercado peruano, se aplicó el optimizador de la plataforma a los precios minoristas de Lima publicados por el SISAP en las 52 semanas de 2023, con un requerimiento de referencia de 2 000 kcal diarias, sin participantes. Cada semana se generaron cuatro alternativas: (a) el plan optimizado con los precios de esa semana, como lo hace la plataforma; (b) el plan optimizado en la primera semana y repetido todo el año; (c) un plan que cumple los mismos requerimientos, pero se arma sin considerar los precios; y (d) una regla simple que elige los platos más baratos de cada comida. Treinta y nueve de los 49 alimentos del catálogo tenían precio en el histórico de 2023; para los demás se usó un alimento equivalente y se excluyó el culantro, que solo se usa como condimento. La Tabla {{ref T:experimento}} y la Figura {{ref F:costos}} muestran los resultados.
+**Experimento con precios reales.** Para evaluar el optimizador sobre datos reales del mercado peruano, se ejecutó el motor con los precios minoristas de Lima publicados por el SISAP durante las 52 semanas de 2023, usando una referencia de 2 000 kcal diarias y sin intervención de usuarios. En cada semana se compararon cuatro opciones: (a) el plan optimizado con los precios vigentes de esa semana, como opera la plataforma; (b) el plan optimizado en la primera semana y repetido todo el año; (c) un plan nutricionalmente válido armado sin considerar precios; y (d) una regla simple que selecciona los platos más económicos en cada comida. Treinta y nueve de los 49 alimentos del catálogo contaban con registro en el histórico de 2023; para los restantes se empleó un alimento equivalente y se excluyó el culantro por usarse solo como condimento. Los resultados aparecen en la Tabla {{ref T:experimento}} y en la Figura {{ref F:costos}}.
 
 : Tabla {{T:experimento}}. Costo y cumplimiento de las alternativas de planificación con precios reales de 2023
 
@@ -167,8 +167,8 @@ Figura {{F:costos}}. Costo diario del plan en cada semana de 2023 según la alte
 *Nota.* Elaboración propia con los precios minoristas de Lima del SISAP.
 :::
 
-El plan optimizado costó en promedio S/ 10,05 diarios, un 30,5 % menos que el plan válido elaborado sin considerar los precios (S/ 14,45), y cumplió los requerimientos en las 52 semanas. La regla de los platos más baratos costó menos, pero no cumplió los requerimientos en ninguna semana: ahorrar sin un modelo lleva a una alimentación insuficiente. Repetir el plan de la primera semana costó prácticamente lo mismo que reoptimizarlo cada semana (S/ 9,99 frente a S/ 10,05), porque los precios minoristas variaron poco y el solver se detiene por tiempo antes de alcanzar el óptimo. La ventaja de generar el plan cada semana está en usar los precios vigentes cuando un alimento sube o deja de publicarse, y en variar las preparaciones.
+El plan optimizado costó en promedio S/ 10,05 diarios, 30,5 % menos que el plan válido elaborado sin considerar precios (S/ 14,45), y cumplió los requerimientos durante las 52 semanas. La regla basada únicamente en los platos más baratos redujo el gasto diario, pero no cubrió los requerimientos nutricionales en ninguna semana. Repetir el plan de la primera semana resultó en un gasto casi igual al de reoptimizar semanalmente (S/ 9,99 frente a S/ 10,05), dado que los precios minoristas variaron poco y el solver se detiene por límite de tiempo antes de llegar al óptimo exacto. Reoptimizar cada semana sigue siendo útil para responder cuando un alimento sube de precio o deja de cotizarse, además de rotar las preparaciones.
 
 ## 4.6 Implantación para el estudio
 
-Para el estudio, la plataforma se preparó con un consentimiento específico (versión 2.0), un código anónimo para cada participante y un panel desde el que la investigadora exporta, al final de la intervención, el registro de planes y comidas de cada participante por semana, sin nombres ni datos de contacto. La plataforma se usa desde el navegador del teléfono; como algunas redes institucionales bloquean los dominios «duckdns», en el pre-test se indica a los participantes que se registren con datos móviles. El pre-test se aplicó el 12 de noviembre de 2026 sin incidencias: los 40 participantes crearon su cuenta en la plataforma y respondieron el cuestionario.
+Para el estudio se habilitaron un consentimiento informado específico (versión 2.0), un código anónimo por participante y un panel desde el cual la investigadora exporta el registro semanal de planes y comidas sin nombres ni datos de contacto. Como la plataforma se accede desde el navegador del celular y algunas redes institucionales bloquean los dominios «duckdns», durante el pre-test se indicó a los participantes registrarse usando datos móviles. La jornada del 12 de noviembre de 2026 transcurrió sin contratiempos y los 40 estudiantes crearon su cuenta y completaron el cuestionario inicial.

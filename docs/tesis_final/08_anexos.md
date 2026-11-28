@@ -58,7 +58,7 @@
 | RF09 | Mostrar cada preparación con sus ingredientes, porciones, aporte nutricional y costo. |
 | RF10 | Generar la lista de compras e indicar si conviene comprar en el mercado de la zona o en un mercado mayorista. |
 | RF11 | Sustituir una preparación por alternativas equivalentes en energía y costo. |
-| RF12 | Planificar con el usuario el momento de su rutina asociado a cada comida (planificación «si–entonces»). |
+| RF12 | Planificar con el usuario el momento de su rutina asociado a cada comida (planificación «si-entonces»). |
 | RF13 | Registrar con un toque el cumplimiento de cada comida y registrar el peso semanal. |
 | RF14 | Enviar recordatorios configurables vinculados a momentos de la rutina del usuario. |
 | RF15 | Mostrar el progreso, las rachas y los logros. |
@@ -198,7 +198,7 @@ Figura {{F:seq_recordatorio}}. Diagrama de secuencia de un recordatorio y del re
 
 ### 4. Pruebas
 
-Las pruebas automatizadas del servidor se ejecutan con pytest y cubren cada sprint: registro y consentimiento (HU01), cribado y meta energética con el caso de control (HU02 a HU04), extracción de precios (HU05), costo de las preparaciones y vínculo con las Tablas del INS (sprint 2), plan semanal, presupuesto y lista de compras (sprint 3), cambio de platos, registro, recordatorios, rachas y logros (sprint 4), y recalibración, alzas de precio, alertas y exportación de los datos del estudio (sprint 5). En la versión desplegada pasan las 113 pruebas.
+Las pruebas automatizadas del servidor corren en pytest y cubren todos los sprints. En los primeros tres se verifican el registro y consentimiento (HU01), el cribado y la meta energética con el caso de control (HU02 a HU04), la extracción de precios (HU05), el costo de las preparaciones y su enlace con las Tablas del INS (sprint 2), así como el plan semanal, el presupuesto y la lista de compras (sprint 3). Los sprints 4 y 5 cubren el cambio de platos, el registro, los recordatorios, las rachas y logros, la recalibración, las alzas de precio, las alertas y la exportación de datos del estudio. En la versión desplegada pasan las 113 pruebas.
 
 ## Anexo 4: Instrumentos de medición
 
@@ -452,7 +452,7 @@ Figura {{F:p_semana}}. Resumen de la semana anterior y meta gradual (HU16 y HU17
 :::
 
 ::: {custom-style="Image Caption"}
-Figura {{F:p_rutina}}. Planificación «si–entonces» (HU12)
+Figura {{F:p_rutina}}. Planificación «si-entonces» (HU12)
 :::
 
 ::: {custom-style="Centrado"}
