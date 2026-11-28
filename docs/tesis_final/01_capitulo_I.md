@@ -144,7 +144,7 @@ Las hipótesis nula y alterna de cada contraste se formulan en el Capítulo V, j
 
 **Limitantes temporales.**
 
-- La intervención dura dos semanas, del 27 de noviembre al 9 de diciembre de 2026. Es un plazo suficiente para observar cambios en la frecuencia de las conductas, pero no para afirmar que se convirtieron en hábitos estables, lo que en promedio toma alrededor de 66 días (Lally et al., 2010).
+- La intervención dura dos semanas, del 13 al 26 de noviembre de 2026. Es un plazo suficiente para observar cambios en la frecuencia de las conductas, pero no para afirmar que se convirtieron en hábitos estables, lo que en promedio toma alrededor de 66 días (Lally et al., 2010).
 - Los precios de los planes corresponden a los publicados por el SISAP durante el estudio.
 
 **Limitantes espaciales.**

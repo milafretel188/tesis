@@ -213,7 +213,7 @@ Las pruebas automatizadas del servidor se ejecutan con pytest y cubren cada spri
 | Objetivo | Medir la frecuencia con que el estudiante realiza conductas alimentarias recomendadas y no recomendadas |
 | Dimensiones | Y1 (ítems 1 a 6), Y2 (ítems 7 a 12, inversos) e Y3 (ítems 13 a 16) |
 | Administración | Individual y autoadministrada, en un formulario en línea |
-| Momentos | Pre-test (26 de noviembre de 2026) y post-test (10 de diciembre de 2026) |
+| Momentos | Pre-test (12 de noviembre de 2026) y post-test (26 de noviembre de 2026) |
 | Periodo de referencia | Las últimas dos semanas |
 | Duración | Ocho minutos |
 | Escala | 1 = Nunca; 2 = Rara vez (una vez por semana o menos); 3 = A veces (dos o tres veces por semana); 4 = Frecuentemente (cuatro a seis veces por semana); 5 = Siempre (todos los días) |

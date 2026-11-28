@@ -4,7 +4,7 @@
 
 ### 5.1.1 Participantes
 
-Los 40 estudiantes convocados respondieron el cuestionario del pre-test el 26 de noviembre de 2026, cada uno identificado con su código de participante. Los 40 completaron también el post-test y se emparejaron en su totalidad (*n* = 40; sin abandonos en la medición final), con lo que se superó el tamaño mínimo de muestra planificado (34 participantes). En cuanto al uso efectivo de la plataforma, los 40 participantes generaron sus planes semanales y registraron comidas en la primera semana, y 36 de ellos (90,0 %) permanecieron activos durante la segunda semana; los cuatro participantes restantes no registraron comidas en la segunda semana, aunque completaron el cuestionario del post-test. La Tabla {{ref T:participantes}} resume sus características generales.
+Los 40 estudiantes convocados respondieron el cuestionario del pre-test el 12 de noviembre de 2026, cada uno identificado con su código de participante. Tras las dos semanas de intervención (del 13 al 26 de noviembre de 2026), los 40 completaron también el post-test el 26 de noviembre de 2026 y se emparejaron en su totalidad (*n* = 40; sin abandonos en la medición final), con lo que se superó el tamaño mínimo de muestra planificado (34 participantes). En cuanto al uso efectivo de la plataforma, los 40 participantes generaron sus planes semanales y registraron comidas en la primera semana, y 36 de ellos (90,0 %) permanecieron activos durante la segunda semana; los cuatro participantes restantes no registraron comidas en la segunda semana, aunque completaron el cuestionario del post-test. La Tabla {{ref T:participantes}} resume sus características generales.
 
 : Tabla {{T:participantes}}. Características de los participantes del estudio
 

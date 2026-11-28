@@ -44,7 +44,7 @@ Los requisitos se organizaron en 18 requisitos funcionales, siete no funcionales
 *Nota.* El detalle de cada historia y sus criterios de aceptación está en el Anexo 3. Elaboración propia.
 :::
 
-Los sprints se ejecutaron del 1 de octubre al 11 de noviembre de 2026, una semana cada uno. En el sprint 5, la plataforma se desplegó en un servidor propio (5 de noviembre de 2026); luego se cargó el catálogo con los valores de las Tablas peruanas de composición de alimentos (6 de noviembre) y se adaptó al estudio de hábitos (24 de noviembre): la meta energética pasó a cubrir el gasto estimado, sin déficit, y se actualizó el consentimiento a su versión 2.0.
+Los sprints se ejecutaron del 1 de octubre al 11 de noviembre de 2026, una semana cada uno. En el sprint 5, la plataforma se desplegó en un servidor propio (5 de noviembre de 2026); luego se cargó el catálogo con los valores de las Tablas peruanas de composición de alimentos (6 de noviembre) y se adaptó al estudio de hábitos (10 de noviembre): la meta energética pasó a cubrir el gasto estimado, sin déficit, y se actualizó el consentimiento a su versión 2.0.
 
 ## 4.3 Arquitectura de la plataforma
 
@@ -171,4 +171,4 @@ El plan optimizado costó en promedio S/ 10,05 diarios, un 30,5 % menos que el p
 
 ## 4.6 Implantación para el estudio
 
-Para el estudio, la plataforma se preparó con un consentimiento específico (versión 2.0), un código anónimo para cada participante y un panel desde el que la investigadora exporta, al final de la intervención, el registro de planes y comidas de cada participante por semana, sin nombres ni datos de contacto. La plataforma se usa desde el navegador del teléfono; como algunas redes institucionales bloquean los dominios «duckdns», en el pre-test se indica a los participantes que se registren con datos móviles. El pre-test se aplicó el 26 de noviembre de 2026 sin incidencias: los 40 participantes crearon su cuenta en la plataforma y respondieron el cuestionario.
+Para el estudio, la plataforma se preparó con un consentimiento específico (versión 2.0), un código anónimo para cada participante y un panel desde el que la investigadora exporta, al final de la intervención, el registro de planes y comidas de cada participante por semana, sin nombres ni datos de contacto. La plataforma se usa desde el navegador del teléfono; como algunas redes institucionales bloquean los dominios «duckdns», en el pre-test se indica a los participantes que se registren con datos móviles. El pre-test se aplicó el 12 de noviembre de 2026 sin incidencias: los 40 participantes crearon su cuenta en la plataforma y respondieron el cuestionario.

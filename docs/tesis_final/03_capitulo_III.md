@@ -16,7 +16,7 @@ El diseño es pre-experimental, con pre-test y post-test en un solo grupo (Hern�
 
 $$G: \quad O_1 \quad X \quad O_2$$
 
-donde *G* es el grupo de estudiantes, *O*~1~ la medición de los hábitos en el pre-test (26 de noviembre de 2026), *X* el uso de la plataforma durante dos semanas y *O*~2~ la medición en el post-test (10 de diciembre de 2026). Se eligió este diseño porque el plazo de la investigación no permitía formar y seguir un grupo control; su principal debilidad es que no descarta que otros factores del periodo expliquen el cambio, lo que se discute en el Capítulo V.
+donde *G* es el grupo de estudiantes, *O*~1~ la medición de los hábitos en el pre-test (12 de noviembre de 2026), *X* el uso de la plataforma durante dos semanas (del 13 al 26 de noviembre de 2026) y *O*~2~ la medición en el post-test (26 de noviembre de 2026). Se eligió este diseño porque el plazo de la investigación no permitía formar y seguir un grupo control; su principal debilidad es que no descarta que otros factores del periodo expliquen el cambio, lo que se discute en el Capítulo V.
 
 ## 3.2 Variables y operacionalización
 
@@ -126,10 +126,10 @@ El cuestionario de hábitos alimentarios es de elaboración propia, a partir de 
 
 | Fecha | Actividad | Responsable |
 |:-------------|:------------------------------------|:-------------|
-| 24 y 25 de noviembre de 2026 | Juicio de experto sobre el cuestionario y reformulación de los ítems | Investigadora y experta |
-| 26 de noviembre de 2026 | Pre-test: consentimiento, registro en la plataforma, cuestionario de hábitos y primer plan | Investigadora y participantes |
-| 27 de noviembre al 9 de diciembre de 2026 | Uso de la plataforma: plan semanal, lista de compras, recordatorios y registro de comidas | Participantes |
-| 10 de diciembre de 2026 | Post-test: cuestionario de hábitos y escala SUS; exportación del registro del sistema | Investigadora y participantes |
+| 10 y 11 de noviembre de 2026 | Juicio de experto sobre el cuestionario y reformulación de los ítems | Investigadora y experta |
+| 12 de noviembre de 2026 | Pre-test: consentimiento, registro en la plataforma, cuestionario de hábitos y primer plan | Investigadora y participantes |
+| 13 al 26 de noviembre de 2026 | Uso de la plataforma: plan semanal, lista de compras, recordatorios y registro de comidas | Participantes |
+| 26 de noviembre de 2026 | Post-test: cuestionario de hábitos y escala SUS; exportación del registro del sistema | Investigadora y participantes |
 
 ::: {custom-style="Nota"}
 *Nota.* El guion de la sesión del pre-test está en el protocolo del estudio. Elaboración propia.
